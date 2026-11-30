@@ -47,6 +47,16 @@ TARGETS_4 = {
     "content-calendar-planning": ["content planning", "content calendar", "editorial calendar", "content plan"],
 }
 
+# Striking distance pages from the Nov 30 report. Run with --set=5
+TARGETS_5 = {
+    "mobile-seo-checklist-for-faster-rankings-2026": ["mobile SEO checklist", "mobile SEO"],
+    "what-is-google-ai-mode": ["Google AI Mode", "AI Mode"],
+    "paid-media-reporting-dashboard": ["paid media dashboard", "reporting dashboard", "paid media reporting"],
+    "modern-web-guidance-ai-coding-agents": ["Modern Web Guidance", "AI coding agents", "AI coding agent"],
+    "core-web-vitals-for-single-page-applications": ["single page applications", "single page application", "SPA"],
+    "google-ai-professional-certificate": ["Google AI Professional Certificate", "Google AI certificate", "AI certificate"],
+}
+
 P_RE = re.compile(r"<p\b[^>]*>(?:(?!</p>).)*?</p>", re.S | re.I)
 SKIP_RE = re.compile(r"<(script|style|code|pre)\b.*?</\1>", re.S | re.I)
 
@@ -102,7 +112,7 @@ def main(apply):
         MAX_PER_TARGET = 1
         targets = orphan_targets()
     else:
-        targets = TARGETS_4 if "--set=4" in sys.argv else TARGETS_3 if "--set=3" in sys.argv else TARGETS_2 if "--set=2" in sys.argv else TARGETS
+        targets = TARGETS_5 if "--set=5" in sys.argv else TARGETS_4 if "--set=4" in sys.argv else TARGETS_3 if "--set=3" in sys.argv else TARGETS_2 if "--set=2" in sys.argv else TARGETS
     for target, phrases in targets.items():
         href = f"/{target}/"
         cands = []

@@ -1,12 +1,12 @@
 ---
-title: "Paid Media Reporting Dashboard: 7 Essential Metrics"
+title: "Paid Media Dashboard: 7 Essential Metrics to Report"
 slug: "paid-media-reporting-dashboard"
 date: "2026-10-08T11:54:12"
 updated: "2026-10-08T11:54:40"
 author: "santajigade"
 categories: ["paid-media-analytics"]
 primaryCategory: "paid-media-analytics"
-description: "Learn the 7 metrics every paid media reporting dashboard needs, why platform native reports conflict, and how to avoid attribution and vanity metric traps."
+description: "Build a paid media reporting dashboard clients trust: the 7 core metrics, blended vs platform reporting, the best tools and mistakes to avoid."
 focusKeyword: "paid media reporting dashboard"
 takeaways:
   - "A paid media reporting dashboard pulls spend, conversions and efficiency numbers from every ad platform into one view above the native reports."

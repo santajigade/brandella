@@ -1,12 +1,12 @@
 ---
-title: "Modern Web Guidance 1.0: Better Code From AI Coding Agents"
+title: "Google Modern Web Guidance 1.0 for AI Coding Agents"
 slug: "modern-web-guidance-ai-coding-agents"
 date: "2026-11-11T18:00:00+05:30"
 author: "santajigade"
 categories: ["development", "html_css"]
 primaryCategory: "html_css"
 tags: ["Modern Web Guidance", "AI coding agents", "Chrome", "Baseline", "accessibility"]
-description: "Modern Web Guidance 1.0 is out, with Firefox, Edge and MDN joining Chrome. What it does for AI coding agents, the new legacy scan and how to install it."
+description: "Google's Modern Web Guidance 1.0 helps AI coding agents write better, modern web code. What it covers, how to use it and why it matters."
 focusKeyword: "modern web guidance"
 takeaways:
   - "Modern Web Guidance reached version 1.0 on November 10, with Chrome, Edge, Firefox and MDN as shared stewards."

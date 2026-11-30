@@ -214,7 +214,7 @@ function bgcDiagnose(){
 </script><h2 id="why-understanding-crawling-and-indexing-together-matters">Why Understanding Crawling and Indexing Together Matters</h2>
 <p>According to <a href="https://www.seo-kreativ.de/en/blog/crawling-indexing-google/" target="_blank" rel="noopener">SEO Kreativ's guide to crawling and indexing explained simply</a>, treating these as one combined process is a common mistake. Every page you want visible must be crawlable, renderable, and indexable, three distinct hurdles rather than one.</p>
 
-<p>According to <a href="https://cyberraiden.wordpress.com/2026/03/26/google-search-explained-crawling-indexing-ranking-ai-features-limitations/" target="_blank" rel="noopener">a detailed explainer on how Google Search works</a>, crawling and indexing together form the foundation the entire ranking system depends on, powering everything from traditional results to AI Overviews and AI Mode.</p>
+<p>According to <a href="https://cyberraiden.wordpress.com/2026/03/26/google-search-explained-crawling-indexing-ranking-ai-features-limitations/" target="_blank" rel="noopener">a detailed explainer on how Google Search works</a>, crawling and indexing together form the foundation the entire ranking system depends on, powering everything from traditional results to AI Overviews and <a href="/what-is-google-ai-mode/">AI Mode</a>.</p>
 
 <h2 id="internal-linking-s-role-in-the-discovery-stage">Internal Linking's Role in the Discovery Stage</h2>
 <p>According to Incremys' guide to SEO crawling referenced above, internal linking plays a dual role in both crawling and indexing outcomes: it aids discovery of new pages and clarifies the site's overall hierarchy for Google to interpret.</p>

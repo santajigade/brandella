@@ -1,5 +1,5 @@
 ---
-title: "Google AI Professional Certificate With Free Access for Eligible U.S. Small Businesses"
+title: "Google AI Professional Certificate: Free Access Explained"
 slug: "google-ai-professional-certificate"
 date: "2026-02-24T03:10:46"
 updated: "2026-02-24T05:23:03"
@@ -7,7 +7,7 @@ author: "santajigade"
 categories: ["artificial-intelligence"]
 primaryCategory: "artificial-intelligence"
 tags: ["AI Certification", "Coursera", "Digital Skills", "Gemini AI", "Google AI", "Google Workspace", "Online Learning", "Small Business"]
-description: "Google AI Professional Certificate with 3 months of AI Pro access. Eligible U.S. small businesses can enroll at no cost"
+description: "Google's AI Professional Certificate is free for eligible US small businesses. Who qualifies, what the course covers and how to sign up."
 focusKeyword: "Google AI Professional Certificate"
 takeaways:
   - "Google's AI Professional Certificate has seven self-paced modules of about one hour each and includes three months of free access to Google AI Pro."

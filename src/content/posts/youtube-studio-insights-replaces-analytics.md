@@ -1,12 +1,12 @@
 ---
-title: "YouTube Studio Insights Replaces Analytics: What Changes"
+title: "YT Studio New Analytics: Insights Replaces Analytics Tab"
 slug: "youtube-studio-insights-replaces-analytics"
 date: "2026-11-15T18:05:00+05:30"
 author: "santajigade"
 categories: ["social"]
 primaryCategory: "social"
 tags: ["YouTube", "YouTube Studio", "creator marketing", "video analytics"]
-description: "YouTube Studio Insights replaces the Analytics tab, Research replaces Trends and Ask Studio reaches mobile. What changed and what brand channels should do now."
+description: "YouTube Studio's new Insights tab replaces the old Analytics tab. What moved, what is new and where to find your key channel metrics now."
 focusKeyword: "youtube studio insights"
 takeaways:
   - "On desktop, YouTube Studio renamed Analytics to Insights, with plain language performance summaries and tailored channel advice."

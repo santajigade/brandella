@@ -345,7 +345,7 @@ function bagCheck(){
 
 <p>A page can be doing excellent AEO work while showing declining click numbers, simply because it is winning the zero-click answer instead of the click itself.</p>
 
-<p>For GEO, the clearest signal comes from directly querying AI tools your audience actually uses. Run the questions your customers would ask through ChatGPT, Perplexity, and Google AI Mode, and track whether your brand gets mentioned or cited.</p>
+<p>For GEO, the clearest signal comes from directly querying AI tools your audience actually uses. Run the questions your customers would ask through ChatGPT, Perplexity, and <a href="/what-is-google-ai-mode/">Google AI Mode</a>, and track whether your brand gets mentioned or cited.</p>
 
 <p>Pairing this with a rise in direct brand-name search volume over time gives a reasonably reliable read on whether your GEO efforts are translating into real awareness.</p>
 

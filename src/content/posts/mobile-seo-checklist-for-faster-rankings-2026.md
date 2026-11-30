@@ -257,7 +257,7 @@ format: "html"
 <div class="bx-rule"></div>
 <div class="bx-note">
 <span class="lbl">A Genuinely New Feature Category</span>
-<p>According to WebbyTemplate's comparison referenced above, Semrush's Semrush One tracks brand visibility across five AI platforms, ChatGPT, Gemini, Perplexity, AI Overviews, and AI Mode. Ahrefs' Brand Radar covers six. This is the newest, most consequential feature gap between tools in 2026.</p>
+<p>According to WebbyTemplate's comparison referenced above, Semrush's Semrush One tracks brand visibility across five AI platforms, ChatGPT, Gemini, Perplexity, AI Overviews, and <a href="/what-is-google-ai-mode/">AI Mode</a>. Ahrefs' Brand Radar covers six. This is the newest, most consequential feature gap between tools in 2026.</p>
 </div>
 
 <h2 id="12which-tool-should-i-choose"><span class="bx-num">12</span>Which Tool Should I Choose?</h2>

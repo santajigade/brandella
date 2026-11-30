@@ -120,7 +120,7 @@ format: "html"
 <span class="butm-meta-pill">Paid Media</span>
 </div>
 
-<p class="butm-lede">One team tags Facebook traffic as "Facebook." Another tags it as "facebook." A third uses "FB." Three names, one platform, and a reporting dashboard that now thinks three different sources sent traffic. This is the single most common failure with UTM parameters, and it has nothing to do with the technology itself.</p>
+<p class="butm-lede">One team tags Facebook traffic as "Facebook." Another tags it as "facebook." A third uses "FB." Three names, one platform, and a <a href="/paid-media-reporting-dashboard/">reporting dashboard</a> that now thinks three different sources sent traffic. This is the single most common failure with UTM parameters, and it has nothing to do with the technology itself.</p>
 
 <p>UTM parameters are short text tags added to the end of a URL that tell your analytics tool exactly where a visitor came from.</p>
 
