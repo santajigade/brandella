@@ -1,0 +1,326 @@
+seoTitle: "Answer Engine Research Template: Track AI Questions"
+h1: "Answer Engine Research Kit: Question Bank, Sightings Log, Fan-out Map and AI Prompts"
+focusKeyword: answer engine research template
+description: "Free answer engine research template in Excel: collect the questions people ask ChatGPT, Perplexity, Gemini and AI Mode, score demand and plan answers."
+published: 2026-11-30
+updated: 2026-11-30
+time: About 3 hours to set up, then about 1 hour a month to update
+level: Beginner to advanced
+kit: true
+tabs: 11
+intro:
+  - "Keyword tools were built for short searches. People now ask Google AI Mode, ChatGPT, Perplexity and Gemini full questions, with their situation attached, and many of those questions never show a search volume. This free <strong>answer engine research template</strong> gives you a method for that. An Excel workbook collects every question you see, in the words people really use, logs where you saw it, checks what AI answers show today and who they cite, and maps the sub questions engines explore around it."
+  - "Then it does the sorting for you. Each question gets a demand score built from sightings across sources (not only searches), an opportunity score that adds business value and the gap on your own site, the best answer format for its type, a status, a next action and a priority. The Answer Plan turns the top questions into pages and sections within your weekly hours, and tells you 30 days later whether each answer is working."
+kitContents:
+  - t: "Excel workbook, 11 tabs"
+    d: "Question Bank (500 ready rows with 17 automatic columns), Sightings Log (1,000 rows), Fan-out Map (300 rows), Clusters, Answer Plan with a weekly hours check and results, Dashboard with charts, Settings, AI Prompts, Checklist and Sources. Opens in Excel and Google Sheets."
+  - t: "Worked demo inside"
+    d: "22 questions, 73 sightings from 12 kinds of sources, 24 sub questions and 8 planned answers for a fictional trek company, so you see every score, status and result working."
+  - t: "Answer format guide"
+    d: "9 question types, each with the answer format that suits it best, so every answer you write starts in the right shape."
+  - t: "Full guide (PDF)"
+    d: "This complete guide as a printable PDF, to share with your team or clients."
+  - t: "22 AI prompts"
+    d: "Prompts to mine customer language, group questions, map sub questions, pick formats and draft answers, including a 5 prompt chained workflow."
+  - t: "Printable checklist"
+    d: "The whole research cycle on one page, to tick off every month."
+steps:
+  - t: Set up your site and clusters
+    d: "On Settings, type your website, set today's date and add 6 to 12 topic clusters that match how your customers think about your subject."
+  - t: Collect questions from many places
+    d: "Search Console, People also ask, AI Mode follow ups, Perplexity related questions, Bing grounding queries, Reddit and forums, YouTube comments and your sales and support team. Add each new question to the Question Bank."
+  - t: Log every sighting in their words
+    d: "Every time you see a question, add a row on the Sightings Log with the source and the exact wording. Add monthly searches only when a tool shows a number."
+  - t: Check what AI answers show today
+    d: "Ask each question in a fresh chat. Note whether the answer is a full answer, a list of brands or a follow up question, and which kinds of sites it cites."
+  - t: Rate your own page honestly
+    d: "None, Partial or Full. Then map the sub questions of your top questions on the Fan-out Map and mark which ones your page covers."
+  - t: Plan answers within your hours
+    d: "Work from the Dashboard's top 10. Add each answer to the Answer Plan with an action; the hours and the best format fill in, and the weekly check warns you when a week is too full."
+  - t: Measure and repeat monthly
+    d: "Add new sightings every month. 30 days after an answer goes live, add its AI impressions before and after from Search Console. The Result column reads them."
+sections:
+  - h: Why answer engine research is different from keyword research
+    html: |
+      <p>Google published usage data for AI Mode in the United States in May 2026. <a href="https://blog.google/products-and-platforms/products/search/ai-mode-us-insights/" target="_blank" rel="noopener">It says the average AI Mode search is triple the length of a traditional Search query</a>, that AI Mode has passed a billion monthly active users worldwide, and that planning queries in AI Mode grew 80 percent faster than AI Mode queries overall in the previous 6 months. Longer questions carry context: a budget, a team size, a deadline, a first timer's worry. That context is exactly what keyword tools strip away.</p>
+      <p>Answer engines also do not answer only the question you typed. <a href="https://developers.google.com/search/docs/appearance/ai-features" target="_blank" rel="noopener">Google's documentation on AI features</a> says AI Overviews and AI Mode may use a "query fan-out" technique, issuing multiple related searches across subtopics and data sources to develop a response. An Ahrefs study of 863,000 keyword results pages found that <a href="https://ahrefs.com/blog/ai-overview-citations-top-10/" target="_blank" rel="noopener">only about 38 percent of URLs cited in AI Overviews also appeared in the top 10</a> for the original query, and suggests the sources showing up for fan-out queries may play a bigger role. Google does not show those fan-out searches, so you have to infer the sub questions yourself.</p>
+      <p>That is why this kit treats a question as real when you keep seeing it in different places, not only when a tool shows a search volume. It also treats each important question as a family: the main question plus the sub questions an engine is likely to explore.</p>
+  - h: What is inside the answer engine research workbook
+    html: |
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Tab</th><th>What it does</th><th>What you type</th></tr></thead>
+        <tbody>
+          <tr><td>Question Bank</td><td>Counts words and spots conversational questions, rolls up sightings, source types, AI engine sightings, searches, last seen and sub question coverage, then gives demand and opportunity scores, the best answer format, a status, next action and priority.</td><td>ID, question, cluster, type, funnel stage, value, what AI answers show, who they cite, your page, coverage, active</td></tr>
+          <tr><td>Sightings Log</td><td>Pulls in the question and cluster, labels the source group, flags new wording and checks every row.</td><td>Date, question ID, where you found it, exact wording, monthly searches if known</td></tr>
+          <tr><td>Fan-out Map</td><td>Links each sub question to its main question and scores coverage (Yes 1, Partly 0.5, No 0).</td><td>Main question ID, sub question, where you saw it, whether your page covers it</td></tr>
+          <tr><td>Clusters</td><td>Questions, sightings, gaps, partial answers, average opportunity and the top question per cluster; sightings by source and by source group.</td><td>Nothing</td></tr>
+          <tr><td>Answer Plan</td><td>Adds the question, score, best format and hours, sets the measure date, reads the result and checks hours per week.</td><td>Question ID, action, page, owner, week, status, published date, AI impressions before and after</td></tr>
+          <tr><td>Dashboard</td><td>20 key numbers, the top 10 questions to answer, questions by status and where questions were found, with charts.</td><td>Nothing</td></tr>
+        </tbody>
+      </table></div>
+      <p>Yellow cells are inputs. Grey cells under green headers are formulas. Every dropdown reads its list from Settings, so you can add your own clusters, sources and owners.</p>
+  - h: Where to find the questions people ask answer engines
+    html: |
+      <p>No single tool shows what people ask AI assistants. The research is in combining many small windows. Ahrefs' <a href="https://ahrefs.com/aeo" target="_blank" rel="noopener">guide to answer engine optimization</a> lists similar starting points, including Search Console questions, forums, People also ask and Perplexity's related questions.</p>
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Source</th><th>Group</th><th>What it tells you</th></tr></thead>
+        <tbody>
+          <tr><td>Search Console queries</td><td>Search</td><td>Real queries that already show your pages. Filter for queries containing how, what, which, is or can, and sort by impressions.</td></tr>
+          <tr><td>People also ask</td><td>Search</td><td>The questions Google pairs with a query. Excellent sub questions for the Fan-out Map.</td></tr>
+          <tr><td>Bing grounding queries</td><td>AI engine</td><td>In Bing Webmaster Tools, the <a href="https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview" target="_blank" rel="noopener">AI Performance report</a> shows a sample of the key phrases the AI used when retrieving content it cited in Copilot and Bing AI answers. This is the closest thing to real fan-out data you can see.</td></tr>
+          <tr><td>AI Mode follow ups, Perplexity related questions</td><td>AI engine</td><td>The next questions the engine expects, or suggests, after the first answer.</td></tr>
+          <tr><td>ChatGPT and Gemini conversations</td><td>AI engine</td><td>Questions your team and customers ask, in their own words. Ask customers to share the prompt they used.</td></tr>
+          <tr><td>Reddit, forums, YouTube comments</td><td>Community</td><td>Questions with the real context and worry behind them.</td></tr>
+          <tr><td>Sales calls and support tickets</td><td>Customers</td><td>The questions that decide a purchase. Usually the most valuable rows in the bank.</td></tr>
+          <tr><td>Keyword tool question reports</td><td>Search</td><td>Monthly search estimates for the shorter versions of a question.</td></tr>
+        </tbody>
+      </table></div>
+      <p>Bing also <a href="https://blogs.bing.com/search/June-2026/New-AI-Visibility-Insights-in-Bing-Webmaster-Tools-Intents-Topics-Citation-Share-Compare" target="_blank" rel="noopener">added intents and topics to the report in June 2026</a>: grounding queries are grouped into intents such as Informational, Commercial, Learn and Solve, Research and Local, and into topic clusters. Use those groups as a check on your own clusters.</p>
+  - h: How the scores and statuses work (worked example)
+    html: |
+      <p>In the demo, TrekNest (a fictional Himalayan trek company in Dehradun) tracks <strong>"Which Himalayan trek is best for beginners in winter?"</strong>, business value 3, with a partial answer on its winter treks page.</p>
+      <ul>
+        <li><strong>Style:</strong> 9 words, so it counts as Conversational (the rule is 8 words or more).</li>
+        <li><strong>Sightings:</strong> 6 in all: 2 Search Console queries, People also ask, an AI Mode follow up, a Perplexity related question and a Reddit thread. That is 5 source types, 2 of them AI engines.</li>
+        <li><strong>Monthly searches:</strong> 700, the best number any tool showed for the shorter version.</li>
+        <li><strong>Demand score:</strong> sightings 20 x 6/6 = 20, source types 15 x 1 (5 types, capped at the 4 type full mark) = 15, searches 15 x 700/1,000 = 10.5. That is 45.5 out of 50, shown as <strong>91 out of 100</strong>.</li>
+        <li><strong>Opportunity score:</strong> the same 45.5, plus business value 25 x 3/3 = 25, plus the answer gap 25 x 0.5 for a partial answer = 12.5. That is <strong>83, P1: now</strong>.</li>
+        <li><strong>Fan out:</strong> 5 sub questions mapped. The page covers 2, partly covers 1 and misses 2, so it covers 50 percent.</li>
+      </ul>
+      <p>The status is <strong>Partial: expand the answer</strong>, and the Best and which format says what to add: the selection criteria first, then an honest list that says who each trek suits.</p>
+      <p><strong>Second example.</strong> "Is the Kedarkantha trek difficult for a first timer?" has 5 sightings in 5 source types, 1,600 monthly searches and no answer on the site. It scores <strong>97</strong>, the status is <strong>Gap: no answer on your site</strong>, and it tops the Dashboard.</p>
+      <p><strong>Third example.</strong> "Best trekking companies in Dehradun" gets AI answers that list companies, and TrekNest has no page for it. The status is <strong>Gap: brand list question</strong> (score 81). A page alone will not fix this: the engines name companies they find on other sites, so the next step is the <a href="/resources/seo-aeo-assets/citation-opportunities/">Citation Opportunities kit</a>.</p>
+      <p><strong>Fourth example.</strong> "What should I pack for a winter trek in the Himalayas?" has a full answer, but the page covers only 2 of its 4 sub questions (50 percent, under the 60 percent rule). The status is <strong>Covered: fill sub questions</strong>, score 63, P2.</p>
+      <p><strong>Fifth example.</strong> A team idea about family treks has no sightings at all, so it reads <strong>No evidence yet</strong> and is held back as <strong>Research first</strong>. A question seen once on Reddit reads <strong>Need 2 more sightings</strong>.</p>
+      <p>On the Answer Plan, a cost table added on 15 October took the page from 140 to 260 AI impressions in 28 days, so the result reads <strong>Up 86%: keep going</strong>. A table added on 20 November reads <strong>Wait: 20 days left</strong>. Week 2 has two new pages planned, 12 hours against 10, so the weekly check says <strong>Over capacity by 2 hours</strong>. Across the demo, 24 of 73 sightings (33 percent) came from AI engines.</p>
+  - h: Column by column guide to the Question Bank
+    html: |
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Column</th><th>What goes in it</th><th>Tip</th></tr></thead>
+        <tbody>
+          <tr><td>Question ID, Question</td><td>A short ID and the question as people ask it.</td><td>Keep the most common real wording; variants go on the Sightings Log.</td></tr>
+          <tr><td>Topic cluster, Question type, Funnel stage</td><td>From the dropdowns.</td><td>The type picks the best answer format.</td></tr>
+          <tr><td>Business value (1 to 3)</td><td>3 close to a sale or lead, 2 builds trust, 1 loosely related.</td><td>Be strict, or every question becomes a 3.</td></tr>
+          <tr><td>What AI answers show today, Who AI answers cite</td><td>What you see when you ask it in a fresh chat.</td><td>A list of brands means you also need mentions on other sites.</td></tr>
+          <tr><td>Your page, How well it answers</td><td>The URL and None, Partial or Full.</td><td>Full means a direct answer near the top, in the right format.</td></tr>
+          <tr><td>Words, Style</td><td>Automatic.</td><td>Conversational questions deserve their own answer block.</td></tr>
+          <tr><td>Sightings, Source types, AI engine sightings, Monthly searches, Last seen</td><td>Automatic from the Sightings Log.</td><td>Variety of sources is the strongest sign of real demand.</td></tr>
+          <tr><td>Sub questions mapped, Sub questions covered</td><td>Automatic from the Fan-out Map.</td><td>Aim to cover at least 60 percent.</td></tr>
+          <tr><td>Demand, Confidence, Best answer format, Opportunity, Status, Next action, Priority, Days since last seen</td><td>Automatic.</td><td>Days turn red when a question has not been seen for 90 days.</td></tr>
+        </tbody>
+      </table></div>
+  - h: Question types and the answer format that suits each
+    html: |
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Question type</th><th>Best answer format</th></tr></thead>
+        <tbody>
+          <tr><td>What is</td><td>A short, direct definition first, then the details and one example</td></tr>
+          <tr><td>How to</td><td>Numbered steps that each start with a verb, plus what you need before you start</td></tr>
+          <tr><td>Best or which</td><td>Your selection criteria first, then an honest list that says who each option suits</td></tr>
+          <tr><td>Compare</td><td>A comparison table, then a clear verdict for each type of reader</td></tr>
+          <tr><td>Cost</td><td>A price table with what is included and the date you checked the prices</td></tr>
+          <tr><td>Is it or should I</td><td>A direct yes, no or it depends in the first sentence, then the reasons</td></tr>
+          <tr><td>Problem or policy</td><td>The likely situations and what happens in each, most common first</td></tr>
+          <tr><td>When or how long</td><td>The direct answer first, then what changes it</td></tr>
+          <tr><td>Local</td><td>Where you are, the area you serve and how to reach you, the same on every profile</td></tr>
+        </tbody>
+      </table></div>
+      <p>These formats are this kit's house rules, not Google requirements. Google says <a href="https://developers.google.com/search/docs/appearance/ai-features" target="_blank" rel="noopener">there are no additional requirements or special optimizations</a> to appear in AI Overviews or AI Mode beyond being indexed and eligible for a snippet. Its <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" target="_blank" rel="noopener">guide to generative AI features</a> asks for content with a unique point of view that goes beyond what others have already said. The formats simply make your own experience easy to find and quote.</p>
+  - h: Statuses, thresholds and what to do
+    html: |
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Status</th><th>Rule</th><th>What to do</th></tr></thead>
+        <tbody>
+          <tr><td>No evidence yet</td><td>No sightings</td><td>Look for the question in at least 3 places first</td></tr>
+          <tr><td>Weak evidence: look for more</td><td>1 or 2 sightings</td><td>Check more sources before you write</td></tr>
+          <tr><td>Gap: brand list question</td><td>No answer on your site, AI answers list companies</td><td>Write an honest page and earn mentions on the cited sources</td></tr>
+          <tr><td>Gap: no answer on your site</td><td>No answer on your site</td><td>Write the answer in the suggested format</td></tr>
+          <tr><td>Partial: expand the answer</td><td>Partial answer</td><td>Direct answer first, add missing sub questions and proof</td></tr>
+          <tr><td>Covered: fill sub questions</td><td>Full answer, under 60 percent of sub questions covered</td><td>Add sections for the missing sub questions</td></tr>
+          <tr><td>Covered: keep it fresh</td><td>Full answer</td><td>Check facts, prices and dates every quarter</td></tr>
+        </tbody>
+      </table></div>
+      <p>The 3 sighting minimum, the full marks levels (6 sightings, 4 source types, 1,000 searches), the weights (20, 15, 15, 25, 25) and the priority thresholds (P1 at 65, P2 at 45, P3 at 25) are kit assumptions on Settings. Change them to fit your market.</p>
+  - h: How to measure whether an answer works
+    html: |
+      <p>Search Console now has a <a href="https://support.google.com/webmasters/answer/16984139" target="_blank" rel="noopener">generative AI performance report</a>, rolled out to all websites by 31 August 2026. It shows impressions of links to your site in AI Overviews and AI Mode, by page, country, date and device. It has no query tab, so the kit measures each answer by its page: AI impressions in the 28 days before you publish, and in the 28 days after the 30 day wait.</p>
+      <p>Add a quick test as well: ask the question again in the engines you track and note whether your page is cited. The Result column counts a citation in a test as a win even before the impressions arrive. If you track prompts in depth, the <a href="/resources/seo-aeo-assets/aeo-prompt-library/">AEO Prompt Library kit</a> logs every run.</p>
+  - h: Your first 30 days with this kit
+    html: |
+      <ul>
+        <li><strong>Week 1: collect.</strong> Set up Settings. Export Search Console question queries, check People also ask for your top 20 topics, read 3 forums and ask your sales and support team for their 10 most common questions.</li>
+        <li><strong>Week 2: log and check.</strong> Log every sighting. Ask each question in 2 or 3 engines and note what the answers show and who they cite. Rate your pages.</li>
+        <li><strong>Week 3: map.</strong> For your top 10 questions, map 3 to 6 sub questions each on the Fan-out Map. Bing grounding queries and People also ask are the best sources.</li>
+        <li><strong>Week 4: plan and write.</strong> Put the top questions on the Answer Plan within your hours and start with the gaps that have the most evidence.</li>
+      </ul>
+      <p>After that, add new sightings as you see them and review the Dashboard once a month.</p>
+  - h: The chained prompt workflow (from raw notes to a ready answer brief)
+    html: |
+      <p>Prompts 18 to 22 below are designed to run in order in one AI chat:</p>
+      <ol>
+        <li><strong>Brief the assistant</strong> on your business, audience and rules.</li>
+        <li><strong>Extract questions</strong> from raw notes, tickets or threads you paste in, keeping the original wording.</li>
+        <li><strong>Group and type them</strong> into your clusters and the 9 question types.</li>
+        <li><strong>Suggest sub questions</strong> an answer engine is likely to explore for the top questions.</li>
+        <li><strong>Write rows</strong> for the Question Bank and Fan-out Map, ready to paste.</li>
+      </ol>
+      <p>Treat AI suggested sub questions as guesses until you see them somewhere real, and log them as Team guess.</p>
+  - h: Answer engine research mistakes to avoid
+    html: |
+      <ul>
+        <li><strong>Trusting search volume alone.</strong> Many long questions show no volume. Sightings across sources are better evidence.</li>
+        <li><strong>Rewriting people's words.</strong> The exact wording is the research. Keep it.</li>
+        <li><strong>One page per wording.</strong> Ten versions of the same question belong in one answer. Group them.</li>
+        <li><strong>Inventing questions with AI.</strong> AI can suggest, but only real sightings prove demand.</li>
+        <li><strong>Ignoring sub questions.</strong> Engines explore around the main question; a page that answers only the headline misses them.</li>
+        <li><strong>Writing for engines, not people.</strong> Google's guide warns that pages made to manipulate rankings or AI responses at scale break its scaled content abuse policy. Write from real experience.</li>
+        <li><strong>Never measuring.</strong> Record AI impressions before and after, or you will never know which formats work for you.</li>
+      </ul>
+      <p>For background, read our guides on <a href="/aeo-vs-seo-vs-geo-difference-2026/">AEO vs SEO vs GEO</a> and <a href="/how-perplexity-ai-finds-ranks-sources/">how Perplexity finds and ranks sources</a>.</p>
+prompts:
+  - t: Extract questions from customer notes
+    p: |
+      Here are raw notes from sales calls, support tickets or chats: [paste]. List every question a customer asked or implied.
+      Keep their exact words. One question per line. Do not add questions that are not in the notes.
+  - t: Pull questions from a forum thread
+    p: |
+      Here is a forum or Reddit thread about [topic]: [paste]. List the questions people ask in it, in their words, and add
+      one line of context for each (who is asking and why).
+  - t: Find questions in Search Console queries
+    p: |
+      Here are queries from my Search Console Performance report with impressions: [paste]. Keep only the ones that are
+      questions or clearly imply one. Rewrite each as the full question a person would ask an AI assistant.
+  - t: Turn Bing grounding queries into questions
+    p: |
+      Here are grounding queries from the AI Performance report in Bing Webmaster Tools: [paste]. Group them by the question
+      behind them and write that question in plain words. Mark which ones look like sub questions of a bigger question.
+  - t: Remove duplicates
+    p: |
+      Here is my question list: [paste]. Group questions that mean the same thing. For each group, pick the most natural wording
+      as the main question and list the others as variants.
+  - t: Assign clusters and types
+    p: |
+      Assign each question to one of my clusters: [list clusters], and one type: What is, How to, Best or which, Compare, Cost,
+      Is it or should I, Problem or policy, When or how long, Local. Return a table.
+  - t: Long conversational versions
+    p: |
+      People ask AI assistants long questions with their situation attached. For each short question below, write 3 realistic
+      versions of 20 to 40 words with a real constraint (budget, experience, time, location): [paste].
+  - t: Likely sub questions (fan out)
+    p: |
+      For the question "[question]", list 6 sub questions an AI answer engine would probably research to give a complete answer.
+      Mark each as a fact, a comparison, a cost, a how to or a safety question. These are guesses for me to check.
+  - t: Read what an AI answer covers
+    p: |
+      Here is an AI answer to "[question]": [paste]. List the sub topics it covers as headings, the kinds of sources it cites,
+      and whether it names brands or companies. Do not judge accuracy.
+  - t: Compare my page with the AI answer
+    p: |
+      Here is the AI answer to "[question]": [paste]. Here is my page: [paste]. Which sub questions does the AI answer cover that
+      my page does not? Which useful facts from my own experience does my page have that the AI answer lacks?
+  - t: Pick the best answer format
+    p: |
+      For each question below, suggest the best answer format (definition, steps, list with criteria, comparison table, price
+      table, direct yes or no, situations, direct number) and why, in one line: [paste].
+  - t: Draft a direct answer block
+    p: |
+      Write the opening answer for "[question]" for our page about [topic]. First sentence answers directly. Then 2 or 3 short
+      sentences with the key conditions. Use only these facts: [paste facts]. Mark anything I must verify.
+  - t: Write a comparison table
+    p: |
+      Build a comparison table for "[question]" using only these facts: [paste]. Rows are options, columns are the criteria
+      buyers care about. Add a one line verdict for each type of reader.
+  - t: Find the proof only we have
+    p: |
+      We are [business]. For the question "[question]", list the kinds of first hand proof we could add that a generic page cannot:
+      numbers from our own work, photos, examples, quotes from our team, mistakes we see often.
+  - t: Score the evidence
+    p: |
+      Here are my sightings for one question, with sources: [paste]. Is this real, repeated demand or a one off? What other
+      places should I check before I write about it?
+  - t: Monthly change summary
+    p: |
+      Here are last month's and this month's Question Bank exports: [paste]. List new questions, questions with many new
+      sightings, clusters that grew and questions that disappeared.
+  - t: Report for a manager
+    p: |
+      Write a short update for my manager. Data: [paste Dashboard numbers and the top 10 questions]. Explain what people ask,
+      where we have gaps, what we published and what worked. No jargon.
+  - t: "Workflow 1 of 5: brief the assistant"
+    p: |
+      You are my answer engine research assistant. Business: [business]. Audience: [audience]. Country: [country].
+      Clusters: [list]. Rules: keep people's exact words, never invent questions or facts, mark guesses clearly.
+      Confirm, then wait for the next step.
+  - t: "Workflow 2 of 5: extract questions"
+    p: |
+      Here is raw material (notes, tickets, threads, query exports): [paste]. Extract every question in the original words.
+      Return a table: Wording, Source, One line of context.
+  - t: "Workflow 3 of 5: group and type"
+    p: |
+      Group the questions above that mean the same thing. For each group give: main question, variants, cluster from my list,
+      question type (What is, How to, Best or which, Compare, Cost, Is it or should I, Problem or policy, When or how long, Local).
+  - t: "Workflow 4 of 5: sub questions"
+    p: |
+      For the 5 groups with the most variants, suggest 4 sub questions each that an AI answer would likely explore.
+      Label all of them as guesses to verify.
+  - t: "Workflow 5 of 5: rows to paste"
+    p: |
+      Turn the results into two tab separated tables. Question Bank: Question ID, Question, Topic cluster, Question type.
+      Fan-out Map: Main question ID, Sub question, Where you saw it (use "Team guess"). Start IDs at [next ID].
+checklist:
+  - Typed your website, today's date and 6 to 12 topic clusters on Settings
+  - Collected question queries from the Search Console Performance report
+  - Checked People also ask for your most important topics
+  - Added grounding queries from the Bing Webmaster Tools AI Performance report
+  - Collected questions from sales calls, support tickets and forums
+  - Logged every sighting with the exact wording people used
+  - Grouped variants under one main question instead of one row per wording
+  - Asked each important question in a fresh chat and noted what the answer shows and cites
+  - Rated your own page for every question as None, Partial or Full
+  - Mapped 3 to 6 sub questions for your top 10 questions
+  - Fixed every row where the Data check is not OK
+  - Planned answers from the top of the Dashboard within your weekly hours
+  - Wrote each answer in the format its question type suggests, with your own proof
+  - Recorded AI impressions before and after for every published answer
+  - Reviewed the Dashboard and added new sightings this month
+faq:
+  - q: Is this answer engine research template really free?
+    a: "Yes. The Excel workbook, PDF guide, prompts and checklist are free to download and use for your own site and for clients, with no sign up."
+  - q: What is answer engine research?
+    a: "Finding the questions people ask AI assistants and AI search about your topic, in their own words, and checking how those questions are answered today. It shows which answers you should write and in what format."
+  - q: How is it different from keyword research?
+    a: "Keyword research starts from search volumes for short phrases. Answer engine research starts from full questions with context, many of which show no volume, so it counts how often and where you see a question instead."
+  - q: Can I see what people ask ChatGPT?
+    a: "Not directly. You can see the queries behind your own citations in Bing Webmaster Tools, and collect real questions from Search Console, People also ask, forums and your customers."
+  - q: What are fan-out queries and why map them?
+    a: "Google says AI Overviews and AI Mode may run several related searches across subtopics to build one answer. Pages that answer those sub questions too give the engine more of what it is looking for."
+  - q: Does the workbook work in Google Sheets?
+    a: "Yes. Upload the .xlsx file to Google Drive and open it with Google Sheets. Formulas, dropdowns and colours carry over. The charts may need a quick refresh."
+related: [aeo-prompt-library, citation-opportunities, ai-overview-targeting]
+reads:
+  - t: "AEO vs SEO vs GEO: what is the actual difference in 2026?"
+    url: /aeo-vs-seo-vs-geo-difference-2026/
+  - t: "AI Overviews are eating your clicks: how to still get cited in 2026"
+    url: /ai-overviews-clicks-how-to-get-cited-2026/
+  - t: "How Perplexity AI finds and ranks sources: the complete 2026 pipeline"
+    url: /how-perplexity-ai-finds-ranks-sources/
+tools:
+  - t: Keyword Grouper
+    url: /tools/google-ads-tools/keyword-grouper/
+  - t: Duplicate Line Remover
+    url: /tools/seo-tools/duplicate-line-remover/
+  - t: Text Similarity Checker
+    url: /tools/content-writing-tools/text-similarity-checker/
+sources:
+  - t: "Google Search Central: AI features and your website"
+    url: https://developers.google.com/search/docs/appearance/ai-features
+  - t: "Google Search Central: Optimizing your website for generative AI features on Google Search"
+    url: https://developers.google.com/search/docs/fundamentals/ai-optimization-guide
+  - t: "Google blog: How AI Mode is changing the way people search in the U.S. (May 2026)"
+    url: https://blog.google/products-and-platforms/products/search/ai-mode-us-insights/
+  - t: "Bing Webmaster Blog: Introducing AI Performance in Bing Webmaster Tools (public preview)"
+    url: https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview
+  - t: "Bing Search Blog: New AI visibility insights in Bing Webmaster Tools (intents, topics, citation share, compare)"
+    url: https://blogs.bing.com/search/June-2026/New-AI-Visibility-Insights-in-Bing-Webmaster-Tools-Intents-Topics-Citation-Share-Compare
+  - t: "Search Console Help: Generative AI performance report"
+    url: https://support.google.com/webmasters/answer/16984139

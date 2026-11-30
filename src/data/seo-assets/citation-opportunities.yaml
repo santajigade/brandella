@@ -1,0 +1,327 @@
+seoTitle: "AI Citation Opportunities: Find Sources AI Engines Cite"
+h1: "Citation Opportunities Kit: Citation Log, Source Targets, Outreach Plan and AI Prompts"
+focusKeyword: AI citation opportunities
+description: "Free AI citation opportunities tracker in Excel: log the sources ChatGPT, Perplexity and AI Mode cite, see where rivals are named and plan honest outreach."
+published: 2026-11-30
+updated: 2026-11-30
+time: About 3 hours to set up, then about 2 hours a month to retest and follow up
+level: Beginner to advanced
+kit: true
+tabs: 10
+intro:
+  - "When an AI assistant recommends products in your category, it usually shows where it got the answer: a list article, a review site, a Reddit thread, a directory, a video. If those pages name your rivals and not you, the engine has nothing to say about you. This free <strong>AI citation opportunities</strong> kit finds those pages. An Excel workbook logs every source ChatGPT, Perplexity, Google AI Mode, Gemini or any engine cites for the prompts your buyers ask, and records which brands each cited page names."
+  - "Then it ranks the sources. Each domain gets its citations, share, prompt and engine reach, how often its pages name you or only your rivals, and an opportunity type with an honest approach: an update request to an editor, a listing, real customer reviews, a useful community answer, original data for a writer. A score, a priority, an outreach plan with follow up dates and a retest after every win keep the work moving, within your weekly hours."
+kitContents:
+  - t: "Excel workbook, 10 tabs"
+    d: "Source Targets (500 ready rows with 15 automatic columns), Citation Log (1,000 rows that find the domain, type, you and your rivals by themselves), Prompts, Outreach Plan with follow ups and a weekly hours check, Dashboard with charts, Settings, AI Prompts, Checklist and Sources. Opens in Excel and Google Sheets."
+  - t: "Worked demo inside"
+    d: "11 prompts, 63 citations across 4 AI engines, 14 sources and 8 outreach rows for a fictional invoicing app and 5 fictional competitors, so you see every type, score and next step working."
+  - t: "Source type playbook"
+    d: "12 source types, each with an honest approach, an hours estimate and an ease rating you can change."
+  - t: "Full guide (PDF)"
+    d: "This complete guide as a printable PDF, to share with your PR, content or SEO team."
+  - t: "22 AI prompts"
+    d: "Prompts to extract citations, classify sources, read cited pages, write honest update requests and plan community answers, including a 5 prompt chained workflow."
+  - t: "Printable checklist"
+    d: "The whole citation cycle on one page, to tick off every month."
+steps:
+  - t: Set up your brand and rivals
+    d: "On Settings, type your brand, its other spelling, your domain and up to 5 competitors with their domains. Set today's date."
+  - t: Choose the prompts that matter
+    d: "Add 10 to 30 buyer prompts on the Prompts tab, mostly unbranded: best, alternatives, compare, cost and how to questions."
+  - t: Log every cited source
+    d: "Run each prompt in a fresh chat in every engine you track. Add one row per cited link on the Citation Log. Add each new domain to Source Targets with its type."
+  - t: Open the cited pages
+    d: "Open each cited page once and paste the brands it names, or type none. This one step shows where your rivals are named and you are not."
+  - t: Read the opportunity types
+    d: "Source Targets gives every domain a type, an approach, hours, a score and a priority. The Dashboard lists the top 10."
+  - t: Plan honest outreach
+    d: "Add the top sources to the Outreach Plan within your weekly hours. The sheet sets follow up dates and tells you the next step."
+  - t: Retest after every win
+    d: "30 days after a source adds you, run the same prompts again and record whether the answers now cite a page that names you."
+sections:
+  - h: Why AI citations are an outreach list, not just a metric
+    html: |
+      <p>Google says AI Overviews and AI Mode show links to supporting web pages, and that <a href="https://developers.google.com/search/docs/appearance/ai-features" target="_blank" rel="noopener">to be eligible as a supporting link a page must be indexed and eligible to be shown in Google Search with a snippet</a>. ChatGPT, Perplexity and Copilot also list the pages behind their answers. Those links are a public list of the sources each engine trusts for a question.</p>
+      <p>Many of those sources are not yours. An Ahrefs study of 863,000 keyword results pages and 4 million AI Overview URLs found that <a href="https://ahrefs.com/blog/ai-overview-citations-top-10/" target="_blank" rel="noopener">about 38 percent of cited URLs also ranked in the top 10</a>, while about 31 percent were not in the top 100 at all. Ranking your own page is only part of the job. The other part is being named, fairly, on the pages the engines already cite.</p>
+      <p>The mix of cited sources also moves. A <a href="https://www.semrush.com/blog/most-cited-domains-ai/" target="_blank" rel="noopener">Semrush study of weekly citations for more than 230,000 prompts</a> in ChatGPT search, Google AI Mode and Perplexity found Reddit and LinkedIn among the top five most cited domains on all three, but the share changed sharply within 13 weeks: Reddit went from close to 60 percent of ChatGPT responses in early August 2025 to around 10 percent by mid September. That is why this kit dates every citation and asks you to retest every month.</p>
+  - h: What is inside the citation opportunities workbook
+    html: |
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Tab</th><th>What it does</th><th>What you type</th></tr></thead>
+        <tbody>
+          <tr><td>Source Targets</td><td>Rolls up citations, share, prompts, engines, pages, checked citations, the names you rate, citations naming rivals but not you, the top rival and last cited date, then gives an opportunity type, approach, hours, score and priority.</td><td>Domain, name, source type, how to reach them, your listing URL</td></tr>
+          <tr><td>Citation Log</td><td>Finds the domain from the URL, the source type, your site, competitor sites, whether the page names you and how many rivals it names, and checks every row.</td><td>Date, prompt ID, engine, cited URL, position, brands the page names</td></tr>
+          <tr><td>Prompts</td><td>Citations, engines, domains, your site, rival sites, the share of cited pages that name you and a status per prompt.</td><td>Prompt ID, prompt, topic, value, active</td></tr>
+          <tr><td>Outreach Plan</td><td>Adds the type, opportunity, score, approach and hours, sets follow up and retest dates, gives the next step and checks hours per week.</td><td>Domain, approach, contact, owner, week, status, sent and won dates, retest result</td></tr>
+          <tr><td>Dashboard</td><td>20 key numbers, the top 10 sources to work on, citations by source type and by engine, with charts.</td><td>Nothing</td></tr>
+        </tbody>
+      </table></div>
+      <p>Yellow cells are inputs. Grey cells under green headers are formulas. The log holds 1,000 citations and Source Targets 500 domains, all with dropdowns.</p>
+  - h: How to collect citations you can compare month to month
+    html: |
+      <ul>
+        <li><strong>Use buyer prompts.</strong> Mostly unbranded: best, alternatives, compare, cost and how to questions. Branded prompts show what engines say about you, but not where you are missing.</li>
+        <li><strong>Fresh chat, same wording, same engines.</strong> Log the engine and the date for every row.</li>
+        <li><strong>Log every cited link,</strong> not only the first. Paste the full URL; the sheet finds the domain.</li>
+        <li><strong>Open each cited page once.</strong> Paste the brands it names, separated by commas, or type none. Leave the cell blank until you have checked, so the sheet knows what is still to do.</li>
+        <li><strong>Add new domains as they appear.</strong> The Data check says "New domain: add it to Source Targets". Pick the source type there.</li>
+      </ul>
+      <p>For your own pages, make sure the engines can read them. OpenAI's <a href="https://help.openai.com/en/articles/12627856-publishers-and-developers-faq" target="_blank" rel="noopener">publisher FAQ</a> says summaries and snippets in ChatGPT search require that you are not blocking OAI-SearchBot, and that ChatGPT adds <code>utm_source=chatgpt.com</code> to referral links. Perplexity's <a href="https://docs.perplexity.ai/docs/resources/perplexity-crawlers.md" target="_blank" rel="noopener">crawler documentation</a> says PerplexityBot is designed to surface and link websites in its results and recommends allowing it in robots.txt.</p>
+  - h: How the opportunity types and scores work (worked example)
+    html: |
+      <p>In the demo, LedgerLeaf (a fictional GST invoicing app for freelancers in India) runs 10 active prompts in ChatGPT, Perplexity, Google AI Mode and Gemini and logs <strong>63 citations</strong> from 13 domains.</p>
+      <p>The most cited source is <strong>bestappsindia.example</strong>, a list article on the best invoicing apps for freelancers:</p>
+      <ul>
+        <li><strong>Citations:</strong> 11, which is 17 percent of all citations, for 4 different prompts in all 4 engines, all from 1 page.</li>
+        <li><strong>Brands on the page:</strong> all 11 checked citations show a page that names BillBloom, InvoNest and TaxTidy. It never names LedgerLeaf, so the names you rate is 0 percent and the top rival is BillBloom.</li>
+        <li><strong>Opportunity type:</strong> <strong>Rivals named, not you: get included</strong>. The approach for a list article: send the editor a short update request with proof.</li>
+        <li><strong>Score:</strong> frequency 30 x 11/11 = 30, prompt reach 20 x 4/4 = 20, engine reach 15 x 4/4 = 15, rivals named but not you 20 x 1 = 20, ease 15 x 2/3 = 10. That is <strong>95, P1: now</strong>.</li>
+      </ul>
+      <p><strong>Second example.</strong> reddit.com is cited 7 times from 3 threads, for 3 prompts in all 4 engines. 2 of the 7 checked citations name LedgerLeaf (29 percent, under the 50 percent rule) and 5 name only rivals, so it is also <strong>Rivals named, not you</strong>, scoring <strong>79</strong> (19.1 + 15 + 15 + 20 + 10). The approach is honest participation: answer as yourself, say where you work and follow each community's rules.</p>
+      <p><strong>Third example.</strong> smallbizlist.example, a directory, is cited only 3 times but is easy to get into (ease 3 of 3), so it still scores <strong>61, P1</strong>: 8.2 + 10 + 7.5 + 20 + 15. LedgerLeaf added its listing and won on 12 November; the Outreach Plan reads <strong>Won: retest in 12 days</strong>.</p>
+      <p><strong>Other types in the demo.</strong> saasreviewhub.example already names LedgerLeaf on every checked page: <strong>Names you: keep it accurate</strong>. YouTube's cited videos have not been checked yet. The GST portal is an official source (match its facts), Wikipedia is a reference source (no self editing), billbloom.example is a competitor's own comparison page, and a blog cited once is <strong>Too few citations: watch it</strong>.</p>
+      <p>On the Outreach Plan, the update request to bestappsindia.example was sent on 20 November, so with a 7 day follow up the next step on 30 November is <strong>Follow up now</strong>. Week 3 holds a video and an expert post, 10 hours against 8, so the weekly check reads <strong>Over capacity by 2 hours</strong>.</p>
+  - h: Column by column guide to the Citation Log
+    html: |
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Column</th><th>What goes in it</th><th>Tip</th></tr></thead>
+        <tbody>
+          <tr><td>Date, Prompt ID, Engine</td><td>When you ran it, which prompt and which engine.</td><td>Test all engines for a prompt on the same day.</td></tr>
+          <tr><td>Cited URL, Position</td><td>The full link and its place among the cited sources.</td><td>Log every link, not only the first.</td></tr>
+          <tr><td>Brands the cited page names</td><td>Brand names on that page, separated by commas, or none.</td><td>Blank means not checked yet.</td></tr>
+          <tr><td>Prompt, Domain, Source type</td><td>Automatic.</td><td>The type comes from Source Targets.</td></tr>
+          <tr><td>Your site?, Competitor site?</td><td>Automatic from the domains on Settings.</td><td>Your own citations are counted apart.</td></tr>
+          <tr><td>Names you?, Rivals named</td><td>Automatic: Yes, No, Not checked or Your site, and a rival count.</td><td>No with rivals above 0 is the opportunity.</td></tr>
+          <tr><td>Data check</td><td>Automatic.</td><td>Fix every row that is not OK.</td></tr>
+        </tbody>
+      </table></div>
+  - h: Source types and the honest way into each
+    html: |
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Source type</th><th>Approach</th><th>Hours</th><th>Ease</th></tr></thead>
+        <tbody>
+          <tr><td>Review site</td><td>Invite real customers to leave honest reviews; keep your profile complete and current</td><td>4</td><td>3</td></tr>
+          <tr><td>Directory or marketplace</td><td>Claim or create your listing with current facts, categories and pricing</td><td>2</td><td>3</td></tr>
+          <tr><td>List or comparison article</td><td>Send the editor a short update request with proof: features, pricing, screenshots, a trial login</td><td>3</td><td>2</td></tr>
+          <tr><td>How to guide or blog</td><td>Offer original data, an expert quote or a correction</td><td>4</td><td>2</td></tr>
+          <tr><td>News or media</td><td>Pitch a story built on your own data or a clear expert view</td><td>6</td><td>1</td></tr>
+          <tr><td>Forum or community</td><td>Answer real questions as yourself, say where you work, follow the rules</td><td>3</td><td>2</td></tr>
+          <tr><td>Video platform</td><td>Publish a short, useful video answer on your own channel</td><td>8</td><td>2</td></tr>
+          <tr><td>Professional network</td><td>Real experts post useful explainers under their own names</td><td>2</td><td>3</td></tr>
+          <tr><td>Reference or wiki</td><td>No self editing; earn independent coverage; suggest changes on the talk page with disclosure</td><td>2</td><td>1</td></tr>
+          <tr><td>Official or government</td><td>Match your facts to the official page and link to it</td><td>1</td><td>3</td></tr>
+          <tr><td>Your own site</td><td>Keep the cited page the clearest, most current answer</td><td>2</td><td>3</td></tr>
+          <tr><td>Competitor site</td><td>Publish your own honest comparison page</td><td>6</td><td>1</td></tr>
+        </tbody>
+      </table></div>
+      <p>Hours and ease are kit assumptions on Settings; change them to your team's pace and market. Our article on <a href="/linkedin-ai-search-citations/">why LinkedIn is so often cited in professional AI search</a> explains the professional network row in more depth.</p>
+  - h: The rules that keep outreach honest
+    html: |
+      <ul>
+        <li><strong>Never buy links that pass ranking credit.</strong> Google's <a href="https://developers.google.com/search/docs/essentials/spam-policies" target="_blank" rel="noopener">spam policies</a> list "buying or selling links for ranking purposes" and paid articles with links that pass ranking credit as link spam. Paid placements for advertising are fine when they are qualified with <code>rel="sponsored"</code> or <code>rel="nofollow"</code>.</li>
+        <li><strong>Do not edit Wikipedia about yourself.</strong> Wikipedia's <a href="https://en.wikipedia.org/wiki/Wikipedia:Conflict_of_interest" target="_blank" rel="noopener">conflict of interest guideline</a> strongly discourages editing affected articles directly. It asks you to propose changes on the article's talk page with the <code>{{edit COI}}</code> template, and paid editors must disclose who is paying them.</li>
+        <li><strong>Be yourself in communities.</strong> Say who you are and where you work, help first, and follow each community's own rules on self promotion.</li>
+        <li><strong>Send proof, not pressure.</strong> Editors add tools that make their page more useful. Current pricing, a trial login and a clear one line summary of who you suit work better than a pitch.</li>
+        <li><strong>Never fake reviews or mentions.</strong> Invite real customers and accept what they say.</li>
+      </ul>
+  - h: Opportunity types, thresholds and what to do
+    html: |
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Opportunity type</th><th>Rule</th><th>Priority</th></tr></thead>
+        <tbody>
+          <tr><td>Rivals named, not you: get included</td><td>Checked pages name rivals, and under 50 percent name you</td><td>By score</td></tr>
+          <tr><td>No brands named: offer expert help</td><td>Checked pages name no brands</td><td>By score</td></tr>
+          <tr><td>Not checked: open the page and log brands</td><td>No cited page checked yet</td><td>By score (the rival part counts half)</td></tr>
+          <tr><td>Names you: keep it accurate</td><td>50 percent or more of checked pages name you</td><td>Protect</td></tr>
+          <tr><td>Competitor page: publish your own comparison</td><td>A rival's own site is cited</td><td>By score</td></tr>
+          <tr><td>Reference: earn coverage, no self editing</td><td>Wikipedia or another reference source</td><td>By score</td></tr>
+          <tr><td>Your page: keep it the best answer</td><td>Your own site is cited</td><td>Protect</td></tr>
+          <tr><td>Official source: match its facts</td><td>A government or official page</td><td>Align</td></tr>
+          <tr><td>Too few citations: watch it</td><td>Under 2 citations</td><td>Watch</td></tr>
+        </tbody>
+      </table></div>
+      <p>The weights (30, 20, 15, 20, 15), the 2 citation minimum, the 50 percent rule and the thresholds (P1 at 60, P2 at 40, P3 at 25) are kit assumptions on Settings.</p>
+  - h: Free platform data to use alongside the log
+    html: |
+      <p>Bing Webmaster Tools added <a href="https://blogs.bing.com/search/June-2026/New-AI-Visibility-Insights-in-Bing-Webmaster-Tools-Intents-Topics-Citation-Share-Compare" target="_blank" rel="noopener">citation share in June 2026</a>: the percentage of citations attributed to your site out of all citations shown for the same grounding query, in Copilot and Bing AI answers. Bing says it does not expose competitor domains, so it tells you how much of a query you own, not who owns the rest. The Citation Log fills that gap for the engines you test.</p>
+      <p>For the content side of this work, read our guides on <a href="/how-to-increase-ai-search-citations/">how to increase AI search citations and brand mentions</a> and <a href="/digital-pr-in-ai-search/">why digital PR matters in AI search</a>.</p>
+  - h: Your first 30 days with this kit
+    html: |
+      <ul>
+        <li><strong>Week 1: log.</strong> Set up Settings and Prompts. Run every prompt in each engine you track and log every cited link. Add each new domain to Source Targets with its type.</li>
+        <li><strong>Week 2: check.</strong> Open every cited page once and paste the brands it names. Read the opportunity types and the Dashboard top 10.</li>
+        <li><strong>Week 3: reach out.</strong> Start with easy, high score sources: directories, review profiles and list articles. Send short update requests with proof.</li>
+        <li><strong>Week 4: follow up and publish.</strong> Follow up when the sheet says so. Start your own answers for community threads and plan any comparison or video content.</li>
+      </ul>
+      <p>After that, rerun the prompts every month, log the new citations and retest after every win.</p>
+  - h: The chained prompt workflow (from an AI answer to an outreach email)
+    html: |
+      <p>Prompts 18 to 22 below are designed to run in order in one AI chat:</p>
+      <ol>
+        <li><strong>Brief the assistant</strong> on your brand, rivals and honesty rules.</li>
+        <li><strong>Extract the citations</strong> from an AI answer you paste in.</li>
+        <li><strong>Classify each source</strong> into the 12 source types.</li>
+        <li><strong>Read a cited page</strong> you paste in and list the brands it names.</li>
+        <li><strong>Draft the outreach</strong> for one source, with the proof to send.</li>
+      </ol>
+      <p>Always check the extracted rows against the answer and the page itself before you paste them in.</p>
+  - h: Citation outreach mistakes to avoid
+    html: |
+      <ul>
+        <li><strong>Chasing every citation.</strong> One citation is noise. Wait until a source shows up for several prompts or engines.</li>
+        <li><strong>Skipping the page check.</strong> Without the brands on each page, you cannot tell an opportunity from a source that already names you.</li>
+        <li><strong>Paying for placements without disclosure.</strong> Paid links must be qualified as sponsored.</li>
+        <li><strong>Editing Wikipedia about yourself.</strong> Use the talk page and disclose your interest.</li>
+        <li><strong>Posting ads in communities.</strong> Answer the question first; mention your product only where it truly helps and say who you are.</li>
+        <li><strong>Never retesting.</strong> Citations move month to month. A win only counts when the answers change.</li>
+      </ul>
+prompts:
+  - t: Extract citations from an AI answer
+    p: |
+      Here is an AI answer to the prompt "[prompt]" with its cited links: [paste]. List every cited URL in order, one per line,
+      with its position number. Do not add links that are not in the answer.
+  - t: Classify the sources
+    p: |
+      Classify each of these domains into one type: Review site, Directory or marketplace, List or comparison article, How to guide
+      or blog, News or media, Forum or community, Video platform, Professional network, Reference or wiki, Official or government,
+      Competitor site. Domains: [paste]. Say when you are unsure.
+  - t: List the brands a page names
+    p: |
+      Here is the text of a page an AI answer cited: [paste]. List every brand or product it names, in order, separated by commas.
+      If it names none, write none. Do not judge them.
+  - t: Why the engine trusts this source
+    p: |
+      This page is cited for the prompt "[prompt]": [paste text or summary]. Based only on this text, what makes it a useful source
+      for that question (data, freshness, clear structure, first hand testing)? What would a better page add?
+  - t: Find the editor or contact route
+    p: |
+      Here is the about, contact and author information from [domain]: [paste]. Who is the best person to contact about an update
+      to [page], and what is the best route? Do not guess email addresses.
+  - t: Write an update request to an editor
+    p: |
+      Write a short, polite email to the editor of "[article title]" on [domain]. We are [brand], a [category] for [audience].
+      The article lists [rivals]. Offer facts they can check: [pricing as of date, key features, trial login]. No pressure, no flattery,
+      under 150 words.
+  - t: Prepare a proof pack
+    p: |
+      List the proof an editor needs to fairly consider [brand] for "[article title]": facts, screenshots, pricing as of [date], a trial
+      login, a one line summary of who it suits and where it is weaker than [rival]. Mark what I must prepare.
+  - t: Ask for a correction
+    p: |
+      The page [URL] says this about [brand]: "[wrong claim]". The correct fact is [fact], shown here: [source]. Write a short, factual
+      correction request with the evidence. No threats, no sales language.
+  - t: Data pitch for a blog or news site
+    p: |
+      Here is our own data: [paste]. Suggest 3 story angles that would be useful to readers of [domain] and write a 100 word pitch for
+      the best one. Mark every number I must double check.
+  - t: Honest community answer
+    p: |
+      Here is a forum question: [paste]. Write a helpful answer that solves the problem first. Mention [brand] only if it truly fits,
+      and say clearly that I work there. Follow these community rules: [paste rules].
+  - t: Review invitation
+    p: |
+      Write a short message inviting customers who used [brand] for at least [time] to leave an honest review on [review site].
+      Ask for their real experience, good or bad. No incentives for positive reviews.
+  - t: Directory listing copy
+    p: |
+      Write a factual listing for [brand] on [directory]: a one line description, a 60 word summary, categories, pricing as of [date]
+      and 5 key features. Use only these facts: [paste].
+  - t: Expert post outline
+    p: |
+      Outline a useful post for [expert name], [role] at [brand], on "[question]". It should teach, not sell: a direct answer, 3 practical
+      points from real work and one example. Mark facts to verify.
+  - t: Comparison page outline
+    p: |
+      A competitor's comparison page is cited for "[prompt]": [paste summary]. Outline our own honest comparison: [brand] vs [rival] for
+      [use case], with a summary table, pricing as of [date], who each suits and where the rival is stronger.
+  - t: Follow up email
+    p: |
+      I emailed [editor] on [date] about adding [brand] to [article] and have no reply. Write a 2 sentence follow up that adds one new,
+      useful fact: [fact].
+  - t: Monthly citation change summary
+    p: |
+      Here are last month's and this month's Source Targets exports: [paste]. List domains that gained or lost citations, new domains,
+      sources that now name us and sources where rivals gained.
+  - t: Report for a manager
+    p: |
+      Write a short update for my manager. Data: [paste Dashboard numbers and top 10 sources]. Explain where AI engines get their answers
+      in our category, where rivals are named and we are not, what we did and what worked. No jargon.
+  - t: "Workflow 1 of 5: brief the assistant"
+    p: |
+      You are my AI citation research assistant. My brand: [brand], domain [domain]. Rivals: [list with domains]. Category: [category].
+      Rules: never invent facts, emails or contacts; outreach must be honest, disclosed and never paid for links that pass ranking credit.
+      Confirm, then wait.
+  - t: "Workflow 2 of 5: extract the citations"
+    p: |
+      I ran prompt [ID] in [engine] on [date]. Here is the answer with links: [paste]. Return a table: Position, Cited URL, Domain.
+  - t: "Workflow 3 of 5: classify the sources"
+    p: |
+      For each domain above, give the source type from this list: Review site, Directory or marketplace, List or comparison article,
+      How to guide or blog, News or media, Forum or community, Video platform, Professional network, Reference or wiki, Official or
+      government, Your own site, Competitor site.
+  - t: "Workflow 4 of 5: read a cited page"
+    p: |
+      Here is the text of the cited page [URL]: [paste]. List the brands it names, separated by commas, or none. Then turn everything
+      into tab separated rows for my Citation Log: Date, Prompt ID, Engine, Cited URL, Position, Brands the cited page names.
+  - t: "Workflow 5 of 5: draft the outreach"
+    p: |
+      The page [URL] names [rivals] but not [brand]. Its type is [type]. Suggest the most honest approach for this type, the proof to
+      send, and draft the first message in under 150 words.
+checklist:
+  - Typed your brand, its other spelling, your domain and up to 5 competitors with domains on Settings
+  - Added 10 to 30 buyer prompts, mostly unbranded, on the Prompts tab
+  - Checked that OAI-SearchBot, PerplexityBot, Bingbot and Googlebot can reach your key pages
+  - Ran every prompt in a fresh chat in each engine you track
+  - Logged every cited link, not only the first, with the date and engine
+  - Added every new domain to Source Targets with its source type
+  - Opened each cited page once and pasted the brands it names, or none
+  - Fixed every row where the Data check is not OK
+  - Started with high score sources that name rivals but not you
+  - Sent short update requests with proof, never paid for links that pass ranking credit
+  - Answered community questions as yourself, with your role disclosed
+  - Kept away from editing Wikipedia about your own brand
+  - Followed up when the Outreach Plan said Follow up now
+  - Retested the prompts 30 days after every win
+  - Ran the prompts again and logged new citations this month
+faq:
+  - q: Is this AI citation opportunities kit really free?
+    a: "Yes. The Excel workbook, PDF guide, prompts and checklist are free to download and use for your own brand and for clients, with no sign up."
+  - q: What is an AI citation opportunity?
+    a: "A page that AI answers cite for a prompt your buyers ask, which names your rivals but not you, or which could be improved with your data or expertise. Getting fairly included there gives engines a source that mentions you."
+  - q: Which AI engines show their sources?
+    a: "Google AI Overviews and AI Mode show links to supporting pages, and ChatGPT search, Perplexity and Microsoft Copilot also show the pages behind their answers. The demo uses ChatGPT, Perplexity, Google AI Mode and Gemini."
+  - q: Should I pay to be listed in list articles?
+    a: "Paid placements are a business choice, but under Google's spam policies a paid link must be qualified with rel sponsored or nofollow. Buying links for ranking purposes is link spam. An update request with proof is free and often works."
+  - q: How often do cited sources change?
+    a: "Often. A Semrush study found big shifts in the most cited domains within 13 weeks. Rerun your prompts every month and compare."
+  - q: Does the workbook work in Google Sheets?
+    a: "Yes. Upload the .xlsx file to Google Drive and open it with Google Sheets. Formulas, dropdowns and colours carry over. The charts may need a quick refresh."
+related: [aeo-prompt-library, answer-engine-research, competitor-gaps]
+reads:
+  - t: "What are AI citations? How they are changing SEO and digital authority"
+    url: /what-are-ai-citations/
+  - t: How to increase AI search citations and brand mentions in 2026
+    url: /how-to-increase-ai-search-citations/
+  - t: Why digital PR in AI search matters more than ever in 2026
+    url: /digital-pr-in-ai-search/
+tools:
+  - t: AI Crawler Log Analyzer
+    url: /tools/ai-tools/ai-crawler-log-analyzer/
+  - t: Robots.txt Tester
+    url: /tools/technical-seo-tools/robots-txt-tester/
+  - t: Organization Schema Generator
+    url: /tools/schema-generators/organization-schema-generator/
+sources:
+  - t: "Google Search Central: AI features and your website"
+    url: https://developers.google.com/search/docs/appearance/ai-features
+  - t: "Google Search Central: Spam policies for Google web search (link spam)"
+    url: https://developers.google.com/search/docs/essentials/spam-policies
+  - t: "Ahrefs: Update, 38% of AI Overview citations pull from the top 10 (2026)"
+    url: https://ahrefs.com/blog/ai-overview-citations-top-10/
+  - t: "Semrush: The most cited domains in AI, a 3 month study"
+    url: https://www.semrush.com/blog/most-cited-domains-ai/
+  - t: "Bing Search Blog: New AI visibility insights in Bing Webmaster Tools (intents, topics, citation share, compare)"
+    url: https://blogs.bing.com/search/June-2026/New-AI-Visibility-Insights-in-Bing-Webmaster-Tools-Intents-Topics-Citation-Share-Compare
+  - t: "Wikipedia: Conflict of interest guideline"
+    url: https://en.wikipedia.org/wiki/Wikipedia:Conflict_of_interest

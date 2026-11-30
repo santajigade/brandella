@@ -1,0 +1,143 @@
+{
+ "sheet": "Source Targets",
+ "columns": [
+  "Domain",
+  "Source type",
+  "Citations",
+  "Prompts cited for",
+  "Names you rate",
+  "Opportunity type",
+  "Opportunity score (0 to 100)",
+  "Priority"
+ ],
+ "rows": [
+  [
+   "bestappsindia.example",
+   "List or comparison article",
+   11,
+   4,
+   "0%",
+   "Rivals named, not you: get included",
+   95,
+   "P1: now"
+  ],
+  [
+   "saasreviewhub.example",
+   "Review site",
+   9,
+   4,
+   "100%",
+   "Names you: keep it accurate",
+   75,
+   "Protect"
+  ],
+  [
+   "reddit.com",
+   "Forum or community",
+   7,
+   3,
+   "29%",
+   "Rivals named, not you: get included",
+   79,
+   "P1: now"
+  ],
+  [
+   "taxguide.example",
+   "How to guide or blog",
+   6,
+   2,
+   "0%",
+   "No brands named: offer expert help",
+   51,
+   "P2: this month"
+  ],
+  [
+   "youtube.com",
+   "Video platform",
+   5,
+   2,
+   "",
+   "Not checked: open the page and log brands",
+   55,
+   "P2: this month"
+  ],
+  [
+   "gst.gov.in",
+   "Official or government",
+   4,
+   1,
+   "0%",
+   "Official source: match its facts",
+   46,
+   "Align"
+  ],
+  [
+   "billbloom.example",
+   "Competitor site",
+   4,
+   2,
+   "0%",
+   "Competitor page: publish your own comparison",
+   57,
+   "P2: this month"
+  ],
+  [
+   "ledgerleaf.example",
+   "Your own site",
+   7,
+   3,
+   "",
+   "Your page: keep it the best answer",
+   74,
+   "Protect"
+  ],
+  [
+   "smallbizlist.example",
+   "Directory or marketplace",
+   3,
+   2,
+   "0%",
+   "Rivals named, not you: get included",
+   61,
+   "P1: now"
+  ],
+  [
+   "linkedin.com",
+   "Professional network",
+   2,
+   2,
+   "0%",
+   "Rivals named, not you: get included",
+   54,
+   "P2: this month"
+  ],
+  [
+   "en.wikipedia.org",
+   "Reference or wiki",
+   2,
+   1,
+   "0%",
+   "Reference: earn coverage, no self editing",
+   23,
+   "P4: later"
+  ],
+  [
+   "startupdaily.example",
+   "News or media",
+   2,
+   2,
+   "0%",
+   "Rivals named, not you: get included",
+   44,
+   "P2: this month"
+  ]
+ ],
+ "formulaCols": [
+  2,
+  3,
+  4,
+  5,
+  6,
+  7
+ ]
+}

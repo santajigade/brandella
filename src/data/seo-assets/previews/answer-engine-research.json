@@ -1,0 +1,142 @@
+{
+ "sheet": "Question Bank",
+ "columns": [
+  "Question ID",
+  "Question (the way people ask it)",
+  "Topic cluster",
+  "Sightings",
+  "Source types",
+  "Demand score (0 to 100)",
+  "Opportunity score (0 to 100)",
+  "Status"
+ ],
+ "rows": [
+  [
+   "Q01",
+   "Which Himalayan trek is best for beginners in winter?",
+   "Choosing a trek",
+   6,
+   5,
+   91,
+   83,
+   "Partial: expand the answer"
+  ],
+  [
+   "Q02",
+   "Is the Kedarkantha trek difficult for a first timer?",
+   "Difficulty and fitness",
+   5,
+   5,
+   93,
+   97,
+   "Gap: no answer on your site"
+  ],
+  [
+   "Q03",
+   "Kedarkantha vs Brahmatal: which trek is better in December?",
+   "Choosing a trek",
+   4,
+   4,
+   71,
+   73,
+   "Partial: expand the answer"
+  ],
+  [
+   "Q04",
+   "How much does a Kedarkantha trek cost with a trek company?",
+   "Cost and booking",
+   4,
+   4,
+   84,
+   67,
+   "Covered: keep it fresh"
+  ],
+  [
+   "Q05",
+   "What should I pack for a winter trek in the Himalayas?",
+   "Packing and gear",
+   5,
+   5,
+   93,
+   63,
+   "Covered: fill sub questions"
+  ],
+  [
+   "Q06",
+   "How do I get fit for a Himalayan trek in 30 days?",
+   "Difficulty and fitness",
+   5,
+   5,
+   81,
+   82,
+   "Gap: no answer on your site"
+  ],
+  [
+   "Q07",
+   "What is the best month for the Hampta Pass trek?",
+   "Season and weather",
+   3,
+   3,
+   52,
+   43,
+   "Covered: keep it fresh"
+  ],
+  [
+   "Q08",
+   "How do I reach Sankri from Dehradun?",
+   "Travel and logistics",
+   3,
+   3,
+   43,
+   55,
+   "Gap: no answer on your site"
+  ],
+  [
+   "Q09",
+   "Best trekking companies in Dehradun",
+   "Trek companies",
+   4,
+   4,
+   63,
+   81,
+   "Gap: brand list question"
+  ],
+  [
+   "Q10",
+   "Which trek company is safest for a solo woman trekker?",
+   "Trek companies",
+   3,
+   3,
+   43,
+   59,
+   "Partial: expand the answer"
+  ],
+  [
+   "Q11",
+   "Can I rent trekking shoes and jackets in Dehradun?",
+   "Packing and gear",
+   3,
+   3,
+   43,
+   63,
+   "Gap: no answer on your site"
+  ],
+  [
+   "Q12",
+   "How do I avoid altitude sickness on a Himalayan trek?",
+   "Safety",
+   4,
+   4,
+   87,
+   73,
+   "Partial: expand the answer"
+  ]
+ ],
+ "formulaCols": [
+  3,
+  4,
+  5,
+  6,
+  7
+ ]
+}
