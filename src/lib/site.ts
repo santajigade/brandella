@@ -163,7 +163,7 @@ export function withInArticleAds(html: string, words: number, client: string, sl
   let m: RegExpExecArray | null;
   while ((m = re.exec(html))) {
     const text = m[1].replace(/<[^>]+>/g, ' ');
-    if (/faq|frequently asked|learn today|key terms|sources|references/i.test(text)) break;
+    if (/faq|frequently asked|learn today|key terms/i.test(text) || /^\s*(sources|references)\b/i.test(text)) break;
     let at = m.index;
     // BX posts wrap the heading in a section head block: insert before the whole block
     const before = html.slice(Math.max(0, at - 160), at);

@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
 """Check new Markdown news posts before publishing.
 
-Usage: python3 scripts/check_post.py <slug> [<slug> ...]
+Usage: python3 scripts/check_post.py <slug> [<slug> ...] [--evergreen]
+(--evergreen allows 1200 to 3500 words for guides and reviews)
 Exit code 1 if any post has a FAIL. Warnings do not block.
 """
+EVERGREEN = False
 import difflib
 import json
 import os
@@ -95,8 +97,9 @@ def check(slug):
         fails.append("description must be 120 to 160 chars (is %d)" % len(desc))
     text = plain(body)
     words = len(text.split())
-    if not 800 <= words <= 1400:
-        fails.append("body must be 800 to 1400 words (is %d)" % words)
+    lo, hi = (1200, 3500) if EVERGREEN else (800, 1400)
+    if not lo <= words <= hi:
+        fails.append("body must be %d to %d words (is %d)" % (lo, hi, words))
     if kw:
         if kw not in title.lower():
             fails.append("focus keyword not in title")
@@ -191,4 +194,5 @@ def main(slugs):
 if __name__ == "__main__":
     if len(sys.argv) < 2:
         sys.exit(__doc__)
-    main(sys.argv[1:])
+    EVERGREEN = "--evergreen" in sys.argv  # guides and reviews may be longer than news
+    main([a for a in sys.argv[1:] if a != "--evergreen"])
