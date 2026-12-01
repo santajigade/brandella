@@ -63,7 +63,7 @@ def main(args):
             continue
         img = SITE + "/ig/" + p["slug"] + ".jpg"
         try:
-            urllib.request.urlopen(urllib.request.Request(img, method="HEAD"), timeout=30)
+            urllib.request.urlopen(urllib.request.Request(img, method="HEAD", headers={"User-Agent": "Mozilla/5.0 (compatible; BrandellaBot/1.0)"}), timeout=30)
         except Exception as e:
             print("Instagram skipped for", p["slug"], "image not live:", e)
             continue
