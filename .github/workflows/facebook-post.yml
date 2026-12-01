@@ -1,24 +1,32 @@
-name: Post articles to Facebook (manual)
+name: Post articles to Facebook and Instagram (manual)
 on:
   workflow_dispatch:
     inputs:
       slugs:
         description: "Post slugs separated by spaces (max 5)"
         required: true
+      where:
+        description: "Where to post"
+        type: choice
+        options: [both, facebook, instagram]
+        default: both
 jobs:
   post:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Post to the Facebook Page
+      - name: Post
         env:
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
           SLUGS: ${{ inputs.slugs }}
+          WHERE: ${{ inputs.where }}
         run: |
           FILES=""
           for s in $SLUGS; do
             case "$s" in *[!a-z0-9-]*) echo "Bad slug: $s"; exit 1;; esac
             FILES="$FILES src/content/posts/$s.md"
           done
-          python3 scripts/post_facebook.py $FILES
+          [ "$WHERE" != "instagram" ] && python3 scripts/post_facebook.py $FILES
+          [ "$WHERE" != "facebook" ] && python3 scripts/post_instagram.py $FILES
+          true

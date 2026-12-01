@@ -55,5 +55,6 @@ Astro static site that replaced the WordPress install in November 2026. Owner: S
 
 ## Facebook auto posting
 - After each deploy, `scripts/post_facebook.py` posts every newly added article (max 5 per deploy) to the Brandella Journal Facebook Page with title, description, up to 3 takeaways, link and hashtags. Needs GitHub secrets `FB_PAGE_ID` and `FB_PAGE_TOKEN` (long lived Page token with pages_manage_posts); skipped while they are missing. Test with `--dry-run`.
+- Instagram: `scripts/make_ig.py` makes 1080x1350 images in `public/ig/<slug>.jpg` before the build, then `scripts/post_instagram.py` posts them to the Instagram account linked to the Page (same secrets; token needs instagram_basic and instagram_content_publish). Manual run: Actions > Post articles to Facebook and Instagram (manual).
 - LinkedIn is posted from `/rss.xml` by a free RSS tool set up by Santaji (LinkedIn's API needs app approval).
 

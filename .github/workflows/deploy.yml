@@ -31,6 +31,17 @@ jobs:
           node-version: 22
           cache: npm
 
+      - name: Make Instagram images for new articles
+        continue-on-error: true
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          if [ -n "$BEFORE" ] && git cat-file -e "$BEFORE" 2>/dev/null; then RANGE="$BEFORE..HEAD"; else RANGE="HEAD~1..HEAD"; fi
+          NEW=$(git diff --name-only --diff-filter=A "$RANGE" -- 'src/content/posts/*.md')
+          if [ -z "$NEW" ]; then echo "No new articles."; exit 0; fi
+          pip install -q pillow
+          python3 scripts/make_ig.py $NEW
+
       - run: npm ci
       - run: npm run build
 
@@ -109,3 +120,15 @@ jobs:
           if [ -z "$NEW" ]; then echo "No new articles."; exit 0; fi
           python3 scripts/post_facebook.py $NEW
 
+      - name: Post new articles to Instagram
+        if: steps.cfg.outputs.ready == 'yes'
+        continue-on-error: true
+        env:
+          BEFORE: ${{ github.event.before }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: |
+          if [ -n "$BEFORE" ] && git cat-file -e "$BEFORE" 2>/dev/null; then RANGE="$BEFORE..HEAD"; else RANGE="HEAD~1..HEAD"; fi
+          NEW=$(git diff --name-only --diff-filter=A "$RANGE" -- 'src/content/posts/*.md')
+          if [ -z "$NEW" ]; then echo "No new articles."; exit 0; fi
+          python3 scripts/post_instagram.py $NEW
