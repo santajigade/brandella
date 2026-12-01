@@ -1,0 +1,141 @@
+{
+ "sheet": "Topic Inventory",
+ "columns": [
+  "Topic",
+  "Subtopic",
+  "Monthly searches (estimate)",
+  "Your average position",
+  "Ranking band",
+  "Status",
+  "Gap score (0 to 100)",
+  "Priority"
+ ],
+ "rows": [
+  [
+   "Trek planning",
+   "Plan a first Himalayan trek",
+   1600,
+   4.2,
+   "Top 10",
+   "Strong: keep it fresh",
+   "",
+   "Keep"
+  ],
+  [
+   "Trek planning",
+   "Best time to trek",
+   2400,
+   2.1,
+   "Top 3",
+   "Strong: keep it fresh",
+   "",
+   "Keep"
+  ],
+  [
+   "Trek planning",
+   "Fitness plan for a trek",
+   900,
+   14,
+   "11 to 30",
+   "Improve: close to page 1",
+   69,
+   "P2: this month"
+  ],
+  [
+   "Trek planning",
+   "Altitude sickness signs",
+   3200,
+   38,
+   "Beyond 30",
+   "Rework: covered but not ranking",
+   82,
+   "P1: now"
+  ],
+  [
+   "Trek planning",
+   "Trek permits in India",
+   700,
+   "",
+   "Not covered",
+   "Gap: rivals cover it",
+   49,
+   "P3: this quarter"
+  ],
+  [
+   "Trek planning",
+   "Solo vs group trek",
+   500,
+   9,
+   "Top 10",
+   "Strong: keep it fresh",
+   "",
+   "Keep"
+  ],
+  [
+   "Trek planning",
+   "Trek cost and budget",
+   1300,
+   "",
+   "Not covered",
+   "Gap: rivals cover it",
+   85,
+   "P1: now"
+  ],
+  [
+   "Trek planning",
+   "Trek insurance",
+   600,
+   "",
+   "Not covered",
+   "Open gap: nobody covers it",
+   41,
+   "P3: this quarter"
+  ],
+  [
+   "Trek planning",
+   "Trekking packing list",
+   2900,
+   6,
+   "Top 10",
+   "Refresh: ranking but stale",
+   90,
+   "P1: now"
+  ],
+  [
+   "Trek planning",
+   "Trekking with kids",
+   400,
+   "",
+   "New, not ranking yet",
+   "New: give it time",
+   "",
+   "Wait"
+  ],
+  [
+   "Trekking gear",
+   "Best trekking shoes",
+   4400,
+   3,
+   "Top 3",
+   "Strong: keep it fresh",
+   "",
+   "Keep"
+  ],
+  [
+   "Trekking gear",
+   "Backpack size guide",
+   1200,
+   12,
+   "11 to 30",
+   "Improve: close to page 1",
+   81,
+   "P1: now"
+  ]
+ ],
+ "formulaCols": [
+  4,
+  5,
+  6,
+  7
+ ]
+}

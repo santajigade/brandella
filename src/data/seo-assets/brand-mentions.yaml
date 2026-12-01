@@ -1,0 +1,331 @@
+seoTitle: "Brand Mention Tracker: Turn Unlinked Mentions Into Links"
+h1: "Brand Mentions Kit: Mention Tracker, Reclaim Scores, Email Templates and AI Share of Voice"
+focusKeyword: brand mention tracker
+description: "Free brand mention tracker in Excel: log every mention, find unlinked ones, score what to reclaim first, send 7 honest email templates, track AI share of voice."
+published: 2026-12-01
+updated: 2026-12-01
+time: About 2 hours to set up, then about 2 hours a month to log mentions and follow up
+level: Beginner to advanced
+kit: true
+tabs: 10
+intro:
+  - "People write about your brand all the time: list articles, news stories, gift guides, podcasts, forum threads, reviews. Some of those pages link to you. Many do not, some link to a dead page, some spell your name wrong, and some say something negative that nobody at your company has seen. This free <strong>brand mention tracker</strong> catches all of them. An Excel workbook logs every page that names your brand, your product or your people, and sorts each one into a clear opportunity."
+  - "Then it tells you what to do first. Every mention you can reclaim gets a score from site authority, traffic, relevance, freshness, ease and whether that site already links to you. Seven short, honest email templates, an Outreach Tracker with one follow up only, and a monthly share of voice tab for the web and for AI answers turn a pile of alerts into links, corrections and a brand that AI assistants name more often."
+kitContents:
+  - t: "Excel workbook, 10 tabs"
+    d: "Mentions Log (1,000 ready rows with 13 automatic columns), Share of Voice for web and AI answers, Outreach Tracker with follow ups and a weekly hours check, Email Templates, Dashboard with charts, Settings, AI Prompts, Checklist and Sources. Opens in Excel and Google Sheets."
+  - t: "Worked demo inside"
+    d: "24 mentions on 21 sites, 5 months of share of voice and 8 outreach rows for a fictional tea subscription brand and 4 fictional rivals, so you see every type, score and next step working."
+  - t: "7 email templates"
+    d: "Unlinked mention, broken link, misspelt name, data source, image credit, reply to a complaint and thank you. Short, specific and honest."
+  - t: "Full guide (PDF)"
+    d: "This complete guide as a printable PDF, to share with your PR, content or SEO team."
+  - t: "22 AI prompts"
+    d: "Prompts to build search queries, sort mentions, read sentiment, personalise outreach and report share of voice, including a 5 prompt chained workflow."
+  - t: "Printable checklist"
+    d: "The whole monthly mention cycle on one page."
+steps:
+  - t: Set up your brand and rivals
+    d: "On Settings, type your brand, up to 2 other spellings or product names, your domain and 4 rivals. Set today's date."
+  - t: Turn on free monitoring
+    d: "Create Google Alerts for your brand in quotes, save a search that leaves out your own site, and add your mention or backlink tool if you have one."
+  - t: Log every mention
+    d: "Paste each page into the Mentions Log. Open it once and choose the site type, mention type, sentiment and link status."
+  - t: Respond to negative mentions first
+    d: "Fix the real problem and reply as yourself. Never ask for a link on a complaint."
+  - t: Work the top of the list
+    d: "The Dashboard lists the 10 highest scoring mentions. Pick the matching email template and personalise it."
+  - t: Track and follow up once
+    d: "Log every message on the Outreach Tracker. Follow up once when it says so, then close it. Record the link and its rel when it is added."
+  - t: Measure share of voice monthly
+    d: "Add your web mention counts and your rivals', and the share of AI answers that name you, on the Share of Voice tab."
+sections:
+  - h: Why brand mentions matter more in AI search
+    html: |
+      <p>AI assistants describe brands using what the web says about them. An <a href="https://ahrefs.com/blog/ai-overview-brand-correlation/" target="_blank" rel="noopener">Ahrefs study of 75,000 brands</a> (May 2025) found that branded web mentions had the strongest correlation with how often a brand appears in Google AI Overviews: 0.664, ahead of branded anchors (0.527), branded search volume (0.392) and Domain Rating (0.326). Brands in the top quarter for web mentions averaged 169 AI Overview mentions, against 14 for the next quarter.</p>
+      <p>Ahrefs is clear that this is correlation, not proof of cause, and that linked and unlinked mentions were counted together. But the direction is useful: being talked about, on many relevant pages, goes with being named in AI answers. That is why this kit tracks every mention, not only the ones that link.</p>
+      <p>Links still matter. Google's <a href="https://developers.google.com/search/docs/crawling-indexing/links-crawlable" target="_blank" rel="noopener">link best practices</a> say Google can generally only crawl a link that is an <code>&lt;a&gt;</code> element with an <code>href</code>, and that good anchor text is descriptive, reasonably concise and relevant. A page that already names you is the easiest place to earn a link like that, because the writer chose to mention you.</p>
+  - h: What is inside the brand mention tracker
+    html: |
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Tab</th><th>What it does</th><th>What you type</th></tr></thead>
+        <tbody>
+          <tr><td>Mentions Log</td><td>Finds the domain, page age, links you already have from that site, rivals named, an opportunity type, ease, hours, a reclaim score, a priority and a data check.</td><td>Date found, source, URL, title, site type, mention type, sentiment, link status, authority, visits, relevance, page date, rivals named</td></tr>
+          <tr><td>Share of Voice</td><td>Web share of voice, change in points, top rival, AI mention rate for you and your top rival, mentions logged and a status.</td><td>Monthly counts for you and 4 rivals, AI prompts tested and answers naming you and your top rival</td></tr>
+          <tr><td>Outreach Tracker</td><td>Pulls the type, score, priority and hours, sets one follow up date, gives the next step and checks hours per week.</td><td>Page, contact, template, owner, week, status, dates, rel of the new link</td></tr>
+          <tr><td>Email Templates</td><td>7 templates with a subject line and message.</td><td>Your own templates, if you want more</td></tr>
+          <tr><td>Dashboard</td><td>20 key numbers, the top 10 mentions to reclaim, mentions by type and per month, with charts.</td><td>Nothing</td></tr>
+        </tbody>
+      </table></div>
+      <p>Yellow cells are inputs. Grey cells under green headers are formulas. The log holds 1,000 mentions with dropdowns for every choice.</p>
+  - h: Where to find mentions for free
+    html: |
+      <ul>
+        <li><strong>Google Alerts.</strong> One alert for your brand in quotes, one for each product name and one for your founder. Paste new results into the log once a week.</li>
+        <li><strong>A search that leaves out your own site.</strong> Search for <code>"your brand" -site:yourdomain.com</code> and repeat it with each product name. Add a date range to see only new pages.</li>
+        <li><strong>Misspellings.</strong> Search for the common wrong spellings of your name and your domain. Ahrefs' <a href="https://ahrefs.com/blog/unlinked-mentions/" target="_blank" rel="noopener">guide to unlinked mentions</a> lists misspelt domain names as one of its six ways to find reclaimable mentions.</li>
+        <li><strong>Your images.</strong> Run a reverse image search on your best product photos, charts and logo.</li>
+        <li><strong>Pages AI answers cite.</strong> When ChatGPT, Perplexity or AI Mode cites a page that names you, log it with Found via set to AI answer citation.</li>
+        <li><strong>Your team.</strong> Sales, support and founders hear about podcasts, newsletters and talks first. Give them a way to send you links.</li>
+      </ul>
+      <p>If you pay for a mention or backlink tool, export its results and paste them in. The sheet does not care where a mention came from, and the Found via column shows which source finds the most useful pages.</p>
+  - h: How the opportunity types and scores work (worked example)
+    html: |
+      <p>In the demo, Kettlewise (a fictional speciality tea subscription brand in India) has logged <strong>24 mentions on 21 sites</strong>. Today on Settings is 1 December 2026.</p>
+      <p>The top mention is a list article on teatalk.example, "Best tea subscriptions in India (2026)". It names Kettlewise, Leafloop and ChaiCrate, but does not link to Kettlewise. The opportunity type is <strong>Unlinked: ask for a link</strong> and the score is:</p>
+      <ul>
+        <li><strong>Site authority</strong> 58 of 100: 25 x 58/100 = 14.5</li>
+        <li><strong>Page traffic</strong> 4,200 of the 5,000 full marks: 20 x 0.84 = 16.8</li>
+        <li><strong>Relevance</strong> 3 of 3: 20</li>
+        <li><strong>Freshness</strong> published 19 days ago, inside the 90 day window: 10</li>
+        <li><strong>Ease</strong> 2 of 3 for an unlinked mention: 15 x 2/3 = 10</li>
+        <li><strong>New linking site</strong> teatalk.example does not link to Kettlewise yet: 10</li>
+      </ul>
+      <p>That is 81.3, rounded to <strong>81, P1: now</strong>.</p>
+      <p><strong>Second example.</strong> newsdaily.example used figures from the Kettlewise tea habits survey without a link: <strong>Data cited, no link: ask for a source link</strong>, ease 3. It scores 20.5 + 20 + 13.3 + 10 + 15 + 0 = <strong>79</strong>. The new site factor is 0 because newsdaily.example already links to Kettlewise from another article.</p>
+      <p><strong>Third example.</strong> foodiesofindia.example links to an old Kettlewise page that no longer exists: <strong>Broken link: ask for a fix</strong>. The page is from June 2025, older than the 365 day limit, so freshness is 0, and it scores 11.3 + 6 + 13.3 + 0 + 15 + 10 = <strong>56, P2</strong>.</p>
+      <p><strong>Other types in the demo.</strong> A Reddit thread about a late delivery is <strong>Negative: reply or correct first</strong> with the priority Respond. Another Reddit thread and a Quora question are <strong>Forum or social: reply as yourself</strong>. A rival's comparison page is <strong>Rival page: publish your own comparison</strong>. A gift guide with a correctly sponsored link is <strong>Linked (nofollow or sponsored): leave it</strong>.</p>
+      <p>On the Outreach Tracker, the teatalk email went out on 20 November, so with a 7 day follow up the next step is <strong>Follow up once now</strong>. The designmag request was already followed up and is past its second date, so it reads <strong>Close it: mark No reply</strong>. Week 1 holds 3.5 hours against 3, so the weekly check reads <strong>Over capacity by 0.5 hours</strong>.</p>
+  - h: Column by column guide to the Mentions Log
+    html: |
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Column</th><th>What goes in it</th><th>Tip</th></tr></thead>
+        <tbody>
+          <tr><td>Date found, Found via</td><td>When and how you found the page.</td><td>Found via shows which source works best.</td></tr>
+          <tr><td>Page URL, Page title</td><td>The full link and the headline.</td><td>The sheet flags duplicates.</td></tr>
+          <tr><td>Site type, Mention type</td><td>Blog, news, directory, forum, video, rival or your own site; brand, product, person, data, image, misspelt name or review.</td><td>These decide the opportunity type.</td></tr>
+          <tr><td>Sentiment, Link status</td><td>Positive, neutral or negative; linked, linked nofollow or sponsored, unlinked, broken, not checked.</td><td>Open the page once to check the link.</td></tr>
+          <tr><td>Site authority, Monthly visits</td><td>Any 0 to 100 site score from the tool you use, and an estimate of page visits.</td><td>Use one tool for every row so they compare.</td></tr>
+          <tr><td>Relevance, Page date</td><td>3 for a page your buyers read, 1 for a passing mention; the date the page was published or updated.</td><td>Fresh pages score higher.</td></tr>
+          <tr><td>Rivals named on the page</td><td>Rival names, separated by commas.</td><td>The sheet counts them.</td></tr>
+          <tr><td>Grey columns</td><td>Domain, own site, rivals named, page age, links from this site, mentions on this site, opportunity type, ease, hours, reclaim score, priority, data check.</td><td>Fix every row that is not OK.</td></tr>
+        </tbody>
+      </table></div>
+  - h: Opportunity types and what to do with each
+    html: |
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Opportunity type</th><th>What to do</th><th>Ease</th><th>Priority</th></tr></thead>
+        <tbody>
+          <tr><td>Broken link: ask for a fix</td><td>Send the right URL; it helps their readers too</td><td>3</td><td>By score</td></tr>
+          <tr><td>Misspelt name or URL: ask to correct</td><td>Ask for the correction and suggest the right link</td><td>3</td><td>By score</td></tr>
+          <tr><td>Data cited, no link: ask for a source link</td><td>Offer the source page so readers can check the numbers</td><td>3</td><td>By score</td></tr>
+          <tr><td>Directory: claim or update the listing</td><td>Claim the listing and add current facts and your website</td><td>3</td><td>By score</td></tr>
+          <tr><td>Image without credit: ask for credit</td><td>Ask politely for a credit link</td><td>2</td><td>By score</td></tr>
+          <tr><td>Unlinked: ask for a link</td><td>Ask once, only where a link helps readers</td><td>2</td><td>By score</td></tr>
+          <tr><td>Negative: reply or correct first</td><td>Fix the problem, reply as yourself or send a factual correction</td><td>None</td><td>Respond</td></tr>
+          <tr><td>Forum or social: reply as yourself</td><td>Help in the thread and say where you work; no link requests</td><td>None</td><td>Engage</td></tr>
+          <tr><td>Rival page: publish your own comparison</td><td>Publish a fair comparison with proof</td><td>None</td><td>Watch</td></tr>
+          <tr><td>Linked, or linked nofollow or sponsored</td><td>Say thanks and keep your facts there current</td><td>None</td><td>Done</td></tr>
+          <tr><td>Not checked: open the page</td><td>Check the link status</td><td>None</td><td>Check</td></tr>
+        </tbody>
+      </table></div>
+      <p>The weights (25, 20, 20, 10, 15, 10), the ease and hours per type, the 90 day fresh window, the 365 day limit and the priority thresholds (P1 at 60, P2 at 40, P3 at 25) are kit assumptions on Settings. Tune them to your market.</p>
+  - h: The rules that keep mention outreach honest
+    html: |
+      <ul>
+        <li><strong>Never pay for a link that passes ranking credit.</strong> Google's <a href="https://developers.google.com/search/docs/essentials/spam-policies" target="_blank" rel="noopener">spam policies</a> list buying or selling links for ranking purposes as link spam, including exchanging money, goods or services for links and sending someone a free product in exchange for a write up with a link. Excessive link exchanges ("link to me and I'll link to you") are on the same list.</li>
+        <li><strong>Paid placements must be qualified.</strong> Google says links for advertising or sponsorship are fine when they carry <code>rel="sponsored"</code> or <code>rel="nofollow"</code>. Its guide to <a href="https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links" target="_blank" rel="noopener">qualifying outbound links</a> explains <code>sponsored</code> for paid links, <code>ugc</code> for user content such as comments and forum posts, and <code>nofollow</code> for other cases. That is why a sponsored gift guide link is marked Done, not "fix it".</li>
+        <li><strong>Ask once, follow up once.</strong> Ahrefs' advice on unlinked mentions is not to be pushy and not to request links unless they add value for readers.</li>
+        <li><strong>Reach out soon.</strong> Ahrefs notes that authors are often more likely to add a link soon after they publish. The freshness factor in the score reflects this.</li>
+        <li><strong>Complaints are not link opportunities.</strong> Fix the problem first and reply in public as yourself.</li>
+      </ul>
+  - h: Share of voice for the web and for AI answers
+    html: |
+      <p>Share of voice here means your mentions as a share of all mentions for you and your 4 rivals in the same month, counted the same way. In the demo, Kettlewise had 38 of 136 web mentions in November: <strong>28 percent</strong>, up <strong>3.5 points</strong> from October. Leafloop is still the top rival on the web.</p>
+      <p>The AI columns use a fixed set of buyer prompts (for example 20) that you run every month in the assistants you track. In November, <strong>7 of 20</strong> answers named Kettlewise (35 percent) and 14 named Leafloop (70 percent), so the status reads "Web share up, AI rate up. Top rival still named more in AI answers". If you already log AI answers with the AEO Prompt Library or Citation Opportunities kits, copy the monthly counts from there.</p>
+      <p>For your own branded demand, our guide to the <a href="/branded-queries-filter-in-search-console/">branded queries filter in Search Console</a> shows how to separate branded clicks from the rest.</p>
+  - h: The 7 email templates
+    html: |
+      <p>Every template is in the workbook with a subject line. Each follows the same shape: one specific, true line about their page, one clear request, the exact URL, and a thank you either way.</p>
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Template</th><th>When to use it</th></tr></thead>
+        <tbody>
+          <tr><td>Unlinked mention</td><td>A page names you without a link and a link would help its readers</td></tr>
+          <tr><td>Broken link</td><td>A page links to a dead or wrong URL on your site</td></tr>
+          <tr><td>Misspelt name or URL</td><td>The page misspells your brand or your web address</td></tr>
+          <tr><td>Data or study source</td><td>The page uses your survey, data or study without a link</td></tr>
+          <tr><td>Image credit</td><td>The page uses your image, chart or logo without credit</td></tr>
+          <tr><td>Reply to a complaint</td><td>A negative mention about a real problem (a public reply, no link request)</td></tr>
+          <tr><td>Thank you for linking</td><td>A page links to you, or just added a link</td></tr>
+        </tbody>
+      </table></div>
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Example: the unlinked mention template</th></tr></thead>
+        <tbody><tr><td>Subject: Thanks for mentioning [brand] in "[article title]"<br><br>Hi [name],<br><br>Thank you for including [brand] in "[article title]". [One specific, true line about what you liked in the piece].<br><br>If you think it helps your readers, would you consider linking our name to [exact URL]? It goes to [what the page shows], so readers can check [the detail you mentioned].<br><br>Either way, thanks again for the mention.<br><br>[Your name], [role] at [brand]</td></tr></tbody>
+      </table></div>
+      <p>For a bigger picture of how mentions and links work together, read our guide on <a href="/digital-pr-vs-traditional-link-building/">digital PR vs traditional link building</a>, and for dead links on other sites, our <a href="/broken-link-building/">broken link building guide</a>.</p>
+  - h: Your first 30 days with this kit
+    html: |
+      <ul>
+        <li><strong>Week 1: set up and backfill.</strong> Fill in Settings, set up Google Alerts and saved searches, and log the mentions you can find from the last 6 months.</li>
+        <li><strong>Week 2: check and respond.</strong> Open every page once and choose the link status. Reply to every negative mention and forum thread that needs you.</li>
+        <li><strong>Week 3: reclaim.</strong> Work from the top of the Dashboard list: broken links, misspellings and data credits first, then unlinked mentions. Personalise each template.</li>
+        <li><strong>Week 4: follow up and measure.</strong> Follow up once where the tracker says so, record new links and their rel, and fill in your first Share of Voice row.</li>
+      </ul>
+      <p>After that, log new mentions every week and fill in Share of Voice on the first day of each month.</p>
+  - h: The chained prompt workflow (from raw alerts to a sent email)
+    html: |
+      <p>Prompts 18 to 22 below are designed to run in order in one AI chat:</p>
+      <ol>
+        <li><strong>Brief the assistant</strong> on your brand, spellings, rivals and honesty rules.</li>
+        <li><strong>Clean the raw results</strong> from alerts or a tool export into rows.</li>
+        <li><strong>Sort each mention</strong> into a site type, mention type and sentiment.</li>
+        <li><strong>Check one page</strong> you paste in: does it link to you, and where?</li>
+        <li><strong>Draft the message</strong> from the matching template, personalised to that page.</li>
+      </ol>
+      <p>Always open the page yourself before you send anything. An AI can misread whether a link exists.</p>
+  - h: Brand mention mistakes to avoid
+    html: |
+      <ul>
+        <li><strong>Only tracking linked mentions.</strong> Unlinked mentions, misspellings and image use are where the quick wins are.</li>
+        <li><strong>Sending the same email to everyone.</strong> One specific line about their page makes the difference.</li>
+        <li><strong>Chasing passing mentions on weak pages.</strong> A low score is a reason to skip, not to try harder.</li>
+        <li><strong>Asking for links on complaints or forums.</strong> Help first, disclose who you are and never ask.</li>
+        <li><strong>Offering money or products for a followed link.</strong> That is link spam under Google's policies.</li>
+        <li><strong>Counting share of voice differently each month.</strong> Same tool, same search, same prompts, or the trend means nothing.</li>
+      </ul>
+prompts:
+  - t: Build monitoring searches
+    p: |
+      My brand is [brand], also written [spellings]. Products: [list]. Founder: [name]. Domain: [domain]. Write Google search queries
+      and Google Alerts phrases that find pages mentioning us but not on our own site, including common misspellings. Explain each in one line.
+  - t: Clean an alert or tool export
+    p: |
+      Here are raw mention results from [Google Alerts or tool]: [paste]. Return one row per unique page: Date found, Page URL, Page title.
+      Remove duplicates and pages on [domain]. Do not invent pages.
+  - t: Classify site and mention type
+    p: |
+      For each page below, give the site type (Blog or media, News, Directory or review site, Forum or social, Video or podcast, Competitor site)
+      and the mention type (Brand name, Product name, Founder or team member, Data or study, Image or logo, Misspelt name or URL, Review).
+      Pages: [paste titles and URLs]. Say when you are unsure.
+  - t: Read the sentiment
+    p: |
+      Here is the paragraph that mentions [brand] on [URL]: [paste]. Is it positive, neutral or negative about us? Quote the words that
+      decide it. If negative, what is the real complaint in one sentence?
+  - t: Check a page for a link
+    p: |
+      Here is the HTML of a page that mentions [brand]: [paste]. Does it contain an a element with an href pointing to [domain]? List each
+      link with its anchor text and any rel value (nofollow, sponsored, ugc). If there is none, say so.
+  - t: Personalise an unlinked mention email
+    p: |
+      Use this template: [paste Unlinked mention template]. The article is "[title]" on [site], by [author]. What I liked about it: [note].
+      The best page to link to: [URL], because [reason]. Keep it under 120 words, friendly, no flattery, one request.
+  - t: Broken link email
+    p: |
+      The page [URL] links to [broken URL] on our site, which now shows [error]. The right page is [new URL]. Write a short, helpful email
+      to the editor using this template: [paste]. Under 90 words.
+  - t: Data source request
+    p: |
+      The article [URL] quotes these figures from our [study]: [paste]. Our full study is at [URL]. Write a short request to add it as the
+      source link, offering to answer questions about the method. No pressure.
+  - t: Image credit request
+    p: |
+      The page [URL] uses our [image or chart] without credit. Write a polite, short request for a credit line linked to [URL]. Assume
+      good faith; no legal threats.
+  - t: Reply to a complaint
+    p: |
+      Here is a public post about a problem with [brand]: [paste]. Write a short public reply from [name], [role] at [brand], that says
+      who I am, owns the problem, says what we will do and by when, and offers a private support route. No marketing, no links to products.
+  - t: Factual correction
+    p: |
+      The page [URL] says "[claim]" about [brand]. The correct fact is [fact], shown here: [source]. Write a short, factual correction
+      request with the evidence. Polite, no threats.
+  - t: Forum answer as yourself
+    p: |
+      Here is a forum question that mentions [brand] or our category: [paste]. Write a helpful answer that solves the problem first.
+      Mention [brand] only if it truly fits, say clearly that I work there, and follow these rules: [paste community rules].
+  - t: Find the right contact
+    p: |
+      Here is the about, contact and author information from [site]: [paste]. Who should I contact about [request] on [page], and through
+      which route? Do not guess email addresses.
+  - t: One follow up
+    p: |
+      I emailed [name] on [date] about [request] on [page] and have no reply. Write one short follow up (2 sentences) that adds one new,
+      useful detail: [detail]. This will be my last message.
+  - t: Rival comparison page response
+    p: |
+      A rival's page compares us: [paste summary]. List every claim about [brand] that is wrong or out of date, with what is true now,
+      then outline our own fair comparison page with a summary table and where the rival is genuinely stronger.
+  - t: Monthly share of voice summary
+    p: |
+      Here is my Share of Voice tab for the last 6 months: [paste]. Explain the trend in web share of voice and AI mention rate for us
+      and our top rival in 5 plain sentences, and suggest 2 actions for next month.
+  - t: Report for a manager
+    p: |
+      Write a short update for my manager. Data: [paste Dashboard numbers and top 10]. Cover mentions found, negatives handled, links
+      reclaimed, win rate and share of voice. No jargon, under 200 words.
+  - t: "Workflow 1 of 5: brief the assistant"
+    p: |
+      You are my brand mention assistant. Brand: [brand], also written [spellings]. Domain: [domain]. Rivals: [list]. Rules: never invent
+      pages, links, contacts or facts; never suggest paying for followed links; outreach is honest, short and asks once. Confirm, then wait.
+  - t: "Workflow 2 of 5: clean the raw results"
+    p: |
+      Here are this week's raw results from alerts and searches: [paste]. Return a table: Date found, Found via, Page URL, Page title.
+      Remove duplicates and anything on our own domain.
+  - t: "Workflow 3 of 5: sort each mention"
+    p: |
+      For each row, add Site type, Mention type and Sentiment from my lists: [paste lists]. Add a short reason for each sentiment and
+      flag any negative mention first.
+  - t: "Workflow 4 of 5: check one page"
+    p: |
+      Here is the text and HTML of [URL]: [paste]. Does it link to [domain]? Give the Link status from my list (Linked, Linked nofollow or
+      sponsored, Unlinked, Link broken or wrong URL) and the rivals it names. Return one tab separated row for my Mentions Log.
+  - t: "Workflow 5 of 5: draft the message"
+    p: |
+      The opportunity type is [type]. Pick the matching template from these: [paste templates]. Personalise it for [URL] with one specific,
+      true line about the page. Under 120 words. Then tell me what to check before I send it.
+checklist:
+  - Typed your brand, up to 2 other spellings or product names, your domain and 4 rivals on Settings
+  - Set up Google Alerts for your brand, products and founder, each in quotes
+  - Saved a search that leaves out your own site, plus searches for common misspellings
+  - Logged every mention with its site type, mention type and sentiment
+  - Opened each page once and chose the link status
+  - Fixed every row where the Data check is not OK
+  - Replied to every negative mention, fixing the real problem first
+  - Joined relevant forum threads as yourself, with your role disclosed and no link requests
+  - Worked from the top of the Dashboard list, starting with broken links, misspellings and data credits
+  - Personalised every template with one specific, true line about the page
+  - Never offered money, products or link swaps for a followed link
+  - Followed up once at most, then closed the row
+  - Recorded every new link and its rel value
+  - Added this month's web and AI answer counts on Share of Voice
+  - Compared your share of voice with your top rival and planned next month
+faq:
+  - q: Is this brand mention tracker really free?
+    a: "Yes. The Excel workbook, PDF guide, email templates, prompts and checklist are free to download and use for your own brand and for clients, with no sign up."
+  - q: What is an unlinked brand mention?
+    a: "A page that names your brand, product or people without linking to your website. Because the writer already chose to mention you, a polite request to add a link that helps their readers often works."
+  - q: Do unlinked mentions help SEO and AI visibility?
+    a: "An Ahrefs study of 75,000 brands found branded web mentions, linked or not, had the strongest correlation with appearing in Google AI Overviews. That is a correlation, not proof of cause, but it is a good reason to grow and track mentions, not only links."
+  - q: How do I find brand mentions for free?
+    a: "Use Google Alerts for your brand in quotes, a Google search that leaves out your own site, searches for misspellings, a reverse image search on your images and the pages AI answers cite. Paste everything into the Mentions Log."
+  - q: Can I pay a site to add a link to my brand?
+    a: "Paid placements are fine for advertising, but Google's spam policies say a paid link must be qualified with rel sponsored or nofollow. Paying, or sending free products, for a link that passes ranking credit is link spam."
+  - q: Does the workbook work in Google Sheets?
+    a: "Yes. Upload the .xlsx file to Google Drive and open it with Google Sheets. Formulas, dropdowns and colours carry over. The charts may need a quick refresh."
+related: [citation-opportunities, entity-research, competitor-gaps]
+reads:
+  - t: "Backlinks and brand mentions: how to engineer campaigns that earn authority"
+    url: /backlinks-and-brand-mentions/
+  - t: "Brand authority vs domain authority: what is more important in 2026?"
+    url: /brand-authority-vs-domain-authority/
+  - t: How to increase AI search citations and brand mentions in 2026
+    url: /how-to-increase-ai-search-citations/
+tools:
+  - t: Email Subject Line Tester
+    url: /tools/email-marketing-tools/email-subject-line-tester/
+  - t: Organization Schema Generator
+    url: /tools/schema-generators/organization-schema-generator/
+  - t: UTM Builder
+    url: /tools/analytics-tools/utm-builder/
+sources:
+  - t: "Ahrefs: An analysis of AI Overview brand visibility factors (75K brands studied)"
+    url: https://ahrefs.com/blog/ai-overview-brand-correlation/
+  - t: "Ahrefs: A simple guide to turning (unlinked) brand mentions into links"
+    url: https://ahrefs.com/blog/unlinked-mentions/
+  - t: "Google Search Central: Spam policies for Google web search (link spam)"
+    url: https://developers.google.com/search/docs/essentials/spam-policies
+  - t: "Google Search Central: Qualify your outbound links to Google"
+    url: https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links
+  - t: "Google Search Central: Link best practices for Google"
+    url: https://developers.google.com/search/docs/crawling-indexing/links-crawlable

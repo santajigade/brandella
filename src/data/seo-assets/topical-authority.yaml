@@ -1,0 +1,310 @@
+seoTitle: "Topical Authority Audit: Measure Coverage, Plan Next Pages"
+h1: "Topical Authority Kit: Topic Audit Workbook, Authority Scores, Publish Plan and AI Prompts"
+focusKeyword: topical authority audit
+description: "Free topical authority audit in Excel: score how fully you cover each topic, compare coverage with rivals and AI answers, and plan exactly what to publish next."
+published: 2026-12-01
+updated: 2026-12-01
+time: About 3 hours to set up, then about 1 hour a month to update
+level: Beginner to advanced
+kit: true
+tabs: 9
+intro:
+  - "Most sites say they want topical authority, but few can say how close they are. This free <strong>topical authority audit</strong> kit measures it. An Excel workbook lists every subtopic a real expert site would cover for each topic you care about, then checks which ones you have, how they rank, how fresh they are, whether they are linked from the pillar, which rivals cover them and whether AI answers cite you."
+  - "Each topic gets a Topical Authority Score from 0 to 100, a stage and its weakest factor, so you know whether to fill gaps, fix rankings, refresh old pages or earn AI citations. Each subtopic gets a status, an action and a gap score, and a Publish Plan turns the best gaps into dated work within your weekly writing hours."
+kitContents:
+  - t: "Excel workbook, 9 tabs"
+    d: "Topic Inventory (500 ready rows with 13 automatic columns), Topics with authority scores, Publish Plan with a weekly hours check, Dashboard with two charts, Settings, AI Prompts, Checklist and Sources. Opens in Excel and Google Sheets."
+  - t: "Worked demo inside"
+    d: "4 topics, 28 subtopics, 3 rivals and 7 plan rows for a fictional trekking gear and guide site, so you see every status, score and stage working."
+  - t: "Two scoring models"
+    d: "A Topical Authority Score per topic (6 weighted factors) and a gap score per subtopic (5 weighted factors), all editable on Settings."
+  - t: "Full guide (PDF)"
+    d: "This complete guide as a printable PDF, to share with your content or SEO team."
+  - t: "22 AI prompts"
+    d: "Prompts to map subtopics, find what rivals cover, test AI answers, choose the right action and brief new pages, including a 5 prompt chained workflow."
+  - t: "Printable checklist"
+    d: "The quarterly topical authority audit on one page."
+steps:
+  - t: Choose 3 to 6 topics
+    d: "On the Topics tab, add the topics closest to what you sell, each with its pillar page and a business value from 1 to 3."
+  - t: Map every subtopic
+    d: "On Topic Inventory, list every subtopic an expert site would cover, whether you have a page or not, with one main keyword and monthly searches from one tool."
+  - t: Add your pages and data
+    d: "Fill in your URL, average position and clicks from Search Console, the last updated date and whether the pillar links to the page."
+  - t: Mark what rivals cover
+    d: "For each subtopic, mark Yes for each of your 3 rivals that has a page answering it."
+  - t: Test AI answers
+    d: "Ask each subtopic as a question in the AI assistants you track and record whether an answer cites your page."
+  - t: Read the scores
+    d: "The Topics tab gives each topic a score, a stage and its weakest factor. The Dashboard lists the 10 best next actions."
+  - t: Plan the next pages
+    d: "Add the top actions to the Publish Plan within your weekly hours, then update the inventory as pages go live."
+sections:
+  - h: What topical authority means, and what Google has actually said
+    html: |
+      <p>Ahrefs' guide to <a href="https://ahrefs.com/blog/topical-authority/" target="_blank" rel="noopener">topical authority</a> defines it as search engines recognising your site as the expert source on a specific subject, and keeps it apart from domain authority: its example is a small electric bike retailer that outranks Amazon for competitive electric bike searches. It also notes that Google has never published a formal specification for topical authority. So no tool, and not this kit, can give you Google's number. What you can measure is the evidence: how much of a topic you cover, how well it ranks, how current it is and how you compare with the sites you compete with.</p>
+      <p>Google has described a topic based system for one area. Its 2023 post on <a href="https://developers.google.com/search/blog/2023/05/understanding-news-topic-authority" target="_blank" rel="noopener">understanding news topic authority</a> explains how Google identifies expert sources for news searches in specialised subjects, looking at how notable a source is for a topic or place, its original reporting and its reputation. That system is about news, but the idea carries over: depth on a subject, not volume across every subject.</p>
+      <p>Our article on <a href="/what-is-topical-authority-how-to-build-it/">what topical authority is and how to build it</a> covers the theory. This kit is the measuring tape.</p>
+  - h: Why subtopic coverage matters more in AI search
+    html: |
+      <p>Google says AI Overviews and AI Mode may use a <a href="https://developers.google.com/search/docs/appearance/ai-features" target="_blank" rel="noopener">"query fan out" technique</a>, issuing multiple related searches across subtopics and data sources to build a response. Search Engine Land's <a href="https://searchengineland.com/guide/query-fan-out" target="_blank" rel="noopener">guide to query fan out</a> describes the same idea: one question becomes several supporting searches that run in parallel, and the answer is put together from the results.</p>
+      <p>That changes what coverage means. A site with one great page on "how to plan a Himalayan trek" but nothing on permits, costs or altitude sickness gives an AI system fewer chances to cite it for the follow up searches. The Topic Inventory treats each subtopic as one of those chances, and the AI column records whether you are actually winning it.</p>
+      <p>Ahrefs lists "increasing AI visibility for your core topics" alongside rankings within your keyword clusters and topical share of voice against competitors as ways to measure topical authority. The Topics tab tracks all three.</p>
+  - h: What is inside the topical authority audit workbook
+    html: |
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Tab</th><th>What it does</th><th>What you type</th></tr></thead>
+        <tbody>
+          <tr><td>Topics</td><td>Subtopics mapped and covered, search demand covered, top 10 share, best rival coverage, parity, AI citation rate, fresh share, pillar links, clicks, the Topical Authority Score, a stage and the weakest factor.</td><td>Topic, pillar URL, business value</td></tr>
+          <tr><td>Topic Inventory</td><td>Coverage, ranking band, rivals covering, content age, freshness, status, action, ease, hours, gap score, priority and a data check.</td><td>Topic, subtopic, keyword, searches, intent, value, URL, position, clicks, last update, pillar link, rival coverage, AI citation</td></tr>
+          <tr><td>Publish Plan</td><td>Pulls the topic, action, gap score, priority and hours, gives the next step and checks hours per week.</td><td>Subtopic, owner, week, status, due date, published date</td></tr>
+          <tr><td>Dashboard</td><td>18 key numbers, the top 10 next actions, a topic table, and charts of scores and of your coverage against the best rival.</td><td>Nothing</td></tr>
+        </tbody>
+      </table></div>
+      <p>Yellow cells are inputs. Grey cells under green headers are formulas. Use this kit to measure whole topics against rivals; use our <a href="/resources/seo-aeo-assets/topic-clusters/">Topic Clusters kit</a> to plan the pages and links inside one pillar.</p>
+  - h: How the Topical Authority Score works (worked example)
+    html: |
+      <p>In the demo, TrailNest (a fictional trekking gear shop and guide site in India) tracks 4 topics and 28 subtopics against 3 rivals. Today on Settings is 1 December 2026.</p>
+      <p>Its main topic, <strong>Trek planning</strong>, has 10 subtopics and TrailNest covers 7 of them:</p>
+      <ul>
+        <li><strong>Search demand covered:</strong> the 7 covered subtopics have 11,900 of the topic's 14,500 monthly searches, 82 percent: 30 x 0.821 = 24.6</li>
+        <li><strong>Top 10 rankings:</strong> 4 of 10 subtopics rank in the top 10: 25 x 0.4 = 10</li>
+        <li><strong>Parity with the best rival:</strong> PeakPath also covers 7, so parity is 100 percent: 15</li>
+        <li><strong>AI answers that cite you:</strong> 3 of the 6 tested subtopics: 10 x 0.5 = 5</li>
+        <li><strong>Fresh content:</strong> 4 of 7 pages updated in the last 365 days: 10 x 0.571 = 5.7</li>
+        <li><strong>Pages linked from the pillar:</strong> 5 of 7: 10 x 0.714 = 7.1</li>
+      </ul>
+      <p>That is 67.4, rounded to <strong>67: Building, fill the gaps</strong>. The weakest factor is <strong>Top 10 rankings</strong>: TrailNest covers as much as its best rival, so the next win is better pages, not more pages.</p>
+      <p><strong>Second example.</strong> <strong>Himalayan treks</strong> covers only 2 of 6 subtopics while PeakPath covers all 6, and none of the 4 tested AI answers cite TrailNest. It scores <strong>40: Thin</strong>, with <strong>AI answers that cite you</strong> as the weakest factor. Trekking gear scores 63 and Camp cooking, a new topic with no pillar yet, scores 19: <strong>Not started</strong>.</p>
+  - h: How the gap score picks the next page
+    html: |
+      <p>Every subtopic that needs work gets a gap score from 0 to 100: search demand 30 (full marks at 2,000 monthly searches), business value 25, rivals that cover it 20, ease of the action 15 and AI answers that do not cite you yet 10.</p>
+      <ul>
+        <li><strong>Hampta Pass trek</strong> has no TrailNest page, all 3 rivals cover it and tested AI answers do not cite TrailNest: 30 + 25 x 2/3 + 20 + 15 x 2/3 + 10 = 86.7, so <strong>87, P1: now</strong>, action New page.</li>
+        <li><strong>Trek permits in India</strong> has 700 searches, 1 rival and no AI test yet: 10.5 + 16.7 + 6.7 + 10 + 5 = <strong>49, P3</strong>.</li>
+        <li><strong>Trekking packing list</strong> ranks 6th but was last updated in May 2025, outside the 365 day window: <strong>Refresh: ranking but stale</strong>, gap score <strong>90</strong>. A refresh is easier than a new page (ease 3), and AI answers already cite it, so it loses only the AI points.</li>
+        <li><strong>Easy treks for beginners</strong> ranks 11th, is fresh and linked, has full demand, value 3 and all rivals, and AI answers do not cite it: <strong>Improve: close to page 1</strong>, a perfect <strong>100</strong>.</li>
+      </ul>
+      <p>On the Publish Plan, Week 1 holds a new Hampta Pass page (6 hours), an altitude sickness rework (6) and the packing list refresh (3): 15 hours against 10, so the weekly check reads <strong>Over capacity by 5 hours</strong>. The altitude sickness brief was due on 28 November, so it reads <strong>Overdue by 3 days</strong>.</p>
+  - h: Column by column guide to the Topic Inventory
+    html: |
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Column</th><th>What goes in it</th><th>Tip</th></tr></thead>
+        <tbody>
+          <tr><td>Topic, Subtopic, Main keyword</td><td>The topic from the Topics tab, the question or need, and one keyword for it.</td><td>The sheet flags the same keyword on two rows.</td></tr>
+          <tr><td>Monthly searches, Intent, Business value</td><td>Searches from one keyword tool; know, do, compare, buy or local; 1 to 3.</td><td>Searches are estimates. Use one tool for all rows.</td></tr>
+          <tr><td>Your URL, Average position, Clicks</td><td>Your page, if any, and its Search Console position and clicks for the last 3 months.</td><td>Leave the URL blank for gaps.</td></tr>
+          <tr><td>Last updated, Linked from the pillar?</td><td>The date the page last changed in a meaningful way, and whether the pillar links to it.</td><td>Descriptive anchor text, per Google's link best practices.</td></tr>
+          <tr><td>Rival 1 to 3 covers it?</td><td>Yes when that rival has a page that answers the subtopic.</td><td>Search the keyword with the rival's domain.</td></tr>
+          <tr><td>AI answers cite you?</td><td>Yes, No or Not tested.</td><td>Test the same assistants every quarter.</td></tr>
+          <tr><td>Grey columns</td><td>Covered, ranking band, rivals covering, content age, fresh, status, action, ease, hours, gap score, priority, data check.</td><td>Fix every row that is not OK.</td></tr>
+        </tbody>
+      </table></div>
+      <p>For pillar links, Google's <a href="https://developers.google.com/search/docs/crawling-indexing/links-crawlable" target="_blank" rel="noopener">link best practices</a> say good anchor text is descriptive, reasonably concise and relevant to both pages, and that Google can generally only crawl links that are <code>&lt;a&gt;</code> elements with an <code>href</code>.</p>
+  - h: Statuses, stages and thresholds
+    html: |
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Subtopic status</th><th>Rule</th><th>Action</th></tr></thead>
+        <tbody>
+          <tr><td>Strong: keep it fresh</td><td>Top 10 and updated within 365 days</td><td>Keep</td></tr>
+          <tr><td>New: give it time</td><td>Published under 90 days ago, not ranking yet</td><td>Wait</td></tr>
+          <tr><td>Refresh: ranking but stale</td><td>Top 10 but older than 365 days</td><td>Refresh the page</td></tr>
+          <tr><td>Improve: close to page 1</td><td>Position 11 to 30</td><td>Expand and improve</td></tr>
+          <tr><td>Rework: covered but not ranking</td><td>Beyond 30, or not ranking after 90 days</td><td>Rework or merge</td></tr>
+          <tr><td>Gap: rivals cover it</td><td>No page, at least one rival has one</td><td>New page</td></tr>
+          <tr><td>Open gap: nobody covers it</td><td>No page anywhere in your set</td><td>New page, if the demand is real</td></tr>
+        </tbody>
+      </table></div>
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Topic stage</th><th>Score</th><th>What to do</th></tr></thead>
+        <tbody>
+          <tr><td>Authority: defend and deepen</td><td>70 or more</td><td>Keep pages fresh, add original data, win AI citations</td></tr>
+          <tr><td>Building: fill the gaps</td><td>45 to 69</td><td>Fix the weakest factor first</td></tr>
+          <tr><td>Thin: focus here or pause it</td><td>25 to 44</td><td>Commit real time to it, or stop spreading thin</td></tr>
+          <tr><td>Not started: decide if it is worth it</td><td>Under 25</td><td>Only start if it is close to what you sell</td></tr>
+        </tbody>
+      </table></div>
+      <p>The weights (30, 25, 15, 10, 10, 10 for topics and 30, 25, 20, 15, 10 for gaps), the windows, the stage thresholds, the priority thresholds (P1 at 80, P2 at 55, P3 at 35) and the ease and hours per status are kit assumptions on Settings.</p>
+  - h: How to map subtopics an expert would cover
+    html: |
+      <ul>
+        <li><strong>Start from the buyer, not the keyword tool.</strong> List the questions someone asks before, during and after the job your product helps with.</li>
+        <li><strong>Add what ranks and what AI answers cover.</strong> Look at the headings of the top pages, People also ask, and the follow up questions AI assistants suggest.</li>
+        <li><strong>One subtopic, one main keyword.</strong> If two subtopics would be answered by the same page, merge them.</li>
+        <li><strong>Include the ones you have not written.</strong> Gaps are the point of the audit.</li>
+        <li><strong>Stay inside the topic.</strong> Ahrefs suggests testing each subtopic for real search demand, relevance to your business and fit with your topical focus.</li>
+      </ul>
+      <p>For pillar and cluster structure, read our guides on <a href="/how-to-build-topic-clusters-that-rank/">how to build topic clusters that rank</a> and <a href="/pillar-pages-vs-topic-clusters-seo-strategy/">pillar pages vs topic clusters</a>.</p>
+  - h: Your first 30 days with this kit
+    html: |
+      <ul>
+        <li><strong>Week 1: map.</strong> Choose 3 to 6 topics and list every subtopic for each, with keywords and searches from one tool.</li>
+        <li><strong>Week 2: measure.</strong> Add your URLs, Search Console positions and clicks, update dates and pillar links. Mark rival coverage.</li>
+        <li><strong>Week 3: test and score.</strong> Test each subtopic in the AI assistants you track. Read the Topics scores and the weakest factor for each topic.</li>
+        <li><strong>Week 4: plan and start.</strong> Fill the Publish Plan with the top actions within your hours. Start with refreshes and improvements, which are faster wins than new pages.</li>
+      </ul>
+      <p>After that, update positions and clicks monthly and rerun the full audit, including AI tests, every quarter.</p>
+  - h: The chained prompt workflow (from a topic to a page brief)
+    html: |
+      <p>Prompts 18 to 22 below are designed to run in order in one AI chat:</p>
+      <ol>
+        <li><strong>Brief the assistant</strong> on your site, audience, topic and rivals.</li>
+        <li><strong>Map the subtopics</strong> an expert site would cover.</li>
+        <li><strong>Match your pages</strong> from a list of your URLs and titles.</li>
+        <li><strong>Turn it into rows</strong> for the Topic Inventory.</li>
+        <li><strong>Brief the top page</strong> from the gap list.</li>
+      </ol>
+      <p>Check search numbers in your own keyword tool and rival coverage on the rival sites themselves. An AI can guess both wrong.</p>
+  - h: Topical authority mistakes to avoid
+    html: |
+      <ul>
+        <li><strong>Publishing volume instead of coverage.</strong> 20 thin pages on loosely related subjects build less than 8 strong pages on one topic.</li>
+        <li><strong>Chasing every topic at once.</strong> Pick 3 to 6 and move each one stage by stage.</li>
+        <li><strong>Ignoring old winners.</strong> A stale page in the top 10 is the cheapest win on the list.</li>
+        <li><strong>Leaving pages orphaned.</strong> Every subtopic page needs a descriptive link from its pillar.</li>
+        <li><strong>Treating the score as Google's.</strong> It is a planning tool built from evidence, not a ranking factor.</li>
+        <li><strong>Never testing AI answers.</strong> Coverage that AI systems never cite is only half the picture.</li>
+      </ul>
+prompts:
+  - t: List the subtopics of a topic
+    p: |
+      I run [site], a [type of business] for [audience]. List every subtopic an expert site on "[topic]" should cover, grouped by stage
+      (before, during, after). One line each, with the question a reader would ask. Do not invent search numbers.
+  - t: Find missing subtopics
+    p: |
+      Here are the subtopics I already list for "[topic]": [paste]. What important questions are missing? Include follow up questions
+      an AI assistant might search for when answering the main question.
+  - t: Choose one main keyword per subtopic
+    p: |
+      For each subtopic below, suggest one main keyword phrase a person would type, and flag any two subtopics that one page should
+      answer together: [paste].
+  - t: Group a keyword export into subtopics
+    p: |
+      Here is a keyword export for "[topic]" with search volumes: [paste]. Group the keywords into subtopics a single page could answer.
+      Return: Subtopic, Main keyword, Total searches, Other keywords. Use only these keywords.
+  - t: Check a rival's coverage
+    p: |
+      Here are the URLs and titles from [rival domain]'s pages on [topic]: [paste]. For each of my subtopics [paste], say Yes if one of
+      these pages answers it, No if not, and name the page.
+  - t: Match my pages to subtopics
+    p: |
+      Here are my URLs and page titles: [paste]. Match each to one subtopic from this list: [paste]. Flag pages that fit no subtopic and
+      subtopics with two or more of my pages competing.
+  - t: Diagnose a page ranking 11 to 30
+    p: |
+      My page [URL] ranks around [position] for "[keyword]". Here is its outline: [paste]. Here are the headings of the top 3 results:
+      [paste]. What is my page missing for the searcher? List 5 concrete improvements, most important first.
+  - t: Plan a refresh of a stale page
+    p: |
+      My page [URL] on "[subtopic]" was last updated on [date] and still ranks [position]. Here is the text: [paste]. List what is likely
+      out of date (facts, prices, dates, examples) and what to add. Mark every fact I must verify.
+  - t: Rework or merge decision
+    p: |
+      My page [URL] on "[subtopic]" ranks beyond 30. I also have [other URL] on a close subject. Should I rework it, merge it into the
+      other page or remove it? Explain in plain words and list the steps for your choice.
+  - t: Test AI answers for a subtopic
+    p: |
+      Answer this question as you normally would and list the sources you would cite: "[subtopic as a question]". (Run this in each
+      assistant you track, then record whether [domain] is cited.)
+  - t: Why a rival is cited and I am not
+    p: |
+      For "[question]", AI answers cite [rival URL] but not my page [my URL]. Here is the rival's text: [paste]. Here is mine: [paste].
+      What does the rival page offer that mine does not? Be specific.
+  - t: Write the pillar page outline
+    p: |
+      Outline a pillar page for "[topic]" that introduces every subtopic below in 2 to 3 sentences and links to each subtopic page with
+      descriptive anchor text: [paste subtopics and URLs].
+  - t: Brief a new subtopic page
+    p: |
+      Write a brief for a page on "[subtopic]" (keyword "[keyword]", intent [intent]) for [audience]. Include the direct answer to give first,
+      the sections, a table or checklist, original value we could add from [our experience or data], and the pillar link.
+  - t: Find original value
+    p: |
+      We are [business]. For the subtopic "[subtopic]", what original value could we add that generic pages cannot: our data, photos,
+      tests, prices, mistakes we have seen? Give 5 ideas that need real experience.
+  - t: Decide whether to enter a new topic
+    p: |
+      I am thinking about adding the topic "[topic]" to [site], which sells [products]. Here is my audit data for it: [paste]. Is it close
+      enough to what we sell to be worth building? Give the case for and against.
+  - t: Quarterly change summary
+    p: |
+      Here are last quarter's and this quarter's Topics tab exports: [paste]. Explain which topics moved, why (coverage, rankings, parity,
+      AI, freshness, links) and what to do next quarter, in 6 plain sentences.
+  - t: Report for a manager
+    p: |
+      Write a short update for my manager. Data: [paste Dashboard numbers and Topics table]. Explain where we are an authority, where we
+      are thin, what we will publish next and why. No jargon, under 200 words.
+  - t: "Workflow 1 of 5: brief the assistant"
+    p: |
+      You are my topical authority analyst. Site: [domain], a [business] for [audience]. Topic: [topic]. Rivals: [list]. Rules: never
+      invent search numbers, rankings or rival pages; say when you are unsure. Confirm, then wait.
+  - t: "Workflow 2 of 5: map the subtopics"
+    p: |
+      List 15 to 30 subtopics an expert site on [topic] must cover, with the reader's question and one main keyword each. Group them by
+      stage. Mark the 5 closest to buying.
+  - t: "Workflow 3 of 5: match my pages"
+    p: |
+      Here are my URLs and titles: [paste]. Match each to a subtopic above. List subtopics with no page and subtopics with two pages.
+  - t: "Workflow 4 of 5: turn it into rows"
+    p: |
+      Return tab separated rows for my Topic Inventory: Topic, Subtopic, Main keyword, Intent, Business value (1 to 3), Your URL. Leave
+      searches, positions and rival columns blank; I will fill them from my tools.
+  - t: "Workflow 5 of 5: brief the top page"
+    p: |
+      My Dashboard says the next action is [action] for "[subtopic]" (gap score [score]). Write a one page brief for it, including the
+      direct answer, sections, original value to add, the pillar link and how to make it citable in AI answers.
+checklist:
+  - Typed your site, 3 rivals and today's date on Settings
+  - Chose 3 to 6 topics close to what you sell, each with a pillar page
+  - Listed every subtopic an expert would cover, including ones you have not written
+  - Gave each subtopic one main keyword and merged subtopics one page would answer
+  - Took monthly searches for every row from the same keyword tool
+  - Added your URLs, Search Console positions, clicks and last updated dates
+  - Checked that every covered page is linked from its pillar with descriptive anchor text
+  - Marked which rivals cover each subtopic by checking their sites
+  - Tested each subtopic in the AI assistants you track and recorded whether you are cited
+  - Fixed every row where the Data check is not OK
+  - Read each topic's score, stage and weakest factor
+  - Started with refreshes and pages close to page 1 before new pages
+  - Planned the top actions on the Publish Plan within your weekly hours
+  - Updated the inventory when each page went live
+  - Reran the full audit, including AI tests, this quarter
+faq:
+  - q: Is this topical authority audit kit really free?
+    a: "Yes. The Excel workbook, PDF guide, prompts and checklist are free to download and use for your own site and for clients, with no sign up."
+  - q: Can you measure topical authority exactly?
+    a: "No. Google has not published a topical authority formula. This kit measures the evidence you can see: coverage, rankings, rival parity, AI citations, freshness and internal links, so you can plan the next step."
+  - q: How is this different from the Topic Clusters kit?
+    a: "The Topic Clusters kit plans the pages and links inside one pillar. This kit measures whole topics against your rivals, scores each topic and decides which topic and which page to work on next."
+  - q: How many subtopics does a topic need?
+    a: "As many as a real expert would cover for your audience. Map them all, then let the gap score decide the order. Coverage is measured against your own map and your rivals, not a fixed number."
+  - q: How often should I run a topical authority audit?
+    a: "Update positions and clicks monthly and rerun the full audit, including AI answer tests and rival coverage, every quarter."
+  - q: Does the workbook work in Google Sheets?
+    a: "Yes. Upload the .xlsx file to Google Drive and open it with Google Sheets. Formulas, dropdowns and colours carry over. The charts may need a quick refresh."
+related: [topic-clusters, content-refreshes, keyword-research]
+reads:
+  - t: "What is topical authority? How to build it for higher rankings"
+    url: /what-is-topical-authority-how-to-build-it/
+  - t: How to build topic clusters that rank
+    url: /how-to-build-topic-clusters-that-rank/
+  - t: "Pillar pages vs topic clusters: SEO strategy"
+    url: /pillar-pages-vs-topic-clusters-seo-strategy/
+tools:
+  - t: Keyword Grouper
+    url: /tools/google-ads-tools/keyword-grouper/
+  - t: Keyword Combiner
+    url: /tools/seo-tools/keyword-combiner/
+  - t: Internal Link Checker
+    url: /tools/seo-tools/internal-link-checker/
+sources:
+  - t: "Ahrefs: Topical authority, what it is and how to build it"
+    url: https://ahrefs.com/blog/topical-authority/
+  - t: "Google Search Central blog: Understanding news topic authority (2023)"
+    url: https://developers.google.com/search/blog/2023/05/understanding-news-topic-authority
+  - t: "Google Search Central: AI features and your website"
+    url: https://developers.google.com/search/docs/appearance/ai-features
+  - t: "Search Engine Land: Query fan out guide"
+    url: https://searchengineland.com/guide/query-fan-out
+  - t: "Google Search Central: Link best practices for Google"
+    url: https://developers.google.com/search/docs/crawling-indexing/links-crawlable

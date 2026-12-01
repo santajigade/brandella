@@ -1,0 +1,128 @@
+{
+ "sheet": "Mentions Log",
+ "columns": [
+  "Page title",
+  "Mention type",
+  "Link status",
+  "Domain",
+  "Opportunity type",
+  "Reclaim score (0 to 100)",
+  "Priority"
+ ],
+ "rows": [
+  [
+   "Best tea subscriptions in India (2026)",
+   "Brand name",
+   "Unlinked",
+   "teatalk.example",
+   "Unlinked: ask for a link",
+   81,
+   "P1: now"
+  ],
+  [
+   "Indians are drinking more speciality tea, survey finds",
+   "Data or study",
+   "Unlinked",
+   "newsdaily.example",
+   "Data cited, no link: ask for a source link",
+   79,
+   "P1: now"
+  ],
+  [
+   "D2C brands to watch this year",
+   "Brand name",
+   "Linked",
+   "newsdaily.example",
+   "Linked: thank and keep",
+   "",
+   "Done"
+  ],
+  [
+   "Tea gift ideas for every budget",
+   "Brand name",
+   "Link broken or wrong URL",
+   "foodiesofindia.example",
+   "Broken link: ask for a fix",
+   56,
+   "P2: this month"
+  ],
+  [
+   "Kettlewise delivery late again?",
+   "Brand name",
+   "Unlinked",
+   "reddit.com",
+   "Negative: reply or correct first",
+   "",
+   "Respond"
+  ],
+  [
+   "Best Indian tea subscription?",
+   "Brand name",
+   "Unlinked",
+   "reddit.com",
+   "Forum or social: reply as yourself",
+   "",
+   "Engage"
+  ],
+  [
+   "Chai vs green tea",
+   "Brand name",
+   "Unlinked",
+   "brewblog.example",
+   "Unlinked: ask for a link",
+   33,
+   "P3: this quarter"
+  ],
+  [
+   "Cosy winter drinks to make at home",
+   "Misspelt name or URL",
+   "Unlinked",
+   "homecafe.example",
+   "Misspelt name or URL: ask to correct",
+   61,
+   "P1: now"
+  ],
+  [
+   "Beautiful tea packaging from India",
+   "Image or logo",
+   "Unlinked",
+   "designmag.example",
+   "Image without credit: ask for credit",
+   71,
+   "P1: now"
+  ],
+  [
+   "Diwali gift hampers 2026",
+   "Brand name",
+   "Linked nofollow or sponsored",
+   "giftguide.example",
+   "Linked (nofollow or sponsored): leave it",
+   "",
+   "Done"
+  ],
+  [
+   "Kettlewise press page",
+   "Brand name",
+   "Linked",
+   "kettlewise.example",
+   "Your own site: skip",
+   "",
+   "Skip"
+  ],
+  [
+   "Leafloop vs Kettlewise",
+   "Brand name",
+   "Unlinked",
+   "leafloop.example",
+   "Rival page: publish your own comparison",
+   "",
+   "Watch"
+  ]
+ ],
+ "formulaCols": [
+  3,
+  4,
+  5,
+  6
+ ]
+}
