@@ -8,6 +8,23 @@ import { SITE } from '../config';
 // Each item carries its cover image (enclosure + media:content) so Pinterest and
 // other feed readers can show a picture for every article.
 const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
+// Ready made LinkedIn post text (Little Text Format: reserved characters escaped), read by the
+// Make.com scenario that posts new articles to the Brandella Journal LinkedIn page.
+const lt = (s: string) => s.replace(/\u2014/g, ', ').replace(/\u2013/g, ' to ').replace(/[|{}@\[\]()<>#\\*_~]/g, (c) => '\\' + c);
+const TAGS: Record<string, string[]> = {
+  seo: ['SEO', 'GoogleSearch'], 'technical-seo': ['TechnicalSEO', 'SEO'], 'seo-basics': ['SEO'],
+  'google-ads': ['GoogleAds', 'PPC'], 'paid-media': ['PaidMedia', 'PPC'], 'meta-ads': ['MetaAds'],
+  'linkedin-ads': ['LinkedInAds', 'B2BMarketing'], 'display-advertising': ['DisplayAds'],
+  'artificial-intelligence': ['AI', 'AISearch'], social: ['SocialMedia'], content: ['ContentMarketing'],
+  development: ['WebDevelopment'], javascript: ['JavaScript'], php: ['PHP'],
+};
+const linkedin = (p: any, url: string) => {
+  const d = p.data;
+  const tk = ((d.takeaways as string[] | undefined) ?? []).slice(0, 3).map((t) => '\u2705 ' + lt(t));
+  const tags = [...(TAGS[d.primaryCategory] ?? []), 'DigitalMarketing', 'BrandellaJournal']
+    .filter((v, i, a) => a.indexOf(v) === i).map((t) => `{hashtag|\\#|${t}}`).join(' ');
+  return [lt(d.title), '', lt(d.description ?? ''), ...(tk.length ? ['', ...tk] : []), '', 'Read the full article: ' + url, '', tags].join('\n');
+};
 const typeOf = (u: string) => (/\.png$/i.test(u) ? 'image/png' : /\.jpe?g$/i.test(u) ? 'image/jpeg' : 'image/webp');
 
 export async function GET(context: APIContext) {
@@ -16,7 +33,7 @@ export async function GET(context: APIContext) {
     title: SITE.name,
     description: SITE.description,
     site: context.site!,
-    xmlns: { media: 'http://search.yahoo.com/mrss/' },
+    xmlns: { media: 'http://search.yahoo.com/mrss/', brj: 'https://brandella.in/ns/1.0' },
     items: posts.map((p) => {
       const img = p.data.image as string | undefined;
       const abs = img ? new URL(img, context.site).href : undefined;
@@ -24,6 +41,7 @@ export async function GET(context: APIContext) {
       if (img && img.startsWith('/')) {
         try { length = fs.statSync(path.join('public', img)).size; } catch { length = 0; }
       }
+      const li = `<brj:linkedin>${esc(linkedin(p, new URL(postUrl(p), context.site).href))}</brj:linkedin>`;
       return {
         title: p.data.title,
         link: postUrl(p),
@@ -32,8 +50,8 @@ export async function GET(context: APIContext) {
         categories: [primaryCat(p).name],
         ...(abs ? {
           enclosure: { url: abs, length, type: typeOf(abs) },
-          customData: `<media:content url="${esc(abs)}" medium="image" type="${typeOf(abs)}"><media:title>${esc(p.data.imageAlt || p.data.title)}</media:title></media:content>`,
-        } : {}),
+          customData: li + `<media:content url="${esc(abs)}" medium="image" type="${typeOf(abs)}"><media:title>${esc(p.data.imageAlt || p.data.title)}</media:title></media:content>`,
+        } : { customData: li }),
       };
     }),
     customData: '<language>en</language>',
