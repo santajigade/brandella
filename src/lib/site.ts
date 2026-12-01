@@ -155,7 +155,8 @@ export function faqs(html: string) {
  * tables or code, because ads are only placed directly before a top level section heading.
  */
 export function withInArticleAds(html: string, words: number, client: string, slot: string) {
-  if (!client || !slot || words < 1000) return html;
+  if (!words) words = html.replace(/<(script|style)\b[\s\S]*?<\/\1>/gi, ' ').replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length;
+  if (!client || !slot || words < 400) return html;
   // Older migrated posts already carry their own ad blocks inside the text: never add more there
   if (html.includes('adsbygoogle')) return html;
   const heads: number[] = [];
@@ -171,8 +172,15 @@ export function withInArticleAds(html: string, words: number, client: string, sl
     if (k >= 0) at = at - before.length + k;
     heads.push(at);
   }
-  if (heads.length < 3) return html;
-  const picks = [heads[2]];
+  let picks: number[];
+  if (words < 1000) {
+    // short posts (mostly daily news): one ad before the 2nd main section
+    if (heads.length < 2) return html;
+    picks = [heads[1]];
+  } else {
+    if (heads.length < 3) return html;
+    picks = [heads[2]];
+  }
   if (words >= 2000 && heads.length >= 6) picks.push(heads[Math.round((heads.length * 2) / 3)]);
   const ad = `<div class="ad-slot ad-in-article"><span class="ad-label">Advertisement</span><ins class="adsbygoogle" style="display:block; text-align:center;" data-ad-layout="in-article" data-ad-format="fluid" data-ad-client="${client}" data-ad-slot="${slot}"></ins><script>if (window.self === window.top) { (adsbygoogle = window.adsbygoogle || []).push({}); }</script></div>\n`;
   let out = html;

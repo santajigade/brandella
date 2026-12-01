@@ -5,6 +5,8 @@ import AdSlot from './AdSlot.astro';
 import Newsletter from './Newsletter.astro';
 import KitsBox from './KitsBox.astro';
 import FollowBox from './FollowBox.astro';
+import LatestBox from './LatestBox.astro';
+import TopicsBox from './TopicsBox.astro';
 interface Props { exclude?: string; sticky?: boolean }
 const { exclude } = Astro.props;
 const posts = await getPosts();
@@ -25,8 +27,12 @@ const top = popular(posts.filter((p) => p.id !== exclude), 6);
       ))}
     </ol>
   </section>
+  <AdSlot format="rectangle" unit="sidebar2" />
   <Newsletter variant="side" />
+  <LatestBox exclude={exclude} />
   <KitsBox />
+  <AdSlot format="rectangle" unit="sidebar3" />
+  <TopicsBox />
   <ToolsBox />
   <FollowBox />
   <AdSlot format="multiplex" unit="multiplexSidebar" />

@@ -1,0 +1,19 @@
+---
+// Sidebar: latest articles as a clean text list (no small thumbnails).
+import { getPosts, postUrl, formatDate, primaryCat } from '../lib/site';
+interface Props { exclude?: string }
+const { exclude } = Astro.props;
+const latest = (await getPosts()).filter((p) => p.id !== exclude).slice(0, 5);
+---
+<section class="widget latest-box">
+  <h3 class="widget-title">Latest news</h3>
+  <ul class="latest-list">
+    {latest.map((p) => (
+      <li>
+        <span class="latest-cat">{primaryCat(p).name}</span>
+        <a href={postUrl(p)}>{p.data.title}</a>
+        <span class="meta">{formatDate(p.data.date)}</span>
+      </li>
+    ))}
+  </ul>
+</section>

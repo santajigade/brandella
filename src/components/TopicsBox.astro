@@ -1,0 +1,12 @@
+---
+// Sidebar: browse main topics with article counts.
+import { categories, catUrl } from '../lib/site';
+const tops = categories.filter((c) => !c.parent && c.slug !== 'uncategorized' && c.count > 0)
+  .sort((a, b) => b.count - a.count).slice(0, 10);
+---
+<section class="widget topics-box">
+  <h3 class="widget-title">Browse topics</h3>
+  <div class="topic-chips">
+    {tops.map((c) => <a class="topic-chip" href={catUrl(c.slug)}>{c.name}<span>{c.count}</span></a>)}
+  </div>
+</section>

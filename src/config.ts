@@ -20,6 +20,9 @@ export const SITE = {
     resources: '5413232797',
     multiplexArticle: '8490822277',
     multiplexSidebar: '2187982856',
+    // extra sidebar positions; replace with their own ad unit IDs for separate reporting
+    sidebar2: '3796577999',
+    sidebar3: '3796577999',
   },
   social: {
     linkedin: 'https://www.linkedin.com/in/santaji-gadepatil6680/',
