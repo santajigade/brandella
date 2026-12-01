@@ -1,0 +1,19 @@
+name: Facebook connection check
+
+on:
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Read the Page name with the saved token (posts nothing)
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: |
+          [ -n "$FB_PAGE_ID" ] && echo "FB_PAGE_ID is set" || echo "FB_PAGE_ID is MISSING"
+          [ -n "$FB_PAGE_TOKEN" ] && echo "FB_PAGE_TOKEN is set" || echo "FB_PAGE_TOKEN is MISSING"
+          [ -n "$FB_PAGE_ID" ] && [ -n "$FB_PAGE_TOKEN" ] || exit 1
+          curl -s "https://graph.facebook.com/$FB_PAGE_ID?fields=name&access_token=$FB_PAGE_TOKEN" | python3 -c "import sys,json; d=json.load(sys.stdin); print('Page:', d.get('name')) if 'name' in d else print('Error:', d.get('error',{}).get('message'))"
+          curl -s "https://graph.facebook.com/debug_token?input_token=$FB_PAGE_TOKEN&access_token=$FB_PAGE_TOKEN" | python3 -c "import sys,json; d=json.load(sys.stdin).get('data',{}); print('Token type:', d.get('type'), '| expires_at:', d.get('expires_at'), '(0 means never) | scopes:', ','.join(d.get('scopes',[])))"
