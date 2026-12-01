@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Make 1080x1350 Instagram images (public/ig/<slug>.jpg) for posts.
+"""Make 1080x1350 Instagram images (public/ig/<slug>.jpg) and 1200x627 LinkedIn thumbnails (<slug>-li.jpg).
 
 Instagram needs a public JPEG for every post. Each image shows the article cover on top
 and the title below on the Brandella green. Run before the build so the images are uploaded.
@@ -73,6 +73,9 @@ def make(path):
     d.text((70, H - 66), "brandella.in", font=font(800, 30), fill=LIME)
     os.makedirs(OUT, exist_ok=True)
     img.save(out, "JPEG", quality=88)
+    # LinkedIn link card thumbnail (1200x627 JPEG; LinkedIn does not take WebP).
+    wide = Image.open(src).convert("RGB") if src else img
+    ImageOps.fit(wide, (1200, 627), Image.LANCZOS).save(os.path.join(OUT, p["slug"] + "-li.jpg"), "JPEG", quality=88)
     return out
 
 

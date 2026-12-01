@@ -41,7 +41,8 @@ export async function GET(context: APIContext) {
       if (img && img.startsWith('/')) {
         try { length = fs.statSync(path.join('public', img)).size; } catch { length = 0; }
       }
-      const li = `<brj:linkedin>${esc(linkedin(p, new URL(postUrl(p), context.site).href))}</brj:linkedin>`;
+      const li = `<brj:linkedin>${esc(linkedin(p, new URL(postUrl(p), context.site).href))}</brj:linkedin>`
+        + `<brj:image>${esc(new URL('/ig/' + p.data.slug + '-li.jpg', context.site).href)}</brj:image>`;
       return {
         title: p.data.title,
         link: postUrl(p),
