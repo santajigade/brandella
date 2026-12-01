@@ -33,7 +33,7 @@ export async function GET(context: APIContext) {
     title: SITE.name,
     description: SITE.description,
     site: context.site!,
-    xmlns: { media: 'http://search.yahoo.com/mrss/', brj: 'https://brandella.in/ns/1.0' },
+    xmlns: { media: 'http://search.yahoo.com/mrss/' },
     items: posts.map((p) => {
       const img = p.data.image as string | undefined;
       const abs = img ? new URL(img, context.site).href : undefined;
@@ -41,8 +41,9 @@ export async function GET(context: APIContext) {
       if (img && img.startsWith('/')) {
         try { length = fs.statSync(path.join('public', img)).size; } catch { length = 0; }
       }
-      const li = `<brj:linkedin>${esc(linkedin(p, new URL(postUrl(p), context.site).href))}</brj:linkedin>`
-        + `<brj:image>${esc(new URL('/ig/' + p.data.slug + '-li.jpg', context.site).href)}</brj:image>`;
+      // Make.com keeps only known namespaces, so the LinkedIn text and thumbnail use Media RSS tags.
+      const li = `<media:description type="plain">${esc(linkedin(p, new URL(postUrl(p), context.site).href))}</media:description>`
+        + `<media:thumbnail url="${esc(new URL('/ig/' + p.data.slug + '-li.jpg', context.site).href)}" width="1200" height="627"/>`;
       return {
         title: p.data.title,
         link: postUrl(p),
