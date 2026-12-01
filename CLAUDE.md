@@ -48,3 +48,8 @@ Astro static site that replaced the WordPress install in November 2026. Owner: S
 - New posts reach Pinterest automatically from `/rss.xml` (each item carries its cover image).
 - Older posts: `python3 scripts/make_pins.py --start YYYY-MM-DD` makes 1000x1500 pins in `public/pins/<slug>.jpg` and bulk upload CSVs in `pinterest/` (4 pins a day, 56 rows per file because Pinterest only accepts publish dates within 14 days). Boards: SEO Tips and Strategies, Google Ads and PPC, AI in Marketing, Digital Marketing and Content, Web Development Tips. The 50 newest posts (already in the feed) are skipped.
 
+## Fast indexing
+- `/news-sitemap.xml` (Google News sitemap, news posts from the last 48 hours) is listed in `robots.txt`.
+- News posts (`format: md` without `kind: "guide"`) get `NewsArticle` schema; evergreen Markdown guides and reviews set `kind: "guide"` and keep `BlogPosting`.
+- IndexNow: key in `INDEXNOW_KEY`, key file `public/<key>.txt`. The deploy workflow pings api.indexnow.org with every new or changed post after each upload (Bing, Yandex and others; Bing feeds ChatGPT search).
+

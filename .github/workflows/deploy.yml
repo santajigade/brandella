@@ -23,6 +23,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 50
 
       - uses: actions/setup-node@v4
         with:
@@ -76,3 +78,21 @@ jobs:
             -e "ssh -i ~/.ssh/id_deploy -p $SSH_PORT -o StrictHostKeyChecking=yes" \
             dist/ "$SSH_USER@$SSH_HOST:$REMOTE_DIR/"
           rm -f ~/.ssh/id_deploy
+
+      - name: Ping IndexNow (Bing, Yandex and others) with new or changed articles
+        if: steps.cfg.outputs.ready == 'yes'
+        continue-on-error: true
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          KEY=$(tr -d '\n' < INDEXNOW_KEY)
+          if [ -n "$BEFORE" ] && git cat-file -e "$BEFORE" 2>/dev/null; then RANGE="$BEFORE..HEAD"; else RANGE="HEAD~1..HEAD"; fi
+          URLS=$(git diff --name-only --diff-filter=AM "$RANGE" -- 'src/content/posts/*.md' | while read f; do
+            s=$(grep -m1 '^slug:' "$f" | sed -E 's/^slug:[[:space:]]*"?([^"]*)"?.*/\1/'); [ -n "$s" ] && echo "https://brandella.in/$s/"; done | head -100)
+          if [ -z "$URLS" ]; then echo "No new or changed articles to submit."; exit 0; fi
+          URLS="$URLS
+          https://brandella.in/"
+          echo "$URLS"
+          JSON=$(printf '%s\n' "$URLS" | sed 's/^ *//' | python3 -c "import sys,json;u=[l.strip() for l in sys.stdin if l.strip()];print(json.dumps({'host':'brandella.in','key':'$KEY','keyLocation':'https://brandella.in/$KEY.txt','urlList':u}))")
+          curl -s -o /dev/null -w "IndexNow HTTP %{http_code}\n" -X POST https://api.indexnow.org/indexnow -H 'Content-Type: application/json; charset=utf-8' -d "$JSON"
+

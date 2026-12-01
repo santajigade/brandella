@@ -17,6 +17,7 @@ takeaways:
 image: "/images/covers/brand24-review.webp"
 imageAlt: "Brand24 review 2026 pricing and features"
 words: 1789
+kind: "guide"
 format: "md"
 ---
 

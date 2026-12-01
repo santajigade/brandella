@@ -44,7 +44,7 @@ if (kind === 'post') {
   const updated = p.data.updated && formatDate(p.data.updated) !== formatDate(p.data.date) && p.data.updated > p.data.date ? p.data.updated : undefined;
   const schema = [{
     '@context': 'https://schema.org',
-    '@type': 'BlogPosting',
+    '@type': (p.data.format === 'md' && p.data.kind !== 'guide') ? 'NewsArticle' : 'BlogPosting',
     '@id': `${absolute(postUrl(p))}#article`,
     headline: p.data.title,
     description: p.data.description,

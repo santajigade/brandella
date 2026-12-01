@@ -53,6 +53,7 @@ const posts = defineCollection({
     imageAlt: z.string().optional(),
     words: z.number().optional(),
     views: z.number().default(0),
+    kind: z.enum(['news', 'guide']).optional(),
     format: z.enum(['html', 'md']).default('md'),
     draft: z.boolean().default(false),
   }),

@@ -3,3 +3,4 @@ Allow: /
 Disallow: /search/
 
 Sitemap: https://brandella.in/sitemap-index.xml
+Sitemap: https://brandella.in/news-sitemap.xml
