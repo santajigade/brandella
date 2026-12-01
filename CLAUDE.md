@@ -53,3 +53,7 @@ Astro static site that replaced the WordPress install in November 2026. Owner: S
 - News posts (`format: md` without `kind: "guide"`) get `NewsArticle` schema; evergreen Markdown guides and reviews set `kind: "guide"` and keep `BlogPosting`.
 - IndexNow: key in `INDEXNOW_KEY`, key file `public/<key>.txt`. The deploy workflow pings api.indexnow.org with every new or changed post after each upload (Bing, Yandex and others; Bing feeds ChatGPT search).
 
+## Facebook auto posting
+- After each deploy, `scripts/post_facebook.py` posts every newly added article (max 5 per deploy) to the Brandella Journal Facebook Page with title, description, up to 3 takeaways, link and hashtags. Needs GitHub secrets `FB_PAGE_ID` and `FB_PAGE_TOKEN` (long lived Page token with pages_manage_posts); skipped while they are missing. Test with `--dry-run`.
+- LinkedIn is posted from `/rss.xml` by a free RSS tool set up by Santaji (LinkedIn's API needs app approval).
+

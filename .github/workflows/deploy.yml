@@ -96,3 +96,16 @@ jobs:
           JSON=$(printf '%s\n' "$URLS" | sed 's/^ *//' | python3 -c "import sys,json;u=[l.strip() for l in sys.stdin if l.strip()];print(json.dumps({'host':'brandella.in','key':'$KEY','keyLocation':'https://brandella.in/$KEY.txt','urlList':u}))")
           curl -s -o /dev/null -w "IndexNow HTTP %{http_code}\n" -X POST https://api.indexnow.org/indexnow -H 'Content-Type: application/json; charset=utf-8' -d "$JSON"
 
+      - name: Post new articles to the Facebook Page
+        if: steps.cfg.outputs.ready == 'yes'
+        continue-on-error: true
+        env:
+          BEFORE: ${{ github.event.before }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: |
+          if [ -n "$BEFORE" ] && git cat-file -e "$BEFORE" 2>/dev/null; then RANGE="$BEFORE..HEAD"; else RANGE="HEAD~1..HEAD"; fi
+          NEW=$(git diff --name-only --diff-filter=A "$RANGE" -- 'src/content/posts/*.md')
+          if [ -z "$NEW" ]; then echo "No new articles."; exit 0; fi
+          python3 scripts/post_facebook.py $NEW
+
