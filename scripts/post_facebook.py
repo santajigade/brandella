@@ -76,9 +76,17 @@ def main(args):
             print("---- would post to Facebook:\n" + msg + "\n")
             done += 1
             continue
-        data = urllib.parse.urlencode({"message": msg, "link": link, "access_token": token}).encode()
+        # Photo post with the same 1080x1350 image as Instagram (public/ig/<slug>.jpg); the link
+        # stays clickable in the caption. Falls back to a plain link post if the image is missing.
+        img = SITE + "/ig/" + p["slug"] + ".jpg"
         try:
-            with urllib.request.urlopen("https://graph.facebook.com/%s/feed" % page, data=data, timeout=30) as r:
+            urllib.request.urlopen(urllib.request.Request(img, method="HEAD", headers={"User-Agent": "Mozilla/5.0 (compatible; BrandellaBot/1.0)"}), timeout=30)
+            endpoint, params = "photos", {"url": img, "caption": msg, "access_token": token}
+        except Exception:
+            endpoint, params = "feed", {"message": msg, "link": link, "access_token": token}
+        data = urllib.parse.urlencode(params).encode()
+        try:
+            with urllib.request.urlopen("https://graph.facebook.com/%s/%s" % (page, endpoint), data=data, timeout=60) as r:
                 print("Posted to Facebook:", p["slug"], json.loads(r.read()).get("id"))
         except urllib.error.HTTPError as e:
             print("Facebook error for", p["slug"], e.code, e.read().decode()[:300])

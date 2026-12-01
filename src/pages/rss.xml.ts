@@ -43,7 +43,7 @@ export async function GET(context: APIContext) {
       }
       // Make.com keeps only known namespaces, so the LinkedIn text and thumbnail use Media RSS tags.
       const li = `<media:description type="plain">${esc(linkedin(p, new URL(postUrl(p), context.site).href))}</media:description>`
-        + `<media:thumbnail url="${esc(new URL('/ig/' + p.data.slug + '-li.jpg', context.site).href)}" width="1200" height="627"/>`;
+        + `<media:thumbnail url="${esc(new URL('/ig/' + p.data.slug + '.jpg', context.site).href)}" width="1080" height="1350"/>`;
       return {
         title: p.data.title,
         link: postUrl(p),
