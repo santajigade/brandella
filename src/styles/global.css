@@ -340,3 +340,7 @@ html.embed .bx-ad-wrap { display: none !important; }
 .topic-chip { display: inline-flex; align-items: center; gap: 6px; padding: 7px 12px; border-radius: 999px; border: 1px solid var(--line); background: #fff; font-size: 14px; font-weight: 700; color: var(--ink); }
 .topic-chip:hover { border-color: var(--green); color: var(--green-deep); }
 .topic-chip span { font-size: 12px; font-weight: 700; color: var(--ink-2); background: var(--soft); border-radius: 999px; padding: 1px 7px; }
+
+/* Hide ad spaces Google could not fill (data-ad-status="unfilled"), label included */
+ins.adsbygoogle[data-ad-status="unfilled"] { display: none !important; }
+.ad-slot:has(ins.adsbygoogle[data-ad-status="unfilled"]) { display: none !important; }
