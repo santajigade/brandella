@@ -62,11 +62,7 @@ def main(args):
         if p["draft"] or not p["slug"]:
             continue
         img = SITE + "/ig/" + p["slug"] + ".jpg"
-        try:
-            urllib.request.urlopen(urllib.request.Request(img, method="HEAD", headers={"User-Agent": "Mozilla/5.0 (compatible; BrandellaBot/1.0)"}), timeout=30)
-        except Exception as e:
-            print("Instagram skipped for", p["slug"], "image not live:", e)
-            continue
+        # No pre-check: Hostinger sometimes answers 403 to GitHub runners; Meta fetches the image itself.
         try:
             cid = api(ig + "/media", {"image_url": img, "caption": caption(p), "access_token": token}, post=True)["id"]
             for _ in range(20):

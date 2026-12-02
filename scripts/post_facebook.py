@@ -79,17 +79,18 @@ def main(args):
         # Photo post with the same 1080x1350 image as Instagram (public/ig/<slug>.jpg); the link
         # stays clickable in the caption. Falls back to a plain link post if the image is missing.
         img = SITE + "/ig/" + p["slug"] + ".jpg"
-        try:
-            urllib.request.urlopen(urllib.request.Request(img, method="HEAD", headers={"User-Agent": "Mozilla/5.0 (compatible; BrandellaBot/1.0)"}), timeout=30)
-            endpoint, params = "photos", {"url": img, "caption": msg, "access_token": token}
-        except Exception:
-            endpoint, params = "feed", {"message": msg, "link": link, "access_token": token}
-        data = urllib.parse.urlencode(params).encode()
-        try:
-            with urllib.request.urlopen("https://graph.facebook.com/%s/%s" % (page, endpoint), data=data, timeout=60) as r:
-                print("Posted to Facebook:", p["slug"], json.loads(r.read()).get("id"))
-        except urllib.error.HTTPError as e:
-            print("Facebook error for", p["slug"], e.code, e.read().decode()[:300])
+        # Photo post with the same 1080x1350 image as Instagram; the link stays clickable in the
+        # caption. If Meta cannot fetch the image, fall back to a plain link post.
+        tries = [("photos", {"url": img, "caption": msg, "access_token": token}),
+                 ("feed", {"message": msg, "link": link, "access_token": token})]
+        for endpoint, params in tries:
+            data = urllib.parse.urlencode(params).encode()
+            try:
+                with urllib.request.urlopen("https://graph.facebook.com/%s/%s" % (page, endpoint), data=data, timeout=90) as r:
+                    print("Posted to Facebook (%s):" % endpoint, p["slug"], json.loads(r.read()).get("id"))
+                break
+            except urllib.error.HTTPError as e:
+                print("Facebook %s error for" % endpoint, p["slug"], e.code, e.read().decode()[:300])
         done += 1
         time.sleep(20)
 
