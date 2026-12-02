@@ -2,7 +2,7 @@
 """Make 1080x1350 infographic images (public/ig/<slug>.jpg) for Instagram, Facebook and LinkedIn.
 
 Each article gets one of 3 layouts (numbered cards, timeline, checklist panel) in one of
-3 colour palettes, picked from the article's position in date order, so 9 posts in a row
+3 background tones (brand green accent and logo always), picked from the article's position in date order, so 9 posts in a row
 never look the same. Text: category, title, up to 3 takeaways (or the description).
 "Full article: link in bio" and brandella.in sit bottom right, clear of Instagram's
 grid view counter (bottom left).
@@ -21,10 +21,13 @@ W, H = 1080, 1350
 OUT = os.path.join(ROOT, "public/ig")
 WHITE, INK, MUTED = (255, 255, 255), (24, 30, 22), (95, 105, 90)
 # accent, light accent, dark background, panel background (layout C), cream (layout B)
+# Brand green accent and logo on every design; only the background tones change
+# (dark green, deep navy, charcoal) so 9 posts in a row still differ.
+G, GL = (108, 200, 42), (166, 239, 57)
 PALETTES = [
-    {"acc": (108, 200, 42), "lite": (166, 239, 57), "dark": (20, 38, 10), "navy": (14, 22, 34), "cream": (250, 248, 240), "grid": (28, 50, 16)},
-    {"acc": (37, 132, 230), "lite": (120, 196, 255), "dark": (10, 24, 46), "navy": (12, 18, 38), "cream": (244, 248, 253), "grid": (20, 38, 66)},
-    {"acc": (236, 120, 30), "lite": (255, 190, 110), "dark": (40, 22, 10), "navy": (30, 20, 34), "cream": (253, 247, 240), "grid": (58, 34, 18)},
+    {"acc": G, "lite": GL, "dark": (20, 38, 10), "navy": (14, 22, 34), "cream": (250, 248, 240), "grid": (28, 50, 16), "head": G},
+    {"acc": G, "lite": GL, "dark": (12, 24, 40), "navy": (20, 36, 18), "cream": (244, 248, 240), "grid": (22, 38, 58), "head": (12, 24, 40)},
+    {"acc": G, "lite": GL, "dark": (26, 28, 30), "navy": (34, 34, 38), "cream": (247, 247, 244), "grid": (38, 40, 42), "head": (26, 28, 30)},
 ]
 CATS = {c["slug"]: c["name"] for c in json.load(open(os.path.join(ROOT, "src/data/categories.json"), encoding="utf-8"))}
 
@@ -109,10 +112,16 @@ def layout_cards(cat, title, pts, P):
 def layout_timeline(cat, title, pts, P):
     im = Image.new("RGB", (W, H), P["cream"])
     d = ImageDraw.Draw(im)
-    d.rectangle([0, 0, W, 420], fill=P["acc"])
+    green_head = P["head"] == P["acc"]
+    d.rectangle([0, 0, W, 420], fill=P["head"])
+    if not green_head:
+        d.polygon([(0, 420), (W, 420), (W, 352), (0, 412)], fill=P["acc"])
     d.polygon([(0, 420), (W, 420), (W, 360)], fill=P["cream"])
-    logo(d, 70, 60, P, box=WHITE, letter=P["acc"])
-    d.text((70, 140), cat.upper() + "  |  WHAT CHANGED", font=font(800, 26), fill=P["dark"])
+    if green_head:
+        logo(d, 70, 60, P, box=WHITE, letter=P["acc"])
+    else:
+        logo(d, 70, 60, P)
+    d.text((70, 140), cat.upper() + "  |  WHAT CHANGED", font=font(800, 26), fill=P["dark"] if green_head else P["lite"])
     f, ls = fit(d, title, W - 140, range(64, 38, -2), 800, 190)
     text_block(d, ls, f, 70, 190, WHITE, 1.22)
     y = 470
