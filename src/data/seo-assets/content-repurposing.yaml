@@ -1,0 +1,310 @@
+seoTitle: "Content Repurposing Template: Turn 1 Article Into 10 Pieces"
+h1: "Content Repurposing Kit: Repurposing Template, Channel Limits, Results Tracker and AI Prompts"
+focusKeyword: content repurposing template
+description: "Free content repurposing template in Excel: pick sources worth reusing, plan posts, Shorts and emails, check drafts against channel limits and track results."
+published: 2026-12-02
+updated: 2026-12-02
+time: About 2 hours to set up, then about 30 minutes for each source you repurpose
+level: Beginner to advanced
+kit: true
+tabs: 9
+intro:
+  - "Most teams repurpose by gut feel: a new post gets shared once, the old winners are forgotten, and nobody knows which channel actually sends people back. This free <strong>content repurposing template</strong> fixes that. An Excel workbook scores every article, guide, webinar and report you own, so you know which ones are worth turning into posts, carousels, threads, Shorts and newsletters right now."
+  - "Then a 500 row Repurpose Plan checks each draft against the channel's character limit, checks the link back and its UTM tags, pulls the hours each format takes, and judges every published piece against a channel target. A Calendar keeps the work inside your weekly hours, and the Dashboard shows which sources and channels earn real clicks."
+kitContents:
+  - t: "Excel workbook, 9 tabs"
+    d: "Source Library (100 rows, 12 automatic columns), Repurpose Plan (500 ready rows, 12 automatic columns), Calendar with a weekly hours check, Dashboard with two charts, Settings with 15 channels, AI Prompts, Checklist and Sources. Opens in Excel and Google Sheets."
+  - t: "Worked demo inside"
+    d: "8 sources and 18 pieces on 14 channels for a fictional payroll app, so you see every score, length check, link check and result working."
+  - t: "Channel limits table"
+    d: "Character limits for LinkedIn, X, Threads, Bluesky, Instagram, Facebook, YouTube and Pinterest from published guides, plus editable suggested lengths, hours and engagement targets."
+  - t: "Full guide (PDF)"
+    d: "This complete guide as a printable PDF, to share with your content and social team."
+  - t: "23 AI prompts"
+    d: "Prompts to pull key points, write each format in your own voice, check drafts and review results, including a 5 prompt chained workflow."
+  - t: "Printable checklist"
+    d: "The repurposing routine for one source on one page."
+steps:
+  - t: Set your rules and channels
+    d: "On Settings, set Today, your weekly hours and the channels you really use. Delete channels you never post on so the dropdowns stay short."
+  - t: Fill the Source Library
+    d: "Add 10 to 20 of your best articles, guides, webinars and reports with clicks and conversions for the last 3 months, whether they are evergreen and how many unique assets each has."
+  - t: Read the scores
+    d: "Each source gets a Repurpose Score, a status and a next step. Start with the ones marked Repurpose now and refresh the ones marked Refresh first."
+  - t: Plan 4 to 6 pieces per source
+    d: "On the Repurpose Plan, pick the source and channel, write a new angle for each piece and note the key point it uses."
+  - t: Paste each draft and fix the checks
+    d: "Paste the draft to count characters against the channel limit. Add the link back with UTM tags. Fix every Length check and Link check that is not OK."
+  - t: Publish within your hours
+    d: "Use the Calendar to keep each week inside your capacity and to see the next 15 pieces due."
+  - t: Record results and reuse winners
+    d: "After the result window, add impressions, engagements and clicks. Reuse angles marked Winner on other channels and change the hook on pieces below target."
+sections:
+  - h: Why content repurposing needs a system in the AI era
+    html: |
+      <p>Repurposing means taking one strong piece of work, such as a guide, a webinar or your own research, and adapting it for the places your audience already spends time: a LinkedIn post, an Instagram carousel, a YouTube Short, a newsletter. Done well, one source becomes 5 to 10 useful pieces, each written for its channel.</p>
+      <p>Two things changed with AI. First, it is now very easy to produce a lot of text quickly. Google's <a href="https://developers.google.com/search/docs/essentials/spam-policies" target="_blank" rel="noopener">spam policies</a> describe scaled content abuse as many pages generated mainly to manipulate rankings rather than help users, and list examples such as using generative AI tools to generate many pages without adding value, and automated transformations like synonymizing or translating. Google's <a href="https://developers.google.com/search/docs/fundamentals/using-gen-ai-content" target="_blank" rel="noopener">guidance on generative AI content</a> says AI can be particularly useful when researching a topic and to add structure to original content. So use AI to adapt and structure your own work for people on other channels, not to spin copies of it onto your site.</p>
+      <p>Second, answers are now built from many formats. In its <a href="https://developers.google.com/search/blog/2025/05/succeeding-in-ai-search" target="_blank" rel="noopener">May 2025 advice on AI experiences in Search</a>, Google tells site owners to focus on unique, non commodity content and to support text with high quality images and videos. Our article on <a href="/linkedin-ai-search-citations/">why LinkedIn shows up so often in AI search citations</a> shows how posts on other platforms can also be found and cited. A repurposed carousel, Short or post is another chance to be seen, as long as it carries something original and points back to the full source.</p>
+  - h: What is inside the content repurposing template
+    html: |
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Tab</th><th>What it does</th><th>What you type</th></tr></thead>
+        <tbody>
+          <tr><td>Source Library</td><td>Days since last change, freshness, Repurpose Score, status, next step, pieces planned and published, clicks back and the best piece so far.</td><td>Title, URL, type, topic, dates, clicks, conversions, evergreen, value, unique assets, last repurposed</td></tr>
+          <tr><td>Repurpose Plan</td><td>Source score, format, characters, limit, length check, link check, hours, engagement rate, click rate, result, next step and a data check.</td><td>Source, channel, angle, key point, draft, link, owner, status, dates, results</td></tr>
+          <tr><td>Calendar</td><td>12 weeks of planned hours against your capacity, and the next 15 pieces due with their next step.</td><td>Nothing</td></tr>
+          <tr><td>Dashboard</td><td>18 key numbers, the top 8 sources, a channel table and charts of source scores and clicks by channel.</td><td>Nothing</td></tr>
+          <tr><td>Settings</td><td>Rules, score weights, 15 channels with limits, suggested lengths, hours and targets, and the dropdown lists.</td><td>Your values</td></tr>
+        </tbody>
+      </table></div>
+      <p>Yellow cells are inputs. Grey cells under green headers are formulas. To decide which old articles to update before you repurpose them, use our <a href="/resources/seo-aeo-assets/content-refreshes/">Content Refresh kit</a>.</p>
+  - h: How the Repurpose Score picks your sources (worked example)
+    html: |
+      <p>In the demo, PayNest (a fictional payroll app for small businesses in India) lists 8 sources. Today on Settings is 2 December 2026. The score adds 6 weighted factors: proven traffic 25 (full marks at 1,500 clicks in 3 months), conversions 20 (full at 15), evergreen 20 (half for Partly), business value 15, unique assets 10 (full at 4) and rest since last repurposed 10 (full after 60 days or if never repurposed).</p>
+      <ul>
+        <li><strong>CTC to in hand salary guide:</strong> 2,400 clicks = 25, 12 conversions = 20 x 12/15 = 16, evergreen 20, value 3 = 15, 4 assets = 10, never repurposed = 10. Total <strong>96: Repurpose now</strong>.</li>
+        <li><strong>PF and ESI rules for small businesses</strong> scores 76, but it last changed 549 days ago, outside the 365 day fresh window. Status: <strong>Refresh first, then repurpose</strong>. Sharing outdated rates on five channels multiplies the mistake.</li>
+        <li><strong>Month end payroll checklist</strong> scores 77 but was repurposed on 10 November, 22 days ago, so the rest factor gives only 10 x 22/60 = 3.7. Status: <strong>Resting</strong>, next step <strong>Rest until 09 Jan 2027</strong>.</li>
+        <li><strong>The webinar</strong> on payroll mistakes has only 150 clicks, so it scores <strong>63: Queue</strong>. Yet it has 5 unique assets, and its pieces have already sent 178 clicks back. The score is a starting point, not a verdict.</li>
+        <li><strong>New labour codes: what changes</strong> is news, marked Evergreen No: <strong>Skip</strong>. Link to it from fresher pieces instead.</li>
+      </ul>
+  - h: How the plan checks drafts and judges results
+    html: |
+      <p>Each row on the Repurpose Plan is one new piece. Paste the draft and the sheet counts its characters with <code>LEN</code>, then compares them with the hard limit and the suggested length for that channel on Settings.</p>
+      <ul>
+        <li><strong>LinkedIn post from the salary guide:</strong> 498 characters against a 3,000 limit: <strong>OK</strong>. The link carries UTM tags: <strong>OK</strong>. It earned 410 engagements on 8,200 impressions, a 5.0% engagement rate against the 3% target. Winner needs 1.5 x 3% = 4.5%, so the result is <strong>Winner: reuse this angle</strong>.</li>
+        <li><strong>X post from the salary survey:</strong> 301 characters against 280: <strong>Over the limit by 21</strong>, and the next step reads <strong>Cut 21 characters</strong>.</li>
+        <li><strong>Instagram Reel from the webinar:</strong> a 166 character caption fits the 2,200 limit but is <strong>Longer than suggested</strong> (125). 640 engagements on 9,800 plays is 6.5% against a 5% target: <strong>On target</strong>, but short of the 7.5% winner line.</li>
+        <li><strong>Newsletter from the webinar:</strong> 120 clicks from 1,450 opens is 8.3% against 5%: <strong>Winner</strong>.</li>
+        <li><strong>Newsletter from the salary guide:</strong> the link has no UTM tags, so the next step is <strong>Add UTM tags</strong>. Without them, analytics cannot tell this email apart from other traffic.</li>
+        <li><strong>LinkedIn post from the PF guide:</strong> its source needs a refresh, so the data check warns <strong>Refresh the source before publishing</strong>, and it is <strong>Overdue by 1 day</strong>.</li>
+      </ul>
+      <p>On the Calendar, Week 1 holds a YouTube Short (4 hours), an infographic (3) and a LinkedIn post (1): 8 hours against 6, so it reads <strong>Over capacity by 2.0 hours</strong>. The Dashboard shows 18 pieces planned, 9 published, 38,550 impressions and 351 clicks back, with LinkedIn posts as the best channel by clicks (136).</p>
+  - h: Column by column guide to the Repurpose Plan
+    html: |
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Column</th><th>What goes in it</th><th>Tip</th></tr></thead>
+        <tbody>
+          <tr><td>Source, Channel</td><td>Pick from the Source Library and the channel list on Settings.</td><td>Add your own channels on Settings first.</td></tr>
+          <tr><td>Angle or hook, Key point used</td><td>The new reason to care, and the one idea from the source this piece carries.</td><td>Same angle on the same channel twice is flagged.</td></tr>
+          <tr><td>Draft text</td><td>Paste the post, caption or description.</td><td>LEN counts a line break as 1. Buffer notes Instagram counts it as 2.</td></tr>
+          <tr><td>Link back</td><td>The source URL with UTM tags.</td><td>Build them with a UTM builder so every channel is named the same way.</td></tr>
+          <tr><td>Owner, Status, dates</td><td>Who does it, Idea to Published, planned and published dates.</td><td>The Calendar uses the planned date.</td></tr>
+          <tr><td>Impressions, Engagements, Clicks</td><td>From each platform after the result window (7 days by default).</td><td>For email, type opens and clicks.</td></tr>
+          <tr><td>Grey columns</td><td>Source score, format, characters, limit, length check, link check, hours, rates, result, next step, data check.</td><td>Fix every row that is not OK.</td></tr>
+        </tbody>
+      </table></div>
+  - h: Channel limits and starting targets
+    html: |
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Channel</th><th>Hard limit</th><th>Suggested max (assumption)</th><th>Where the limit comes from</th></tr></thead>
+        <tbody>
+          <tr><td>LinkedIn post or carousel caption</td><td>3,000 characters</td><td>1,300 (post), 600 (carousel)</td><td>Buffer character limits guide</td></tr>
+          <tr><td>X post</td><td>280 (free accounts)</td><td>240</td><td>Buffer: 25,000 for paid accounts</td></tr>
+          <tr><td>Threads, Bluesky</td><td>500, 300</td><td>400, 260</td><td>Buffer</td></tr>
+          <tr><td>Instagram caption</td><td>2,200</td><td>125</td><td>HubSpot: captions cut off after about 3 lines</td></tr>
+          <tr><td>Facebook post</td><td>63,206</td><td>250</td><td>HubSpot</td></tr>
+          <tr><td>YouTube description, title</td><td>5,000, 100</td><td>300 for a Short</td><td>Buffer; Shorts up to 3 minutes, square or vertical (YouTube Help)</td></tr>
+          <tr><td>Pinterest description, title</td><td>500, 100</td><td>300</td><td>Buffer</td></tr>
+        </tbody>
+      </table></div>
+      <p>Hard limits are from <a href="https://developers.buffer.com/guides/character-limits.md" target="_blank" rel="noopener">Buffer's character limit guide</a>, <a href="https://blog.hubspot.com/marketing/character-count-guide" target="_blank" rel="noopener">HubSpot's character count guide</a> and <a href="https://support.google.com/youtube/answer/15424877?hl=en" target="_blank" rel="noopener">YouTube Help on three minute Shorts</a>. Platforms change them, so check once a quarter. The suggested lengths, hours per format (0.5 for a short post to 10 for a full video) and engagement targets (1% for X to 5% for Reels and email) are assumptions of this kit. After 3 months, replace each target with your own average for that channel.</p>
+  - h: Which formats to make from each kind of source
+    html: |
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Source</th><th>Best first pieces</th><th>Why</th></tr></thead>
+        <tbody>
+          <tr><td>How to guide</td><td>LinkedIn post, Instagram carousel, YouTube Short</td><td>Steps split cleanly into slides and short scripts.</td></tr>
+          <tr><td>Checklist</td><td>Carousel, Pinterest pin, newsletter</td><td>Lists are easy to save and share.</td></tr>
+          <tr><td>Webinar or podcast</td><td>YouTube video with chapters, Reels and Shorts, a newsletter</td><td>One recording holds many short clips and quotes.</td></tr>
+          <tr><td>Research or survey</td><td>LinkedIn carousel of charts, X post, community answers</td><td>Original numbers are what other people cite.</td></tr>
+          <tr><td>Case study</td><td>LinkedIn post, short video testimonial, sales email</td><td>Real results persuade buyers close to a decision.</td></tr>
+        </tbody>
+      </table></div>
+      <p>Our guide on <a href="/repurpose-blog-content-maximum-reach/">how to repurpose blog content for maximum reach</a> covers more formats, and <a href="/7-creative-video-marketing-ideas/">these video marketing ideas</a> help when you turn a guide into clips.</p>
+  - h: Adapt, do not copy
+    html: |
+      <ul>
+        <li><strong>Write a new angle for each piece.</strong> The Repurpose Plan flags the same angle twice on one channel.</li>
+        <li><strong>Keep the full article in one place.</strong> If you republish a whole article on another site, that copy can compete with yours. Search Engine Land reported in 2023 that <a href="https://searchengineland.com/google-no-longer-recommends-canonical-tags-for-syndicated-content-406491" target="_blank" rel="noopener">Google no longer recommends canonical tags for syndicated content</a>. A summary that links back is safer than a full copy.</li>
+        <li><strong>Add one thing the source does not have.</strong> A new example, a chart, a short clip, a reader question answered.</li>
+        <li><strong>Check AI drafts.</strong> Every fact, number and name in an AI adapted draft must match the source.</li>
+      </ul>
+  - h: Your first 30 days with this kit
+    html: |
+      <ul>
+        <li><strong>Week 1: choose.</strong> Fill the Source Library with 10 to 20 sources. Refresh any source marked Refresh first that you want to use.</li>
+        <li><strong>Week 2: plan.</strong> Take the top 2 sources and plan 4 to 6 pieces each across your main channels. Write angles first, drafts second.</li>
+        <li><strong>Week 3: publish.</strong> Publish within the weekly hours on the Calendar. Tag every link with UTM tags.</li>
+        <li><strong>Week 4: learn.</strong> Add results for pieces past the result window. Reuse the winners on new channels and change the hook on the rest.</li>
+      </ul>
+      <p>After that, add 2 sources a month and update the channel targets with your real averages every quarter.</p>
+  - h: The chained prompt workflow (from one source to a week of posts)
+    html: |
+      <p>Prompts 19 to 23 below are designed to run in order in one AI chat:</p>
+      <ol>
+        <li><strong>Brief the assistant</strong> on your brand, audience, voice and channels.</li>
+        <li><strong>Extract the key points</strong> from the source: facts, steps, examples, quotes.</li>
+        <li><strong>Plan the pieces</strong>: one angle per channel.</li>
+        <li><strong>Write the drafts</strong> within each channel's limit.</li>
+        <li><strong>Check them</strong> against the source for accuracy and repetition.</li>
+      </ol>
+      <p>Paste the drafts into the Repurpose Plan so the sheet checks length and links. Read every draft before you post it.</p>
+  - h: Content repurposing mistakes to avoid
+    html: |
+      <ul>
+        <li><strong>Posting the same text everywhere.</strong> Each channel has different limits, formats and readers.</li>
+        <li><strong>Repurposing stale content.</strong> Refresh facts and numbers first.</li>
+        <li><strong>Forgetting the link back.</strong> Without it, the source gets no visits and you cannot measure anything.</li>
+        <li><strong>Skipping UTM tags.</strong> All your repurposed traffic blends into one line in analytics.</li>
+        <li><strong>Judging too early.</strong> Wait for the result window before you call a piece a winner or a flop.</li>
+        <li><strong>Scaling with AI on your own site.</strong> Many near copies of one article add no value and risk Google's scaled content abuse policy.</li>
+      </ul>
+prompts:
+  - t: Pull the key points from a source
+    p: |
+      Here is my article: [paste]. List the 8 to 12 key points a reader should remember: facts, steps, examples, numbers and quotes.
+      One line each. Mark the 3 strongest. Use only what is in the text.
+  - t: Find original value in a source
+    p: |
+      Here is my source: [paste]. What in it is original to us (our data, examples, opinions, method) and what is common knowledge?
+      List both. Repurposed pieces should lead with the original parts.
+  - t: Suggest angles for each channel
+    p: |
+      For the key points below, suggest one angle per channel for [channels]. An angle is the reason a person on that channel would stop
+      scrolling. Avoid repeating the same angle. Key points: [paste].
+  - t: Write a LinkedIn post
+    p: |
+      Write a LinkedIn post for [audience] from this key point: [paste]. Hook in the first line, short paragraphs, one clear takeaway,
+      under [1300] characters, in this voice: [describe or paste an example]. End with a reason to read the full guide.
+  - t: Write an Instagram or LinkedIn carousel
+    p: |
+      Turn this source into a [6] slide carousel: [paste]. Slide 1 is the hook, the last slide tells people where the full guide is.
+      Max 25 words per slide. Then write a caption under [125] characters.
+  - t: Write an X post or thread
+    p: |
+      Write [one X post under 280 characters | a 5 post thread, each under 280 characters] from this key point: [paste].
+      First post must work on its own. No hashtags unless I ask.
+  - t: Write a YouTube Short or Reel script
+    p: |
+      Write a [45] second vertical video script from this key point: [paste]. Hook in the first 2 seconds, one idea, on screen text in
+      brackets, and a 1 line description under [300] characters with a link mention.
+  - t: Write YouTube chapters and a description
+    p: |
+      Here is the transcript of our webinar with timestamps: [paste]. Write a YouTube description under 5,000 characters with a 2 line
+      summary, chapters (timestamps and titles) and a link to [source URL]. Use only timestamps from the transcript.
+  - t: Write a newsletter from a source
+    p: |
+      Write a newsletter for [audience] based on this source: [paste]. Subject line under 50 characters, 3 short paragraphs, one practical
+      tip they can use today and a link to the full piece. Voice: [describe].
+  - t: Write a Pinterest pin
+    p: |
+      Write a Pinterest pin title under 100 characters and a description under 500 characters for this checklist or guide: [paste].
+      Use the words people would search for.
+  - t: Answer a community question with our expertise
+    p: |
+      Here is a question from [community]: [paste]. Here is our guide: [paste]. Write a helpful answer that fully answers the question
+      first. Mention the guide only if it adds real value and the community allows links.
+  - t: Turn research into shareable charts
+    p: |
+      Here is the data from our survey: [paste]. Suggest 5 charts that each make one clear point, with a title, the chart type and a
+      one sentence caption. Do not change any number.
+  - t: Make a quote card set
+    p: |
+      From this transcript or article: [paste], pick 6 short quotes (under 20 words) that stand alone. Name the speaker for each. Use exact
+      words only.
+  - t: Check a draft against the source
+    p: |
+      Here is the source: [paste]. Here is my draft for [channel]: [paste]. List any fact, number or claim in the draft that is not in the
+      source or differs from it. Then list anything that sounds generic.
+  - t: Shorten a draft to fit a limit
+    p: |
+      Shorten this [channel] draft to under [limit] characters without losing the main point or the call to action: [paste]. Show the new
+      character count.
+  - t: Rewrite a hook that underperformed
+    p: |
+      This post got [engagement rate] against a target of [target]: [paste]. Write 5 new hooks with different angles: a question, a number,
+      a mistake, a story, a contrarian view.
+  - t: Review a month of results
+    p: |
+      Here are my Repurpose Plan results for last month: [paste rows]. Which sources, channels and angles worked best and worst? Give 5
+      plain actions for next month.
+  - t: Plan next quarter's repurposing
+    p: |
+      Here is my Source Library export with scores and statuses: [paste]. Pick the 6 sources to repurpose next quarter, suggest 4 to 6
+      pieces for each and flag any that need a refresh first.
+  - t: "Workflow 1 of 5: brief the assistant"
+    p: |
+      You are my content repurposing editor. Brand: [brand]. Audience: [audience]. Voice: [3 words plus an example post]. Channels:
+      [list with limits]. Rules: never invent facts, numbers or quotes; say when something is missing. Confirm, then wait.
+  - t: "Workflow 2 of 5: extract the key points"
+    p: |
+      Here is the source: [paste]. Extract the key points, original data, steps, examples and quotable lines. Number them.
+  - t: "Workflow 3 of 5: plan the pieces"
+    p: |
+      Using the numbered points, plan one piece per channel: channel, angle, the point numbers it uses and the call to action. No two pieces
+      may share an angle.
+  - t: "Workflow 4 of 5: write the drafts"
+    p: |
+      Write each planned piece within its channel limit. Give the character count after each. Put [LINK] where the link back goes.
+  - t: "Workflow 5 of 5: check the drafts"
+    p: |
+      Check every draft against the source: list any claim not in the source, any repeated phrasing across drafts and any draft over its
+      limit. Then give me the corrected drafts as tab separated rows: Channel, Angle, Key point, Draft.
+checklist:
+  - Set Today, your weekly hours and the channels you use on Settings
+  - Added 10 to 20 of your best sources with clicks and conversions for the last 3 months
+  - Marked each source as evergreen or not and counted its unique assets
+  - Refreshed every source marked Refresh first before repurposing it
+  - Picked the sources marked Repurpose now
+  - Pulled the key points and the original parts of each source
+  - Wrote a different angle for each channel
+  - Pasted every draft and fixed each Length check that is not OK
+  - Checked every fact in AI assisted drafts against the source
+  - Added a link back with UTM tags wherever the channel allows links
+  - Kept each week inside your hours on the Calendar
+  - Recorded impressions, engagements and clicks after the result window
+  - Reused the angles marked Winner on other channels
+  - Changed the hook on pieces below target
+  - Updated the channel targets with your own averages this quarter
+faq:
+  - q: Is this content repurposing template really free?
+    a: "Yes. The Excel workbook, PDF guide, prompts and checklist are free to download and use for your own brand and for clients, with no sign up."
+  - q: Which content should I repurpose first?
+    a: "Evergreen sources that already earn traffic and conversions, have original assets such as data or examples, and are still up to date. The Repurpose Score ranks them, and a source you repurposed recently rests for 60 days by default."
+  - q: Is repurposing content with AI against Google's rules?
+    a: "Using AI to adapt your own work for other channels is not the problem. Google's spam policies target generating many pages without adding value for users. Adapt each piece for its channel, add something new and check every fact."
+  - q: Can I post the full article on LinkedIn or Medium?
+    a: "You can, but a full copy on another site can compete with your original. A shorter version written for that platform, with a link to the full piece, is usually the safer choice."
+  - q: Where do the character limits come from?
+    a: "From Buffer's and HubSpot's published character limit guides and YouTube Help, listed on the Sources tab. Platforms change limits, so check them every quarter and edit the Settings tab."
+  - q: Does the workbook work in Google Sheets?
+    a: "Yes. Upload the .xlsx file to Google Drive and open it with Google Sheets. Formulas, dropdowns and colours carry over. The charts may need a quick refresh."
+related: [content-refreshes, blog-briefs, aeo-prompt-library]
+reads:
+  - t: How to repurpose blog content for maximum reach
+    url: /repurpose-blog-content-maximum-reach/
+  - t: "LinkedIn AI search citations: why LinkedIn is so cited"
+    url: /linkedin-ai-search-citations/
+  - t: 7 creative video marketing ideas
+    url: /7-creative-video-marketing-ideas/
+tools:
+  - t: Social Media Character Counter
+    url: /tools/social-media-tools/social-media-character-counter/
+  - t: Bulk UTM Builder
+    url: /tools/analytics-tools/bulk-utm-builder/
+  - t: YouTube Chapters Generator
+    url: /tools/social-media-tools/youtube-chapters-generator/
+sources:
+  - t: "Google Search Central: Spam policies for Google web search"
+    url: https://developers.google.com/search/docs/essentials/spam-policies
+  - t: "Google Search Central: Guidance on using generative AI content"
+    url: https://developers.google.com/search/docs/fundamentals/using-gen-ai-content
+  - t: "Google Search Central blog: Top ways to perform well in Google's AI experiences (2025)"
+    url: https://developers.google.com/search/blog/2025/05/succeeding-in-ai-search
+  - t: "YouTube Help: Understand three minute YouTube Shorts"
+    url: https://support.google.com/youtube/answer/15424877?hl=en
+  - t: "Buffer: Character limits for each social network"
+    url: https://developers.buffer.com/guides/character-limits.md
+  - t: "HubSpot: Social media character count guide"
+    url: https://blog.hubspot.com/marketing/character-count-guide

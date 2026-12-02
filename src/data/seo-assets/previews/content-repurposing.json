@@ -1,0 +1,142 @@
+{
+ "sheet": "Repurpose Plan",
+ "columns": [
+  "Source",
+  "Channel",
+  "Angle or hook",
+  "Characters",
+  "Length check",
+  "Link check",
+  "Result",
+  "Next step"
+ ],
+ "rows": [
+  [
+   "CTC to in hand salary guide",
+   "LinkedIn post",
+   "3 lines on a payslip most people misread",
+   498,
+   "OK",
+   "OK",
+   "Winner: reuse this angle",
+   "Reuse this angle on another channel"
+  ],
+  [
+   "CTC to in hand salary guide",
+   "Instagram carousel",
+   "CTC to in hand in 6 slides",
+   "",
+   "No draft pasted",
+   "OK",
+   "Below target: try a new hook",
+   "Try a new hook on the next piece"
+  ],
+  [
+   "CTC to in hand salary guide",
+   "X thread (first post)",
+   "Why your in hand salary is lower than you think",
+   188,
+   "OK",
+   "OK",
+   "Below target: try a new hook",
+   "Try a new hook on the next piece"
+  ],
+  [
+   "CTC to in hand salary guide",
+   "YouTube Short",
+   "CTC vs in hand in 60 seconds",
+   142,
+   "OK",
+   "OK",
+   "",
+   "Scheduled: planned 04 Dec 2026"
+  ],
+  [
+   "CTC to in hand salary guide",
+   "Email newsletter",
+   "The payslip line that confuses new hires",
+   516,
+   "OK",
+   "Add UTM tags",
+   "",
+   "Add UTM tags"
+  ],
+  [
+   "CTC to in hand salary guide",
+   "Pinterest pin",
+   "CTC breakdown infographic",
+   "",
+   "No draft pasted",
+   "Add a link back",
+   "",
+   "Set a planned date"
+  ],
+  [
+   "2026 small business salary survey",
+   "LinkedIn carousel (PDF)",
+   "5 charts from our 2026 salary survey",
+   "",
+   "No draft pasted",
+   "OK",
+   "",
+   "Overdue by 5 days"
+  ],
+  [
+   "2026 small business salary survey",
+   "X post",
+   "One number from our survey",
+   301,
+   "Over the limit by 21",
+   "OK",
+   "",
+   "Cut 21 characters"
+  ],
+  [
+   "2026 small business salary survey",
+   "Community answer (Reddit, Quora)",
+   "Answer: what is a fair salary hike in 2026",
+   "",
+   "No draft pasted",
+   "OK",
+   "",
+   "Idea: planned 15 Dec 2026"
+  ],
+  [
+   "2026 small business salary survey",
+   "Infographic or slides",
+   "Survey one page summary",
+   "",
+   "No draft pasted",
+   "OK",
+   "",
+   "Scheduled: planned 03 Dec 2026"
+  ],
+  [
+   "Webinar: payroll mistakes we see every month",
+   "YouTube video",
+   "Full webinar recording with chapters",
+   510,
+   "OK",
+   "OK",
+   "On target",
+   "Done"
+  ],
+  [
+   "Webinar: payroll mistakes we see every month",
+   "LinkedIn post",
+   "Mistake 1: paying overtime late",
+   "",
+   "No draft pasted",
+   "OK",
+   "Too early: check on 05 Dec 2026",
+   "Wait for results"
+  ]
+ ],
+ "formulaCols": [
+  3,
+  4,
+  5,
+  6,
+  7
+ ]
+}

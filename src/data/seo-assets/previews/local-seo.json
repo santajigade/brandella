@@ -1,0 +1,155 @@
+{
+ "sheet": "Citations",
+ "columns": [
+  "Location",
+  "Directory or site",
+  "Listing status",
+  "Phone as listed",
+  "Name matches?",
+  "Address matches?",
+  "Phone matches?",
+  "Status",
+  "Priority"
+ ],
+ "rows": [
+  [
+   "Kothrud",
+   "Google Business Profile",
+   "Live",
+   "+91 20 4123 4501",
+   "Yes",
+   "Yes",
+   "Yes",
+   "Consistent",
+   "Done"
+  ],
+  [
+   "Kothrud",
+   "Bing Places",
+   "Live",
+   "020 4123 4501",
+   "Yes",
+   "Yes",
+   "Yes",
+   "Consistent",
+   "Done"
+  ],
+  [
+   "Kothrud",
+   "Apple Business Connect",
+   "Live",
+   "+91 20 4123 4501",
+   "Yes",
+   "Yes",
+   "Yes",
+   "Consistent",
+   "Done"
+  ],
+  [
+   "Kothrud",
+   "Your website",
+   "Live",
+   "+91 20 4123 4501",
+   "Yes",
+   "Yes",
+   "Yes",
+   "Consistent",
+   "Done"
+  ],
+  [
+   "Kothrud",
+   "Justdial",
+   "Live",
+   "+91 20 4123 4599",
+   "Yes",
+   "Yes",
+   "No",
+   "Fix: phone",
+   "P1: this week"
+  ],
+  [
+   "Kothrud",
+   "Practo",
+   "Live",
+   "020-41234501",
+   "Yes",
+   "Yes",
+   "Yes",
+   "Consistent",
+   "Done"
+  ],
+  [
+   "Kothrud",
+   "Facebook Page",
+   "Live",
+   "+91 20 4123 4501",
+   "Yes",
+   "Yes",
+   "Yes",
+   "Consistent",
+   "Done"
+  ],
+  [
+   "Kothrud",
+   "Sulekha",
+   "Not found",
+   "",
+   "",
+   "",
+   "",
+   "Missing: create the listing",
+   "P2: this month"
+  ],
+  [
+   "Baner",
+   "Google Business Profile",
+   "Live",
+   "+91 20 4123 4502",
+   "Yes",
+   "Yes",
+   "Yes",
+   "Consistent",
+   "Done"
+  ],
+  [
+   "Baner",
+   "Bing Places",
+   "Live",
+   "+91 20 4123 4502",
+   "Yes",
+   "No",
+   "Yes",
+   "Fix: address",
+   "P1: this week"
+  ],
+  [
+   "Baner",
+   "Apple Business Connect",
+   "Not checked",
+   "",
+   "",
+   "",
+   "",
+   "Not checked yet",
+   "Check it"
+  ],
+  [
+   "Baner",
+   "Your website",
+   "Live",
+   "+91 20 4123 4502",
+   "Yes",
+   "Yes",
+   "Yes",
+   "Consistent",
+   "Done"
+  ]
+ ],
+ "formulaCols": [
+  4,
+  5,
+  6,
+  7,
+  8
+ ]
+}

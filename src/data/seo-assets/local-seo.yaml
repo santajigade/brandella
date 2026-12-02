@@ -1,0 +1,323 @@
+seoTitle: "Local SEO Checklist and Audit Template: NAP, Reviews, Pages"
+h1: "Local SEO Kit: Local SEO Checklist, NAP Citation Audit, Review Tracker and Location Page Scorecard"
+focusKeyword: local SEO checklist
+description: "Free local SEO checklist and Excel audit: check NAP on every listing, track reviews and replies, score location pages and see what to fix first per location."
+published: 2026-12-02
+updated: 2026-12-02
+time: About 3 hours to set up for one location, then about 1 hour a month to update
+level: Beginner to advanced
+kit: true
+tabs: 11
+intro:
+  - "Local SEO is many small jobs: a complete Business Profile, the same name, address and phone on every directory, a steady flow of reviews with replies, and a real page for each location. This free <strong>local SEO checklist</strong> kit turns those jobs into one Excel audit that works for a single shop or a chain of 25 locations."
+  - "Type each location's official details once. The Citations tab then checks every listing against them, ignoring capitals and punctuation, and tells you what to fix, how urgent it is and when to check again. Reviews, location pages and profile basics feed a Local SEO Score from 0 to 100 for each location, with the factor that has the most points to gain and a suggested first task."
+kitContents:
+  - t: "Excel workbook, 11 tabs"
+    d: "Locations (25 rows, 18 automatic columns), Citations (500 ready rows with NAP matching), Reviews (300 rows), Local Pages (12 point audit), Action Plan, Dashboard with two charts, Settings, AI Prompts, Checklist and Sources. Opens in Excel and Google Sheets."
+  - t: "Worked demo inside"
+    d: "3 dental clinics, 23 listings, 29 reviews, 3 location pages and 8 actions for a fictional brand, so you see every match, status and score working."
+  - t: "NAP matching that forgives formatting"
+    d: "Rd and Road, +91 and 0, www and https count as the same, so only real mismatches are flagged."
+  - t: "Full guide (PDF)"
+    d: "This complete guide as a printable PDF, to share with clinic, store or branch managers."
+  - t: "23 AI prompts"
+    d: "Prompts to check listings, reply to reviews, find review themes, write location pages and get recommended in AI answers, including a 5 prompt chained workflow."
+  - t: "Printable checklist"
+    d: "The quarterly local SEO checklist on one page."
+steps:
+  - t: Write down your official details
+    d: "On Locations, type each location's name, address, phone and page exactly as on its Google Business Profile, plus profile basics, rating, review count and local links."
+  - t: Edit the directory list
+    d: "On Settings, keep the directories that matter in your country and industry and set each one's tier: 1 must be right, 3 is nice to have."
+  - t: Audit every listing
+    d: "On Citations, search each directory for each location and copy what it shows. Mark listings you cannot find as Not found and extra copies as Duplicate found."
+  - t: Log your reviews
+    d: "On Reviews, add the last 90 days of reviews with their theme and the date you replied. Reply to anything marked Reply today or Overdue."
+  - t: Audit each location page
+    d: "On Local Pages, open each location page on a phone and answer the 12 checks honestly."
+  - t: Read the scores
+    d: "Each location gets a Local SEO Score, a stage, the biggest gain and a suggested first task. The Dashboard shows review themes and listing status counts."
+  - t: Plan and repeat
+    d: "Put dated fixes on the Action Plan, starting with P1 listings and the biggest gain. Rerun the audit every quarter."
+sections:
+  - h: How local search works now, including AI answers
+    html: |
+      <p>Google's help page on <a href="https://support.google.com/business/answer/7091?hl=en" target="_blank" rel="noopener">improving your local ranking</a> says local results are mainly based on relevance (how well a profile matches the search), distance (how far the business is from the searcher) and prominence (how well known it is). Prominence draws on information such as how many websites link to you and how many reviews you have, and Google says more reviews and positive ratings can help. It also says there is no way to request or pay for a better local ranking.</p>
+      <p>AI is now part of local search too. In March 2026 Google launched <a href="https://www.searchenginejournal.com/google-maps-launches-ai-conversational-search-with-ask-maps/569585/" target="_blank" rel="noopener">Ask Maps</a>, a Gemini powered conversational feature in Google Maps, rolling out first in the US and India. Search Engine Journal reports that it draws on Google's database of over 300 million places and reviews from 500 million contributors, and that Google has not said how it chooses which businesses appear. Our news story on <a href="/ask-maps-appointment-booking-calls/">Ask Maps appointment booking</a> covers what it can now do for local shops.</p>
+      <p>Search Engine Land's guide to <a href="https://searchengineland.com/google-ask-maps-make-your-business-easier-to-recommend-496672" target="_blank" rel="noopener">making your business easier to recommend in Ask Maps</a> lands on the same basics: a complete and accurate profile, the right categories, current hours, services and attributes, genuine reviews, useful service and location pages, and local links, mentions and citations. It also suggests reading your reviews for repeated themes that point to missing information. This kit measures each of those.</p>
+  - h: What the 2026 local ranking factors survey says
+    html: |
+      <p>Whitespark's <a href="https://whitespark.ca/local-search-ranking-factors/" target="_blank" rel="noopener">2026 Local Search Ranking Factors</a> survey asked 47 local SEO experts to rate 187 factors and added a new column for AI search visibility. The top 5 factors for the local pack and Maps were the primary Business Profile category, the distance from the searcher, keywords in the Business Profile title, a physical address in the city searched and being open at the time of the search.</p>
+      <p>The AI search list looks different. Its top factors were being on expert curated "best of" lists, a dedicated page for each service, prominence on key industry domains, and the quality of unstructured citations such as newspaper articles, blog posts and association sites. The author notes that 3 of the top 5 AI visibility factors are citation factors. That is why this kit audits listings, location pages and local mentions together.</p>
+      <div class="box"><p><strong>About keywords in your business name.</strong> Google's <a href="https://support.google.com/business/answer/3038177?hl=en" target="_blank" rel="noopener">guidelines for representing your business</a> say your name should reflect your real world name, as used on your storefront, website and stationery, and that unnecessary information in the name could lead to suspension. Use your real name. Never add keywords that are not part of it.</p></div>
+  - h: What is inside the local SEO audit workbook
+    html: |
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Tab</th><th>What it does</th><th>What you type</th></tr></thead>
+        <tbody>
+          <tr><td>Locations</td><td>Profile completeness, rating and reviews, fresh reviews and replies, citation consistency, page score, local links, the Local SEO Score, stage, biggest gain, suggested first task and a data check.</td><td>Official name, address, phone, page, profile basics, rating, review count, local links</td></tr>
+          <tr><td>Citations</td><td>Tier, name, address, phone and website matches, fields wrong, status, action, priority and recheck date.</td><td>What each directory shows</td></tr>
+          <tr><td>Reviews</td><td>Sentiment, last 90 days, days to reply and reply status.</td><td>Location, platform, date, rating, theme, reply date</td></tr>
+          <tr><td>Local Pages</td><td>Checks passed, page score, biggest gap, what is missing and a grade.</td><td>Yes or No for 12 checks</td></tr>
+          <tr><td>Action Plan</td><td>Location score, biggest gain, next step, and where to start for each location.</td><td>Task, owner, due date, status</td></tr>
+          <tr><td>Dashboard</td><td>18 key numbers, a location table, listings by status, review themes and two charts.</td><td>Nothing</td></tr>
+        </tbody>
+      </table></div>
+      <p>Yellow cells are inputs. Grey cells under green headers are formulas. For listings and mentions beyond directories, see our <a href="/resources/seo-aeo-assets/citation-opportunities/">Citation Opportunities kit</a>.</p>
+  - h: How the Local SEO Score works (worked example)
+    html: |
+      <p>In the demo, BrightSmile Dental (a fictional chain of 3 dental clinics in Pune) audits Kothrud, Baner and Viman Nagar. Today on Settings is 2 December 2026. The score adds 6 factors: profile completeness 25, rating and review count 20, fresh reviews and replies 15, citation consistency 20, local landing page 15 and local links and mentions 5.</p>
+      <ul>
+        <li><strong>Kothrud:</strong> all 7 profile basics done = 25. A 4.7 rating sits 92% of the way from 3.5 to 4.8, and 236 reviews pass the 200 mark, so rating and reviews = 20 x 96% = 19.2. 12 reviews in 90 days (of 15) and 11 of 12 replied = 86%, so 12.9. 6 of 8 listings consistent = 15. Page score 95 = 14.3. 12 local links = 5. Total <strong>91: Strong</strong>. Its biggest gain is <strong>Citation consistency</strong>, 5.0 points: an old phone number on Justdial and no Sulekha listing.</li>
+        <li><strong>Baner</strong> scores <strong>64: Solid</strong>. Special hours are missing and no photos were added this month, so the profile is 5 of 7. Only 4 of 7 checked listings are consistent, which makes <strong>Citation consistency</strong> the biggest gain at 8.6 points.</li>
+        <li><strong>Viman Nagar</strong>, opened in March, scores <strong>42: Weak</strong>. A 4.2 rating from 41 reviews gives only 37% on rating and reviews, so the biggest gain is <strong>Rating and review count</strong>, 12.6 points. Suggested first task: ask every customer for a review with your review link or QR code.</li>
+      </ul>
+      <p>Weights, the 3.5 and 4.8 rating marks, the 200 review and 15 reviews per 90 days targets and the stage thresholds (Strong 75, Solid 55, Weak 35) are kit assumptions on Settings. Google has not published local ranking weights.</p>
+  - h: How the NAP check works
+    html: |
+      <p>Each listing is compared with the Locations row for that place. The sheet lowercases the text, removes spaces and punctuation, treats Rd as Road, St as Street and Flr as Floor, compares the last 10 digits of phone numbers and ignores https, www and a trailing slash on websites. The address passes when the listing contains your street line and PIN code.</p>
+      <ul>
+        <li><strong>Kothrud on Practo</strong> shows "Brightsmile Dental", "Shop 4, Paud Rd" and "020-41234501". All match: <strong>Consistent</strong>.</li>
+        <li><strong>Kothrud on Justdial</strong> shows an old number: <strong>Fix: phone</strong>, tier 1, so <strong>P1: this week</strong>.</li>
+        <li><strong>Baner on Bing Places</strong> still says 1st Floor after the move to the 2nd: <strong>Fix: address</strong>.</li>
+        <li><strong>Baner on Practo</strong> shows "Bright Smile Dental Clinic" and a mobile number: <strong>Fix: 2 or more fields</strong>, action <strong>Edit the listing: correct the name, phone</strong>.</li>
+        <li><strong>Baner on Justdial</strong> has a second, older listing: <strong>Duplicate: merge or remove</strong>.</li>
+        <li><strong>Baner on Facebook</strong> matches but was checked 206 days ago, past the 180 day recheck: <strong>Recheck now</strong>.</li>
+        <li><strong>Viman Nagar</strong> has no Bing Places or Apple Business Connect listing: <strong>Missing</strong>, action <strong>Create and verify the listing</strong>.</li>
+      </ul>
+      <p>Across the demo, 13 of 21 checked listings (62%) are consistent, with 8 fixes open and 7 of them P1. Our guides on <a href="/nap-consistency-hidden-local-seo-ranking-factor/">NAP consistency</a> and <a href="/local-citations-explained-seo/">local citations</a> explain why these details matter.</p>
+  - h: Reviews, replies and review themes
+    html: |
+      <p>Google's help page on <a href="https://support.google.com/business/answer/3474050?hl=en" target="_blank" rel="noopener">managing customer reviews</a> says you must verify your business before you can reply, that you can share a review request link or QR code to encourage reviews, and that helpful and positive replies show you are responsive. Ask every customer, not only the happy ones. Our guide on <a href="/how-to-get-more-google-reviews/">how to get more Google reviews within Google's rules</a> covers what is not allowed.</p>
+      <ul>
+        <li>Each review gets a <strong>Reply status</strong>: Replied on time, Replied late, Reply by a date, Overdue, or <strong>Reply today: low rating</strong> for any 1 or 2 star review without a reply. In the demo, a 2 star review at Baner from 24 November reads Reply today, and a 5 star review from 17 October has been waiting 46 days.</li>
+        <li>The Dashboard groups reviews by theme. In the demo, the 4 <strong>Wait time</strong> reviews average 2.5 stars, far below Staff and Treatment results at 4.75. Fix the cause first, then answer it on the page: say how booking and waiting work.</li>
+      </ul>
+  - h: The 12 point location page audit
+    html: |
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Check</th><th>Weight</th><th>Why</th></tr></thead>
+        <tbody>
+          <tr><td>Unique content about this location</td><td>15</td><td>A city name swap on a copied page adds nothing new.</td></tr>
+          <tr><td>Services offered here, each linked to its service page</td><td>12</td><td>Whitespark's 2026 AI list ranks a dedicated page for each service second.</td></tr>
+          <tr><td>Name, address and phone match the profile</td><td>10</td><td>Your own site is a listing too.</td></tr>
+          <tr><td>Answers local questions (parking, prices, timings)</td><td>10</td><td>The questions people ask Maps and AI assistants.</td></tr>
+          <tr><td>Real photos, local reviews, LocalBusiness structured data</td><td>8 each</td><td>Proof this place exists and serves real people.</td></tr>
+          <tr><td>Map or directions from landmarks</td><td>7</td><td>Helps people and confirms the location.</td></tr>
+          <tr><td>Opening hours, local title tag</td><td>6 each</td><td>Matches what people search for.</td></tr>
+          <tr><td>Click to call and booking, menu link</td><td>5 each</td><td>Turns the visit into a call or booking and stops the page being orphaned.</td></tr>
+        </tbody>
+      </table></div>
+      <p>In the demo, the Viman Nagar page was copied from Kothrud. It passes 6 of 12 checks for <strong>42: Rebuild the page</strong>, with <strong>unique content</strong> as the biggest gap. Baner scores <strong>68</strong> and is missing service links, a NAP match and local FAQs. For the structured data check, see our guide to <a href="/localbusiness-schema-markup/">LocalBusiness schema markup</a>. The weights are kit assumptions on Settings.</p>
+  - h: Statuses, priorities and stages
+    html: |
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Listing status</th><th>Rule</th><th>Priority</th></tr></thead>
+        <tbody>
+          <tr><td>Consistent</td><td>Live and all 4 fields match</td><td>Done, recheck after 180 days</td></tr>
+          <tr><td>Fix: name, address, phone or website</td><td>One field wrong or missing</td><td>By tier: P1 this week, P2 this month, P3 when you can</td></tr>
+          <tr><td>Fix: 2 or more fields</td><td>Two or more fields wrong</td><td>By tier</td></tr>
+          <tr><td>Missing: create the listing</td><td>Not found on that site</td><td>By tier</td></tr>
+          <tr><td>Duplicate: merge or remove</td><td>A second listing of the same place</td><td>By tier</td></tr>
+          <tr><td>Not checked yet</td><td>Nobody has looked</td><td>Check it</td></tr>
+        </tbody>
+      </table></div>
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Location stage</th><th>Score</th><th>What to do</th></tr></thead>
+        <tbody>
+          <tr><td>Strong: defend it</td><td>75 or more</td><td>Keep reviews and replies steady, recheck listings, earn local mentions</td></tr>
+          <tr><td>Solid: fix the gaps</td><td>55 to 74</td><td>Work on the biggest gain first</td></tr>
+          <tr><td>Weak: focus here</td><td>35 to 54</td><td>Profile, reviews and the location page before anything else</td></tr>
+          <tr><td>At risk: start with the basics</td><td>Under 35</td><td>Verify the profile, fix the NAP, build a real page</td></tr>
+        </tbody>
+      </table></div>
+  - h: Google Business Profile rules to follow
+    html: |
+      <ul>
+        <li><strong>Name:</strong> your real world name. Taglines, phone numbers, URLs and service or location information do not belong in it.</li>
+        <li><strong>Address:</strong> a precise address. P.O. boxes and mailboxes at remote locations are not accepted, and virtual offices are not eligible.</li>
+        <li><strong>Service area businesses:</strong> hide your address and set a service area. Google says it should not extend farther than about 2 hours of driving time for a standard service business.</li>
+        <li><strong>Phone:</strong> a local number instead of a central call centre where possible, under the business's direct control.</li>
+        <li><strong>One profile per business</strong> and not more than one page for each location.</li>
+      </ul>
+      <p>All from Google's <a href="https://support.google.com/business/answer/3038177?hl=en" target="_blank" rel="noopener">guidelines for representing your business</a>. For setting up the profile itself, read our <a href="/google-my-business-profile-complete-guide-beginners/">Google Business Profile guide for beginners</a>.</p>
+  - h: Your first 30 days with this kit
+    html: |
+      <ul>
+        <li><strong>Week 1: get the facts right.</strong> Fill Locations with official details. Complete each Business Profile: category, hours and special hours, services, attributes, description, photos.</li>
+        <li><strong>Week 2: listings.</strong> Audit every tier 1 and 2 directory. Fix all P1 rows, create missing tier 1 listings and report duplicates.</li>
+        <li><strong>Week 3: reviews.</strong> Log the last 90 days, reply to every review waiting, and start asking every customer with a link or QR code.</li>
+        <li><strong>Week 4: pages.</strong> Audit each location page and fix its biggest gap. Plan the rest on the Action Plan.</li>
+      </ul>
+      <p>After that, log reviews weekly, update ratings and profile basics monthly and rerun the full audit every quarter.</p>
+  - h: The chained prompt workflow (from an audit to a better location page)
+    html: |
+      <p>Prompts 19 to 23 below are designed to run in order in one AI chat:</p>
+      <ol>
+        <li><strong>Brief the assistant</strong> on the business, the location and its official details.</li>
+        <li><strong>Find the review themes</strong> from pasted reviews.</li>
+        <li><strong>List the local questions</strong> people ask about this location.</li>
+        <li><strong>Outline the location page</strong> to pass all 12 checks.</li>
+        <li><strong>Write the FAQ and a profile description</strong> from facts you supply.</li>
+      </ol>
+      <p>Give the assistant only facts you can stand behind. Never let it invent prices, distances, awards or reviews.</p>
+  - h: Local SEO mistakes to avoid
+    html: |
+      <ul>
+        <li><strong>Adding keywords to your business name.</strong> It breaks Google's guidelines and can get the profile suspended.</li>
+        <li><strong>Leaving old listings alone after a move.</strong> Old addresses and numbers live on for years in directories.</li>
+        <li><strong>Copying one location page for every city.</strong> Each page needs real local detail.</li>
+        <li><strong>Asking only happy customers for reviews.</strong> Ask everyone, and reply to everyone.</li>
+        <li><strong>Ignoring low ratings.</strong> A calm, specific reply helps the next reader more than silence.</li>
+        <li><strong>Treating the audit as one time work.</strong> Listings, hours and reviews change every month.</li>
+      </ul>
+prompts:
+  - t: Write a Business Profile description
+    p: |
+      Write a Google Business Profile description for [business] in [area, city]. Facts: [services, years open, specialities, languages,
+      accessibility]. Plain and specific, within the description limit your profile shows, no links, no prices I have not given, no keyword stuffing.
+  - t: Check a listing against my official details
+    p: |
+      My official details: Name [name], Address [address], Phone [phone], Website [url]. Here is what [directory] shows: [paste].
+      List every difference, including small ones (floor, unit, abbreviations, old numbers), and say which matter to a customer.
+  - t: Write a listing correction request
+    p: |
+      Write a short, polite message to [directory] support asking them to correct our listing [URL]. Correct details: [paste].
+      Wrong details now shown: [paste]. Mention that we are the owner and can verify.
+  - t: Write a duplicate removal request
+    p: |
+      Write a short message to [directory] asking them to merge or remove a duplicate listing [duplicate URL] of our business, whose correct
+      listing is [correct URL]. Explain why the duplicate confuses customers.
+  - t: Reply to a positive review
+    p: |
+      Write a reply to this [5] star review of our [business] in [area]: [paste]. Thank them by first name, mention the specific thing they
+      liked, under 60 words, warm and not salesy. No discount offers.
+  - t: Reply to a negative review
+    p: |
+      Write a reply to this [1 or 2] star review: [paste]. What actually happened: [facts]. Apologise for the experience, do not argue, do not
+      share private details, give one way to reach the manager offline. Under 80 words.
+  - t: Reply to a mixed review
+    p: |
+      Write a reply to this 3 star review: [paste]. Thank them for the good points, acknowledge the problem, say what we have changed:
+      [change]. Under 70 words.
+  - t: Find themes in reviews
+    p: |
+      Here are our reviews from the last 90 days with ratings: [paste]. Group them into themes (staff, results, wait time, price, cleanliness,
+      booking, other). For each theme give the count, the average rating and one quote. Then list the 3 problems to fix first.
+  - t: Turn review themes into page content
+    p: |
+      Customers often mention [theme] in reviews: [paste examples]. Suggest 3 questions and short factual answers for our [location] page that
+      address it honestly. Ask me for any fact you do not know.
+  - t: Write a review request message
+    p: |
+      Write a short WhatsApp or SMS message asking a customer of [business] to leave a Google review using [review link]. Friendly, under 300
+      characters, no incentive, sent to every customer after their visit.
+  - t: List local questions for a location
+    p: |
+      What do people ask before visiting a [type of business] in [area, city]? List 15 questions about parking, timings, prices, booking,
+      directions, languages and accessibility. Mark the ones an AI assistant would need answered to recommend us.
+  - t: Write directions from landmarks
+    p: |
+      Write short directions to our [location] at [address] from these landmarks: [list]. Plain steps, no distances or times I have not given.
+  - t: Write a local title tag and meta description
+    p: |
+      Write 5 title tags (under 60 characters) and 3 meta descriptions (under 155 characters) for our [service] page in [area, city].
+      Use our real business name: [name].
+  - t: Audit a location page
+    p: |
+      Here is our location page text: [paste]. Check it against these 12 points: unique local content, service links, NAP match with [details],
+      local FAQs, real photos, local reviews, LocalBusiness structured data, map or directions, opening hours, local title, call and booking buttons,
+      menu link. Say Yes or No for each with the reason.
+  - t: Find local mention opportunities
+    p: |
+      We are [business] in [city]. Suggest 15 places for genuine local mentions or links: associations, chambers, local news, event sponsors,
+      community groups, schools, partner businesses, best of lists. For each, say what we would need to offer.
+  - t: Check what AI assistants say about us
+    p: |
+      I am going to ask: "best [type of business] in [area, city]" and "[business name] [area] reviews". Answer as you normally would and list
+      your sources. (Run this in each assistant you track and note whether we appear and which sources are cited.)
+  - t: Monthly local SEO summary
+    p: |
+      Here are this month's and last month's Dashboard numbers and Locations scores: [paste]. Explain in 6 plain sentences what improved, what
+      slipped and the 3 actions for next month per location.
+  - t: Brief for a branch manager
+    p: |
+      Write a one page brief for the manager of our [location] branch. Data: [paste Locations row, open listing fixes, reviews waiting].
+      What to do this month, in plain words, as a checklist.
+  - t: "Workflow 1 of 5: brief the assistant"
+    p: |
+      You are my local SEO assistant. Business: [name], [type], [location]. Official details: [name, address, phone, page]. Customers: [who].
+      Rules: never invent facts, prices, distances or reviews; ask me when something is missing. Confirm, then wait.
+  - t: "Workflow 2 of 5: find the review themes"
+    p: |
+      Here are recent reviews for this location: [paste]. List the themes with counts and average ratings, and the facts customers clearly
+      wanted but could not find.
+  - t: "Workflow 3 of 5: list the local questions"
+    p: |
+      Combine those gaps with the questions people ask before visiting a [type of business] in [area]. Give the 12 most useful, each with what
+      fact I need to supply.
+  - t: "Workflow 4 of 5: outline the location page"
+    p: |
+      Here are my answers to those questions: [paste]. Outline the location page so it passes all 12 checks: unique local content, services
+      with links, NAP, FAQs, photos, reviews, structured data, directions, hours, title, call and booking, menu link.
+  - t: "Workflow 5 of 5: write the FAQ and profile description"
+    p: |
+      Write the FAQ section (6 to 8 questions, answers under 60 words) and a Business Profile description within the profile's character limit, using only
+      the facts above.
+checklist:
+  - Typed each location's official name, address, phone and page exactly as on its Business Profile
+  - Verified every Business Profile and chose the right primary category
+  - Added hours and special hours, services, attributes, a description and recent photos
+  - Kept the business name to your real world name with no added keywords
+  - Edited the directory list and tiers for your country and industry
+  - Searched every tier 1 and 2 directory for every location and recorded what it shows
+  - Fixed every P1 listing and created missing tier 1 listings
+  - Reported duplicate listings to each site
+  - Logged the last 90 days of reviews with themes and reply dates
+  - Replied to every review marked Reply today or Overdue
+  - Started asking every customer for a review with a link or QR code
+  - Audited each location page on a phone and fixed its biggest gap
+  - Added LocalBusiness structured data that matches each page
+  - Planned dated fixes on the Action Plan, starting with the biggest gain per location
+  - Rechecked listings older than the recheck window this quarter
+faq:
+  - q: Is this local SEO checklist really free?
+    a: "Yes. The Excel workbook, PDF guide, prompts and printable checklist are free to download and use for your own business and for clients, with no sign up."
+  - q: What does NAP mean in local SEO?
+    a: "Name, address and phone number. Customers, maps, directories and AI assistants all read these details, so they should be the same everywhere your business is listed."
+  - q: Does the kit work for service area businesses?
+    a: "Yes. Choose Service area as the business type and keep your official address on the Locations tab for matching. Google's guidelines say service area businesses should hide their address from customers on the profile."
+  - q: Which directories should I list my business on?
+    a: "Start with the maps people use (Google, Bing, Apple), your own website and the leading directories and industry sites in your country. The Settings tab has an editable list with tiers. Quality beats quantity."
+  - q: How does this help with AI answers like Ask Maps?
+    a: "AI answers draw on the same signals: an accurate profile, reviews, consistent listings, useful location and service pages and local mentions. Whitespark's 2026 survey also rates citation factors highly for AI search visibility."
+  - q: Does the workbook work in Google Sheets?
+    a: "Yes. Upload the .xlsx file to Google Drive and open it with Google Sheets. Formulas, dropdowns and colours carry over. The charts may need a quick refresh."
+related: [citation-opportunities, schema-markup, brand-mentions]
+reads:
+  - t: "NAP consistency: the hidden local SEO ranking factor"
+    url: /nap-consistency-hidden-local-seo-ranking-factor/
+  - t: "Local citations explained: why they matter for SEO"
+    url: /local-citations-explained-seo/
+  - t: How to get more Google reviews without breaking Google's rules
+    url: /how-to-get-more-google-reviews/
+tools:
+  - t: Local Business Schema Generator
+    url: /tools/schema-generators/local-business-schema-generator/
+  - t: UTM Builder
+    url: /tools/analytics-tools/utm-builder/
+  - t: SERP Snippet Preview
+    url: /tools/seo-tools/serp-snippet-preview/
+sources:
+  - t: "Google Business Profile Help: Tips to improve your local ranking on Google"
+    url: https://support.google.com/business/answer/7091?hl=en
+  - t: "Google Business Profile Help: Guidelines for representing your business on Google"
+    url: https://support.google.com/business/answer/3038177?hl=en
+  - t: "Google Business Profile Help: Manage customer reviews"
+    url: https://support.google.com/business/answer/3474050?hl=en
+  - t: "Whitespark: 2026 Local Search Ranking Factors"
+    url: https://whitespark.ca/local-search-ranking-factors/
+  - t: "Search Engine Journal: Google Maps launches Ask Maps (2026)"
+    url: https://www.searchenginejournal.com/google-maps-launches-ai-conversational-search-with-ask-maps/569585/
+  - t: "Search Engine Land: How to make your business easier to recommend in Ask Maps"
+    url: https://searchengineland.com/google-ask-maps-make-your-business-easier-to-recommend-496672
