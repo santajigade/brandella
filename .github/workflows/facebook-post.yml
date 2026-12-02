@@ -10,6 +10,10 @@ on:
         type: choice
         options: [both, facebook, instagram]
         default: both
+      delete_fb:
+        description: "Optional: Facebook post ids to delete first (space separated)"
+        required: false
+        default: ""
 jobs:
   post:
     runs-on: ubuntu-latest
@@ -21,12 +25,14 @@ jobs:
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
           SLUGS: ${{ inputs.slugs }}
           WHERE: ${{ inputs.where }}
+          DELETE_FB: ${{ inputs.delete_fb }}
         run: |
           FILES=""
           for s in $SLUGS; do
             case "$s" in *[!a-z0-9-]*) echo "Bad slug: $s"; exit 1;; esac
             FILES="$FILES src/content/posts/$s.md"
           done
+          if [ -n "$DELETE_FB" ]; then python3 scripts/fb_delete.py $DELETE_FB; fi
           [ "$WHERE" != "instagram" ] && python3 scripts/post_facebook.py $FILES
           [ "$WHERE" != "facebook" ] && python3 scripts/post_instagram.py $FILES
           true
