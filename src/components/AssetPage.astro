@@ -135,7 +135,7 @@ const schema = [
 
       <div class="ra-ad"><AdSlot unit="resources" /></div>
 
-      <h2 id="how-to-use">How to use this {a.name.toLowerCase()} template</h2>
+      <h2 id="how-to-use">How to use this {/^(Google|GA4)\b/.test(a.name) ? a.name : a.name.split(' ').map((w) => (w === w.toUpperCase() ? w : w.toLowerCase())).join(' ')} template</h2>
       <ol class="ra-steps">
         {a.steps.map((s) => <li><strong>{s.t}.</strong> <span set:html={s.d} /></li>)}
       </ol>

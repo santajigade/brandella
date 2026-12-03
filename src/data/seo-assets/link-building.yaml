@@ -1,0 +1,342 @@
+seoTitle: "Link Building Template: Outreach Tracker and 8 Emails"
+h1: "Link Building Kit: Prospect Tracker, Outreach Email Templates, Link Gap Finder and AI Prompts"
+focusKeyword: link building template
+description: "Free link building template in Excel: score prospects, skip link sellers, get the next action and follow up date, check live links and use 8 email templates."
+published: 2026-12-03
+updated: 2026-12-03
+time: About 2 hours to set up, then about 20 minutes a day while a campaign runs
+level: Beginner to advanced
+kit: true
+tabs: 11
+intro:
+  - "Most link building fails in the spreadsheet: the wrong sites get pitched, follow ups are forgotten, and nobody checks whether the link that went live is safe. This free <strong>link building template</strong> is a complete working kit that scores every prospect, tells you what to do next and when, and checks every live link against Google's link spam rules."
+  - "It is built for search with AI answers on top. Links still help Google find and judge pages, and being mentioned on many relevant sites goes with being named in AI answers. So the kit favours relevant sites, real assets and honest outreach, and it never lets a paid or swapped link slip through without the right rel value."
+kitContents:
+  - t: "Excel workbook, 11 tabs"
+    d: "Prospects (500 rows with 12 automatic columns), Link Gap (300 rows), Linkable Assets, Templates, Outreach Plan, Dashboard with two charts, Settings, AI Prompts, Checklist and Sources. Opens in Excel and Google Sheets."
+  - t: "Worked demo inside"
+    d: "20 prospects, 10 competitor gap domains and 5 assets for a fictional scheduling app, so you see every score, date, risk check and next action working."
+  - t: "8 outreach email templates"
+    d: "Resource page, broken link, unlinked mention, guest article, journalist, partner, podcast and one follow up, each with a subject line."
+  - t: "Full guide (PDF)"
+    d: "This complete guide as a printable PDF, to share with your team or client."
+  - t: "24 AI prompts"
+    d: "Prompts to find prospects, judge sites, personalise pitches, find broken links, plan linkable assets and report results, including a 5 prompt chained workflow."
+  - t: "Printable checklist"
+    d: "The link building routine on one page."
+steps:
+  - t: Set your rules
+    d: "On Settings, set Today, your brand, domain and 3 competitors, your money keywords and how many pitches you will send each week."
+  - t: List what you can pitch
+    d: "On Linkable Assets, add your data studies, free tools, calculators, templates and guides. Pitch only assets marked Ready to pitch."
+  - t: Find the gaps
+    d: "Export the domains that link to your competitors from your backlink tool into Link Gap. Strong gaps that are not yet prospects are your first list."
+  - t: Add and score prospects
+    d: "On Prospects, add each page with its type, relevance from 1 to 5, authority and traffic from one tool, the asset you will pitch and the contact."
+  - t: Work the Next action column
+    d: "Send each pitch with the template the sheet names, one follow up after 5 days, then close it. Never pay for a followed link."
+  - t: Record and check live links
+    d: "When a link goes live, add the date, anchor text and rel value. Fix every row marked Risk and recheck live links every 90 days."
+  - t: Review every Monday
+    d: "Read the Dashboard and Outreach Plan, see which prospect types and assets win links, and plan next week."
+sections:
+  - h: Link building in the AI search era
+    html: |
+      <p>Two things are true at once. Links still matter: Google's <a href="https://developers.google.com/search/docs/fundamentals/seo-starter-guide" target="_blank" rel="noopener">SEO Starter Guide</a> says Google primarily finds pages through links from pages it has already crawled, and its <a href="https://developers.google.com/search/docs/crawling-indexing/links-crawlable" target="_blank" rel="noopener">link best practices</a> say Google can generally only crawl a link that is an <code>&lt;a&gt;</code> element with an <code>href</code>, and that good anchor text is descriptive, reasonably concise and relevant.</p>
+      <p>And mentions matter more than they used to. An <a href="https://ahrefs.com/blog/ai-overview-brand-correlation/" target="_blank" rel="noopener">Ahrefs study of 75,000 brands</a> (May 2025) found that branded web mentions had the strongest correlation with how often a brand appears in Google AI Overviews (0.664), ahead of branded anchors (0.527), branded search volume (0.392) and Domain Rating (0.326). Ahrefs is clear this is correlation, not proof of cause. Our <a href="/resources/seo-aeo-assets/brand-mentions/">Brand Mentions Kit</a> tracks the mentions; this kit wins the links.</p>
+      <p>So modern link building asks three questions about every prospect: is the site truly about your topic, do you have something its readers need, and would the link still look right to a reviewer who read Google's spam policies? The Prospect Score, the asset verdict and the link check answer them for every row.</p>
+  - h: The rules every link must pass
+    html: |
+      <p>Google's <a href="https://developers.google.com/search/docs/essentials/spam-policies" target="_blank" rel="noopener">spam policies</a> list these as link spam, among others:</p>
+      <ul>
+        <li>Buying or selling links for ranking purposes, including exchanging money, goods or services for links, or sending a free product in exchange for a write up with a link.</li>
+        <li>Excessive link exchanges ("link to me and I'll link to you") and partner pages made only for cross linking.</li>
+        <li>Large scale article marketing or guest posting campaigns with keyword rich anchor text links, and optimised anchors in press releases.</li>
+        <li>Automated programs or services that create links, and advertorials or text ads that pass ranking credit.</li>
+        <li>Low quality directory or bookmark site links, widely distributed footer or widget links, and forum comments with optimised links.</li>
+      </ul>
+      <p>Google also says buying and selling links is a normal part of the web for advertising and sponsorship, and that such links are fine when they carry <code>rel="nofollow"</code> or <code>rel="sponsored"</code>. Its guide to <a href="https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links" target="_blank" rel="noopener">qualifying outbound links</a> explains <code>sponsored</code> for paid links, <code>ugc</code> for user content such as comments and forum posts, and <code>nofollow</code> for other cases. Our guide to <a href="/nofollow-vs-dofollow-links/">nofollow vs dofollow links</a> explains what each one means for you.</p>
+  - h: What is inside the link building workbook
+    html: |
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Tab</th><th>What it does</th><th>What you type</th></tr></thead>
+        <tbody>
+          <tr><td>Prospects</td><td>Root domain, ease, asset score, Prospect Score, tier, template, days to reply, anchor type, link check, next action, next date and a data check.</td><td>Page, type, relevance, authority, traffic, asset, contact, status, dates, anchor, rel</td></tr>
+          <tr><td>Link Gap</td><td>Competitors linked, gap label, already a prospect, gap score and next step.</td><td>Domains and Yes or No per competitor</td></tr>
+          <tr><td>Linkable Assets</td><td>Base score, asset score, verdict, prospects pitched, links live and win rate.</td><td>Asset, URL, type, updated date</td></tr>
+          <tr><td>Templates</td><td>8 outreach emails with subject lines and 5 rules for every email.</td><td>Nothing (copy and fill the brackets)</td></tr>
+          <tr><td>Outreach Plan</td><td>12 weeks of pitches, follow ups, replies and live links against your weekly target.</td><td>Focus for each week</td></tr>
+          <tr><td>Dashboard</td><td>18 key numbers, the pipeline by status, results by prospect type and two charts.</td><td>Nothing</td></tr>
+        </tbody>
+      </table></div>
+      <p>Yellow cells are inputs. Grey cells under green headers are formulas. To find which pages your competitors earn links to in the first place, start with our guide to <a href="/competitor-backlink-analysis/">competitor backlink analysis</a>.</p>
+  - h: How the Prospect Score works (worked example)
+    html: |
+      <p>In the demo, ShiftPal (a fictional staff scheduling app for restaurants and cafes) runs outreach against 3 fictional competitors. Today on Settings is 3 December 2026. The score adds 5 factors: topic relevance 35, authority 20, organic traffic 10, ease of the link type 20 and asset fit 15.</p>
+      <ul>
+        <li><strong>Hospitality Toolkit</strong>, a resource page: relevance 5 of 5 = 35. Authority 48 against the 60 full marks = 16. Traffic 12,000 against 20,000 = 6. A resource page has ease 4 of 5 = 16. The free shift schedule template scores 80 as an asset = 12. Total <strong>85: Tier A</strong>, template <strong>T1</strong>.</li>
+        <li><strong>HR Tools Review</strong> has a price list for dofollow posts, so Sells links? is Yes. The score is <strong>0, Skip: sells links</strong>, and the next action reads <strong>Do not contact: never pay for a followed link</strong>.</li>
+        <li><strong>Random Guest Posts</strong> has relevance 1 and mostly unrelated outbound links, which halves the score: <strong>13, Skip: low fit</strong>.</li>
+      </ul>
+      <p>Authority can be any tool's 0 to 100 site score; use the same tool for every row. The weights, ease values, full marks and tiers (A 70, B 50, C 35) are kit assumptions on Settings. Google does not publish link value weights.</p>
+  - h: Next actions and follow up timing
+    html: |
+      <p>The sheet reads the status and dates on each row and tells you what to do and when. The follow up wait (5 days) and the close wait (7 days after the follow up) are Settings assumptions.</p>
+      <ul>
+        <li><strong>Cafe Owners Club</strong> was pitched on 26 November, 7 days ago: <strong>Send follow up T8 today</strong>.</li>
+        <li><strong>Hotel Trade Weekly</strong> was pitched on 30 November: <strong>Follow up on 05 Dec 2026</strong>.</li>
+        <li><strong>Bar Management</strong> got its follow up on 30 November: <strong>Wait until 07 Dec 2026</strong>.</li>
+        <li><strong>Hospitality Association</strong> got its follow up 9 days ago with no answer: <strong>Close it: mark No reply</strong>.</li>
+        <li><strong>Restaurant News Daily</strong> replied in 3 days: <strong>Answer within 1 working day</strong>.</li>
+        <li><strong>POS Integrations</strong> asked for a link swap: <strong>Paid or swapped: the link must carry rel sponsored</strong>.</li>
+        <li><strong>Coffee Shop Owners</strong> has no email yet: <strong>Find the contact email</strong>.</li>
+        <li>Two Hospitality Toolkit pages are on the list: <strong>Same site on another row: pitch one page and one contact</strong>.</li>
+      </ul>
+      <p>Sort or filter by <strong>Next date</strong> each morning and your day's outreach is in order.</p>
+  - h: Checking every live link
+    html: |
+      <p>When a row reaches Link live, the <strong>Link check</strong> column takes over:</p>
+      <ul>
+        <li><strong>Small Biz Playbook</strong> published a guest article whose editor chose the anchor "staff scheduling software", one of the money keywords on Settings. The sheet reads <strong>Risk: keyword rich anchor in a guest post. Ask for your brand name</strong>. Our guide to <a href="/anchor-text-optimization-best-practices/">anchor text optimization</a> covers the safe mix.</li>
+        <li><strong>Chef Life</strong> is a paid gift guide placement. Payment is Yes and the rel is sponsored, so it reads <strong>OK: recheck by 23 Feb 2027</strong>. If the rel were Follow, it would read Risk.</li>
+        <li><strong>Kitchen Manager</strong> went live on 20 August: <strong>Recheck now: 105 days since it went live</strong>. Links get removed, changed or nofollowed over time.</li>
+        <li><strong>SaaS Reviews</strong> used the anchor "shiftpal.example": anchor type <strong>URL</strong>, rel nofollow.</li>
+      </ul>
+      <p>Anchor types are Branded, URL, Exact match keyword, Generic (click here, read more) and Descriptive. Edit the brand terms, money keywords and generic anchors on Settings.</p>
+  - h: Finding link gaps
+    html: |
+      <p>Link Gap counts how many of your 3 competitors each domain links to. <strong>Strong gap</strong> means 2 or more, <strong>Gap</strong> means 1. The gap score gives up to 60 points for competitors linked and up to 40 for authority.</p>
+      <ul>
+        <li><strong>staffingweekly.example</strong> links to all 3 competitors and has authority 58: gap score <strong>99</strong>, next step <strong>Add to Prospects as Journalist or expert quote</strong>.</li>
+        <li><strong>restaurantnews.example</strong> is a Strong gap that is already on Prospects.</li>
+        <li><strong>saasdirectory.example</strong> is a Strong gap too, but it is a paid directory. Google lists low quality directory links as link spam, so a gap is a lead to check by hand, not an order to get the link.</li>
+      </ul>
+      <p>In the demo, 3 Strong gaps are not yet prospects. The Dashboard shows that number every week.</p>
+  - h: Linkable assets that earn links
+    html: |
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Asset type</th><th>Base score</th><th>Why people link to it</th></tr></thead>
+        <tbody>
+          <tr><td>Data study</td><td>85</td><td>Writers need a number to cite. Fresh, original data is quoted again and again.</td></tr>
+          <tr><td>Free tool</td><td>85</td><td>Resource pages list tools that solve a problem without sign up.</td></tr>
+          <tr><td>Calculator</td><td>80</td><td>A good replacement for broken links to old calculators.</td></tr>
+          <tr><td>Template</td><td>70</td><td>Easy to recommend on beginner and resource pages.</td></tr>
+          <tr><td>Expert roundup</td><td>65</td><td>Contributors share it; quality varies a lot.</td></tr>
+          <tr><td>Guide</td><td>55</td><td>Competes with many similar guides unless it has something new.</td></tr>
+          <tr><td>Product page</td><td>30</td><td>Only right for unlinked mentions, reviews and partners.</td></tr>
+        </tbody>
+      </table></div>
+      <p>The asset score adds 10 for unique data, a tool or a method, and takes off 20 when the page has not been updated for 365 days. In the demo, the staffing report scores 95 and the calculator 90, both <strong>Ready to pitch</strong>. The rota planning guide, last updated in August 2025, scores 35: <strong>Do not pitch yet</strong>. Base scores are kit assumptions.</p>
+  - h: Prospect types, ease and templates
+    html: |
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Prospect type</th><th>Ease</th><th>Template</th><th>What usually earns the link</th></tr></thead>
+        <tbody>
+          <tr><td>Unlinked mention</td><td>5</td><td>T3</td><td>Thank them and ask for a link that helps their readers</td></tr>
+          <tr><td>Partner or supplier</td><td>5</td><td>T6</td><td>A real business relationship: integration, customer or supplier page</td></tr>
+          <tr><td>Resource page</td><td>4</td><td>T1</td><td>A useful free tool, template or guide that fills a gap on their list</td></tr>
+          <tr><td>Broken link</td><td>4</td><td>T2</td><td>Point out the dead link and offer a working replacement</td></tr>
+          <tr><td>Journalist or expert quote</td><td>3</td><td>T5</td><td>Fresh data or a quotable view before their deadline</td></tr>
+          <tr><td>Industry association</td><td>3</td><td>T6</td><td>Member resources, qualified sponsorships or data for members</td></tr>
+          <tr><td>Podcast or interview</td><td>3</td><td>T7</td><td>A story or data point their listeners have not heard</td></tr>
+          <tr><td>Guest article</td><td>2</td><td>T4</td><td>Original expertise, with a brand or descriptive link</td></tr>
+        </tbody>
+      </table></div>
+      <p>Ease values are kit assumptions. Template T8 is the single follow up for every type. Our guides to <a href="/broken-link-building/">broken link building</a> and <a href="/guest-blogging-for-seo-best-practices/">guest blogging best practices</a> go deeper on two of these.</p>
+  - h: What to expect from outreach
+    html: |
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Finding</th><th>Source</th></tr></thead>
+        <tbody>
+          <tr><td>8.5% of outreach emails got a reply, in an analysis of 12 million emails</td><td>Backlinko and Pitchbox, 2019</td></tr>
+          <tr><td>One follow up raised replies by 65.8%</td><td>Backlinko and Pitchbox, 2019</td></tr>
+          <tr><td>Personalised subject lines raised replies by 30.5%, personalised bodies by 32.7%</td><td>Backlinko and Pitchbox, 2019</td></tr>
+          <tr><td>A poll of 800+ people put average outreach conversion at only 1 to 5%</td><td>Ahrefs link outreach guide</td></tr>
+          <tr><td>"One is good enough": send one short, polite follow up</td><td>Ahrefs link outreach guide</td></tr>
+        </tbody>
+      </table></div>
+      <p>Sources: the <a href="https://backlinko.com/email-outreach-study" target="_blank" rel="noopener">Backlinko email outreach study</a> and Ahrefs' <a href="https://ahrefs.com/blog/link-outreach" target="_blank" rel="noopener">guide to link outreach</a>. The study is from 2019, so treat it as context, not a target. The demo's 64% reply rate comes from 14 hand picked, fictional pitches and is far above what most campaigns see. At 1 to 5% conversion, 100 good pitches might bring 1 to 5 links, so set the weekly target on Settings to a number your team can research properly. The demo uses 3.</p>
+  - h: Your first 30 days with this kit
+    html: |
+      <ul>
+        <li><strong>Week 1: assets.</strong> List what you can pitch. Improve or update anything below Ready to pitch. One strong data study or free tool beats ten average guides.</li>
+        <li><strong>Week 2: prospects.</strong> Fill Link Gap, add unlinked mentions and broken links on your topic, and score at least 40 prospects. Skip every site that sells links.</li>
+        <li><strong>Week 3: outreach.</strong> Pitch Tier A first with the named template, personalised to each page. Follow up once.</li>
+        <li><strong>Week 4: review.</strong> Record live links with anchors and rel values, fix any Risk rows, and see which prospect types and assets win on the Dashboard.</li>
+      </ul>
+      <p>For the bigger picture, read our beginner guide to <a href="/what-is-link-building/">what link building is</a> and our comparison of <a href="/digital-pr-vs-traditional-link-building/">digital PR and traditional link building</a>.</p>
+  - h: The chained prompt workflow (from an asset to a sent pitch)
+    html: |
+      <p>Prompts 20 to 24 below are designed to run in order in one AI chat:</p>
+      <ol>
+        <li><strong>Brief the assistant</strong> on your site, audience, assets and rules.</li>
+        <li><strong>Judge the prospect list</strong> you paste and flag sites that look like link sellers.</li>
+        <li><strong>Match each prospect to an asset</strong> and an angle.</li>
+        <li><strong>Write the personalised pitch</strong> from the template and the facts of the page.</li>
+        <li><strong>Write the single follow up</strong> with one new detail.</li>
+      </ol>
+      <p>Never let the assistant invent facts about the prospect's page, fake familiarity or promise anything in exchange for a link. Read every email before it goes out.</p>
+  - h: Link building mistakes to avoid
+    html: |
+      <ul>
+        <li><strong>Paying for followed links.</strong> Paid, gifted or swapped links must carry rel sponsored or nofollow.</li>
+        <li><strong>Asking for exact match anchors.</strong> Ask for your brand name or a descriptive phrase the editor chooses.</li>
+        <li><strong>Pitching thin assets.</strong> If you would not link to it yourself, nobody else will.</li>
+        <li><strong>Following up again and again.</strong> One follow up, then stop.</li>
+        <li><strong>Chasing metrics over relevance.</strong> A relevant small site beats an unrelated big one.</li>
+        <li><strong>Never checking live links.</strong> Links change. Recheck every quarter.</li>
+      </ul>
+prompts:
+  - t: Find resource page search strings
+    p: |
+      My site offers [asset] for [audience] in [industry]. Write 15 Google search strings to find resource pages that list similar tools
+      or guides, using operators like intitle:resources, inurl:links and "useful tools". Add 5 strings for my country: [country].
+  - t: Judge a prospect site
+    p: |
+      Here is what I see on [site]: home page summary [paste], 5 recent article titles [paste], outbound links on one article [paste],
+      any "write for us" or advertising page [paste]. Is this a real site for [audience] or a link seller? Give a relevance score from 1 to 5 and your reasons.
+  - t: Spot link selling signs
+    p: |
+      List the signs that a site sells links or publishes paid guest posts that pass ranking credit, based on Google's spam policies. Then
+      check this page against them: [paste]. Say which signs you see.
+  - t: Find broken link angles
+    p: |
+      This page [URL and pasted text] links to [dead URL], which now returns an error. Here is what the dead page used to cover:
+      [paste from an archive]. Does our page [URL, summary] replace it well? List any gaps we should fill first.
+  - t: Personalise a resource page pitch
+    p: |
+      Using template T1 below, write a pitch to [first name] at [site] about their page [title, URL]. Mention one real resource they list:
+      [paste]. Our asset: [name, URL, one line]. Under 120 words, friendly, no flattery, no offer of anything in return.
+      Template: [paste T1]
+  - t: Write an unlinked mention request
+    p: |
+      [Site] mentioned [brand] in [article, URL] without a link. Here is the sentence: [paste]. Write a short thank you that asks for a link
+      to [URL] and explains why it helps their readers. Under 90 words.
+  - t: Pitch a data point to a journalist
+    p: |
+      Journalist [name] at [outlet] recently wrote [story, URL]. Our data study found [finding] from [sample, dates, method]. Write a pitch
+      with the finding in the subject line, the method in one line and a link to the full data. Under 120 words.
+  - t: Write a guest article pitch
+    p: |
+      [Site] publishes articles for [audience]. Their recent posts: [3 titles]. Suggest 3 article ideas they have not covered that I can
+      write from first hand experience: [my expertise]. Then write a pitch for the best one using template T4.
+  - t: Write a podcast guest pitch
+    p: |
+      The podcast [show] interviews [type of guests]. Recent episode: [title, key moment]. Write a pitch offering [specific story or data],
+      with 3 talking points, under 130 words.
+  - t: Write the single follow up
+    p: |
+      Here is the pitch I sent [days] days ago with no reply: [paste]. Write one short follow up (under 60 words) that adds one new, useful
+      detail and says I will not email again if it is not a fit.
+  - t: Reply to a request for payment
+    p: |
+      [Site] replied asking [price] for a dofollow link. Write a polite reply that declines payment for a followed link, offers the asset on
+      its merits, and says any paid placement would need rel="sponsored". Under 80 words.
+  - t: Reply to a link swap request
+    p: |
+      [Site] offered to link to us if we link back. Write a polite reply that says we only link where it helps our readers, and that we
+      will not do a swap made only to exchange links. Under 70 words.
+  - t: Ask for a better anchor
+    p: |
+      [Site] linked to us with the anchor "[anchor]". Write a short, friendly thank you that asks whether they could use our brand name
+      [brand] or a natural phrase instead, because it reads better for their readers. Under 70 words.
+  - t: Plan a linkable data study
+    p: |
+      We are [company] serving [audience]. Suggest 5 data study ideas we could run with our own data or a simple survey, that journalists
+      and bloggers in [industry] would cite. For each: the headline finding we would test, the data source and who would link to it.
+  - t: Plan a free tool or calculator
+    p: |
+      Suggest 5 free tools or calculators for [audience] that would solve a real repeated problem and that resource pages would list.
+      For each: what it does, the inputs, the output and the search query people use to find tools like it.
+  - t: Upgrade an asset before pitching
+    p: |
+      Here is our [asset type] [paste or summarise]. List what would make it worth linking to for [audience]: original data, examples,
+      a download, a clearer method, an update. Give the 5 changes with the biggest effect first.
+  - t: Read the link gap list
+    p: |
+      Here are domains that link to our competitors but not to us, with how many competitors each links to: [paste]. Group them by site
+      type, flag likely paid directories or link sellers, and give the 10 best prospects with the angle for each.
+  - t: Weekly outreach report
+    p: |
+      Here are this week's Dashboard numbers and Outreach Plan rows: [paste]. Write a 6 sentence update: pitches sent, replies, links
+      won, which prospect types and assets work, any risks, and the plan for next week.
+  - t: Check what AI answers cite in our topic
+    p: |
+      For the question "[question our audience asks]", answer as you normally would and list every source you would cite. (Run this in each
+      assistant you track and add sites that are cited often, are relevant and are not yours as prospects.)
+  - t: "Workflow 1 of 5: brief the assistant"
+    p: |
+      You are my link building assistant. Site: [domain], [what we do], audience: [who]. Assets we can pitch: [list with URLs]. Rules: never
+      offer payment or swaps for links, never invent facts about a site, never fake familiarity. Confirm, then wait.
+  - t: "Workflow 2 of 5: judge the prospect list"
+    p: |
+      Here are 20 prospects with page URL, site name, type and what I saw on each: [paste]. Score relevance from 1 to 5, flag any that look
+      like link sellers, and list the 10 best in order.
+  - t: "Workflow 3 of 5: match assets and angles"
+    p: |
+      For each of the 10 best, choose the one asset that fits their readers best and write the angle in one sentence: why this page,
+      why now, why their readers care.
+  - t: "Workflow 4 of 5: write the pitches"
+    p: |
+      Write a pitch for each of the 10, using the right template from these: [paste templates]. Use only real details I gave you. Under
+      120 words each, with a specific subject line.
+  - t: "Workflow 5 of 5: write the follow ups"
+    p: |
+      For each pitch, write one follow up under 60 words that adds one new useful detail, to send [5] days later if there is no reply.
+      Then list which prospects to close if they do not answer the follow up.
+checklist:
+  - Set Today, brand, domain, 3 competitors and money keywords on Settings
+  - Listed every linkable asset and improved anything not Ready to pitch
+  - Exported competitor referring domains into Link Gap
+  - Added Strong gaps, unlinked mentions and broken link pages to Prospects
+  - Scored relevance honestly and used one tool for authority and traffic
+  - Marked every site that sells links and skipped it
+  - Found a named contact for every Tier A prospect
+  - Personalised every pitch with one real detail from the page
+  - Sent one follow up after the wait on Settings, then closed the row
+  - Declined every request to pay or swap for a followed link
+  - Recorded the date, anchor text and rel value of every live link
+  - Fixed every row marked Risk
+  - Rechecked live links older than 90 days
+  - Reviewed the Dashboard and Outreach Plan this week
+faq:
+  - q: Is this link building template really free?
+    a: "Yes. The Excel workbook, PDF guide, email templates, prompts and printable checklist are free to download and use for your own site and for clients, with no sign up."
+  - q: Is it against Google's rules to pay for links?
+    a: "Buying or selling links that pass ranking credit is link spam under Google's spam policies. Paid placements for advertising or sponsorship are fine when the link carries rel=\"sponsored\" or rel=\"nofollow\"."
+  - q: How many follow ups should I send?
+    a: "One. Ahrefs' outreach guide says one is good enough, and the Backlinko and Pitchbox study found a single follow up raised replies by 65.8%. The sheet tells you when to send it and when to close the row."
+  - q: Which authority metric should I use?
+    a: "Any 0 to 100 site score from a backlink tool works, as long as you use the same tool for every row. Set the score that earns full marks on Settings. Relevance carries more weight than authority in the default score."
+  - q: Do links still matter with AI answers?
+    a: "Yes. Google primarily finds pages through links, and an Ahrefs study of 75,000 brands found branded web mentions correlate strongly with appearing in AI Overviews. Relevant links and mentions help both."
+  - q: Does the workbook work in Google Sheets?
+    a: "Yes. Upload the .xlsx file to Google Drive and open it with Google Sheets. Formulas, dropdowns and colours carry over. The charts may need a quick refresh."
+related: [brand-mentions, citation-opportunities, competitor-gaps]
+reads:
+  - t: "What is link building? Complete beginner's guide"
+    url: /what-is-link-building/
+  - t: "Broken link building: 5 proven steps to earn real backlinks"
+    url: /broken-link-building/
+  - t: "Guest blogging for SEO: best practices"
+    url: /guest-blogging-for-seo-best-practices/
+tools:
+  - t: Email Subject Line Tester
+    url: /tools/email-marketing-tools/email-subject-line-tester/
+  - t: Email List Cleaner
+    url: /tools/email-marketing-tools/email-list-cleaner/
+  - t: DMARC Record Generator
+    url: /tools/email-marketing-tools/dmarc-record-generator/
+sources:
+  - t: "Google Search Central: Spam policies for Google web search"
+    url: https://developers.google.com/search/docs/essentials/spam-policies
+  - t: "Google Search Central: Qualify your outbound links to Google"
+    url: https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links
+  - t: "Google Search Central: Link best practices"
+    url: https://developers.google.com/search/docs/crawling-indexing/links-crawlable
+  - t: "Ahrefs: An analysis of AI Overview brand visibility factors (75K brands studied)"
+    url: https://ahrefs.com/blog/ai-overview-brand-correlation/
+  - t: "Backlinko: Email outreach study (12 million emails)"
+    url: https://backlinko.com/email-outreach-study
+  - t: "Ahrefs: Link outreach guide"
+    url: https://ahrefs.com/blog/link-outreach

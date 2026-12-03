@@ -1,0 +1,329 @@
+seoTitle: "Google Business Profile Checklist and Audit Template"
+h1: "Google Business Profile Kit: Field by Field Checklist, Audit Workbook, Post Tracker and AI Prompts"
+focusKeyword: google business profile checklist
+description: "Free Google Business Profile checklist and Excel audit: score all 20 profile fields, catch guideline risks and track posts, photos, metrics and search terms."
+published: 2026-12-03
+updated: 2026-12-03
+time: About 2 hours to set up for one profile, then about 30 minutes a month to update
+level: Beginner to advanced
+kit: true
+tabs: 12
+intro:
+  - "Your Business Profile is often the first thing a customer sees, in Search, in Maps and now in AI answers that read it for them. This free <strong>Google Business Profile checklist</strong> kit turns every field, post, photo and monthly number into one Excel workbook that works for a single shop or 25 locations."
+  - "Copy what each profile shows into the Field Audit tab. The sheet weights all 20 fields, checks the rules a spreadsheet can check (keywords in the name, offers in the description, a social page as the website), and gives every profile a Profile Score from 0 to 100 with the factor that has the most points to gain and a suggested first task."
+kitContents:
+  - t: "Excel workbook, 12 tabs"
+    d: "Profiles (25 rows), Field Audit (500 rows with rule checks), Posts and Photos (300 rows), Performance (300 rows), Search Terms (300 rows), Action Plan, Dashboard with two charts, Settings, AI Prompts, Checklist and Sources. Opens in Excel and Google Sheets."
+  - t: "Worked demo inside"
+    d: "3 cafes of a fictional chain, 60 audited fields, 19 posts and uploads, 16 months of metrics and 15 search terms, so you see every rule check, status and score working."
+  - t: "Rule checks for Google's guidelines"
+    d: "Flags keywords in the business name, links or offers in the description, a social page used as the website, short phone numbers and more than 9 additional categories."
+  - t: "Full guide (PDF)"
+    d: "This complete guide as a printable PDF, to share with store managers or clients."
+  - t: "24 AI prompts"
+    d: "Prompts to write descriptions, service lists, posts, photo plans and review replies, read search terms and check what AI answers say, including a 5 prompt chained workflow."
+  - t: "Printable checklist"
+    d: "The monthly Business Profile routine on one page."
+steps:
+  - t: Set your rules and lists
+    d: "On Settings, set Today, your brand name, brand terms and the services you really offer. The 20 fields, their weights and the word lists are ready to edit."
+  - t: Add each profile
+    d: "On Profiles, add each location with the exact name on its signage, its rating, review count and how many new reviews came in, and were replied to, in the last 30 days."
+  - t: Audit every field
+    d: "On Field Audit, open the profile in Search and in the Maps app and copy what each of the 20 fields shows. Choose Complete, Needs update, Missing or Not available."
+  - t: Fix every P1 row
+    d: "P1 means a rule problem or an important field that is missing. Fix those first, then work down to P2 and P3."
+  - t: Log posts and photos
+    d: "On Posts and Photos, add every update, offer, event, photo and video on the day you publish it. Use UTM tags on every link."
+  - t: Copy last month's numbers
+    d: "At the start of each month, copy the Performance report and the search terms. The sheet shows the trend and the search terms you do not cover yet."
+  - t: Plan and repeat
+    d: "Put dated fixes on the Action Plan, starting with the biggest gain per profile. Post weekly, add photos monthly and rerun the full field audit every quarter."
+sections:
+  - h: How Business Profiles work in AI search now
+    html: |
+      <p>Google's help page on <a href="https://support.google.com/business/answer/7091?hl=en" target="_blank" rel="noopener">improving your local ranking</a> says local results are mainly based on relevance, distance and prominence. That has not changed. What changed is who reads your profile.</p>
+      <ul>
+        <li><strong>Q&amp;A gave way to an AI Ask feature.</strong> In December 2025, <a href="https://www.seroundtable.com/google-maps-qa-feature-ask-40594.html" target="_blank" rel="noopener">Search Engine Roundtable</a> reported that Google is essentially removing the Q&amp;A feature in Maps in favour of an AI powered Ask button on the profile. A Google representative said customers can get an instant answer "based on your answers and relevant reviews". So every field you fill and every review you earn now feeds the answers people get about you.</li>
+        <li><strong>Ask Maps reads the profile for the customer.</strong> Our news story on <a href="/ask-maps-appointment-booking-calls/">Ask Maps appointment booking</a> covers how Google's assistant now checks booking pages and even calls businesses for open slots. Wrong hours or a missing booking link cost you the appointment.</li>
+        <li><strong>Gemini can now manage the profile.</strong> Our story on <a href="/gemini-business-profile-workspace-accounts/">Gemini Business Profile tools</a> lists what the connection can do: update hours and links, draft review replies, publish posts and show the search keywords people used. Google's <a href="https://support.google.com/business/answer/13682007?hl=en" target="_blank" rel="noopener">description help page</a> also offers an AI <em>Suggest description</em> button, with the warning that you should review it for accuracy.</li>
+      </ul>
+      <p>The practical lesson is simple: a complete, accurate, rule following profile is what AI tools quote. This kit measures exactly that, field by field.</p>
+  - h: What is inside the Google Business Profile workbook
+    html: |
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Tab</th><th>What it does</th><th>What you type</th></tr></thead>
+        <tbody>
+          <tr><td>Profiles</td><td>Field completeness, rule problems, posts and photos in 30 days, freshness, reply rate, reviews factor, interaction trend, the Profile Score, stage, biggest gain, suggested first task and a data check.</td><td>Location, signage name, rating, review counts</td></tr>
+          <tr><td>Field Audit</td><td>Section, weight, characters, length check, rule check, points, priority, action and recheck date for each of the 20 fields.</td><td>What each field shows and its status</td></tr>
+          <tr><td>Posts and Photos</td><td>Post or media, last 30 days, UTM check and live, ended or archived status.</td><td>Type, date, topic, button, link, end date</td></tr>
+          <tr><td>Performance</td><td>Interactions, interaction rate, the previous 3 month average, change and trend.</td><td>Monthly numbers from the Performance report</td></tr>
+          <tr><td>Search Terms</td><td>Branded or discovery, the service term it matches, share of the month and what to do.</td><td>Search terms and their counts</td></tr>
+          <tr><td>Action Plan</td><td>Profile score, biggest gain, next step and where to start for each location.</td><td>Task, owner, due date, status</td></tr>
+          <tr><td>Dashboard</td><td>20 key numbers, a profile table, fields by section, interactions by month and two charts.</td><td>Nothing</td></tr>
+        </tbody>
+      </table></div>
+      <p>Yellow cells are inputs. Grey cells under green headers are formulas. For your listings on other directories and your location pages, use our <a href="/resources/seo-aeo-assets/local-seo/">Local SEO Kit</a> next to this one.</p>
+  - h: How the Profile Score works (worked example)
+    html: |
+      <p>In the demo, Pinecone Cafe (a fictional chain of 3 cafes in Bengaluru) audits Indiranagar, Koramangala and HSR Layout. Today on Settings is 3 December 2026. The score adds 5 factors: field completeness 45, freshness 15, reviews and replies 20, guideline safety 10 and interaction trend 10.</p>
+      <ul>
+        <li><strong>Indiranagar scores 93: Strong.</strong> Its fields earn 94.5 of 97 possible points (Products is Not available, so its 3 points do not count) = 43.8. It posted 4 times and added 7 photos and videos in 30 days = full 15. A 4.6 rating sits 85% of the way from 3.5 to 4.8, 11 new reviews pass the 10 target and all 11 got a reply, so reviews = 18.5. No rule problems = 10. November interactions were 808 against a 722 average for August to October, up 12%, so trend = 6.2. Its biggest gain is <strong>Interaction trend</strong>, only 3.8 points.</li>
+        <li><strong>Koramangala scores 52: Solid.</strong> Fields earn 68.5 of 97 (71%). Two rule problems (a keyword in the name and an offer in the description) take guideline safety to 0. One post and 2 photos in 30 days give 29% freshness. Interactions fell 14% to 440. The biggest gain is <strong>Field completeness</strong>, 13.2 points.</li>
+        <li><strong>HSR Layout scores 41: Weak.</strong> Opened in August, it has 10 missing fields, a wrong phone number and an Instagram page as its website, and its last post was 105 days ago. Interactions are growing fast (up 42%), but the biggest gain is <strong>Field completeness</strong>, 23.7 points.</li>
+      </ul>
+      <p>Weights, targets (4 posts, 6 photos and videos and 10 new reviews per 30 days), the 3.5 and 4.8 rating marks and the stage thresholds (Strong 80, Solid 50, Weak 35) are kit assumptions on Settings. Google has not published ranking weights.</p>
+  - h: The 20 fields and their weights
+    html: |
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Field</th><th>Weight</th><th>What Google says or what to check</th></tr></thead>
+        <tbody>
+          <tr><td>Business name</td><td>10</td><td>Your real world name as on signage, stationery and website. No taglines, phone numbers, URLs, service or location information.</td></tr>
+          <tr><td>Primary category</td><td>10</td><td>As specific as possible; it should complete "This business IS a". Do not use categories as keywords.</td></tr>
+          <tr><td>Additional categories</td><td>5</td><td>Up to 9 more. Google asks for as few categories as possible.</td></tr>
+          <tr><td>Address or service area</td><td>6</td><td>A precise address. P.O. boxes, remote mailboxes and virtual offices are not accepted.</td></tr>
+          <tr><td>Phone, website link</td><td>6 each</td><td>A number that reaches this location and is under your direct control; a website for this location, not a social page.</td></tr>
+          <tr><td>Hours, special hours</td><td>8 and 4</td><td>Regular customer facing hours, plus holiday hours.</td></tr>
+          <tr><td>Services or menu</td><td>7</td><td>Every service or item. No prices or phone numbers in custom service names.</td></tr>
+          <tr><td>Description</td><td>6</td><td>Up to 750 characters. No URLs or HTML; focus on the business, not promotions, prices or sales.</td></tr>
+          <tr><td>Photos by type, logo and cover</td><td>6 and 4</td><td>JPG or PNG, 10 KB to 5 MB, 720 x 720 pixels recommended, 250 x 250 minimum.</td></tr>
+          <tr><td>Booking link, attributes</td><td>4 each</td><td>The booking or ordering link people use; every attribute that is true.</td></tr>
+          <tr><td>Chat, Products, Questions customers ask</td><td>3 each</td><td>WhatsApp or text under Contact; products where Google offers them; answers to common questions.</td></tr>
+          <tr><td>Videos, social links</td><td>2 each</td><td>Short real videos; one link per social platform.</td></tr>
+          <tr><td>Opening date</td><td>1</td><td>Month and year you opened.</td></tr>
+        </tbody>
+      </table></div>
+      <p>Rules from Google's <a href="https://support.google.com/business/answer/3038177?hl=en" target="_blank" rel="noopener">guidelines for representing your business</a>, its <a href="https://support.google.com/business/answer/7032839?hl=en" target="_blank" rel="noopener">edit your Business Profile</a> page and its <a href="https://support.google.com/business/answer/9455399?hl=en" target="_blank" rel="noopener">services help page</a>. The weights add up to 100 and are kit assumptions. Change them on Settings. Mark a field Not available when Google does not offer it for your category or country; it then drops out of the score.</p>
+  - h: The rule checks the sheet runs (worked example)
+    html: |
+      <p>A spreadsheet cannot see everything, but it can catch the mistakes that most often get profiles edited or suspended. A rule problem halves the field's points and makes the row <strong>P1: fix now</strong>.</p>
+      <ul>
+        <li><strong>Koramangala's name</strong> shows "Pinecone Cafe Best Coffee Koramangala". The sheet finds "best" from the word list: <strong>Name has 'best': use your real world name</strong>. The 10 point field earns only 5. Even without a listed word, any name that differs from the signage name on Profiles is flagged.</li>
+        <li><strong>Koramangala's description</strong> says "Get 20% off on weekday mornings": <strong>Remove offers or prices: '% off'</strong>. Offers belong in an Offer post, not the description.</li>
+        <li><strong>HSR Layout's phone</strong> is "80 4000 12": <strong>Check the number: fewer than 10 digits</strong>.</li>
+        <li><strong>HSR Layout's website</strong> is its Instagram page: <strong>Link your own site, not a social page</strong>.</li>
+        <li><strong>Koramangala's website link</strong> has no UTM tags: <strong>Tip: add UTM tags</strong>. Tips are P3 and do not cost points. Build tagged links with our free <a href="/tools/analytics-tools/utm-builder/">UTM Builder</a>.</li>
+        <li><strong>Indiranagar's description</strong> is 453 characters: <strong>Within 750</strong>.</li>
+      </ul>
+      <p>Across the demo there are 4 rule problems, 14 missing fields and 6 P1 rows. Field completeness for the whole chain is 72%.</p>
+  - h: Posts, photos and freshness
+    html: |
+      <p>Google's help page on <a href="https://support.google.com/business/answer/7342169?hl=en" target="_blank" rel="noopener">creating posts</a> lists three kinds: updates, offers and events. Offers and events need dates, and posts older than 6 months are archived unless a date range is set. Posts with a phone number in the text might be rejected if Google cannot verify it is connected to the business.</p>
+      <ul>
+        <li>The <strong>Status</strong> column shows <strong>Live until</strong> a date, <strong>Ended</strong> for past offers and events, and <strong>Archived: older than 6 months</strong>. In the demo, Koramangala's May update reads Archived and its October offer reads Ended 31 Oct 2026.</li>
+        <li><strong>Link tracked?</strong> flags 3 post links without UTM tags, so those visits would show as plain Google traffic in analytics.</li>
+        <li><strong>Photos:</strong> Google's <a href="https://support.google.com/business/answer/6123536?hl=en" target="_blank" rel="noopener">photo tips</a> suggest at least 3 each of exterior, interior, product and at work photos, plus team photos, in focus and well lit, without heavy filters or AI changes. HSR Layout has 5 customer photos and none of its own.</li>
+      </ul>
+      <p>The 4 posts and 6 photos per 30 days targets are kit assumptions. Pick a pace your team can keep every week.</p>
+  - h: Performance and search terms
+    html: |
+      <p>Google's <a href="https://support.google.com/business/answer/9918094?hl=en" target="_blank" rel="noopener">performance help page</a> lists interactions, searches, views, directions, calls, website clicks, messages and bookings. Views count unique visitors, and a person is counted only once a day. Search terms update at the start of each month. The data includes results from organic search and Google Ads, and it is only available for verified profiles.</p>
+      <ul>
+        <li>The kit adds calls, messages, bookings, directions and website clicks into <strong>Interactions</strong> and compares each month with the average of the 3 months before it. Beyond plus or minus 10% (a Settings assumption) the trend reads Up or <strong>Down: check the profile</strong>. Koramangala is Down 14% in November.</li>
+        <li><strong>Search Terms</strong> splits branded searches (with your brand terms) from discovery searches. In the demo, 64% of November searches were discovery searches, and 4 terms match none of the services on Settings, such as "pet friendly places indiranagar" and "dessert places koramangala". The sheet says <strong>Gap: if you offer this, add it as a service, attribute or post topic</strong>. Only add what is true.</li>
+      </ul>
+  - h: Priorities and stages
+    html: |
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Field priority</th><th>Rule</th></tr></thead>
+        <tbody>
+          <tr><td>P1: fix now</td><td>The field breaks a rule the sheet can check</td></tr>
+          <tr><td>P1: this week</td><td>Missing and weighted 6 or more (name, categories, address, phone, website, hours, description, services, photos)</td></tr>
+          <tr><td>P2: this month</td><td>Missing with a lower weight, or Needs update with a weight of 6 or more</td></tr>
+          <tr><td>P3: when you can</td><td>Needs update with a lower weight, or a tip such as UTM tags</td></tr>
+          <tr><td>Done, N/A</td><td>Complete and clean, or Not available for your profile</td></tr>
+        </tbody>
+      </table></div>
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Profile stage</th><th>Score</th><th>What to do</th></tr></thead>
+        <tbody>
+          <tr><td>Strong: keep it fresh</td><td>80 or more</td><td>Weekly posts, monthly photos, reply to every review, quarterly field audit</td></tr>
+          <tr><td>Solid: fix the gaps</td><td>50 to 79</td><td>Fix rule problems, then the biggest gain</td></tr>
+          <tr><td>Weak: focus here</td><td>35 to 49</td><td>Fill every Missing field with weight 6 or more this week</td></tr>
+          <tr><td>At risk: start with the basics</td><td>Under 35</td><td>Verify the profile, fix name, category, address, phone, hours</td></tr>
+        </tbody>
+      </table></div>
+  - h: Your first 30 days with this kit
+    html: |
+      <ul>
+        <li><strong>Week 1: rules and identity.</strong> Audit all 20 fields for every profile. Fix every P1 row: names, descriptions, phones and website links first.</li>
+        <li><strong>Week 2: what you offer.</strong> Complete services or menu, attributes, booking link, chat and special hours. Answer the questions customers ask in the description, services and posts.</li>
+        <li><strong>Week 3: photos and posts.</strong> Shoot real photos of the outside, inside, products, team and work. Plan one post a week with a tracked link.</li>
+        <li><strong>Week 4: numbers.</strong> Copy the last 6 months of Performance data and last month's search terms. Fill the gaps that are true, then put the rest on the Action Plan.</li>
+      </ul>
+      <p>After that, log posts and photos weekly, copy metrics and search terms on the first working day of each month and rerun the field audit every quarter. If a profile is ever suspended, our guide to <a href="/google-business-profile-appeals-form/">Business Profile appeals</a> explains the one form process.</p>
+  - h: The chained prompt workflow (from audit to a complete profile)
+    html: |
+      <p>Prompts 20 to 24 below are designed to run in order in one AI chat:</p>
+      <ol>
+        <li><strong>Brief the assistant</strong> with the business, location and official details.</li>
+        <li><strong>Review the field audit</strong> rows you paste and list what breaks Google's rules.</li>
+        <li><strong>Write the description and service list</strong> from facts you supply.</li>
+        <li><strong>Plan 4 weeks of posts and photos</strong> from your search term gaps.</li>
+        <li><strong>Write a store manager brief</strong> with dated tasks.</li>
+      </ol>
+      <p>Give the assistant only facts you can stand behind. Never let it invent services, prices, awards or reviews, and read everything before it goes on the profile.</p>
+  - h: Google Business Profile mistakes to avoid
+    html: |
+      <ul>
+        <li><strong>Keywords in the business name.</strong> It breaks Google's guidelines and can get the profile suspended.</li>
+        <li><strong>Offers and links in the description.</strong> Use an Offer post with dates instead.</li>
+        <li><strong>A social page as the website.</strong> Link the location's own page on your site.</li>
+        <li><strong>Leaving special hours empty.</strong> AI assistants and Ask Maps may tell people you are open when you are not.</li>
+        <li><strong>Posting in bursts.</strong> A steady weekly post beats ten in one day and nothing for months.</li>
+        <li><strong>Reading Performance without search terms.</strong> The terms tell you which services people want from you.</li>
+      </ul>
+prompts:
+  - t: Write a Business Profile description
+    p: |
+      Write a Google Business Profile description for [business] in [area, city]. Facts: [services, specialities, years open, languages,
+      accessibility, who it is for]. Plain and specific, under 750 characters, no links, no offers, no prices, no keyword stuffing.
+  - t: Check a business name against Google's rules
+    p: |
+      Our signage, website and stationery say: [name]. Our profile shows: [profile name]. Does the profile name follow Google's rule to use
+      the real world name with no taglines, locations, phone numbers or service keywords? Say exactly what to change.
+  - t: Choose the primary category
+    p: |
+      We are a [type of business] in [city]. Our main service is [service]. Our nearest competitors use these primary categories: [list].
+      Which primary category best completes "This business IS a" for us, and which 2 to 4 additional categories are true? Explain briefly.
+  - t: Write a service list
+    p: |
+      Write a service list for our Business Profile. Services we really offer: [list]. For each, a plain service name (no prices or phone
+      numbers) and a short description of 1 or 2 sentences that says who it is for and what is included. Ask me about anything unclear.
+  - t: Pick the attributes that are true
+    p: |
+      Here are the attributes Google offers our category: [paste]. Here are facts about our place: [parking, accessibility, payments, seating,
+      WiFi, service options]. List the attributes we should tick and the ones we must not tick because they are not true.
+  - t: Plan a month of posts
+    p: |
+      Plan 4 weekly Business Profile updates for [business] in [area] for [month]. Topics should come from these customer search terms
+      and services: [paste]. For each: title, 2 sentence text, button and the photo to take. No phone numbers in the text.
+  - t: Write an Offer post
+    p: |
+      Write a Business Profile Offer post for [offer] valid from [start date] to [end date]. Include a short title, 2 sentences, the terms
+      in one line and a coupon code if we have one: [code]. Plain and honest, no exaggerated claims.
+  - t: Write an Event post
+    p: |
+      Write a Business Profile Event post for [event] on [date and time] at [location]. Title, 2 sentences on what happens and who it is
+      for, and the button text. Under 80 words.
+  - t: Plan a photo shoot
+    p: |
+      Plan a 1 hour phone photo shoot for our [type of business]. We need at least 3 each of exterior, interior, product and at work
+      photos, plus team photos. List 15 shots with the angle, time of day and what must be in frame. No filters.
+  - t: Write photo captions from search terms
+    p: |
+      Here are 10 photo descriptions and our top search terms: [paste]. Write a short, factual caption for each photo that a customer
+      would find useful. Use a search term only when it truly describes the photo.
+  - t: Reply to a positive review
+    p: |
+      Write a reply to this [5] star review of our [business] in [area]: [paste]. Thank them by first name, mention the specific thing
+      they liked, under 60 words, warm and not salesy.
+  - t: Reply to a negative review
+    p: |
+      Write a reply to this [1 or 2] star review: [paste]. What actually happened: [facts]. Apologise for the experience, do not argue,
+      share no private details, give one way to reach the manager offline. Under 80 words.
+  - t: Find questions to answer on the profile
+    p: |
+      Here are our recent reviews and customer messages: [paste]. List the 10 questions people most often ask before visiting (parking,
+      prices, booking, timings, access, payments). For each, say where to answer it: description, services, attributes, posts or website FAQ.
+  - t: Read the search terms report
+    p: |
+      Here are last month's search terms with counts for our [location]: [paste]. Our services: [list]. Group them into branded, category
+      and service searches, list services people search for that we do not show on the profile, and suggest 3 changes.
+  - t: Explain a drop in interactions
+    p: |
+      Our Business Profile interactions fell from [number] to [number] last month. Calls [x to y], directions [x to y], website clicks
+      [x to y], views [x to y]. Recent changes: [list]. Give the 5 most likely causes in order and how to check each one.
+  - t: Write special hours for a holiday season
+    p: |
+      Our normal hours are [hours]. During [holidays and dates] we will open [hours]. Write the special hours list in date order so I can
+      enter them on the profile, and a short Update post that tells customers.
+  - t: Check what AI answers say about us
+    p: |
+      I am going to ask: "best [type of business] in [area]" and "[business name] [area] opening hours and parking". Answer as you normally
+      would and list your sources. (Run this in each assistant you track and note whether we appear and what facts are wrong.)
+  - t: Monthly profile summary
+    p: |
+      Here are this month's and last month's Dashboard numbers and Profiles scores: [paste]. Explain in 6 plain sentences what improved,
+      what slipped and the 3 actions per location for next month.
+  - t: Prepare an appeal explanation
+    p: |
+      Our Business Profile for [business] was suspended. The policy reason shown: [reason]. What we changed: [changes]. Our documents:
+      [list]. Write a short, factual explanation for the appeal form, under 120 words, with no new claims.
+  - t: "Workflow 1 of 5: brief the assistant"
+    p: |
+      You are my Google Business Profile assistant. Business: [name], [type], [location]. Official details: [name on signage, address,
+      phone, website page, hours]. Customers: [who]. Rules: never invent facts, prices or reviews; ask me when something is missing. Confirm, then wait.
+  - t: "Workflow 2 of 5: review the field audit"
+    p: |
+      Here are our Field Audit rows (field, what the profile shows, status): [paste]. List every field that breaks Google's rules or is
+      missing, in order of importance, with the exact fix.
+  - t: "Workflow 3 of 5: write the description and services"
+    p: |
+      Using only the facts above and these extra facts: [paste], write the description (under 750 characters, no links or offers) and a
+      service list with plain names and 1 or 2 sentence descriptions.
+  - t: "Workflow 4 of 5: plan posts and photos"
+    p: |
+      Here are our search term gaps from last month: [paste]. For the ones that are true for us, plan 4 weekly posts and 12 photos that
+      answer them. Give each post a title, 2 sentences and a button.
+  - t: "Workflow 5 of 5: write the store manager brief"
+    p: |
+      Turn everything above into a one page brief for the [location] store manager: the fixes to make this week, the posts and photos for
+      the month with dates, and who answers reviews and messages. Plain words, as a checklist.
+checklist:
+  - Verified every profile and wrote each location's signage name on the Profiles tab
+  - Kept every business name to the real world name with no added keywords
+  - Chose the most specific primary category and only true additional categories
+  - Checked address, phone and website link for every location
+  - Linked each location's own web page with UTM tags, not a social page
+  - Set regular hours and special hours for the coming holidays
+  - Wrote a description under 750 characters with no links, offers or prices
+  - Added every service or menu item, the attributes that are true and the booking link
+  - Linked chat and decided who answers messages and how fast
+  - Added at least 3 real photos each of exterior, interior, products and work, plus team photos
+  - Published at least one post a week with a tracked link
+  - Replied to every new review within 2 days
+  - Copied last month's Performance numbers and search terms
+  - Added true services or attributes for search term gaps
+  - Fixed every P1 row and planned the rest on the Action Plan
+faq:
+  - q: Is this Google Business Profile checklist really free?
+    a: "Yes. The Excel workbook, PDF guide, prompts and printable checklist are free to download and use for your own business and for clients, with no sign up."
+  - q: How long can my Business Profile description be?
+    a: "Google's edit help says not to exceed 750 characters, not to include URLs or HTML, and to focus on your business rather than promotions, prices or sales. The Field Audit tab counts the characters for you."
+  - q: How many categories can I add?
+    a: "One primary category plus up to 9 more, according to Google's edit help. Google's guidelines also ask you to use as few categories as possible and to make them as specific as possible."
+  - q: Do Google posts expire?
+    a: "Google says posts older than 6 months are archived unless a date range is set. Offers and events need dates. The Posts and Photos tab shows which posts are live, ended or archived."
+  - q: What happened to questions and answers on my profile?
+    a: "Google has been replacing the Q&A feature in Maps with an AI powered Ask button that gives answers based on your information and relevant reviews. That makes complete fields and genuine reviews more important than ever."
+  - q: Does the workbook work for many locations and in Google Sheets?
+    a: "Yes. It holds 25 profiles and 500 field rows. Upload the .xlsx to Google Drive and open it with Google Sheets; formulas, dropdowns and colours carry over, and the charts may need a quick refresh."
+related: [local-seo, citation-opportunities, schema-markup]
+reads:
+  - t: "Google My Business Profile complete guide for beginners"
+    url: /google-my-business-profile-complete-guide-beginners/
+  - t: How to rank higher on Google Maps in 2026
+    url: /how-to-rank-higher-on-google-maps-2026/
+  - t: "Google Maps message button moves next to Call"
+    url: /google-maps-message-button-business-profile/
+tools:
+  - t: UTM Builder
+    url: /tools/analytics-tools/utm-builder/
+  - t: WhatsApp Link Generator
+    url: /tools/social-media-tools/whatsapp-link-generator/
+  - t: Word and Character Counter
+    url: /tools/seo-tools/word-character-counter/
+sources:
+  - t: "Google Business Profile Help: Guidelines for representing your business on Google"
+    url: https://support.google.com/business/answer/3038177?hl=en
+  - t: "Google Business Profile Help: Edit your Business Profile"
+    url: https://support.google.com/business/answer/7032839?hl=en
+  - t: "Google Business Profile Help: Create and manage posts on your Business Profile"
+    url: https://support.google.com/business/answer/7342169?hl=en
+  - t: "Google Business Profile Help: Tips for business specific photos"
+    url: https://support.google.com/business/answer/6123536?hl=en
+  - t: "Google Business Profile Help: Understand your Business Profile performance"
+    url: https://support.google.com/business/answer/9918094?hl=en
+  - t: "Search Engine Roundtable: Google removing Q&A in Google Maps for the AI powered Ask button"
+    url: https://www.seroundtable.com/google-maps-qa-feature-ask-40594.html

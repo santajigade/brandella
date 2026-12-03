@@ -1,0 +1,114 @@
+{
+ "sheet": "Prospects",
+ "columns": [
+  "Site name",
+  "Prospect type",
+  "Status",
+  "Prospect Score (0 to 100)",
+  "Tier",
+  "Next action"
+ ],
+ "rows": [
+  [
+   "Hospitality Toolkit",
+   "Resource page",
+   "Link live",
+   85,
+   "A",
+   "OK: recheck by 08 Feb 2027"
+  ],
+  [
+   "Cafe Owners Club",
+   "Broken link",
+   "Pitched",
+   72,
+   "A",
+   "Send follow up T8 today"
+  ],
+  [
+   "Restaurant News Daily",
+   "Journalist or expert quote",
+   "Replied",
+   91,
+   "A",
+   "Answer within 1 working day"
+  ],
+  [
+   "Small Biz Playbook",
+   "Guest article",
+   "Link live",
+   71,
+   "A",
+   "Risk: keyword rich anchor in a guest post. Ask for your brand name"
+  ],
+  [
+   "HR Tools Review",
+   "Guest article",
+   "Not contacted",
+   0,
+   "Skip: sells links",
+   "Do not contact: never pay for a followed link"
+  ],
+  [
+   "Kitchen Manager",
+   "Unlinked mention",
+   "Link live",
+   72,
+   "A",
+   "Recheck now: 105 days since it went live"
+  ],
+  [
+   "POS Integrations",
+   "Partner or supplier",
+   "Negotiating",
+   81,
+   "A",
+   "Paid or swapped: the link must carry rel sponsored"
+  ],
+  [
+   "Hospitality Association",
+   "Industry association",
+   "Followed up",
+   79,
+   "A",
+   "Close it: mark No reply"
+  ],
+  [
+   "Restaurant Growth Podcast",
+   "Podcast or interview",
+   "Not contacted",
+   57,
+   "B",
+   "Send pitch T7"
+  ],
+  [
+   "Food Truck Hub",
+   "Resource page",
+   "Declined",
+   64,
+   "B",
+   "Closed: thank them, try a new asset in 6 months"
+  ],
+  [
+   "Bar Management",
+   "Broken link",
+   "Followed up",
+   81,
+   "A",
+   "Wait until 07 Dec 2026"
+  ],
+  [
+   "Random Guest Posts",
+   "Guest article",
+   "Not contacted",
+   13,
+   "Skip: low fit",
+   "Skip: low fit, park it"
+  ]
+ ],
+ "formulaCols": [
+  3,
+  4,
+  5
+ ]
+}

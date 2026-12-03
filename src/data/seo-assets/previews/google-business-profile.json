@@ -1,0 +1,131 @@
+{
+ "sheet": "Field Audit",
+ "columns": [
+  "Location",
+  "Field",
+  "What the profile shows now",
+  "Status",
+  "Weight",
+  "Rule check",
+  "Points earned",
+  "Priority"
+ ],
+ "rows": [
+  [
+   "Koramangala",
+   "Business name",
+   "Pinecone Cafe Best Coffee Koramangala",
+   "Complete",
+   10,
+   "Name has 'best': use your real world name",
+   5,
+   "P1: fix now"
+  ],
+  [
+   "Koramangala",
+   "Primary category",
+   "Coffee shop",
+   "Complete",
+   10,
+   "OK",
+   10,
+   "Done"
+  ],
+  [
+   "Koramangala",
+   "Additional categories",
+   "Cafe, Bakery",
+   "Complete",
+   5,
+   "OK",
+   5,
+   "Done"
+  ],
+  [
+   "Koramangala",
+   "Address or service area",
+   "8, 80 Feet Road, Koramangala 4th Block, Bengaluru 560034",
+   "Complete",
+   6,
+   "OK",
+   6,
+   "Done"
+  ],
+  [
+   "Koramangala",
+   "Phone",
+   "+91 80 4000 1202",
+   "Complete",
+   6,
+   "OK",
+   6,
+   "Done"
+  ],
+  [
+   "Koramangala",
+   "Website link",
+   "https://pinecone.example/koramangala/",
+   "Complete",
+   6,
+   "Tip: add UTM tags",
+   6,
+   "P3: when you can"
+  ],
+  [
+   "Koramangala",
+   "Chat (WhatsApp or text)",
+   "",
+   "Missing",
+   3,
+   "",
+   0,
+   "P2: this month"
+  ],
+  [
+   "Koramangala",
+   "Booking or ordering link",
+   "Delivery ordering link",
+   "Complete",
+   4,
+   "OK",
+   4,
+   "Done"
+  ],
+  [
+   "Koramangala",
+   "Hours",
+   "8 am to 10 pm daily",
+   "Complete",
+   8,
+   "OK",
+   8,
+   "Done"
+  ],
+  [
+   "Koramangala",
+   "Special hours",
+   "",
+   "Missing",
+   4,
+   "",
+   0,
+   "P2: this month"
+  ],
+  [
+   "Koramangala",
+   "Description",
+   "Pinecone Cafe Koramangala serves specialty coffee, cold brew, cakes and sandwiches near Sony World Signal. Get 20% off on weekday mornings. Order online for delivery or visit us for brunch.",
+   "Complete",
+   6,
+   "Remove offers or prices: '% off'",
+   3,
+   "P1: fix now"
+  ]
+ ],
+ "formulaCols": [
+  4,
+  5,
+  6,
+  7
+ ]
+}
