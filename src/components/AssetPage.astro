@@ -23,6 +23,8 @@ const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
 const promptHtml = (p: string) => esc(p.trim()).replace(/\[([^\]]+)\]/g, '<mark>[$1]</mark>');
 const tsv = a.template ? [a.template.columns, ...a.template.rows].map((r) => r.join('\t')).join('\n') : '';
 const formulaCols = new Set(Object.keys(a.template?.formulas ?? {}).map(Number));
+// Lowercase the asset name for headings, but keep acronyms (PR, AEO, AI) and Google product names as written.
+const lc = /^(Google|GA4)\b/.test(a.name) ? a.name : a.name.split(' ').map((w) => (w === w.toUpperCase() ? w : w.toLowerCase())).join(' ');
 const pv = previews.get(a.slug);
 const kit = a.kit ? kitFiles(a.slug) : null;
 const kitList = kit ? [
@@ -85,7 +87,7 @@ const schema = [
 
       {kit && a.kitContents && (
         <>
-          <h2 id="kit">What is in the free {a.name.toLowerCase()} kit</h2>
+          <h2 id="kit">What is in the free {lc} kit</h2>
           <div class="ra-kit">
             {a.kitContents.map((k) => <div class="ra-kit-item"><strong>{k.t}</strong><span>{k.d}</span></div>)}
           </div>
@@ -135,7 +137,7 @@ const schema = [
 
       <div class="ra-ad"><AdSlot unit="resources" /></div>
 
-      <h2 id="how-to-use">How to use this {/^(Google|GA4)\b/.test(a.name) ? a.name : a.name.split(' ').map((w) => (w === w.toUpperCase() ? w : w.toLowerCase())).join(' ')} template</h2>
+      <h2 id="how-to-use">How to use this {lc} template</h2>
       <ol class="ra-steps">
         {a.steps.map((s) => <li><strong>{s.t}.</strong> <span set:html={s.d} /></li>)}
       </ol>
@@ -147,7 +149,7 @@ const schema = [
         </>
       ))}
 
-      <h2 id="prompts">AI prompts for {a.name.toLowerCase()}</h2>
+      <h2 id="prompts">AI prompts for {lc}</h2>
       <p>Copy a prompt, replace the green parts in square brackets, and paste it into ChatGPT, Claude or Gemini. Always check the output against real data before you act on it.</p>
       {a.prompts.map((p, i) => (
         <div class="ra-prompt">
@@ -178,7 +180,7 @@ const schema = [
       <h3>Sources</h3>
       <ul class="ra-sources">{a.sources.map((s) => <li><a href={s.url} target="_blank" rel="noopener">{s.t}</a></li>)}</ul>
 
-      <h2 id="faq">FAQ about {a.name.toLowerCase()}</h2>
+      <h2 id="faq">FAQ about {lc}</h2>
       {a.faq.map((f, i) => (
         <details class="ra-faq" open>
           <summary><span class="ra-faq-n">{i + 1}</span>{f.q}</summary>

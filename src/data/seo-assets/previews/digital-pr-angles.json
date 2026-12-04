@@ -1,0 +1,115 @@
+{
+ "sheet": "Angle Bank",
+ "columns": [
+  "Angle",
+  "Angle type",
+  "Angle Score (0 to 100)",
+  "Verdict",
+  "Fix first",
+  "Timing"
+ ],
+ "rows": [
+  [
+   "Winter heating in empty homes",
+   "Proprietary data study",
+   96,
+   "Pitch it",
+   "Ready",
+   "Pitch by 15 Dec 2026 (11 days)"
+  ],
+  [
+   "Standby power survey",
+   "Survey",
+   67,
+   "Strengthen first",
+   "Sample below 1,000: grow it or narrow the claim",
+   "No date: pitch when it is ready"
+  ],
+  [
+   "Price cap reaction",
+   "Reactive comment",
+   81,
+   "Pitch it",
+   "Ready",
+   "Pitch today"
+  ],
+  [
+   "Cheapest hour to run appliances",
+   "Public data analysis",
+   74,
+   "Pitch it",
+   "Build the landing page: number, method, chart",
+   "No date: pitch when it is ready"
+  ],
+  [
+   "City energy waste ranking",
+   "Local data cut",
+   87,
+   "Pitch it",
+   "Ready",
+   "No date: pitch when it is ready"
+  ],
+  [
+   "Smart plug test",
+   "Experiment",
+   69,
+   "Strengthen first",
+   "Build the landing page: number, method, chart",
+   "No date: pitch when it is ready"
+  ],
+  [
+   "Founder story",
+   "Human interest story",
+   39,
+   "Park",
+   "Add a source or proof",
+   "No date: pitch when it is ready"
+  ],
+  [
+   "Heat pump myths",
+   "Expert commentary",
+   62,
+   "Strengthen first",
+   "Ready",
+   "No date: pitch when it is ready"
+  ],
+  [
+   "Free bill calculator",
+   "Tool or calculator",
+   65,
+   "Strengthen first",
+   "Ready",
+   "No date: pitch when it is ready"
+  ],
+  [
+   "Valentine dinner energy cost",
+   "Public data analysis",
+   61,
+   "Strengthen first",
+   "Write up the method",
+   "Pitch by 31 Jan 2027 (58 days)"
+  ],
+  [
+   "Halloween fright bills",
+   "Index or ranking",
+   71,
+   "Pitch it",
+   "Build the landing page: number, method, chart",
+   "Missed: the window closed 10 Oct 2026"
+  ],
+  [
+   "Black Friday smart device spend",
+   "Survey",
+   64,
+   "Strengthen first",
+   "Write up the method",
+   ""
+  ]
+ ],
+ "formulaCols": [
+  2,
+  3,
+  4,
+  5
+ ]
+}

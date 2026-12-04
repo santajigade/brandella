@@ -1,0 +1,122 @@
+{
+ "sheet": "Link Audit",
+ "columns": [
+  "Referring domain",
+  "Link status",
+  "How the link came",
+  "Spam points",
+  "Quality Score (0 to 100)",
+  "Verdict"
+ ],
+ "rows": [
+  [
+   "bakingworld.example",
+   "Live",
+   "Earned",
+   0,
+   100,
+   "Keep: strong link. Build the relationship"
+  ],
+  [
+   "homebakerblog.example",
+   "Live",
+   "Earned",
+   0,
+   78,
+   "Keep: strong link. Build the relationship"
+  ],
+  [
+   "cakeforum.example",
+   "Live",
+   "Earned",
+   0,
+   64,
+   "Keep: normal link"
+  ],
+  [
+   "cheaplinks4u.example",
+   "Live",
+   "Unknown",
+   6,
+   24,
+   "Ignore: Google says it ignores links like this. No action"
+  ],
+  [
+   "seodirectorylist.example",
+   "Live",
+   "Unknown",
+   3,
+   32,
+   "Ignore: Google says it ignores links like this. No action"
+  ],
+  [
+   "scraperfeed.example",
+   "Live",
+   "Unknown",
+   4,
+   39,
+   "Ignore: Google says it ignores links like this. No action"
+  ],
+  [
+   "guestpostnet-a.example",
+   "Live",
+   "Built by us",
+   4,
+   37,
+   "Disavow: you tried and could not remove it"
+  ],
+  [
+   "guestpostnet-b.example",
+   "Live",
+   "Built by us",
+   2,
+   36,
+   "Waiting for removal until 20 Dec 2026"
+  ],
+  [
+   "partnerrecipes.example",
+   "Live",
+   "Paid or gifted",
+   0,
+   85,
+   "OK: paid or placed link is qualified"
+  ],
+  [
+   "foodiegiftguide.example",
+   "Live",
+   "Paid or gifted",
+   0,
+   85,
+   "Fix: ask them to remove it or add rel sponsored"
+  ],
+  [
+   "pastrychefnews.example",
+   "Lost",
+   "Earned",
+   0,
+   100,
+   "Reclaim: ask for the link back"
+  ],
+  [
+   "randomblog.example",
+   "Lost",
+   "Earned",
+   0,
+   41,
+   "Let it go: low value lost link"
+  ],
+  [
+   "dessertdaily.example",
+   "Live",
+   "Earned",
+   0,
+   98,
+   "Reclaim: 301 redirect the dead target page"
+  ]
+ ],
+ "formulaCols": [
+  3,
+  4,
+  5
+ ]
+}

@@ -1,0 +1,326 @@
+seoTitle: "Backlink Audit Template: Free Excel Kit and Disavow Builder"
+h1: "Backlink Audit Kit: Link Audit Sheet, Spam Check, Lost Link Finder, Disavow Builder and AI Prompts"
+focusKeyword: backlink audit template
+description: "Free backlink audit template in Excel: score every linking site, ignore spam Google ignores, fix links you placed, reclaim lost links, build disavow lines."
+published: 2026-12-04
+updated: 2026-12-04
+time: About 3 hours for the first audit, then about 1 hour a month to update
+level: Beginner to advanced
+kit: true
+tabs: 11
+intro:
+  - "Most backlink audits do more harm than good: a tool paints hundreds of links red, someone uploads a huge disavow file, and the links that actually help the site get lost in the noise. This free <strong>backlink audit template</strong> is a complete working kit that follows what Google actually says. It keeps good links, ignores spam you did not create, fixes the links you or an agency placed, wins back lost links and builds a disavow file only when one is really needed."
+  - "It is built for search with AI answers on top. Google says its AI features are rooted in the same core ranking and quality systems as Search, so a clean, relevant, mostly branded link profile matters as much as ever. The kit spends your time on the links that help, not on scores Google says it does not use."
+kitContents:
+  - t: "Excel workbook, 11 tabs"
+    d: "Link Audit (500 rows with 11 automatic columns), Target Pages, an Action Plan that sorts itself, a Disavow Builder with Google's format rules, a Monthly Tracker, a Dashboard with two charts, Settings, AI Prompts, Checklist and Sources. Opens in Excel and Google Sheets."
+  - t: "Worked demo inside"
+    d: "21 referring domains, 9 target pages and 6 months of history for a fictional online baking shop, so you see every score, verdict, priority and disavow line working."
+  - t: "Google's rules built in"
+    d: "The verdicts follow Google's disavow help page, its spam policies and its Search Console Links report, with every threshold you can change on Settings."
+  - t: "Full guide (PDF)"
+    d: "This complete guide as a printable PDF, to share with your team or client."
+  - t: "23 AI prompts"
+    d: "Prompts to review linking pages, spot link selling, write removal and link update requests, read monthly changes and report, including a 5 prompt chained workflow."
+  - t: "Printable checklist"
+    d: "The quarterly backlink audit routine on one page."
+steps:
+  - t: Set your rules
+    d: "On Settings, set Today, your brand and domain, and whether Search Console shows a manual action for unnatural links. Most sites will say No."
+  - t: Export your links
+    d: "In Search Console, open Links and export Top linking sites and Top linked pages. Or export referring domains from one backlink tool. Paste them into Link Audit and Target Pages."
+  - t: Open each linking page
+    d: "Fill the yellow columns: the link rel, whether it is live, what your target URL returns, relevance from 1 to 5, and how the link came about."
+  - t: Mark the spam signals you can see
+    d: "Yes or No for link selling, unrelated outbound links, auto generated content, sitewide footer links and low quality directories."
+  - t: Work the Action Plan
+    d: "Start at priority 1: ask sites to remove or qualify links you placed or paid for. Then 301 redirect dead target pages and ask for strong lost links back."
+  - t: Leave spam alone
+    d: "Rows marked Ignore need no action. Use the Disavow Builder only for the lines it creates, after removal requests, and only after reading Google's conditions."
+  - t: Track it every month
+    d: "Add a Monthly Tracker row each month, check any spike or loss flag, and rerun the full audit every quarter."
+sections:
+  - h: Backlink audits in the AI search era
+    html: |
+      <p>Two things changed how a sensible backlink audit looks. First, Google says it ignores most bad links by itself. Its <a href="https://support.google.com/webmasters/answer/2648487" target="_blank" rel="noopener">disavow help page</a> says: "In most cases, Google can assess which links to trust without additional guidance, so most sites will not need to use this tool." In April 2025, Google's John Mueller said "internally we don't have a notion of toxic backlinks" and that the disavow tool is "not a part of normal site maintenance" (reported by <a href="https://www.searchenginejournal.com/google-says-disavow-tool-not-part-of-normal-site-maintenance/543861" target="_blank" rel="noopener">Search Engine Journal</a>). Google's <a href="https://developers.google.com/search/blog/2022/12/december-22-link-spam-update" target="_blank" rel="noopener">December 2022 link spam update post</a> describes SpamBrain, its AI based spam system, detecting both sites that buy links and sites used to pass outgoing links.</p>
+      <p>Second, AI answers sit on top of the same systems. Google's <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" target="_blank" rel="noopener">guide to generative AI features</a> says they are "rooted in our core Search ranking and quality systems". And an <a href="https://ahrefs.com/blog/ai-overview-brand-correlation/" target="_blank" rel="noopener">Ahrefs study of 75,000 brands</a> found branded anchors (0.527) and branded web mentions (0.664) correlated with appearing in AI Overviews more strongly than Domain Rating (0.326). Correlation, not proof, but it points the same way: relevant sites naming your brand.</p>
+      <p>So this audit spends its time on three jobs that still matter: <strong>protect and grow the good links</strong>, <strong>clean up anything you or an agency placed</strong>, and <strong>win back links you lost</strong>. Spam you did not create gets the verdict Google suggests: ignore it.</p>
+  - h: What is inside the backlink audit workbook
+    html: |
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Tab</th><th>What it does</th><th>What you type</th></tr></thead>
+        <tbody>
+          <tr><td>Link Audit</td><td>Root domain, anchor type, spam points, Quality Score, verdict, priority, next date, action key, disavow line and a data check.</td><td>Domain, linking page, target, anchor, rel, authority, traffic, relevance, status, target code, how it came, 5 spam signals, removal request and date</td></tr>
+          <tr><td>Target Pages</td><td>Referring domains, live, followed, lost and strong links per page, share of live links and the fix.</td><td>Your URL, status code, page type</td></tr>
+          <tr><td>Action Plan</td><td>The top 60 actions, sorted by priority and Quality Score, with target and linking page.</td><td>Nothing</td></tr>
+          <tr><td>Disavow Builder</td><td>A ready to copy file with comment lines, plus checks for line count, size and duplicates.</td><td>Nothing</td></tr>
+          <tr><td>Monthly Tracker</td><td>Net change, lost share, 3 month average and a spike or loss flag.</td><td>Monthly totals from your tool</td></tr>
+          <tr><td>Dashboard</td><td>17 key numbers, verdicts, anchor mix, rel mix and two charts.</td><td>Nothing</td></tr>
+        </tbody>
+      </table></div>
+      <p>Yellow cells are inputs. Grey cells under green headers are formulas. Every weight, point and threshold sits on Settings.</p>
+  - h: Where the link data comes from
+    html: |
+      <p>Search Console's <a href="https://support.google.com/webmasters/answer/9049606" target="_blank" rel="noopener">Links report</a> is free and comes from Google, with limits you should know:</p>
+      <ul>
+        <li>Tables show up to 1,000 rows, so large sites see a truncated list.</li>
+        <li>It is a sample, not every link, and it can include links that were removed since Google found them.</li>
+        <li>The export gives up to 100,000 rows: <strong>Latest links</strong> sorted by discovery date, or <strong>More sample links</strong>.</li>
+        <li>Data is grouped by root domain, and the report does not say whether a link is nofollow.</li>
+        <li>Disavowed links still show in the report.</li>
+      </ul>
+      <p>So always open the linking page before you judge it. Backlink tools find more links, but their authority and "toxic" scores are their own estimates, not Google's. Use one tool for every row so the numbers compare. Our guide to <a href="/how-to-analyze-your-backlink-profile/">analysing your backlink profile</a> walks through the export.</p>
+  - h: How the Quality Score works (worked example)
+    html: |
+      <p>In the demo, Crumbly (a fictional online baking supplies shop) audits 21 referring domains. Today on Settings is 4 December 2026. The Quality Score adds 5 factors: topic relevance 40, authority 25 (full marks at 50), site traffic 15 (full marks at 5,000 a month), a followed link 10 and a natural anchor 10.</p>
+      <ul>
+        <li><strong>bakingworld.example</strong>, a baking magazine list of the best supply shops: relevance 5 = 40, authority 62 = 25, traffic 40,000 = 15, followed = 10, anchor "Crumbly" = 10. Total <strong>100: Keep: strong link</strong>.</li>
+        <li><strong>homebakerblog.example</strong>: relevance 5 = 40, authority 28 of 50 = 14, traffic 1,200 of 5,000 = 3.6, followed = 10, descriptive anchor = 10. Total <strong>78: strong</strong>. A small, exactly relevant blog beats many big unrelated sites.</li>
+        <li><strong>cakeforum.example</strong>: relevance 3 = 24, authority 30 = 15, traffic 8,000 = 15, <code>rel="ugc"</code> = 0, URL anchor = 10. Total <strong>64: Keep: normal link</strong>.</li>
+        <li><strong>citynews.example</strong> links with <code>rel="nofollow"</code> but still scores <strong>74</strong>. A nofollow link from a real local news story is a good link to have.</li>
+      </ul>
+      <p>The weights and full marks are kit assumptions on Settings. Google does not publish link weights.</p>
+  - h: The verdicts and why
+    html: |
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Verdict</th><th>When</th><th>Demo example</th></tr></thead>
+        <tbody>
+          <tr><td>Keep: strong or normal</td><td>A live link that is not spam and not placed by you</td><td>bakingworld (100), cakeforum (64)</td></tr>
+          <tr><td>Ignore</td><td>Spam points at or above 3, you did not create it, no manual action</td><td>cheaplinks4u (6 points), freethemes (3 points)</td></tr>
+          <tr><td>Fix: remove or qualify</td><td>A followed link you built, paid for, gifted or swapped</td><td>foodiegiftguide: free products sent for a gift guide</td></tr>
+          <tr><td>Waiting for removal</td><td>You asked, and the wait on Settings (30 days) has not passed</td><td>guestpostnet-b: until 20 Dec 2026</td></tr>
+          <tr><td>Disavow</td><td>You placed it, asked for removal, and got no answer or a refusal</td><td>guestpostnet-a: asked 15 Oct, no answer</td></tr>
+          <tr><td>OK: qualified</td><td>A paid or placed link that carries nofollow, sponsored or ugc</td><td>partnerrecipes: <code>rel="sponsored"</code></td></tr>
+          <tr><td>Reclaim: 301 redirect</td><td>A live link points to a page that returns 404 or 410</td><td>dessertdaily links to a deleted macaron guide</td></tr>
+          <tr><td>Reclaim: ask for it back</td><td>A lost link with a Quality Score of 50 or more</td><td>pastrychefnews (100)</td></tr>
+          <tr><td>Let it go</td><td>A lost link below 50</td><td>randomblog (41)</td></tr>
+          <tr><td>Optional: update the link</td><td>The target redirects (301 or 302)</td><td>kitchenreview links to an old shop URL</td></tr>
+          <tr><td>Check the link</td><td>Status not checked yet</td><td>newfind, new in the latest export</td></tr>
+        </tbody>
+      </table></div>
+      <p>Why gifts count: Google's <a href="https://developers.google.com/search/docs/essentials/spam-policies" target="_blank" rel="noopener">spam policies</a> list exchanging goods or services for links, including sending a free product in exchange for a write up with a link, as link spam, unless the link is qualified. Google's guide to <a href="https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links" target="_blank" rel="noopener">qualifying outbound links</a> explains <code>sponsored</code>, <code>ugc</code> and <code>nofollow</code>.</p>
+  - h: Spam signals and why most spam needs no action
+    html: |
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Signal you can see on the page</th><th>Points</th></tr></thead>
+        <tbody>
+          <tr><td>Sells links or paid posts (a price list, "write for us" with dofollow fees)</td><td>2</td></tr>
+          <tr><td>Mostly unrelated outbound links (casino, pills, loans next to baking)</td><td>2</td></tr>
+          <tr><td>Auto generated or scraped content</td><td>2</td></tr>
+          <tr><td>Sitewide footer or widget link</td><td>1</td></tr>
+          <tr><td>Low quality directory or bookmark site</td><td>1</td></tr>
+        </tbody>
+      </table></div>
+      <p>At 3 points or more a row counts as likely spam. In the demo, <strong>cheaplinks4u.example</strong> scores 6 points with the exact match anchor "baking supplies", but nobody at Crumbly built it, so the verdict is <strong>Ignore: Google says it ignores links like this. No action</strong>. The points are kit assumptions, and they are a reading aid, not a toxic score.</p>
+      <p>If Search Console ever shows a manual action for unnatural links, set it to Yes on Settings. Spam rows then switch to <strong>Fix: manual action open, ask them to remove it</strong> and follow the same removal steps, because Google's <a href="https://support.google.com/webmasters/answer/9044175" target="_blank" rel="noopener">manual actions help</a> asks you to remove what you can first, disavow the rest, and document both in your reconsideration request. It also says "Blindly adding all backlinks to the disavow file is not considered a good-faith effort."</p>
+  - h: When the disavow file is right (and how to build it)
+    html: |
+      <p>Google's disavow help page sets two conditions together: you have a considerable number of spammy, artificial or low quality links pointing to your site, <strong>and</strong> they have caused a manual action or likely will. It calls the tool an advanced feature that can harm your performance if used incorrectly.</p>
+      <p>In the demo, an agency built guest post links in 2019 with exact match anchors. Crumbly asked guestpostnet-a to remove its link on 15 October and heard nothing, so the sheet writes <strong>domain:guestpostnet-a.example</strong>. The Disavow Builder shows <strong>1 line ready</strong>, plus 2 comment lines (3 lines in total), and still warns you to decide before uploading. guestpostnet-b was asked on 20 November and stays in <strong>Waiting for removal until 20 Dec 2026</strong>.</p>
+      <p>Google's format rules, all checked or noted on the tab:</p>
+      <ul>
+        <li>One URL or domain per line; <code>domain:example.com</code> for a whole domain; lines starting with <code>#</code> are ignored.</li>
+        <li>A text file in UTF-8 or 7 bit ASCII with a name ending in <code>.txt</code>, up to 100,000 lines and 2MB.</li>
+        <li>One list per property, and a new upload replaces the old one. Domain properties are not supported.</li>
+        <li>It can take a few weeks to take effect, and disavowed links still show in the Links report.</li>
+      </ul>
+  - h: Reclaiming lost and broken links
+    html: |
+      <p>The fastest wins in most audits are links you already earned:</p>
+      <ul>
+        <li><strong>Dead target pages.</strong> dessertdaily.example links to /guides/macarons/, which now returns 404. Target Pages reads <strong>301 redirect it to the closest live page: 1 live link points here</strong>. Our guide to <a href="/301-vs-302-redirects-google-ranking-signals/">301 vs 302 redirects</a> explains which to use.</li>
+        <li><strong>Lost strong links.</strong> pastrychefnews.example cut Crumbly from an updated list. Quality 100: <strong>Reclaim: ask for the link back</strong>, with something new worth listing.</li>
+        <li><strong>Redirected targets.</strong> kitchenreview.example still links to an old shop URL. The redirect works, so updating it is optional, but worth asking the best sites.</li>
+      </ul>
+      <p>The Action Plan sorts all of this for you: in the demo, the gift guide fix and the disavow line come first (priority 1), then the two reclaims (priority 2), then the optional update, the unchecked link and the pending removal (priority 3).</p>
+  - h: Reading the Dashboard and the Monthly Tracker
+    html: |
+      <ul>
+        <li><strong>21 domains audited</strong>: 18 live, 2 lost, 1 not checked. 83% of live links are followed.</li>
+        <li><strong>Exact match anchors are 22% of live links</strong>, above the 10% check on Settings, so the Dashboard says <strong>Look closer</strong>. Here the cause is clear: spam nobody built plus the old agency posts. The 10% line is a kit assumption, not a Google number; Google's concern is keyword rich anchors you placed, especially in guest posts and press releases.</li>
+        <li><strong>4 likely spam domains are ignored</strong>, <strong>2 placed links still need fixing</strong> and there is <strong>1 disavow line</strong>.</li>
+        <li>In the Monthly Tracker, November gained 41 new referring domains against a 3 month average of 7, so it reads <strong>Spike: check the new domains</strong>. The note says spam from one network, so no action. December lost 9 and gained 5: <strong>Lost more than you gained</strong>, which sends you to the Lost rows.</li>
+      </ul>
+      <p>Our article on <a href="/how-to-identify-remove-toxic-backlinks-safely/">identifying and removing harmful backlinks safely</a> covers the cleanup side in more depth.</p>
+  - h: Your first 30 days with this kit
+    html: |
+      <ul>
+        <li><strong>Week 1: export and check.</strong> Export from Search Console, paste into Link Audit and Target Pages, and open every linking page for your top 100 domains.</li>
+        <li><strong>Week 2: fix what you placed.</strong> List every link you or an agency built, paid for, gifted or swapped. Ask for removal or <code>rel="sponsored"</code>, and log the date.</li>
+        <li><strong>Week 3: reclaim.</strong> 301 redirect every dead target page with live links and ask for strong lost links back.</li>
+        <li><strong>Week 4: decide and track.</strong> After the removal wait, review the Disavow Builder against Google's conditions. Add the first Monthly Tracker row and plan the next quarterly audit.</li>
+      </ul>
+      <p>To find new links to replace lost ones, the <a href="/resources/seo-aeo-assets/link-building/">Link Building Kit</a> and the <a href="/resources/seo-aeo-assets/competitor-gaps/">Competitor Gaps Kit</a> pair well with this one.</p>
+  - h: The chained prompt workflow (from an export to an action list)
+    html: |
+      <p>Prompts 19 to 23 below are designed to run in order in one AI chat:</p>
+      <ol>
+        <li><strong>Brief the assistant</strong> on your site, history and Google's rules.</li>
+        <li><strong>Sort the export</strong> you paste into likely groups.</li>
+        <li><strong>Review the pages you describe</strong> for spam signals, one by one.</li>
+        <li><strong>Draft the requests</strong>: removals, qualifications and link updates.</li>
+        <li><strong>Write the audit summary</strong> with the actions in order.</li>
+      </ol>
+      <p>Never let an assistant judge a link from its domain name alone, and never paste a whole export into a disavow file because an AI or a tool called it toxic.</p>
+  - h: Backlink audit mistakes to avoid
+    html: |
+      <ul>
+        <li><strong>Disavowing on a tool's toxic score.</strong> Google says it has no such notion and ignores most spam itself.</li>
+        <li><strong>Forgetting links you paid for or gifted.</strong> These are the links Google's spam policies are about. Fix them first.</li>
+        <li><strong>Judging without opening the page.</strong> Exports are samples and can be out of date.</li>
+        <li><strong>Deleting pages that have links.</strong> Redirect them to the closest live page instead.</li>
+        <li><strong>Panicking at a spike.</strong> Check the new domains; a story that spread looks like a spike too.</li>
+        <li><strong>Auditing once.</strong> Links come and go. Track monthly, audit quarterly.</li>
+      </ul>
+prompts:
+  - t: Review one linking page
+    p: |
+      Here is what I see on a page that links to my site [domain]: page title [paste], main text summary [paste], the paragraph around my link
+      [paste], other outbound links on the page [paste]. Is this a real editorial link, a paid or placed link, user content or spam? Give your reasons.
+  - t: Spot link selling
+    p: |
+      Based on Google's spam policies, list the signs that a site sells links or posts that pass ranking credit. Then check what I found on
+      [site]: [paste home page notes, "write for us" or advertising page, recent posts]. Which signs are present?
+  - t: Sort an export into groups
+    p: |
+      Here are referring domains with anchor text and target pages: [paste up to 100 rows]. Group them into: likely editorial, forums and
+      user content, directories, likely spam, and links we may have placed (exact match anchors, guest post patterns). Say which to open first.
+  - t: Classify anchor text
+    p: |
+      My brand terms: [list]. My money keywords: [list]. Classify each anchor as Branded, URL, Exact match keyword, Generic, Descriptive or
+      Empty: [paste anchors]. Flag exact match anchors that point to money pages.
+  - t: Find links we placed
+    p: |
+      Our past SEO work included [agency names, campaigns, years, guest post sites, paid features, gifted products]. Which of these referring
+      domains are likely to be links we placed? [paste domains with anchors and first seen dates]. Explain each match.
+  - t: Write a removal request
+    p: |
+      Write a short, polite email to the owner of [site] asking them to remove our link on [page URL], placed in [year] as part of [campaign].
+      Say we are cleaning up old marketing links. Under 90 words, no blame, no threats.
+  - t: Ask for rel sponsored instead
+    p: |
+      [Site] linked to us on [page URL] after we [paid them, sent free products]. Write a short email asking them to add rel="sponsored" to the
+      link, explaining it is how Google asks paid or gifted links to be marked. Under 80 words.
+  - t: Ask for a lost link back
+    p: |
+      [Site] used to link to us from [page URL] but the link was removed when the page was updated. Our page [URL] now offers [new value].
+      Write a short email suggesting it as a useful addition for their readers. Under 100 words. No pressure.
+  - t: Ask a site to update a redirected link
+    p: |
+      [Site] links to our old URL [old URL], which now redirects to [new URL]. Write a short, friendly email asking them to update the link so
+      readers go straight to the right page. Under 70 words.
+  - t: Choose redirect targets for dead pages
+    p: |
+      These pages on our site return 404 but still have links: [paste URLs with what each page covered and the linking pages]. Here are our
+      live pages: [paste]. Suggest the closest live page to 301 redirect each one to, and say where no good match exists.
+  - t: Explain a spike in new links
+    p: |
+      Last month we gained [number] new referring domains against an average of [number]. Here are the new domains with anchors and target
+      pages: [paste]. Is this a story that spread, a scraper network or something we should act on? What would you check first?
+  - t: Explain a drop in links
+    p: |
+      We lost [number] referring domains this month. Here are the lost domains with their old linking pages: [paste]. Group the likely causes
+      (page updated, site down, link removed, redirect) and list which are worth reclaiming.
+  - t: Check a disavow file before upload
+    p: |
+      Here is my draft disavow file: [paste]. Check the format against Google's rules (one entry per line, domain: prefix, # comments, UTF-8
+      .txt). Flag any line that looks like an editorial or useful link that should not be there.
+  - t: Write a reconsideration request
+    p: |
+      We received a manual action for unnatural links. Here is what we did: links removed [list], links qualified [list], links we could not
+      remove and disavowed [list], dates of requests [summary]. Write a clear, honest reconsideration request that explains the issue, the steps
+      we took and the outcome.
+  - t: Compare two audits
+    p: |
+      Here are two backlink audit summaries, [quarter 1] and [quarter 2]: [paste Dashboard numbers]. What changed, what improved, what got
+      worse, and which 3 actions should come first next quarter?
+  - t: Plan links to replace lost ones
+    p: |
+      These strong links were lost: [paste sites and topics]. Suggest 10 similar sites or page types that might link to our [asset] for the
+      same reason, and the angle for each. Do not invent site names.
+  - t: Check how AI answers describe us
+    p: |
+      Answer this question as you normally would and list the sources you would cite: "[question our customers ask about our category]".
+      (Run it in each assistant you track. Note which linking sites from our audit appear, and which strong sites are missing.)
+  - t: Write the client summary
+    p: |
+      Here are this audit's Dashboard numbers and the top 15 Action Plan rows: [paste]. Write a plain summary for a business owner: what the
+      link profile looks like, what we will fix, what we will leave alone and why. Under 200 words.
+  - t: "Workflow 1 of 5: brief the assistant"
+    p: |
+      You are my backlink audit assistant. Site: [domain], [what we do]. History: [past agencies, paid features, guest posts]. Manual action:
+      [yes or no]. Rules: Google ignores most spam by itself; we fix links we placed, reclaim lost links and disavow only what we placed and
+      could not remove. Never judge a link from its domain name alone. Confirm, then wait.
+  - t: "Workflow 2 of 5: sort the export"
+    p: |
+      Here is my export of referring domains with anchors, targets and first seen dates: [paste]. Sort them into: keep, check by hand, likely
+      spam we did not create, and likely placed by us. Give a one line reason for each.
+  - t: "Workflow 3 of 5: review the pages"
+    p: |
+      For each domain in "check by hand" and "likely placed by us", here is what I saw when I opened the page: [paste notes]. Mark the spam
+      signals present and give a verdict: keep, ignore, remove or qualify, or reclaim.
+  - t: "Workflow 4 of 5: draft the requests"
+    p: |
+      Write the emails for every remove or qualify and reclaim verdict: removal requests, rel sponsored requests and lost link requests.
+      Under 90 words each, polite, specific to the page.
+  - t: "Workflow 5 of 5: write the summary"
+    p: |
+      Write the audit summary: links kept, links ignored and why, requests sent, redirects to add, any disavow lines and the conditions they
+      meet, and the date of the next check. Under 250 words.
+checklist:
+  - Set Today, brand, domain and the manual action answer on Settings
+  - Exported Top linking sites and Top linked pages from Search Console
+  - Pasted referring domains and target pages into the workbook
+  - Opened the linking page for every domain before judging it
+  - Marked the rel value, live status and target status code for every row
+  - Marked how every link came about, including old agency and paid work
+  - Asked for removal or rel sponsored on every followed link you placed or paid for
+  - Logged the date of every removal request
+  - Left spam you did not create alone (verdict Ignore)
+  - Added a 301 redirect for every dead target page that still has live links
+  - Asked for strong lost links back with something new to offer
+  - Checked the Disavow Builder against Google's two conditions before any upload
+  - Cleared every Data check message
+  - Added this month's row to the Monthly Tracker and checked the flags
+  - Booked the next full audit for next quarter
+faq:
+  - q: Is this backlink audit template really free?
+    a: "Yes. The Excel workbook, PDF guide, prompts and printable checklist are free to download and use for your own site and for clients, with no sign up."
+  - q: Should I disavow toxic backlinks?
+    a: "Usually not. Google's disavow help page says most sites will not need the tool, and John Mueller said in April 2025 that Google has no notion of toxic backlinks. Disavow only links you placed and could not remove, or when a manual action for unnatural links is open."
+  - q: Where do I find my backlinks for free?
+    a: "In Google Search Console, open Links. Top linking sites and Top linked pages show up to 1,000 rows each, and the export gives up to 100,000 rows of latest or sample links. It is a sample, so open each page before judging it."
+  - q: What should I do about links I paid for in the past?
+    a: "Ask the site to remove the link or add rel=\"sponsored\", and log the date. If there is no answer after the wait on Settings (30 days by default), the sheet marks it for the disavow file."
+  - q: How often should I audit backlinks?
+    a: "A full audit every quarter and a quick monthly check of new and lost referring domains works for most sites. Check sooner after a sudden spike or drop, a site migration or a manual action."
+  - q: Does the workbook work in Google Sheets?
+    a: "Yes. Upload the .xlsx file to Google Drive and open it with Google Sheets. Formulas, dropdowns and colours carry over. The charts may need a quick refresh."
+related: [link-building, competitor-gaps, brand-mentions]
+reads:
+  - t: "How to analyze your backlink profile"
+    url: /how-to-analyze-your-backlink-profile/
+  - t: "How to identify and remove toxic backlinks safely"
+    url: /how-to-identify-remove-toxic-backlinks-safely/
+  - t: "301 vs 302 redirects: which one passes ranking signals"
+    url: /301-vs-302-redirects-google-ranking-signals/
+tools:
+  - t: htaccess Redirect Generator
+    url: /tools/technical-seo-tools/htaccess-redirect-generator/
+  - t: Duplicate Line Remover
+    url: /tools/seo-tools/duplicate-line-remover/
+  - t: Diff Checker
+    url: /tools/developer-tools/diff-checker/
+sources:
+  - t: "Google Search Console Help: Disavow links to your site"
+    url: https://support.google.com/webmasters/answer/2648487
+  - t: "Google Search Console Help: Links report"
+    url: https://support.google.com/webmasters/answer/9049606
+  - t: "Google Search Console Help: Manual actions report"
+    url: https://support.google.com/webmasters/answer/9044175
+  - t: "Google Search Central: Spam policies for Google web search"
+    url: https://developers.google.com/search/docs/essentials/spam-policies
+  - t: "Google Search Central Blog: December 2022 link spam update"
+    url: https://developers.google.com/search/blog/2022/12/december-22-link-spam-update
+  - t: "Search Engine Journal: Google says disavow tool not part of normal site maintenance"
+    url: https://www.searchenginejournal.com/google-says-disavow-tool-not-part-of-normal-site-maintenance/543861
