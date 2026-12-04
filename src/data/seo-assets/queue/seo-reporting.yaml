@@ -1,0 +1,319 @@
+seoTitle: "SEO Report Template: Monthly KPI Scorecard and AI Metrics"
+h1: "SEO Reporting Kit: Monthly SEO Report Template, KPI Scorecard, Page Report, AI Visibility Metrics and AI Prompts"
+focusKeyword: SEO report template
+description: "Free SEO report template in Excel: 14 KPIs against last month, last year and target, auto written summaries, AI feature metrics, page wins, losses and a plan."
+published: 2026-12-09
+updated: 2026-12-09
+time: About 2 hours to set up, then about 1 hour a month to write each report
+level: Beginner to advanced
+kit: true
+tabs: 10
+intro:
+  - "Most monthly SEO reports are a pile of screenshots: traffic went up or down, nobody says why, and nothing changes next month. This free <strong>SEO report template</strong> is a complete working kit that compares every KPI with last month, last year and your target, writes a plain summary sentence for each one, finds the pages that won and lost, and turns the findings into next month's plan."
+  - "It is built for search with AI answers on top. Search Console now reports impressions, clicks and CTR from AI Overviews and AI Mode, and AI assistants send visits you can see in GA4. So the kit reports AI visibility as its own lines, next to clicks, key events and revenue, instead of hiding it inside organic totals."
+kitContents:
+  - t: "Excel workbook, 10 tabs"
+    d: "Monthly Data (36 months), KPI Scorecard (14 KPIs with summary sentences), Page Report (500 rows with 16 automatic columns), Summary and Plan, Dashboard with two charts, Settings, AI Prompts, Checklist and Sources. Opens in Excel and Google Sheets."
+  - t: "Worked demo inside"
+    d: "24 months of data, 14 KPIs with targets, 18 landing pages and a 5 item plan for a fictional help desk software company, so you see every sentence, status and priority working."
+  - t: "Auto written report text"
+    d: "A summary sentence for every KPI, a 5 line executive summary, the top 5 wins, losses and priorities, all written by formulas from your numbers."
+  - t: "Full guide (PDF)"
+    d: "This complete guide as a printable PDF, to share with your team, client or manager."
+  - t: "24 AI prompts"
+    d: "Prompts to explain changes, find causes, write the summary for a client or a CEO, plan next month and check AI visibility, including a 5 prompt chained workflow."
+  - t: "Printable checklist"
+    d: "The monthly reporting routine on one page."
+steps:
+  - t: Set the report month
+    d: "On Settings, set Today, your brand and domain, and the report month as the first day of that month. Every tab reads it."
+  - t: Fill Monthly Data
+    d: "Add one row per month from Search Console, the generative AI report, GA4 and your backlink tool. Thirteen months or more makes year on year work."
+  - t: Set your targets
+    d: "On the KPI Scorecard, type a target for each KPI once a quarter and say whether higher or lower is better."
+  - t: Paste the page data
+    d: "Export pages for this month and last month from Search Console, add sessions and key events from GA4 landing pages, and paste them into the Page Report."
+  - t: Read what the sheet found
+    d: "Check the status of each KPI, the trend and opportunity of each page, and the top wins, losses and priorities on Summary and Plan."
+  - t: Add the why
+    d: "Copy the summary sentences into your report and add one line of cause for each big change: an update, a launch, a lost ranking, a season."
+  - t: Plan and review
+    d: "Type next month's actions with owners and due dates, send the report with the Dashboard, and review the plan in next month's report."
+sections:
+  - h: SEO reporting in the AI search era
+    html: |
+      <p>Three things changed what a monthly SEO report must show. First, Google now reports AI visibility. Search Console's <a href="https://support.google.com/webmasters/answer/16984139" target="_blank" rel="noopener">generative AI performance report</a> shows impressions of links to your site in AI Overviews and AI Mode, and Google says it reached all properties worldwide on 31 August 2026. On 1 December 2026 Google added clicks and CTR to it. Its <a href="https://developers.google.com/search/blog/2026/12/search-generative-ai-insights" target="_blank" rel="noopener">Search Central post</a> also describes AI query groups in the Insights report, with an impression share shown in ranges, rolling out gradually to a subset of properties first.</p>
+      <p>Second, clicks per impression fell where AI Overviews appear. Ahrefs analysed 300,000 keywords and found a 34.5% drop in position one CTR when an AI Overview appeared, as reported by <a href="https://searchengineland.com/google-ai-overviews-hurt-click-through-rates-454428" target="_blank" rel="noopener">Search Engine Land</a>. A lower CTR is not always a weaker page, so the report needs impressions, AI lines and conversions next to clicks.</p>
+      <p>Third, AI assistants send visits. OpenAI's <a href="https://help.openai.com/en/articles/12627856-publishers-and-developers-faq" target="_blank" rel="noopener">publisher FAQ</a> says ChatGPT adds <code>utm_source=chatgpt.com</code> to referral links, so that traffic shows up in your analytics. The kit tracks AI assistant referral sessions as its own KPI.</p>
+      <p>Google also shared two numbers when clicks arrived, in its <a href="https://blog.google/products-and-platforms/products/search/discovery-updates-insights/" target="_blank" rel="noopener">announcement</a>: "Nearly a third of the clicks from Search AI features take people to a site they haven't visited from Search in the past year." And among sites with daily AI feature impressions, 50% see a higher CTR from those features than from Search overall. Those are Google's figures across many sites, not a benchmark for yours. Our news story on <a href="/search-console-ai-clicks-live/">Search Console AI clicks</a> has the details.</p>
+  - h: The data behind the report and its limits
+    html: |
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Source</th><th>What you take from it</th><th>Limits to know</th></tr></thead>
+        <tbody>
+          <tr><td>Search Console Performance report</td><td>Clicks, impressions, CTR, average position, branded clicks, pages</td><td>About 16 months of data, the last 2 to 3 days often incomplete, 1,000 rows per export in the interface, very rare queries left out for privacy</td></tr>
+          <tr><td>Search Console generative AI report</td><td>AI feature impressions, clicks and CTR by page, country, device and date</td><td>Clicks and CTR added on 1 December 2026; no query dimension (AI query groups sit in the Insights report)</td></tr>
+          <tr><td>GA4</td><td>Organic sessions, organic key events, revenue or pipeline value, AI assistant referral sessions</td><td>GA4 calls the events you mark as important <strong>key events</strong>; Google Ads still says conversions</td></tr>
+          <tr><td>Backlink tool</td><td>Referring domains</td><td>Use one tool every month so the numbers compare</td></tr>
+          <tr><td>Search Console Pages report</td><td>Indexed pages</td><td>Read it on the same day each month</td></tr>
+        </tbody>
+      </table></div>
+      <p>Sources: Google's <a href="https://support.google.com/webmasters/answer/17011259" target="_blank" rel="noopener">Performance report help</a>, its <a href="https://developers.google.com/search/blog/2022/10/performance-data-deep-dive" target="_blank" rel="noopener">deep dive on data limits</a>, the <a href="https://developers.google.com/search/blog/2018/01/introducing-new-search-console" target="_blank" rel="noopener">post that brought 16 months of data</a> and the Brandella guide to <a href="/search-console-performance-report/">the Search Console performance report</a> (data limits), Google Analytics help on <a href="https://support.google.com/analytics/answer/13965727" target="_blank" rel="noopener">events and key events</a>, and our explainer on <a href="/ga4-events-vs-conversions-difference/">GA4 events vs conversions</a>. Search Console also has a <a href="https://developers.google.com/search/blog/2025/11/search-console-branded-filter" target="_blank" rel="noopener">branded queries filter</a> that sorts branded and non branded queries with an AI assisted system, for top level properties with enough query volume. Use it for the Branded clicks column when you have it. Data Studio (formerly Looker Studio) has a <a href="https://docs.cloud.google.com/looker/docs/studio/connect-to-search-console" target="_blank" rel="noopener">Search Console connector</a> if you prefer to pull the numbers into a live dashboard first.</p>
+  - h: What is inside the SEO report workbook
+    html: |
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Tab</th><th>What it does</th><th>What you type</th></tr></thead>
+        <tbody>
+          <tr><td>Monthly Data</td><td>CTR, non branded clicks, key event rate, clicks vs last month and last year, and a data check.</td><td>Month, clicks, impressions, position, branded clicks, AI impressions and clicks, sessions, key events, revenue, AI referrals, referring domains, indexed pages, annotation</td></tr>
+          <tr><td>KPI Scorecard</td><td>This month, last month, same month last year, both changes, vs target, status and a summary sentence for 14 KPIs.</td><td>Target and Higher or Lower</td></tr>
+          <tr><td>Page Report</td><td>CTR, click change, positions gained, key event rate, trend, position band, site band CTR, opportunity, priority score, priority, report note and a data check.</td><td>URL, page type, cluster, clicks both months, impressions, position both months, sessions, key events, AI impressions, last updated</td></tr>
+          <tr><td>Summary and Plan</td><td>5 line executive summary, top 5 wins, losses and priorities, and a due date check on the plan.</td><td>Next month's actions, owners, due dates, status</td></tr>
+          <tr><td>Dashboard</td><td>KPI tiles with status, pages by opportunity, clicks and AI impressions charts.</td><td>Nothing</td></tr>
+        </tbody>
+      </table></div>
+      <p>Yellow cells are inputs. Grey cells under green headers are formulas. The report month, every rule and every weight sit on Settings.</p>
+  - h: How the KPI Scorecard works (worked example)
+    html: |
+      <p>In the demo, BrightDesk (a fictional help desk software company) reports on November 2026. Today on Settings is 9 December 2026. For each KPI the scorecard looks up this month, last month and the same month last year on Monthly Data, then compares this month with your target.</p>
+      <ul>
+        <li><strong>Organic clicks</strong>: 18,450 in November, 17,400 in October and 15,200 a year ago. That is up 6.0% and up 21.4%. Against a target of 18,000 it reaches 102.5%, so the status is <strong>On track</strong>. The sentence reads: <em>Organic clicks: 18,450 in Nov 2026, up 6.0% on last month and up 21.4% on last year. On track, target 18,000.</em></li>
+        <li><strong>CTR</strong> is a rate, so changes are in percentage points: <em>CTR: 2.02% in Nov 2026, up 0.02 points on last month and down 0.12 points on last year. Watch, target 2.10%.</em> Impressions grew faster than clicks, which is what you expect when more answers appear on the results page.</li>
+        <li><strong>Average position</strong>: lower is better, so the sheet divides target by actual: 14.0 / 14.2 = 98.6%, <strong>Watch</strong>.</li>
+        <li><strong>Organic key events</strong>: 412 against a target of 480 is 85.8%, below the 90% Watch line, so <strong>Off track</strong>, even though key events grew 24.8% on last year. Growth and target are two different questions; the report should answer both.</li>
+        <li><strong>AI feature clicks</strong>: 2,950 with no earlier months, so the sentence leaves the changes out: <em>AI feature clicks: 2,950 in Nov 2026. Watch, target 3,000.</em></li>
+      </ul>
+      <p>Across all 14 KPIs: <strong>6 on track, 6 to watch and 2 off track</strong>. The 90% Watch line and every target are assumptions you set.</p>
+  - h: How the Page Report finds wins, losses and opportunities
+    html: |
+      <p>Each page gets a trend (Growing or Declining at a 10% change, New, Stable or Too small to judge) and the first opportunity that applies, checked in this order:</p>
+      <ol>
+        <li><strong>Lost clicks</strong>: down 20% or more from at least 50 clicks. <em>/blog/help-desk-metrics/</em> fell from 2,610 to 1,980 clicks (down 24%) and from position 3.1 to 4.8.</li>
+        <li><strong>Striking distance</strong>: average position 4 to 15 with 1,000+ impressions. <em>/compare/brightdesk-vs-zendesk/</em> sits at 7.4.</li>
+        <li><strong>Low CTR</strong>: CTR below half the site's own CTR for that position band. <em>/blog/what-is-a-help-desk/</em> ranks 2.6 with a 0.92% CTR, while BrightDesk's pages in positions 1 to 3 average 4.06%.</li>
+        <li><strong>Converts poorly</strong>: 300+ sessions and a key event rate below half the site rate. <em>/integrations/slack/</em> has 520 sessions and 2 key events (0.38%) against a site rate of 1.90%.</li>
+        <li><strong>Stale</strong>: not updated for 365 days. <em>/blog/sla-guide/</em> was last updated in November 2024.</li>
+      </ol>
+      <p>The site band CTR is calculated from your own Page Report (pages with 100 or more impressions), never from an industry table, because CTR depends on your market, your brand and how many AI answers and ads sit above you.</p>
+      <p>The <strong>priority score</strong> adds search demand 35 (impressions, full marks at 50,000), business value 30 (page type value out of 5), conversions 20 (key events, full marks at 50) and the size of the problem 15 (full marks at a 50% click change). The Zendesk comparison scores 26.6 + 30 + 12.4 + 2.5 = <strong>72, P1</strong>. The metrics study scores 35 + 12 + 3.6 + 7.2 = <strong>58, P2</strong>: bigger loss, but a blog post that rarely converts. Weights, values and thresholds are assumptions on Settings.</p>
+  - h: The executive summary the sheet writes
+    html: |
+      <p>Summary and Plan turns the numbers into five lines you can paste into an email or the first slide:</p>
+      <ol>
+        <li>Organic clicks: 18,450 in Nov 2026, up 6.0% on last month and up 21.4% on last year. On track, target 18,000.</li>
+        <li>Of 14 KPIs, 6 are on track, 6 need watching and 2 are off track.</li>
+        <li>AI features in Google showed the site 141,000 times and sent 2,950 clicks. AI assistants sent 1,310 sessions.</li>
+        <li>Biggest win: /features/ticket-routing/: 2,140 clicks (up 18% on last month), position 3.2.</li>
+        <li>Biggest loss: /blog/help-desk-metrics/: 1,980 clicks (down 24% on last month), position 4.8. Lost clicks.</li>
+      </ol>
+      <p>Then add the why in your own words. The Monthly Data annotation column helps: the demo notes the July core update, the study launch and the noindexed tag pages. A report that says what happened, why, and what you will do next is worth far more than one that shows only charts.</p>
+  - h: KPI reference table
+    html: |
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>KPI</th><th>Where it comes from</th><th>Better when</th><th>Read it with</th></tr></thead>
+        <tbody>
+          <tr><td>Organic clicks</td><td>Search Console</td><td>Higher</td><td>Impressions and AI feature clicks</td></tr>
+          <tr><td>Non branded clicks</td><td>Clicks minus branded clicks</td><td>Higher</td><td>The truest view of SEO growth</td></tr>
+          <tr><td>Impressions</td><td>Search Console</td><td>Higher</td><td>CTR: more impressions can lower CTR</td></tr>
+          <tr><td>CTR</td><td>Clicks / impressions</td><td>Higher</td><td>AI Overviews and position</td></tr>
+          <tr><td>Average position</td><td>Search Console</td><td>Lower</td><td>It is an average across every query a page shows for</td></tr>
+          <tr><td>AI feature impressions and clicks</td><td>Generative AI report</td><td>Higher</td><td>Pages that win AI visibility</td></tr>
+          <tr><td>Organic sessions, key events, key event rate</td><td>GA4, Organic Search</td><td>Higher</td><td>Which pages convert</td></tr>
+          <tr><td>Revenue or pipeline value</td><td>GA4 or your CRM</td><td>Higher</td><td>The number your manager cares about most</td></tr>
+          <tr><td>AI assistant referral sessions</td><td>GA4 sessions from chatgpt.com and other assistants</td><td>Higher</td><td>AI feature clicks in Google</td></tr>
+          <tr><td>Referring domains, indexed pages</td><td>Backlink tool, Search Console Pages</td><td>Higher</td><td>Sudden drops</td></tr>
+        </tbody>
+      </table></div>
+      <p>A page can show position 6 while ranking first for one query and twentieth for another, so always read position next to clicks. To count AI assistant sessions in GA4, filter session source with a regular expression such as <code>chatgpt|perplexity|gemini|copilot|claude</code>; test it first with our <a href="/tools/analytics-tools/ga4-regex-tester/">GA4 regex tester</a>.</p>
+  - h: Column by column guide to the Page Report
+    html: |
+      <ul>
+        <li><strong>Clicks this month and last month, impressions, position both months</strong>: Search Console, Pages tab, with the date range set to each month. Use full months so they compare.</li>
+        <li><strong>Organic sessions, key events</strong>: GA4 landing page report filtered to Organic Search.</li>
+        <li><strong>AI feature impressions</strong>: the generative AI report, Pages tab.</li>
+        <li><strong>Last updated</strong>: the date the content really changed, not the date a typo was fixed.</li>
+        <li><strong>Report note</strong>: one line per page with clicks, change, position and the opportunity, ready to paste.</li>
+        <li><strong>Win key, loss key, priority key</strong>: helper columns that sort the top 5 lists. Leave them alone.</li>
+      </ul>
+  - h: Your first 30 days with this kit
+    html: |
+      <ul>
+        <li><strong>Week 1: history.</strong> Fill 13 to 16 months of Monthly Data while Search Console still holds it, and add annotations for updates, launches and site changes you remember.</li>
+        <li><strong>Week 2: targets and AI lines.</strong> Agree targets for the 14 KPIs with your manager or client. Set up the AI assistant filter in GA4 and record AI feature impressions and clicks.</li>
+        <li><strong>Week 3: the first report.</strong> Paste the page data, read the opportunities, write the why for each big change and type next month's plan.</li>
+        <li><strong>Week 4: review.</strong> Ask the reader what they used and what they skipped, then trim the report to what drives decisions.</li>
+      </ul>
+      <p>The kit pairs well with the <a href="/resources/seo-aeo-assets/content-refreshes/">Content Refreshes Kit</a> for pages marked Lost clicks or Stale, and the <a href="/resources/seo-aeo-assets/title-tag-optimization/">Title Tag Kit</a> for pages marked Low CTR.</p>
+  - h: The chained prompt workflow (from raw numbers to a finished report)
+    html: |
+      <p>Prompts 20 to 24 below are designed to run in order in one AI chat:</p>
+      <ol>
+        <li><strong>Brief the assistant</strong> on the site, audience, goals and rules.</li>
+        <li><strong>Read the scorecard</strong> you paste and list what changed most.</li>
+        <li><strong>Find likely causes</strong> from the page notes, annotations and dates you give it.</li>
+        <li><strong>Write the summary</strong> for your reader: client, manager or CEO.</li>
+        <li><strong>Write next month's plan</strong> from the priorities.</li>
+      </ol>
+      <p>Never let an assistant invent a cause, a number or a benchmark. If the data does not explain a change, the report should say so.</p>
+  - h: SEO reporting mistakes to avoid
+    html: |
+      <ul>
+        <li><strong>Reporting traffic without outcomes.</strong> Put key events and revenue or pipeline next to clicks.</li>
+        <li><strong>Mixing AI visibility into organic totals.</strong> Report AI feature clicks and AI assistant sessions as their own lines.</li>
+        <li><strong>Comparing uneven periods.</strong> Full month against full month, same month against same month last year.</li>
+        <li><strong>Reading the last 2 or 3 days as real.</strong> Search Console data for the last days is often incomplete.</li>
+        <li><strong>Charts with no why.</strong> Every big change needs one line of cause, or an honest "not known yet".</li>
+        <li><strong>A plan that never comes back.</strong> Review last month's plan at the top of every report.</li>
+      </ul>
+prompts:
+  - t: Explain a month in plain words
+    p: |
+      Here is our KPI Scorecard for [month]: [paste]. Explain in 6 plain sentences what changed, what matters most for a [business type] and
+      what we should watch next month. Do not invent causes; say where the data does not explain a change.
+  - t: Find likely causes of a drop
+    p: |
+      Organic clicks to [page or site] fell from [number] to [number] between [month] and [month]. Here is what changed in that time: [updates,
+      releases, site changes, competitor moves, AI Overview notes]. List the 5 most likely causes in order and how to check each one.
+  - t: Separate brand from non brand
+    p: |
+      Here are this month's top 50 queries with clicks: [paste]. Our brand terms: [list]. Mark each query branded or non branded, then sum
+      clicks for each group and explain what the split says about our SEO growth.
+  - t: Read the AI feature numbers
+    p: |
+      Our generative AI report shows [impressions], [clicks] and [CTR] from AI Overviews and AI Mode for [month], and our top pages there are
+      [paste]. What do these pages have in common, and what should we test on pages with many AI impressions but few clicks?
+  - t: Explain CTR going down while impressions go up
+    p: |
+      Impressions rose [x]% while CTR fell from [a]% to [b]%. Here are the pages with the biggest impression gains: [paste]. Explain the likely
+      reasons in plain words for a manager, including AI answers on the results page, without inventing figures.
+  - t: Write a client summary
+    p: |
+      Write a monthly SEO summary for [client] from these numbers: [paste scorecard and top wins and losses]. Start with the result that matters
+      most to their business, then 3 wins, 2 issues and the plan. Under 200 words, friendly and direct.
+  - t: Write a CEO summary
+    p: |
+      Write 4 sentences for a CEO: organic revenue or pipeline [number, change], key events [number, change], the biggest risk and the one
+      decision we need from them. No jargon. Numbers: [paste].
+  - t: Turn a page list into actions
+    p: |
+      Here are pages with their opportunity, priority and notes: [paste Page Report rows]. For the top 10, write one specific action each,
+      the owner type (writer, developer, designer) and a realistic due date in the next 4 weeks.
+  - t: Plan a striking distance push
+    p: |
+      These pages rank between position 4 and 15 with many impressions: [paste URL, query, position, impressions]. For each, suggest the
+      2 changes most likely to help: content depth, internal links, title, freshness or intent match.
+  - t: Diagnose a page that converts poorly
+    p: |
+      [Page URL] gets [sessions] organic sessions a month but only [key events] key events. Here is the page outline and its calls to action:
+      [paste]. Suggest 5 changes to the offer, layout or call to action that suit the search intent of [main query].
+  - t: Write the annotation log
+    p: |
+      Turn these notes into a clean annotation log for our report (date, what happened, pages affected): [paste release notes, update dates,
+      migrations, campaigns]. One line each.
+  - t: Set realistic targets
+    p: |
+      Here are 16 months of our clicks, key events and revenue: [paste]. Suggest quarterly targets for next quarter with the reasoning, based
+      only on our own trend and seasonality. Label every assumption.
+  - t: Build a GA4 AI assistant filter
+    p: |
+      Write a regular expression for GA4 session source that matches AI assistants such as ChatGPT, Perplexity, Gemini, Copilot and Claude,
+      without matching unrelated sources. Then list 5 test values that should match and 5 that should not.
+  - t: Check the report for mistakes
+    p: |
+      Here is my draft SEO report: [paste]. Check it for uneven date ranges, numbers that do not add up, claims without data, missing context
+      for big changes and jargon a [client or manager] would not understand. List each issue and the fix.
+  - t: Turn the report into slides
+    p: |
+      Turn this report into 6 slides: title, results, AI visibility, wins, issues, next month. One headline and up to 3 bullets each.
+      Report: [paste].
+  - t: Answer "why did traffic drop?"
+    p: |
+      My [client or manager] asked why organic traffic dropped [x]% in [month]. Here are the data and notes: [paste]. Draft a calm, honest
+      reply under 150 words: what we know, what we are checking and when we will know more.
+  - t: Compare two quarters
+    p: |
+      Here are KPI totals for [quarter 1] and [quarter 2]: [paste]. Summarise the 5 biggest changes, which ones matter, and what the plan
+      should focus on next quarter.
+  - t: Check how AI assistants describe us
+    p: |
+      Answer as you normally would and list the sources you would cite: "[question our customers ask about our category]". (Run it in each
+      assistant you track every month and note in the report whether we are named or cited.)
+  - t: Write the next month plan
+    p: |
+      From these priorities and last month's plan status: [paste], write next month's plan with 5 to 8 actions, each with an owner, a due
+      date and the KPI it should move. Carry over anything not done with a reason.
+  - t: "Workflow 1 of 5: brief the assistant"
+    p: |
+      You are my SEO reporting assistant. Site: [domain], [what we do], reader of the report: [client, manager or CEO], business goal:
+      [goal]. Rules: never invent numbers, causes or benchmarks; say "not known" when the data does not explain a change. Confirm, then wait.
+  - t: "Workflow 2 of 5: read the scorecard"
+    p: |
+      Here is this month's KPI Scorecard with targets and status: [paste]. List the 5 changes that matter most to the business goal, in order,
+      with one line each on why.
+  - t: "Workflow 3 of 5: find the causes"
+    p: |
+      Here are the top wins and losses from the Page Report and the annotation log: [paste]. For each of the 5 changes, give the most likely
+      cause from this data, or say it is not known and what to check.
+  - t: "Workflow 4 of 5: write the summary"
+    p: |
+      Write the executive summary for [reader] in under 180 words: the headline result, AI visibility, the biggest win, the biggest issue
+      and its cause, and what we will do. Plain words.
+  - t: "Workflow 5 of 5: write the plan"
+    p: |
+      Here are the top priorities from the Page Report: [paste]. Write next month's plan with 5 actions, each with an owner type, a due date
+      and the KPI it should move, and one line on how we will judge success in next month's report.
+checklist:
+  - Set Today and the report month on Settings
+  - Added this month's row to Monthly Data from Search Console, the generative AI report, GA4 and the backlink tool
+  - Kept at least 13 months of history so year on year works
+  - Used full months for every comparison and ignored the last 2 to 3 days of incomplete data
+  - Checked every Data check message on Monthly Data and the Page Report
+  - Set or reviewed a target for every KPI this quarter
+  - Reported AI feature impressions, AI feature clicks and AI assistant sessions as their own lines
+  - Pasted this month's and last month's page data into the Page Report
+  - Read the opportunity and priority of every page in the top 20
+  - Wrote one line of cause for every big change, or said it is not known yet
+  - Added annotations for updates, launches and site changes
+  - Reviewed last month's plan and carried over anything not done
+  - Typed next month's plan with owners and due dates
+  - Sent the report with the Dashboard and the executive summary first
+faq:
+  - q: Is this SEO report template really free?
+    a: "Yes. The Excel workbook, PDF guide, prompts and printable checklist are free to download and use for your own site and for clients, with no sign up."
+  - q: What should a monthly SEO report include?
+    a: "The results that matter to the business (key events, revenue or pipeline), the search numbers behind them (clicks, impressions, CTR, position, non branded clicks), AI visibility, the pages that won and lost, the why behind big changes and next month's plan."
+  - q: How do I report AI Overviews and AI Mode?
+    a: "Use Search Console's generative AI performance report. It shows impressions of links to your site in AI Overviews and AI Mode, and since 1 December 2026 clicks and CTR as well. Report them as their own lines next to organic clicks."
+  - q: How do I track traffic from ChatGPT?
+    a: "OpenAI says ChatGPT adds utm_source=chatgpt.com to referral links. In GA4, filter session source with a regular expression for AI assistants and record the sessions each month."
+  - q: Why is my CTR going down when impressions go up?
+    a: "Often because you appear for more queries, lower down or under AI answers. Ahrefs found a 34.5% drop in position one CTR when an AI Overview appeared. Read CTR next to impressions, AI feature clicks and key events, not on its own."
+  - q: Does the workbook work in Google Sheets?
+    a: "Yes. Upload the .xlsx file to Google Drive and open it with Google Sheets. Formulas, dropdowns and colours carry over. The charts may need a quick refresh."
+related: [content-refreshes, ai-overview-targeting, title-tag-optimization]
+reads:
+  - t: "Search Console performance report: 5 essential metrics"
+    url: /search-console-performance-report/
+  - t: "Search Console AI clicks now live for AI Overviews and AI Mode"
+    url: /search-console-ai-clicks-live/
+  - t: "GA4 events vs conversions: what's the difference?"
+    url: /ga4-events-vs-conversions-difference/
+tools:
+  - t: GA4 Regex Tester
+    url: /tools/analytics-tools/ga4-regex-tester/
+  - t: UTM Builder
+    url: /tools/analytics-tools/utm-builder/
+  - t: ROI Calculator
+    url: /tools/business-calculators/roi-calculator/
+sources:
+  - t: "Google Search Central Blog: A deep dive into Search Console performance data filtering and limits"
+    url: https://developers.google.com/search/blog/2022/10/performance-data-deep-dive
+  - t: "Google Search Console Help: Generative AI performance report"
+    url: https://support.google.com/webmasters/answer/16984139
+  - t: "Google Search Central Blog: Deeper insights into your Search generative AI and property group performance in Search Console"
+    url: https://developers.google.com/search/blog/2026/12/search-generative-ai-insights
+  - t: "Google Keyword: Build your audience and measure performance with new Search updates"
+    url: https://blog.google/products-and-platforms/products/search/discovery-updates-insights/
+  - t: "Google Analytics Help: Events and key events"
+    url: https://support.google.com/analytics/answer/13965727
+  - t: "OpenAI: Publishers and developers FAQ"
+    url: https://help.openai.com/en/articles/12627856-publishers-and-developers-faq

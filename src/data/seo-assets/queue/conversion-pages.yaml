@@ -1,0 +1,317 @@
+seoTitle: "Landing Page Checklist: 16 Checks, Fix Plan and Test Planner"
+h1: "Conversion Pages Kit: Landing Page Audit, Conversion Score, Fix Plan, A/B Test Planner and AI Prompts"
+focusKeyword: landing page checklist
+description: "Free landing page checklist in Excel: score every money page on 16 checks, find the biggest gap, size the extra sales and see if a page can be A/B tested."
+published: 2026-12-08
+updated: 2026-12-08
+time: About 2 hours to set up, then about 1 hour a month to update
+level: Beginner to advanced
+kit: true
+tabs: 10
+intro:
+  - "Most sites spend months winning traffic and minutes on the pages that turn it into sales and leads. This free <strong>landing page checklist</strong> is a complete working kit that scores every money page on 16 checks, names the one gap that costs the most, sizes the extra conversions at your own target rate and tells you whether the page has enough traffic for an A/B test or whether you should simply ship the fix."
+  - "It is built for search with AI answers on top. Visitors who click through from an AI answer or an AI Overview have often already compared options, so the page has to confirm the answer fast and offer one clear next step. The kit checks that too, with an answer block check and a Channels tab that compares AI assistant visitors with every other source."
+kitContents:
+  - t: "Excel workbook, 10 tabs"
+    d: "Page Audit (500 rows with 15 automatic columns plus 16 points lost columns), a Fix Plan that sorts itself, Test Planner with sample sizes, Channels, Dashboard with two charts, Settings, AI Prompts, Checklist and Sources. Opens in Excel and Google Sheets."
+  - t: "Worked demo inside"
+    d: "12 pages, 4 A/B tests and 7 traffic channels for a fictional home gym equipment shop, so you see every score, gap, fix, priority and sample size working."
+  - t: "16 checks with fixes"
+    d: "Message match, value proposition, one primary CTA, CTA wording, proof, price, objections, trust, form labels, mobile, tracking, answer block, form length and the three Core Web Vitals, each with a plain fix."
+  - t: "Full guide (PDF)"
+    d: "This complete guide as a printable PDF, to share with your marketing, design or development team."
+  - t: "23 AI prompts"
+    d: "Prompts to review pages, rewrite headlines and buttons, cut forms, answer objections, write answer blocks and plan tests, including a 5 prompt chained workflow."
+  - t: "Printable checklist"
+    d: "The monthly conversion page routine on one page."
+steps:
+  - t: Set your targets
+    d: "On Settings, set Today, your brand and domain, and your own target conversion rate and form field limit for each goal. Use your best month, not someone else's benchmark."
+  - t: Track the goal
+    d: "In GA4, mark the goal event of every money page as a key event: purchase, generate_lead, sign_up or your own form event."
+  - t: List your money pages
+    d: "Add every page that should sell or capture leads, with its type, goal, sessions and key events for the last full month and the value of one conversion."
+  - t: Check each page on a phone
+    d: "Answer the 12 Yes or No checks as a first time visitor would, count the form fields and add LCP, INP and CLS from PageSpeed Insights or Search Console."
+  - t: Work the Fix Plan
+    d: "Start at the top. Ship the fix for each page's biggest gap, then move to the next page."
+  - t: Test or fix
+    d: "Pages marked A/B test it go to the Test Planner. For pages marked Just fix it, ship the fix and compare the next month with this one."
+  - t: Review every month
+    d: "Refresh the numbers, read the Dashboard and the Channels tab, and log what each fix and test changed."
+sections:
+  - h: Landing pages in the AI search era
+    html: |
+      <p>AI answers change who arrives on your pages more than how many. Some visitors now land after an AI assistant or an AI Overview has already explained the options, so they come ready to decide. In June 2025 Ahrefs reported that, over 30 days, AI search visitors were only <a href="https://ahrefs.com/blog/ai-search-traffic-conversions-ahrefs/" target="_blank" rel="noopener">0.5% of its visitors but drove 12.1% of its signups</a>. In November 2025 Microsoft Clarity published a study of publisher and news sites titled <a href="https://clarity.microsoft.com/blog/ai-traffic-converts-at-3x-the-rate-of-other-channels/" target="_blank" rel="noopener">AI Traffic Converts at 3x the Rate of Other Channels</a>. It measured sign ups and subscriptions, and AI referrals were still under 1% of traffic. Neither is your data, so measure your own: the Channels tab does exactly that.</p>
+      <p>What this means for a money page is simple: confirm the answer in the first screen, show the price or the next step, prove it with real reviews and make the main button impossible to miss. Two checks in this kit exist for that reason: <strong>Message match</strong> (the headline repeats the promise that brought the visitor) and <strong>Answer block</strong> (a short block with the key specs, who it suits, the price and three quick answers).</p>
+      <p>Paid traffic asks for the same things. Google Ads describes <a href="https://support.google.com/google-ads/answer/1659694" target="_blank" rel="noopener">landing page experience</a> as its estimate of how relevant and useful your landing page will be to people who click your ad. Its advice to <a href="https://support.google.com/google-ads/answer/6238826" target="_blank" rel="noopener">optimize your ads and landing pages</a>: match the page to your ad and keywords, make it work well and load quickly on mobile, make it easy to navigate with important information near the top, and provide useful, original content such as real customer reviews.</p>
+  - h: What is inside the landing page workbook
+    html: |
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Tab</th><th>What it does</th><th>What you type</th></tr></thead>
+        <tbody>
+          <tr><td>Page Audit</td><td>Conversion rate, Conversion Score, grade, gaps found, biggest gap, fix first, Core Web Vitals, target rate, extra conversions and value, priority, weeks for a test, test or fix, data check, plus 16 points lost columns.</td><td>URL, page type, goal, sessions, key events, value per conversion, mobile share, 12 Yes or No checks, form fields, LCP, INP, CLS</td></tr>
+          <tr><td>Fix Plan</td><td>The top 40 pages by extra value a month, sorted automatically, with the fix for each.</td><td>Nothing</td></tr>
+          <tr><td>Test Planner</td><td>Baseline rate, sessions a week, visitors per variant, weeks needed, end date, observed lift and a verdict.</td><td>Test name, page, hypothesis, change, status, start date, result</td></tr>
+          <tr><td>Channels</td><td>Conversion rate, share of sessions and key events, and the rate versus the site average for every source.</td><td>Sessions and key events per channel</td></tr>
+          <tr><td>Dashboard</td><td>17 key numbers, pages failing each check, results by page type and two charts.</td><td>Nothing</td></tr>
+        </tbody>
+      </table></div>
+      <p>Yellow cells are inputs. Grey cells under green headers are formulas. Every weight, target and threshold sits on Settings.</p>
+  - h: How the Conversion Score works (worked example)
+    html: |
+      <p>In the demo, FitForge (a fictional home gym equipment shop) audits 12 money pages. Today on Settings is 8 December 2026. Each of the 16 checks carries a weight, and the weights add up to 100. The score is 100 minus the weights of the checks a page fails. A blank answer counts as a fail until you check it.</p>
+      <ul>
+        <li><strong>Adjustable dumbbells</strong> (product page): 60,000 sessions and 900 purchases a month, a <strong>1.50%</strong> conversion rate. It fails three checks: proof near the CTA (8), the answer block (4) and LCP at 3.4 seconds (4). Score <strong>84: grade B</strong>, <strong>3 gaps</strong>, biggest gap <strong>Proof near the CTA</strong>, and Core Web Vitals reads <strong>Fix: LCP</strong>.</li>
+        <li><strong>Home gym bundles</strong> (category page) fails 8 checks, including all three Core Web Vitals: score <strong>53: grade C</strong>, biggest gap <strong>Value proposition clear in the first screen</strong>.</li>
+        <li><strong>Smart rower</strong> fails only one check, the price hidden behind a "See options" button: score <strong>94: grade A</strong>, biggest gap <strong>Price or cost of the next step is clear</strong>.</li>
+        <li><strong>Contact</strong> fails 9 checks, and its form submit is not tracked: score <strong>43: Fix now</strong>, and the data check warns that key events were entered for a goal that is not tracked.</li>
+      </ul>
+      <p>Grades: A from 85, B from 70, C from 50, Fix now below. The weights and grades are kit assumptions on Settings.</p>
+  - h: The 16 checks and what good looks like
+    html: |
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Check</th><th>Weight</th><th>What good looks like</th></tr></thead>
+        <tbody>
+          <tr><td>Message match</td><td>10</td><td>The headline repeats the promise of the query, ad or AI answer that sent the visitor</td></tr>
+          <tr><td>Value proposition in the first screen</td><td>10</td><td>What it is, who it is for and why it is better, in one line</td></tr>
+          <tr><td>One primary CTA above the fold</td><td>10</td><td>One main button; everything else is a plain link</td></tr>
+          <tr><td>CTA says what happens next</td><td>5</td><td>"Get my free plan", not "Submit"</td></tr>
+          <tr><td>Proof near the CTA</td><td>8</td><td>Real reviews, a rating or a customer number beside the button</td></tr>
+          <tr><td>Price or cost clear</td><td>6</td><td>Price, financing or "free, no card needed" before the click</td></tr>
+          <tr><td>Objections answered</td><td>6</td><td>Delivery, returns, guarantee and real FAQs</td></tr>
+          <tr><td>Trust and contact</td><td>5</td><td>Phone or chat, address, secure payment marks</td></tr>
+          <tr><td>Labels above fields</td><td>4</td><td>Visible labels; placeholders only as examples</td></tr>
+          <tr><td>Works well on mobile</td><td>8</td><td>Big tap targets, nothing covering the button</td></tr>
+          <tr><td>Key event tracked</td><td>6</td><td>The goal is marked as a key event in GA4</td></tr>
+          <tr><td>Answer block</td><td>4</td><td>Key specs, who it suits, price and 3 quick answers near the top</td></tr>
+          <tr><td>Form fields within the limit</td><td>6</td><td>No more fields than the limit on Settings for the goal</td></tr>
+          <tr><td>LCP, INP, CLS good</td><td>4 each</td><td>Within Google's "good" limits (table below)</td></tr>
+        </tbody>
+      </table></div>
+      <p>The Nielsen Norman Group explains why <a href="https://www.nngroup.com/articles/form-design-placeholders/" target="_blank" rel="noopener">placeholders in form fields are harmful</a>: the hints "typically disappear when the user types in the field." That is why labels above fields is its own check.</p>
+  - h: Sizing the prize and the Fix Plan
+    html: |
+      <p>For every page the sheet takes the target rate for its goal from Settings, works out the extra conversions a month at that rate and multiplies them by the value of one conversion. Target rates in the demo are FitForge's own targets (purchase 2.5%, lead form 5%, demo or quote 3%, sign up 6%, add to cart 8%). They are assumptions, not industry benchmarks: use your own best month.</p>
+      <ul>
+        <li><strong>Adjustable dumbbells</strong>: 60,000 x 2.5% = 1,500 purchases at target, minus 900 today = <strong>600 extra a month</strong>. At 320 per order that is <strong>192,000 extra value a month: High priority</strong>.</li>
+        <li><strong>Home gym bundles</strong>: <strong>135 extra</strong> orders at 900 = <strong>121,500</strong>.</li>
+        <li><strong>Home gym design</strong> (quote requests worth 1,200 each): <strong>57,600</strong>, with the gap <strong>One primary CTA visible without scrolling</strong>: the only quote button sits at the bottom.</li>
+        <li><strong>Best home gym equipment</strong> (a blog post with product boxes): 1,875 extra add to carts at 12 each = 22,500, <strong>Medium</strong>.</li>
+        <li><strong>Folding treadmill</strong> already beats its target: <strong>Keep: at or above target</strong>.</li>
+      </ul>
+      <p>The Fix Plan sorts every page by extra value, so in the demo it opens with the dumbbells, then the bundles, then the design service. High starts at 25,000 a month and Medium at 5,000 on Settings; change both to fit your business.</p>
+  - h: Test it or just fix it?
+    html: |
+      <p>An A/B test only helps when the page has enough visitors to show a real difference. The sheet uses the standard two proportion sample size formula with the settings you choose: 95% confidence, 80% power and a smallest lift worth finding of 20% (all on Settings).</p>
+      <ul>
+        <li><strong>Adjustable dumbbells</strong>: baseline 1.50%, so the test must detect 1.80%. That needs <strong>28,301 visitors per variant</strong>. At 13,846 sessions a week (60,000 x 12 / 52) both variants fill in about 4.1 weeks, so the verdict is <strong>A/B test it: about 5 weeks</strong>. The running test "Reviews next to Add to cart" started on 30 November and reads <strong>Running: read it on 04 Jan 2027</strong>.</li>
+        <li><strong>Free workout plan</strong>: <strong>Just fix it: a test needs 21 weeks</strong>. Cutting the form from 9 fields to the 5 field limit is a known good change; ship it and compare months.</li>
+        <li><strong>Home gym design</strong>: a test would need <strong>155 weeks</strong>. Just put the quote button in the first screen.</li>
+        <li><strong>Smart rower</strong>: a past test of a bolder change (30% smallest lift, 9,795 visitors per variant, 13 weeks) showed the price above the fold and won with a <strong>30% lift</strong>: <strong>Ship the variant and log what you learned</strong>.</li>
+      </ul>
+      <p>Most pages on most sites are in the Just fix it group. That is normal. Fix by good practice, and save tests for pages with real traffic. Check any number with our free <a href="/tools/analytics-tools/ab-test-sample-size-calculator/">A/B test sample size calculator</a>.</p>
+  - h: Core Web Vitals limits
+    html: |
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Metric</th><th>What it measures</th><th>Good</th></tr></thead>
+        <tbody>
+          <tr><td>LCP (Largest Contentful Paint)</td><td>Loading: when the main content shows</td><td>2.5 seconds or less</td></tr>
+          <tr><td>INP (Interaction to Next Paint)</td><td>Responsiveness to taps, clicks and typing</td><td>200 milliseconds or less</td></tr>
+          <tr><td>CLS (Cumulative Layout Shift)</td><td>Visual stability: how much the page jumps</td><td>0.1 or less</td></tr>
+        </tbody>
+      </table></div>
+      <p>The limits come from Google's <a href="https://web.dev/articles/vitals" target="_blank" rel="noopener">Web Vitals guide</a>, which checks each one at the 75th percentile of page loads, on mobile and desktop separately. Google Search Central also explains <a href="https://developers.google.com/search/docs/appearance/core-web-vitals" target="_blank" rel="noopener">Core Web Vitals and Google search results</a>. In the demo, 4 pages fail at least one of them, and the club sign up page fails all three on a phone where a cookie banner also covers the button. Our <a href="/resources/seo-aeo-assets/site-speed-wins/">Site Speed Wins Kit</a> turns each failing metric into fixes.</p>
+  - h: Tracking, channels and AI visitors
+    html: |
+      <p>You cannot improve a page you cannot measure. In GA4 you <a href="https://support.google.com/analytics/answer/13128484" target="_blank" rel="noopener">mark an event as a key event</a>, and then you can report on it. Google Ads can also create conversions based on your GA4 key events. The demo contact page has no tracked submit, so its score drops and its data check warns you. Our guide to <a href="/ga4-events-vs-conversions-difference/">GA4 events vs conversions</a> explains the difference.</p>
+      <p>The Channels tab compares each source with the site average. In the demo (illustrative numbers), AI assistant visitors convert at <strong>4.0%</strong> against a site average of 1.73%, which is <strong>2.3x</strong>, while social converts well below average. GA4 now has an <a href="https://support.google.com/analytics/answer/9756891" target="_blank" rel="noopener">AI Assistant channel</a> in its default channel group, for visits from sources like ChatGPT, Gemini, Deepseek, Copilot or Grok. It does not include Google's AI Overviews or AI Mode. Check Referral too, for assistants GA4 does not yet recognise, and judge the rate over a quarter because small numbers swing.</p>
+  - h: Page Audit columns, one by one
+    html: |
+      <ul>
+        <li><strong>Page type and Primary goal</strong>: the goal picks the target rate and the form field limit from Settings.</li>
+        <li><strong>Sessions and Key events</strong>: the same full month from GA4 for every row.</li>
+        <li><strong>Value per conversion</strong>: average order value, or what a lead is worth to you (an estimate is fine; write how you got it in Notes).</li>
+        <li><strong>The 12 Yes or No checks</strong>: answer on a phone. Labels above fields also accepts "No form".</li>
+        <li><strong>Form fields</strong>: every field a visitor must fill on that page; 0 if there is no form.</li>
+        <li><strong>LCP, INP and CLS</strong>: field data from PageSpeed Insights or the Search Console Core Web Vitals report.</li>
+        <li><strong>Points lost columns</strong>: one per check, so you can see exactly where each score went. The biggest one becomes the biggest gap.</li>
+      </ul>
+  - h: Your first 30 days with this kit
+    html: |
+      <ul>
+        <li><strong>Week 1: measure.</strong> Mark every goal as a key event in GA4, list your 10 to 30 money pages and fill sessions, key events and value.</li>
+        <li><strong>Week 2: audit.</strong> Answer the checks on a phone, add form fields and Core Web Vitals, and clear every data check.</li>
+        <li><strong>Week 3: fix.</strong> Ship the biggest gap fix on the top 5 pages of the Fix Plan.</li>
+        <li><strong>Week 4: test and learn.</strong> Start one A/B test on a page marked A/B test it, fill the Channels tab and write down what changed.</li>
+      </ul>
+      <p>Getting the right visitors to the right page matters as much as the page itself: our <a href="/resources/seo-aeo-assets/search-intent/">Search Intent Kit</a> helps with message match, and our <a href="/conversion-rate-optimization/">conversion rate optimization tips</a> cover the wider process.</p>
+  - h: The chained prompt workflow (from a page to a test brief)
+    html: |
+      <p>Prompts 19 to 23 below are designed to run in order in one AI chat:</p>
+      <ol>
+        <li><strong>Brief the assistant</strong> on the page, its goal, its visitors and your rules.</li>
+        <li><strong>Review the page</strong> against the 16 checks using the text you paste.</li>
+        <li><strong>Rewrite the first screen</strong>: headline, value line and button.</li>
+        <li><strong>Fix the rest</strong>: proof, objections, form and answer block.</li>
+        <li><strong>Write the test brief</strong> with the hypothesis and what to measure.</li>
+      </ol>
+      <p>Never let the assistant invent reviews, ratings, customer numbers or guarantees. Every claim on a page must be true and checkable.</p>
+  - h: Landing page mistakes to avoid
+    html: |
+      <ul>
+        <li><strong>Several equal buttons.</strong> Pick one primary action per page.</li>
+        <li><strong>A headline that changes the promise.</strong> If the ad says 40% off, the page cannot say up to 30%.</li>
+        <li><strong>Long forms "just in case".</strong> Ask for the rest after the first conversion.</li>
+        <li><strong>Copying someone else's conversion rate.</strong> Set targets from your own best month.</li>
+        <li><strong>Testing pages without traffic.</strong> A 155 week test is not a test. Just fix it.</li>
+        <li><strong>Stopping tests early.</strong> Read the result on the end date, not when it first looks good.</li>
+      </ul>
+prompts:
+  - t: Review a landing page
+    p: |
+      Here is the text of my landing page for [product or offer], in order from the top: [paste]. The goal is [purchase, lead, sign up].
+      Visitors come from [search query, ad text or AI answer]. Check it against these points: message match, value proposition, one primary
+      CTA, CTA wording, proof, price, objections, trust, mobile, answer block. List what is missing, most important first.
+  - t: Check message match
+    p: |
+      The visitor searched or clicked on: "[query or ad text]". My page headline and first paragraph are: [paste]. Does the page repeat
+      the same promise in the first screen? Suggest 3 headlines that do, under 10 words each, without exaggerating.
+  - t: Write a value proposition
+    p: |
+      Product: [what it is]. For: [who]. Better because: [real differences]. Write 5 one line value propositions under 15 words each.
+      No claims I cannot prove.
+  - t: Rewrite the main button
+    p: |
+      My main button says "[current text]" and leads to [what happens next]. Write 8 button labels that say what the visitor gets, under 5
+      words each, for [audience].
+  - t: Place proof near the CTA
+    p: |
+      Here are my real reviews, ratings and numbers: [paste]. Pick the 3 that best answer the doubts of someone about to [buy, sign up] and
+      write a short proof block to sit next to the button. Do not change the wording of any review.
+  - t: Answer objections
+    p: |
+      Here are customer questions from support, reviews and sales calls: [paste]. Group them into the 6 biggest objections and write a short,
+      honest answer for each, using only these facts: [delivery, returns, guarantee, pricing].
+  - t: Write an answer block
+    p: |
+      Write a short answer first block for the top of [page], for visitors who arrive from search or an AI answer: key specs, who it suits,
+      price, and 3 quick questions with one line answers. Facts: [paste]. Under 120 words.
+  - t: Cut a form
+    p: |
+      My [lead, sign up, quote] form asks for: [list fields]. Which fields do I need for the first conversion, and which can I ask later?
+      Give the shortest form and say what each removed field costs us.
+  - t: Write field labels and errors
+    p: |
+      For these form fields: [list], write a clear label, a short example (not a placeholder only label) and a helpful error message for each.
+  - t: Mobile review
+    p: |
+      Here is a description or screenshot text of my page on a phone: [paste]. List anything that hides or delays the main button: pop ups,
+      banners, long intros, small tap targets. Suggest the fix for each.
+  - t: Explain a Core Web Vitals problem
+    p: |
+      PageSpeed Insights shows LCP [x] s, INP [y] ms and CLS [z] for [page]. The main element is [image or text]. Explain in plain words what
+      each number means for a visitor and list the 5 most likely fixes, most effective first.
+  - t: Write a test hypothesis
+    p: |
+      Page: [URL], goal: [goal], baseline conversion rate: [x%]. Biggest gap: [gap]. Write a test hypothesis in the form "Because we saw
+      [evidence], we believe [change] will [result] for [visitors]. We will know when [metric] changes by [amount]."
+  - t: Read a test result
+    p: |
+      Test on [page]: original [visitors, conversions], variant [visitors, conversions], planned sample [n per variant], ran [weeks]. Is the
+      result reliable? Explain in plain words and say whether to ship, keep or retest.
+  - t: Compare AI visitors with others
+    p: |
+      Here are my GA4 sessions and key events by channel for last quarter: [paste]. Which channels convert above and below average? What might
+      visitors from AI assistants expect from the page that others do not? Suggest 3 page changes for them.
+  - t: Rewrite a blog post call to action
+    p: |
+      This blog post ranks for [query] and links to [product]: [paste the section with the offer]. Rewrite the offer block so it fits the
+      reader's question, with one clear button, under 80 words.
+  - t: Fix a category page
+    p: |
+      My category page for [category] lists [number] products with this intro: [paste]. Write a first screen that tells shoppers who each
+      option suits and how to choose, plus one button to the best seller. Under 100 words.
+  - t: Write a pricing explainer
+    p: |
+      Our price is [price] with [financing, plans, delivery cost]. Write a short, honest pricing block that answers "how much will I really
+      pay?" before the click.
+  - t: Monthly conversion report
+    p: |
+      Here are this month's Dashboard numbers and the top 10 Fix Plan rows: [paste]. Write a 6 sentence update: what changed, which fixes
+      shipped, what the tests say, and the plan for next month.
+  - t: "Workflow 1 of 5: brief the assistant"
+    p: |
+      You are my conversion page assistant. Page: [URL], goal: [goal], visitors: [who and from where], offer: [what], facts I can use:
+      [reviews, prices, guarantees]. Rules: never invent reviews, numbers or guarantees; keep my brand voice: [voice]. Confirm, then wait.
+  - t: "Workflow 2 of 5: review the page"
+    p: |
+      Here is the page text in order: [paste]. Review it against the 16 checks: message match, value proposition, one primary CTA, CTA
+      wording, proof, price, objections, trust, labels, mobile, tracking, answer block, form length, LCP, INP, CLS. Mark each pass, fail or unknown.
+  - t: "Workflow 3 of 5: rewrite the first screen"
+    p: |
+      Rewrite the first screen: a headline that matches "[query or ad]", a one line value proposition, a proof line and one button label.
+      Give 3 versions.
+  - t: "Workflow 4 of 5: fix the rest"
+    p: |
+      Now write the proof block, the objections block, the answer block and the shortest form for this page, using only the facts from step 1.
+  - t: "Workflow 5 of 5: write the test brief"
+    p: |
+      Write a test brief: hypothesis, the one change to test, the main metric (the key event), the baseline rate [x%], the visitors per variant
+      [n] and the planned end date [date]. Add what we will do if it wins, loses or is inconclusive.
+checklist:
+  - Set Today, brand, domain and your own goal targets and form field limits on Settings
+  - Marked the goal of every money page as a key event in GA4
+  - Listed every page that should sell or capture leads
+  - Filled sessions, key events and value per conversion for the same full month
+  - Answered all 12 Yes or No checks on a phone for every page
+  - Counted form fields and added LCP, INP and CLS for every page
+  - Cleared every data check message
+  - Fixed the biggest gap on the top 5 pages of the Fix Plan
+  - Made sure every headline matches the query, ad or answer that brings visitors
+  - Put proof and the price next to the main button
+  - Cut every form field you do not need for the first conversion
+  - Started A/B tests only on pages marked A/B test it, and let them run to the end date
+  - Filled the Channels tab and checked how AI assistant visitors convert
+  - Reviewed the Dashboard and logged what changed this month
+faq:
+  - q: Is this landing page checklist really free?
+    a: "Yes. The Excel workbook, PDF guide, prompts and printable checklist are free to download and use for your own site and for clients, with no sign up."
+  - q: What is a good conversion rate?
+    a: "The one that beats your own last month. Rates depend on the goal, the price, the traffic and the market, so the kit asks you to set your own target per goal on Settings instead of copying a benchmark."
+  - q: How many visitors do I need for an A/B test?
+    a: "It depends on your conversion rate and the smallest lift you care about. In the demo, a page converting at 1.5% needs 28,301 visitors per variant to detect a 20% lift at 95% confidence and 80% power. The sheet works it out for every page."
+  - q: Do Core Web Vitals affect conversions?
+    a: "They measure what visitors feel: how fast the main content shows, how fast the page reacts and how much it jumps. Google treats LCP up to 2.5 seconds, INP up to 200 milliseconds and CLS up to 0.1 as good. Slow, jumpy pages make every other fix work harder."
+  - q: How do I see AI assistant visitors in GA4?
+    a: "Look at the AI Assistant channel in GA4's default channel group, which covers visits from sources like ChatGPT, Gemini and Copilot. Check Referral too for assistants it does not recognise. Then copy the sessions and key events into the Channels tab."
+  - q: Does the workbook work in Google Sheets?
+    a: "Yes. Upload the .xlsx file to Google Drive and open it with Google Sheets. Formulas, dropdowns and colours carry over. The charts may need a quick refresh."
+related: [site-speed-wins, on-page-seo, search-intent]
+reads:
+  - t: "Conversion rate optimization: 7 proven CRO tips"
+    url: /conversion-rate-optimization/
+  - t: "GA4 events vs conversions: what is the difference?"
+    url: /ga4-events-vs-conversions-difference/
+  - t: "How to improve mobile page speed"
+    url: /how-to-improve-mobile-page-speed/
+tools:
+  - t: A/B Test Sample Size Calculator
+    url: /tools/analytics-tools/ab-test-sample-size-calculator/
+  - t: GA4 Event Generator
+    url: /tools/analytics-tools/ga4-event-generator/
+  - t: Headline Analyzer
+    url: /tools/content-writing-tools/headline-analyzer/
+sources:
+  - t: "web.dev: Web Vitals (good thresholds and the 75th percentile)"
+    url: https://web.dev/articles/vitals
+  - t: "Google Ads Help: Optimize your ads and landing pages"
+    url: https://support.google.com/google-ads/answer/6238826
+  - t: "Google Analytics Help: Mark events as key events"
+    url: https://support.google.com/analytics/answer/13128484
+  - t: "Google Analytics Help: Default channel group (AI Assistant channel)"
+    url: https://support.google.com/analytics/answer/9756891
+  - t: "Ahrefs: Does AI search traffic convert better than traditional search?"
+    url: https://ahrefs.com/blog/ai-search-traffic-conversions-ahrefs/
+  - t: "Microsoft Clarity: AI traffic converts at 3x the rate of other channels (study)"
+    url: https://clarity.microsoft.com/blog/ai-traffic-converts-at-3x-the-rate-of-other-channels/

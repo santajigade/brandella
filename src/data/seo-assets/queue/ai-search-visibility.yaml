@@ -1,0 +1,331 @@
+seoTitle: "AI Visibility Tracker: Free Weekly AI Search Scorecard"
+h1: "AI Search Visibility Kit: Answer Log, Weekly Scorecard, Share of Voice, AI Traffic and AI Prompts"
+focusKeyword: AI visibility tracker
+description: "Free AI visibility tracker in Excel: log AI answers, score mentions and citations, track share of voice against rivals and see when a change is real."
+published: 2026-12-09
+updated: 2026-12-09
+time: About 2 hours to set up, then about 1 hour a week to run and log the prompts
+level: Beginner to advanced
+kit: true
+tabs: 11
+intro:
+  - "Everyone wants to know whether ChatGPT, Google AI Mode, Perplexity and the rest recommend their brand. Most teams check a few prompts by hand, see a different answer every time and give up. This free <strong>AI visibility tracker</strong> turns those checks into one weekly number you can trust: an AI Visibility Index built from many answers, with share of voice against your rivals, citations, accuracy and your AI traffic next to it."
+  - "It is built for how AI answers really behave. Answers change from run to run, so the kit never judges a single answer. It scores every answer the same way, rolls them up by week, prompt and assistant, and only calls a change real when it is bigger than normal week to week noise. Then it tells you what to fix first."
+kitContents:
+  - t: "Excel workbook, 11 tabs"
+    d: "Prompt Set (100 rows), Answer Log (500 rows with 11 automatic columns), Weekly Scorecard (12 weeks), AI Traffic, an Action Plan that sorts itself plus a fix tracker, Dashboard with two charts, Settings, AI Prompts, Checklist and Sources. Opens in Excel and Google Sheets."
+  - t: "Worked demo inside"
+    d: "8 prompts, 3 assistants, 106 logged answers over 5 weeks and 5 weeks of traffic for a fictional meal kit brand and 3 fictional rivals, so you see every score, rate and status working."
+  - t: "A clear rule for real change"
+    d: "A week only counts when it has enough answers, and a change only counts when it beats the noise level you set. No more reacting to one odd answer."
+  - t: "Full guide (PDF)"
+    d: "This complete guide as a printable PDF, to share with your team, boss or client."
+  - t: "24 AI prompts"
+    d: "Prompts to build the prompt set, read answers, spot wrong facts, explain changes and write the weekly report, including a 5 prompt chained workflow."
+  - t: "Printable checklist"
+    d: "The weekly AI visibility routine on one page."
+steps:
+  - t: Set your brand and rivals
+    d: "On Settings, type your brand, another way people write it, your domain, Today and 3 rivals exactly as they appear in AI answers."
+  - t: Build a stable prompt set
+    d: "On the Prompt Set, write 20 to 50 prompts the way customers ask, mostly without your brand name. Give each a topic, a stage and a weight from 1 to 3."
+  - t: Run the prompts every week
+    d: "Run each prompt in each assistant you track, in a fresh chat, logged out or in a private window. Same prompts, same assistants, same day each week."
+  - t: Log every answer
+    d: "One row per answer: paste the brands it names in order, mark whether your site is cited, the tone and whether the facts about you are right."
+  - t: Add your AI traffic
+    d: "On AI Traffic, add the week's AI referral sessions from GA4, AI clicks and impressions from Search Console and AI citations from Bing Webmaster Tools."
+  - t: Read the scorecard
+    d: "Look at the AI Visibility Index, share of voice and the change status. Act only on Real rise or Real drop, never on a single answer."
+  - t: Fix and retest
+    d: "Work the Action Plan from the top. Log each fix in the fix tracker and retest on the date it shows."
+sections:
+  - h: Why AI visibility needs a tracker, not a spot check
+    html: |
+      <p>For a study published in January 2026, SparkToro and Gumshoe.ai asked 600 volunteers to run 12 brand recommendation prompts through ChatGPT, Claude and Google's AI, <a href="https://sparktoro.com/blog/new-research-ais-are-highly-inconsistent-when-recommending-brands-or-products-marketers-should-take-care-when-tracking-ai-visibility/" target="_blank" rel="noopener">2,961 runs in all</a>. They found less than a 1 in 100 chance of the same list of brands in any two answers from ChatGPT or Google's AI, and closer to 1 in 1,000 for the same list in the same order. Their conclusion: a ranking position in AI answers means very little, but visibility percent (how often a brand appears) across many prompts run many times is a reasonable metric.</p>
+      <p>A <a href="https://www.conductor.com/academy/ai-recommendation-consistency-analysis/" target="_blank" rel="noopener">Conductor study</a> of 14,000 API calls across ChatGPT, Perplexity, Claude and Gemini found that consistency also depends on the kind of prompt: brand overlap between runs was 63 percent for comparison prompts and 40 percent for purchase prompts. Conductor recommends tracking by intent and by engine separately.</p>
+      <p>That is exactly how this tracker works. It scores every answer the same way, averages many answers into a weekly <strong>AI Visibility Index</strong>, splits results by prompt and by assistant, and refuses to call a change real until a week has enough answers and the move beats the noise level you set.</p>
+  - h: What the platforms show you, and what they do not
+    html: |
+      <ul>
+        <li><strong>Google Search Console.</strong> The <a href="https://support.google.com/webmasters/answer/16984139" target="_blank" rel="noopener">generative AI performance report</a> shows impressions of links to your site in AI Overviews and AI Mode by page, country, device and date. Since 1 December 2026 it also shows clicks and CTR, as <a href="https://blog.google/products-and-platforms/products/search/discovery-updates-insights/" target="_blank" rel="noopener">Google announced</a>. The report has no query view. Google says query groups, which sort searches into topics and show how often you appear in AI features for each, are rolling out over the coming weeks. Our news story on <a href="/search-console-ai-clicks-live/">Search Console AI clicks</a> explains the details.</li>
+        <li><strong>Bing Webmaster Tools.</strong> The <a href="https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview" target="_blank" rel="noopener">AI Performance report</a> (February 2026) shows how often your pages are cited in Microsoft Copilot, Bing AI summaries and select partners, which pages, and a sample of grounding queries. In <a href="https://blogs.bing.com/search/June-2026/New-AI-Visibility-Insights-in-Bing-Webmaster-Tools-Intents-Topics-Citation-Share-Compare" target="_blank" rel="noopener">June 2026</a> Bing added intents, topics, citation share and period comparison.</li>
+        <li><strong>ChatGPT.</strong> OpenAI's <a href="https://help.openai.com/en-us/articles/12627856-publishers-and-developers-faq" target="_blank" rel="noopener">publisher FAQ</a> says any public site can appear in ChatGPT search if it does not block OAI-SearchBot, and that ChatGPT adds <code>utm_source=chatgpt.com</code> to referral links, so that traffic shows in your analytics.</li>
+      </ul>
+      <p>None of these tells you whether an assistant <strong>names</strong> you when it does not link, how it describes you, or which rivals it recommends instead. The Answer Log fills that gap, and the AI Traffic tab puts the platform numbers next to it.</p>
+  - h: What is inside the AI visibility tracker
+    html: |
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Tab</th><th>What it does</th><th>What you type</th></tr></thead>
+        <tbody>
+          <tr><td>Prompt Set</td><td>Answers logged, answers this week, mention rate, score this week and last week, change, open issues and next action per prompt.</td><td>Prompt ID, prompt, topic, stage, branded or not, weight, target page</td></tr>
+          <tr><td>Answer Log</td><td>Prompt, weight, mentioned, position, rivals named, first named, Answer Score, weighted score, issue, issue key and a data check.</td><td>Week, prompt ID, assistant, run, brands named in order, cited, sources, rival sources, tone, facts, wrong claim</td></tr>
+          <tr><td>Weekly Scorecard</td><td>12 weeks of answers, reliability, AI Visibility Index, level, change, change status, mention, citation and named first rates, share of voice, negatives, wrong facts and answers naming each rival.</td><td>Nothing</td></tr>
+          <tr><td>AI Traffic</td><td>Total AI sessions, change, key event rate, Search Console AI CTR, the index and a plain reading of the two together.</td><td>Weekly numbers from GA4, Search Console and Bing</td></tr>
+          <tr><td>Action Plan</td><td>The top 40 issues from the last 2 weeks, sorted by priority and prompt weight, plus a fix tracker with retest dates.</td><td>Fixes, owners and dates</td></tr>
+          <tr><td>Dashboard</td><td>17 key numbers, results by assistant, share of voice and two charts.</td><td>Nothing</td></tr>
+        </tbody>
+      </table></div>
+      <p>Yellow cells are inputs. Grey cells under green headers are formulas. Every weight, point and threshold sits on Settings.</p>
+  - h: How the Answer Score works (worked example)
+    html: |
+      <p>In the demo, Saffron Table (a fictional meal kit brand) tracks 8 prompts in ChatGPT, Google AI Mode and Perplexity against 3 fictional rivals: DinnerDrop, HerbCrate and FreshFork. Today on Settings is 9 December 2026, so this week starts on 7 December.</p>
+      <p>Every answer gets an <strong>Answer Score</strong> from 0 to 100: named in the answer 40, position 20 (named first earns it all, 2nd or 3rd earns 60 percent, 4th or later 25 percent), your site cited as a source 25, and tone 15 (positive all, neutral half, negative none). Then the score is multiplied by a facts factor: 1 when correct, 0.75 when partly wrong, 0.5 when wrong.</p>
+      <ul>
+        <li><strong>P02 in ChatGPT</strong> ("cheapest meal kit with vegetarian options") names "Saffron Table, DinnerDrop", cites saffrontable.example and is positive: 40 + 20 + 25 + 15 = <strong>100</strong>.</li>
+        <li><strong>P02 in Perplexity</strong> names Saffron Table third, cited and positive: 40 + 12 + 25 + 15 = <strong>92</strong>.</li>
+        <li><strong>P02 in Google AI Mode</strong> names it second but does not cite the site: 40 + 12 + 0 + 15 = <strong>67</strong>, and the issue reads <strong>Named but not cited</strong>.</li>
+        <li><strong>P06 in Google AI Mode</strong> ("is Saffron Table worth it") names it first but says there is no vegetarian plan, which is wrong: (40 + 20 + 0 + 7.5) x 0.5 = 33.75, so <strong>34</strong>, and the issue reads <strong>Fix: wrong fact</strong>.</li>
+        <li><strong>P01 in Perplexity</strong> names DinnerDrop and FreshFork but not Saffron Table: <strong>0</strong>, with <strong>Missing: rivals named, you are not</strong> and First named <strong>DinnerDrop</strong>.</li>
+      </ul>
+      <p>The weights, points and factors are kit assumptions on Settings. No AI company publishes a visibility score.</p>
+  - h: The weekly AI Visibility Index and when a change is real
+    html: |
+      <p>The index for a week is the average Answer Score, weighted by prompt weight, so a prompt close to a sale (weight 3) counts three times as much as early research (weight 1). Two rules on Settings stop you chasing noise: a week counts as reliable only with at least <strong>20 answers</strong>, and a change counts as real only when the index moves at least <strong>5 points</strong>. Both are kit assumptions you can change.</p>
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Week of</th><th>Answers</th><th>Index</th><th>Change</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td>9 Nov 2026</td><td>10</td><td>31.2</td><td></td><td>First week of data (too few answers)</td></tr>
+          <tr><td>16 Nov 2026</td><td>24</td><td>43.2</td><td>+12.0</td><td>Too few answers to judge (last week had only 10)</td></tr>
+          <tr><td>23 Nov 2026</td><td>24</td><td>46.7</td><td>+3.5</td><td>Within normal noise</td></tr>
+          <tr><td>30 Nov 2026</td><td>24</td><td>48.2</td><td>+1.5</td><td>Within normal noise</td></tr>
+          <tr><td>7 Dec 2026</td><td>24</td><td>65.6</td><td>+17.4</td><td>Real rise, level Leader</td></tr>
+        </tbody>
+      </table></div>
+      <p>This week 19 of 24 answers named Saffron Table (<strong>79% mention rate</strong>), 12 cited its site (<strong>50% citation rate</strong>) and 6 named it first (<strong>25%</strong>). Levels: Leader from 50, Visible from 25, Weak below 25, all editable.</p>
+  - h: Share of voice against your rivals
+    html: |
+      <p>Share of voice counts answers that name each brand. This week Saffron Table was named in 19 answers, DinnerDrop in 20, HerbCrate in 16 and FreshFork in 11, so Saffron Table's share is 19 of 66, or <strong>29%</strong>. DinnerDrop still appears in one more answer, which is the gap to close.</p>
+      <p>Use unbranded prompts as the baseline. A prompt that contains your brand name will nearly always mention you, so it says little about visibility and a lot about <strong>accuracy</strong>. That is why P03 and P06 are marked "Names your brand?: Yes" on the Prompt Set, and why P06 is where the wrong fact turned up. For finding the sources behind rival mentions, use the <a href="/resources/seo-aeo-assets/citation-opportunities/">Citation Opportunities Kit</a>.</p>
+  - h: Results by prompt and by assistant
+    html: |
+      <ul>
+        <li><strong>P02</strong> scored 86 this week against 33 last week, a change of <strong>+53</strong>: <strong>Rising: keep the page fresh</strong>. The fix tracker shows the old price was corrected on 20 November and marked Fixed at the 4 December retest. One week does not prove the fix caused the rise, so keep watching it.</li>
+        <li><strong>P08</strong> fell from 64 to 48 (<strong>-16</strong>): <strong>Dropped: check what the answers now cite</strong>.</li>
+        <li><strong>P06</strong> has an open wrong fact: <strong>Fix the wrong fact or negative answer first</strong>.</li>
+      </ul>
+      <p>On the Dashboard, ChatGPT moved from 33.6 to 77.9 this week. That looks dramatic, but it rests on only 8 answers per assistant, so read it as a hint, not a result. Run more prompts or more runs per week before you act on one assistant. Our article on <a href="/how-chatgpt-chooses-websites-for-answers/">how ChatGPT chooses websites for its answers</a> explains where those answers come from.</p>
+  - h: Reading visibility and traffic together
+    html: |
+      <p>The AI Traffic tab puts the index next to real visits. In the demo, AI sessions in GA4 rose from 212 to 246 (<strong>+16%</strong>) while the index rose 17.4 points, so the reading is <strong>Visibility and visits both up</strong>. Search Console shows 93 AI clicks from 6,100 AI impressions, an AI CTR of <strong>1.5%</strong>, and 13 key events came from 246 AI sessions (<strong>5.3%</strong>). All traffic numbers in the demo are illustrative.</p>
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Index</th><th>AI sessions</th><th>Reading</th></tr></thead>
+        <tbody>
+          <tr><td>Real rise</td><td>Up</td><td>Visibility and visits both up</td></tr>
+          <tr><td>Real rise</td><td>Flat or down</td><td>Seen more, visited less: give people a reason to click</td></tr>
+          <tr><td>Real drop</td><td>Up</td><td>Visits up while visibility fell: check which assistants and pages send them</td></tr>
+          <tr><td>Real drop</td><td>Down</td><td>Both down: start with the Action Plan</td></tr>
+        </tbody>
+      </table></div>
+      <p>To count AI sessions in GA4, build an exploration filtered on session source with a regex such as <code>chatgpt\.com|perplexity\.ai|gemini\.google\.com|copilot\.microsoft\.com|claude\.ai</code>, then check your own referral list for others. Test it first with our <a href="/tools/analytics-tools/ga4-regex-tester/">GA4 regex tester</a>.</p>
+  - h: Column by column guide to the Answer Log
+    html: |
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Column</th><th>What to enter or what it shows</th></tr></thead>
+        <tbody>
+          <tr><td>Week of (Monday)</td><td>The Monday of the week you ran the prompt. The data check flags any other day.</td></tr>
+          <tr><td>Prompt ID, Assistant, Run</td><td>Which prompt, which assistant from Settings, and the run number if you run a prompt more than once a week.</td></tr>
+          <tr><td>Brands named, in order</td><td>Every brand in the answer, separated by commas, in the order they appear. The sheet finds you, your position, the rivals and the first name.</td></tr>
+          <tr><td>Your site cited?</td><td>Yes when a link or source card points to your domain.</td></tr>
+          <tr><td>Sources cited in total, Rival sites cited</td><td>How many sources the answer lists, and how many are rival domains.</td></tr>
+          <tr><td>Tone about you, Facts about you</td><td>Positive, Neutral, Negative or Not mentioned; Correct, Partly wrong, Wrong, Not checked or Not mentioned.</td></tr>
+          <tr><td>Wrong or odd claim</td><td>The exact claim to fix. It appears on the Action Plan.</td></tr>
+          <tr><td>Answer Score, Weighted score</td><td>The 0 to 100 score and the score times the prompt weight.</td></tr>
+          <tr><td>Issue</td><td>Fix: wrong fact, Negative tone, Missing: rivals named, you are not, Named but not cited, or OK.</td></tr>
+        </tbody>
+      </table></div>
+  - h: Issues, priorities and what to do
+    html: |
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Issue</th><th>Priority</th><th>What to do</th></tr></thead>
+        <tbody>
+          <tr><td>Fix: wrong fact</td><td>1</td><td>Correct the fact on your own pages and on the third party pages the answer cites, then retest.</td></tr>
+          <tr><td>Negative tone</td><td>1</td><td>Read the cited sources, fix the real problem, reply to reviews, then retest.</td></tr>
+          <tr><td>Missing: rivals named, you are not</td><td>2</td><td>Improve the page that answers the prompt and earn mentions on the sites the answer trusts.</td></tr>
+          <tr><td>Named but not cited</td><td>3</td><td>Check that one page answers the prompt clearly and that crawlers can reach it.</td></tr>
+        </tbody>
+      </table></div>
+      <p>In the demo, the Action Plan puts the P06 wrong fact in Google AI Mode first ("Says there is no vegetarian plan"), then the missing answers on P01, the weight 3 prompt. There are 26 open items in the last 2 weeks. Google says its AI features are <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" target="_blank" rel="noopener">"rooted in our core Search ranking and quality systems"</a>, so the fixes are ordinary good SEO: clear, correct pages that crawlers can reach, and mentions on trusted sites.</p>
+  - h: Your first 30 days with this kit
+    html: |
+      <ul>
+        <li><strong>Week 1: the set.</strong> Write 20 to 50 prompts from sales calls, support questions, Search Console queries and Bing grounding queries. Weight them. Our <a href="/resources/seo-aeo-assets/aeo-prompt-library/">AEO Prompt Library Kit</a> helps you build a big library; pick a stable subset to track here.</li>
+        <li><strong>Week 2: the baseline.</strong> Run every prompt in each assistant and log every answer. Add the week's AI traffic.</li>
+        <li><strong>Week 3: the fixes.</strong> Fix every wrong fact and negative answer first. Log each fix with its date.</li>
+        <li><strong>Week 4: the first comparison.</strong> Run the same set again. Read the change status, the prompt changes and the traffic reading, and send the first weekly report.</li>
+      </ul>
+      <p>For Google's own advice on being included, read <a href="/google-ai-search-visibility-tips/">Google's 5 ways to be heard in AI search</a>.</p>
+  - h: The chained prompt workflow (from raw answers to a weekly report)
+    html: |
+      <p>Prompts 20 to 24 below are designed to run in order in one AI chat:</p>
+      <ol>
+        <li><strong>Brief the assistant</strong> on your brand, rivals, scoring rules and the week.</li>
+        <li><strong>Turn pasted answers into log rows</strong> with brands in order, citation, tone and facts.</li>
+        <li><strong>Check the facts</strong> against your own pages and list anything wrong.</li>
+        <li><strong>Explain the week's changes</strong> from the scorecard numbers you paste.</li>
+        <li><strong>Write the weekly report</strong> with the top 3 actions.</li>
+      </ol>
+      <p>Never let the assistant guess what another assistant said, and never paste an answer you did not see. Log real answers only.</p>
+  - h: AI visibility tracking mistakes to avoid
+    html: |
+      <ul>
+        <li><strong>Judging one answer.</strong> Answers change from run to run. Judge weeks and many answers.</li>
+        <li><strong>Changing the prompt set every week.</strong> Then weeks no longer compare. Add new prompts in a batch and note the date.</li>
+        <li><strong>Tracking only branded prompts.</strong> They nearly always mention you. Use them for accuracy, not visibility.</li>
+        <li><strong>Ignoring wrong facts.</strong> A wrong price or plan in an answer costs sales. Fix those first.</li>
+        <li><strong>Reading one assistant from 8 answers.</strong> Get more answers before you act on a single assistant.</li>
+        <li><strong>Forgetting traffic.</strong> Visibility that never turns into visits needs a better reason to click.</li>
+      </ul>
+prompts:
+  - t: Build prompts from customer questions
+    p: |
+      Here are 20 questions customers asked our sales and support teams: [paste]. Rewrite each as a prompt a person would type into an AI
+      assistant, without our brand name. Tag each with a topic (recommendation, comparison, price, how to, brand facts, local) and a stage.
+  - t: Build prompts from search queries
+    p: |
+      Here are Search Console queries and Bing grounding queries for our site: [paste]. Turn the 15 most commercial ones into natural AI
+      prompts, the way someone would ask a friend. Keep the wording varied and do not include our brand.
+  - t: Choose prompt weights
+    p: |
+      Our business: [what we sell, to whom]. Here are our tracking prompts: [paste]. Give each a weight from 1 to 3 (3 = closest to a sale)
+      with a one line reason.
+  - t: Write branded accuracy prompts
+    p: |
+      Write 6 prompts that check what AI assistants say about [brand]: prices, plans, delivery areas, policies, reviews and how we compare
+      with [rival]. These are for checking accuracy, so the brand name should be in them.
+  - t: Turn an answer into a log row
+    p: |
+      Here is an AI answer to the prompt "[prompt]": [paste]. List every brand it names, in order, separated by commas. Say whether
+      [our domain] appears as a link or source, how many sources it lists, how many are [rival domains], and the tone about [brand].
+  - t: Check facts about us in an answer
+    p: |
+      Here is what an AI answer says about [brand]: [paste]. Here are the facts from our site: [paste pricing, plans, areas, policies].
+      List every claim that is wrong or out of date, with the correct fact and the page that states it.
+  - t: Find why a rival is named first
+    p: |
+      In answers to "[prompt]", [rival] is named first and we are missing. Here are the sources the answers cite: [paste URLs and short
+      notes]. What do these pages say about [rival] that they do not say about us? What could we publish or fix?
+  - t: Explain a drop on one prompt
+    p: |
+      Our score for "[prompt]" fell from [old] to [new]. Last week's answers: [paste]. This week's answers: [paste]. What changed in the
+      brands named, the sources cited and the wording? Which change matters most?
+  - t: Explain a rise on one prompt
+    p: |
+      Our score for "[prompt]" rose from [old] to [new]. Here are the changes we made: [list with dates] and this week's answers: [paste].
+      Which change most likely helped, and how could we test that next week?
+  - t: Write a fact correction for our site
+    p: |
+      AI answers say "[wrong claim]" about [brand]. The truth is [fact]. Write a short, clear paragraph for our [page] that states the
+      correct fact plainly, with the date it changed, so readers and AI systems can find it.
+  - t: Ask a third party site to correct a fact
+    p: |
+      [Site] says "[wrong claim]" about [brand] on [URL], and AI answers repeat it. Write a short, polite email asking them to update it to
+      [correct fact], with a link to our page that states it. Under 90 words.
+  - t: Improve a page so answers cite it
+    p: |
+      This page should answer the prompt "[prompt]": [paste page text]. Answers cite these pages instead: [URLs and notes]. List the 5
+      changes that would make our page the clearest answer: facts, structure, a short summary, a table, proof.
+  - t: Compare assistants
+    p: |
+      Here are our results by assistant this week and last week: [paste the Dashboard table]. Which differences are big enough to matter
+      given the number of answers? Which assistant should we focus on next and why?
+  - t: Read share of voice
+    p: |
+      This week the brands were named in this many answers: [brand counts]. Last 4 weeks: [paste]. Is our share of voice rising or falling,
+      which rival is gaining, and on which prompts?
+  - t: Read AI traffic against visibility
+    p: |
+      Here are 6 weeks of our AI Visibility Index and AI sessions, Search Console AI clicks and CTR: [paste]. What is the relationship?
+      Where are we seen but not clicked?
+  - t: Plan next week's runs
+    p: |
+      We can spend [hours] a week on AI tracking. We track [number] prompts in [assistants]. Suggest how many runs per prompt per assistant
+      and which prompts to run twice, so each week has enough answers to compare.
+  - t: Write a monthly summary for a boss
+    p: |
+      Here are the last 4 weeks of the Weekly Scorecard and the fixes we made: [paste]. Write a plain summary under 150 words: where we
+      stand, what changed, what we fixed, what we will do next. No jargon.
+  - t: Spot prompts to retire or add
+    p: |
+      Here is our prompt set with mention rates over 8 weeks: [paste]. Which prompts tell us nothing new (always 0% or always 100%)? Suggest
+      5 new prompts that would fill gaps in topics or stages.
+  - t: Check crawler access for cited pages
+    p: |
+      Here is our robots.txt: [paste]. For Googlebot, Bingbot, OAI-SearchBot and PerplexityBot, say whether each can crawl these pages:
+      [URLs]. Flag anything that could stop our pages being cited in AI answers.
+  - t: "Workflow 1 of 5: brief the assistant"
+    p: |
+      You are my AI visibility analyst. Brand: [brand], also written [other spelling], domain [domain]. Rivals: [3 names]. Assistants we
+      track: [list]. Scoring: named 40, position 20, cited 25, tone 15, then a facts factor. Never guess what an answer said. Confirm, then wait.
+  - t: "Workflow 2 of 5: turn answers into rows"
+    p: |
+      Here are this week's answers, each with the prompt ID and assistant: [paste]. For each, give one row: prompt ID, assistant, brands named
+      in order, our site cited (Yes or No), sources in total, rival sites cited, tone and facts.
+  - t: "Workflow 3 of 5: check the facts"
+    p: |
+      Here are the facts from our own site: [paste]. Check every row where we are named. List each wrong or out of date claim with the
+      prompt ID, the assistant and the correct fact.
+  - t: "Workflow 4 of 5: explain the week"
+    p: |
+      Here is this week's Weekly Scorecard row and last week's: [paste], plus the Prompt Set results: [paste]. Explain the change in the
+      index, which prompts and assistants drove it, and whether it beats our 5 point noise rule.
+  - t: "Workflow 5 of 5: write the report"
+    p: |
+      Write this week's AI visibility report in under 200 words: the index and its status, share of voice against rivals, wrong facts found,
+      AI traffic, and the top 3 actions from our Action Plan: [paste].
+checklist:
+  - Set brand, other spelling, domain, Today and 3 rivals on Settings
+  - Wrote 20 to 50 prompts the way customers ask, mostly without the brand name
+  - Gave every prompt a topic, a stage and a weight
+  - Ran every prompt in each tracked assistant in a fresh chat this week
+  - Logged one row per answer with every brand named, in order
+  - Marked citation, tone and facts for every answer
+  - Cleared every Data check message on the Answer Log
+  - Added AI sessions, Search Console AI clicks and Bing AI citations on AI Traffic
+  - Checked that this week has enough answers to count as reliable
+  - Acted only on changes marked Real rise or Real drop
+  - Fixed every wrong fact and negative answer on the Action Plan
+  - Logged each fix with its date in the fix tracker
+  - Retested every fix on its retest date
+  - Sent the weekly AI visibility report
+faq:
+  - q: Is this AI visibility tracker really free?
+    a: "Yes. The Excel workbook, PDF guide, prompts and printable checklist are free to download and use for your own brand and for clients, with no sign up."
+  - q: Why do AI answers change every time I ask?
+    a: "AI assistants generate each answer fresh. A SparkToro and Gumshoe.ai study of 2,961 runs found less than a 1 in 100 chance that ChatGPT or Google's AI gives the same list of brands in two answers. That is why the kit averages many answers into a weekly index instead of trusting one answer."
+  - q: How many prompts and runs do I need?
+    a: "Start with 20 to 50 prompts and enough runs for at least 20 answers a week, the reliability rule on Settings. More answers make the index steadier, especially when you want to compare assistants."
+  - q: Can I see AI Mode and AI Overview data in Search Console?
+    a: "Yes. The generative AI performance report shows impressions for AI Overviews and AI Mode and, since 1 December 2026, clicks and CTR. It does not show individual AI queries or how the answer describes you, which is what the Answer Log adds."
+  - q: How do I track traffic from ChatGPT?
+    a: "OpenAI says ChatGPT adds utm_source=chatgpt.com to referral links, so ChatGPT visits show in GA4 by session source. Add those sessions, and other AI sources, to the AI Traffic tab each week."
+  - q: Does the workbook work in Google Sheets?
+    a: "Yes. Upload the .xlsx file to Google Drive and open it with Google Sheets. Formulas, dropdowns and colours carry over. The charts may need a quick refresh."
+related: [aeo-prompt-library, citation-opportunities, brand-mentions]
+reads:
+  - t: "Search Console AI clicks now live for AI Overviews and AI Mode"
+    url: /search-console-ai-clicks-live/
+  - t: "How ChatGPT chooses websites for its answers"
+    url: /how-chatgpt-chooses-websites-for-answers/
+  - t: "AI search visibility: Google shares 5 ways to be heard"
+    url: /google-ai-search-visibility-tips/
+tools:
+  - t: GA4 Regex Tester
+    url: /tools/analytics-tools/ga4-regex-tester/
+  - t: AI Crawler Log Analyzer
+    url: /tools/ai-tools/ai-crawler-log-analyzer/
+  - t: AI Prompt Generator
+    url: /tools/ai-tools/ai-prompt-generator/
+sources:
+  - t: "SparkToro: AIs are highly inconsistent when recommending brands or products (January 2026)"
+    url: https://sparktoro.com/blog/new-research-ais-are-highly-inconsistent-when-recommending-brands-or-products-marketers-should-take-care-when-tracking-ai-visibility/
+  - t: "Conductor: AI Brand Recommendation Study: Why Intent Type Predicts AI Output Consistency"
+    url: https://www.conductor.com/academy/ai-recommendation-consistency-analysis/
+  - t: "Search Console Help: Generative AI performance report"
+    url: https://support.google.com/webmasters/answer/16984139
+  - t: "Google: Build your audience and measure performance with new Search updates (1 December 2026)"
+    url: https://blog.google/products-and-platforms/products/search/discovery-updates-insights/
+  - t: "Bing Webmaster Blog: Introducing AI Performance in Bing Webmaster Tools Public Preview (February 2026)"
+    url: https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview
+  - t: "OpenAI Help Center: Publishers and Developers FAQ"
+    url: https://help.openai.com/en-us/articles/12627856-publishers-and-developers-faq

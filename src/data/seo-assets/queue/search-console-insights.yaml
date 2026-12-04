@@ -1,0 +1,346 @@
+seoTitle: "Search Console Regex Kit: 27 Filters and a Quick Win Finder"
+h1: "Search Console Insights Kit: Regex Library, Quick Win Finder, Cannibalisation Check, Change Log and AI Prompts"
+focusKeyword: search console regex
+description: "Free search console regex kit: 27 ready filters plus a workbook that finds striking distance queries, low CTR snippets, cannibalisation and click drops."
+published: 2026-12-07
+updated: 2026-12-07
+time: About 1 hour to set up, then about 1 hour a month to update
+level: Beginner to advanced
+kit: true
+tabs: 11
+intro:
+  - "Search Console already holds the answer to \"what should we fix next?\". It is just buried in thousands of rows. This free <strong>search console regex</strong> kit gives you 27 ready filters to slice your data in seconds, and a workbook that turns one export into a ranked list of quick wins: queries close to the top 3, snippets that earn fewer clicks than they should, questions you do not answer yet, pages competing for the same query and queries that lost clicks."
+  - "It is built for search with AI answers on top. Search Console now counts AI Overviews and AI Mode in its performance totals and has a separate report for AI Overviews and AI Mode, so clicks per impression keep shifting. The kit never assumes a fixed click through rate: it compares your rows with an editable curve and shows your own real curve right next to it."
+kitContents:
+  - t: "Excel workbook, 11 tabs"
+    d: "Query Data (500 rows with 15 automatic columns), Pages, Regex Library, an Action Plan that sorts itself, Change Log, Dashboard with two charts, Settings, AI Prompts, Checklist and Sources. Opens in Excel and Google Sheets."
+  - t: "27 regex patterns"
+    d: "22 ready patterns for questions, comparisons, price intent, templates, long queries, folders and more, plus 5 built live from your Settings (brand, non brand, competitors, question words, your site)."
+  - t: "Worked demo inside"
+    d: "21 query and page rows, 10 pages and 4 logged changes for a fictional accounting app, so you see every opportunity, score and result working."
+  - t: "Full guide (PDF)"
+    d: "This complete guide as a printable PDF, to share with your team or client."
+  - t: "23 AI prompts"
+    d: "Prompts to write and test regex, sort an export, rewrite titles for low CTR, plan fixes for cannibalisation and declines, and report, including a 5 prompt chained workflow."
+  - t: "Printable checklist"
+    d: "The monthly Search Console routine on one page."
+steps:
+  - t: Set your rules
+    d: "On Settings, set Today, your brand and domain, your brand terms (with misspellings) and competitor names, and the thresholds for impressions, striking distance and declines."
+  - t: Export two periods
+    d: "In the Performance report, compare the last 3 months with the previous 3 months and export queries with their pages, through Looker Studio or the Search Console API."
+  - t: Paste and label
+    d: "Paste the rows into Query Data. Add a page type and a business value from 1 to 5, so a money page outranks a minor blog post."
+  - t: Read the Action Plan
+    d: "The top 40 opportunities are sorted by Opportunity Score. Each row names the opportunity, the estimated extra clicks and the fix."
+  - t: Dig in with regex
+    d: "Copy a pattern from the Regex Library into Search Console (Performance, Add filter, Query or Page, Custom regex) to see the full group behind each action."
+  - t: Fix and log
+    d: "Make one change per page at a time and record it on the Change Log with the clicks and position for the 28 days before."
+  - t: Review and repeat
+    d: "After the review date, add the after numbers. Keep wins, undo losses, and replace the assumed CTR curve with your own once you have enough data."
+sections:
+  - h: Search Console in the AI search era
+    html: |
+      <p>Three changes make a quick win finder more useful than ever, and a fixed CTR benchmark less useful:</p>
+      <ul>
+        <li><strong>AI answers are in your totals.</strong> Google's <a href="https://support.google.com/webmasters/answer/7042828" target="_blank" rel="noopener">help on clicks, impressions and position</a> says a click on a link in an AI Overview or in AI Mode counts as a click, and standard impression rules apply. So CTR by position now mixes classic results and AI answers.</li>
+        <li><strong>A separate generative AI report.</strong> Google's <a href="https://support.google.com/webmasters/answer/16984139" target="_blank" rel="noopener">Generative AI performance report</a> shows how often links to your site appeared in AI Overviews and AI Mode, and since 1 December 2026 it also shows clicks and CTR (<a href="https://developers.google.com/search/blog/2026/12/search-generative-ai-insights" target="_blank" rel="noopener">Search Central blog</a>). Two results from the same site in one AI feature count as a single impression in the chart total. Individual AI queries are not shown; an Insights card groups similar queries instead. Our news post on <a href="/search-console-ai-clicks-live/">Search Console AI clicks</a> has the details.</li>
+        <li><strong>A built in branded filter.</strong> Since November 2025, Search Console can split <a href="https://developers.google.com/search/blog/2025/11/search-console-branded-filter" target="_blank" rel="noopener">branded and non branded queries</a> with an AI assisted system that also catches misspellings and unique product names. It is only on top level properties with enough queries, so the kit also builds a brand regex from your own list.</li>
+      </ul>
+      <p>The kit's answer: judge every row against an expected CTR you can edit, show your own real curve next to it, and rank fixes by the clicks they could add on pages that matter to the business.</p>
+  - h: What the Performance report can and cannot tell you
+    html: |
+      <p>Google's <a href="https://support.google.com/webmasters/answer/7576553" target="_blank" rel="noopener">Performance report help</a> explains the four metrics. A few limits are worth knowing before you trust any spreadsheet:</p>
+      <ul>
+        <li><strong>Average position</strong> uses your topmost position in each search, averaged across impressions (<a href="https://support.google.com/webmasters/answer/7042828" target="_blank" rel="noopener">Google's definition</a>). A page at 8.2 may sit at 5 for some searches and 12 for others.</li>
+        <li><strong>Very rare queries are hidden</strong> to protect privacy. They count in the chart totals but not in the table, so the query rows often do not add up to the totals (<a href="https://support.google.com/webmasters/answer/17010575" target="_blank" rel="noopener">data discrepancies help</a>).</li>
+        <li><strong>The table and its export stop at 1,000 rows</strong> (<a href="https://support.google.com/webmasters/answer/12919797" target="_blank" rel="noopener">export help</a>). For bigger sites, export query and page pairs through Looker Studio or the API. Our guide to <a href="/google-search-console-data-pulls-with-python/">Search Console data pulls with Python</a> shows how.</li>
+        <li><strong>The report shows up to 16 months of data</strong> (<a href="https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops" target="_blank" rel="noopener">Google's traffic drop guide</a>). For a longer history, save exports regularly or use the API or bulk data export.</li>
+      </ul>
+      <p>Our walk through of the <a href="/search-console-performance-report/">Search Console performance report</a> covers each metric in more depth.</p>
+  - h: What is inside the Search Console workbook
+    html: |
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Tab</th><th>What it does</th><th>What you type</th></tr></thead>
+        <tbody>
+          <tr><td>Query Data</td><td>CTR, branded or not, query type, expected CTR, CTR gap, pages per query, click and position change, opportunity, potential extra clicks, Opportunity Score, priority, fix and a data check.</td><td>Query, page, clicks, impressions, position for two periods, page type, business value, status</td></tr>
+          <tr><td>Pages</td><td>Queries, clicks, impressions, CTR, impression weighted position, branded share, opportunities, potential clicks and the main issue.</td><td>Page URL</td></tr>
+          <tr><td>Regex Library</td><td>22 ready patterns and 5 patterns built from your Settings lists.</td><td>Edit the words to fit your site</td></tr>
+          <tr><td>Action Plan</td><td>The top 40 opportunities, sorted by score.</td><td>Nothing</td></tr>
+          <tr><td>Change Log</td><td>Review date, click change and the result: win, loss or flat.</td><td>Date, page, query, change, clicks and position before and after</td></tr>
+          <tr><td>Dashboard</td><td>17 key numbers, opportunities, results by position and two charts.</td><td>Nothing</td></tr>
+        </tbody>
+      </table></div>
+  - h: How each row gets its opportunity (worked example)
+    html: |
+      <p>In the demo, LedgerLeaf (a fictional accounting app) compares two 3 month periods. Today on Settings is 7 December 2026. Each row gets the first opportunity that fits, in this order:</p>
+      <ol>
+        <li><strong>Too little data</strong>: under 100 impressions. "vat return deadline" has 60.</li>
+        <li><strong>Cannibalisation</strong>: the query shows two or more of your pages and this one is not the best. "invoice template" on the blog post (40 clicks at position 14.3) loses to the template page (300 clicks).</li>
+        <li><strong>Branded: monitor</strong>: the query contains a brand term, such as "ledgerleaf pricing" or the misspelling "ledger leaf reviews".</li>
+        <li><strong>Decline</strong>: clicks fell by 30% or more from at least 20. "quickbooks alternative" fell from 160 to 80 clicks as its position slipped from 3.1 to 5.2.</li>
+        <li><strong>Low CTR</strong>: positions 1 to 10 with a CTR below 60% of the expected CTR.</li>
+        <li><strong>Striking distance</strong>: positions 4 to 20.</li>
+        <li><strong>Question gap</strong>: a question beyond position 20, such as "what is double entry bookkeeping" at 24.</li>
+        <li><strong>Long shot</strong> beyond position 20, otherwise <strong>Hold: performing</strong>.</li>
+      </ol>
+      <p>Two rows in detail:</p>
+      <ul>
+        <li><strong>small business accounting software</strong> on /features/: 120 clicks from 9,000 impressions is a 1.33% CTR at position 6.4. The assumed CTR for position 6 is 4.0%, and 60% of that is 2.4%, so it is <strong>Low CTR</strong>. Potential extra clicks = 9,000 x (4.0% minus 1.33%) = <strong>240</strong>.</li>
+        <li><strong>invoice template</strong> on /templates/invoice/: 300 clicks from 12,000 impressions is 2.5% at position 8.2, exactly the assumed CTR, so the snippet is fine. It is <strong>Striking distance</strong>. Reaching the target position 3 (assumed CTR 10%) could add 12,000 x (10% minus 2.5%) = <strong>900</strong> clicks.</li>
+      </ul>
+      <p>The sole trader deductions page lost 29% of its clicks (140 to 100), just under the 30% decline line, so it shows as striking distance instead. Every threshold is on Settings.</p>
+  - h: The Opportunity Score and priorities
+    html: |
+      <p>The score adds 4 factors: potential extra clicks 40 (full marks at 500), business value 25, closeness to the top 3 is 20 (full at position 4 or better, nothing below position 20) and a non branded query 15.</p>
+      <ul>
+        <li><strong>invoice template</strong>: 900 clicks = 40, value 4 = 20, closeness (21 minus 8.2) / 17 = 0.75 = 15.1, non branded = 15. Total <strong>90: P1</strong>, top of the Action Plan.</li>
+        <li><strong>small business accounting software</strong>: 240 of 500 = 19.2, value 5 = 25, closeness 0.86 = 17.2, non branded = 15. Total <strong>76: P1</strong>.</li>
+        <li><strong>quickbooks alternative</strong> (decline, 80 clicks to win back) scores <strong>65: P2</strong>. The question gap on double entry bookkeeping scores <strong>35: P4</strong>.</li>
+      </ul>
+      <p>Priorities: P1 at 75, P2 at 60, P3 at 40, all on Settings. In the demo, 12 rows are opportunities, 4 are P1, and together they could add about <strong>2,785 clicks</strong> a period if every fix worked, which is an upper bound, not a forecast.</p>
+  - h: The expected CTR curve is an assumption (and how to replace it)
+    html: |
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Position</th><th>Assumed CTR</th><th>LedgerLeaf's real non branded CTR</th></tr></thead>
+        <tbody>
+          <tr><td>2</td><td>14%</td><td>9.1%</td></tr>
+          <tr><td>3</td><td>10%</td><td>7.5%</td></tr>
+          <tr><td>4</td><td>7%</td><td>5.0%</td></tr>
+          <tr><td>6</td><td>4%</td><td>1.3%</td></tr>
+          <tr><td>11 to 20</td><td>1%</td><td>1.1%</td></tr>
+        </tbody>
+      </table></div>
+      <p>No single CTR curve fits every site: it changes with the query, rich results, ads and AI answers on the page. So the kit's curve is a starting assumption, and Settings works out your real non branded CTR for each position band beside it, from rows with at least the minimum impressions. Once a band has enough data, type your real number over the assumption.</p>
+  - h: Column by column guide
+    html: |
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Column</th><th>What it means</th></tr></thead>
+        <tbody>
+          <tr><td>Branded?</td><td>Branded when the query contains any brand term on Settings (add misspellings).</td></tr>
+          <tr><td>Query type</td><td>Question (starts with a question word or has a ?), Comparison, Template or tool, Commercial, or Topic, from the word lists on Settings.</td></tr>
+          <tr><td>Expected CTR, CTR vs expected</td><td>The assumed CTR for the position band and the gap in percentage points.</td></tr>
+          <tr><td>Pages for this query</td><td>How many rows share the query. Two or more means cannibalisation is possible.</td></tr>
+          <tr><td>Click change, Position change</td><td>This period minus the previous one. A positive position change means it moved up.</td></tr>
+          <tr><td>Potential extra clicks</td><td>Low CTR: impressions x the CTR gap. Striking distance and question gaps: impressions x (CTR at the target position minus today's CTR). Declines: the clicks lost.</td></tr>
+          <tr><td>Data check</td><td>Flags clicks above impressions, positions below 1, duplicate rows and business values outside 1 to 5.</td></tr>
+        </tbody>
+      </table></div>
+  - h: The regex library
+    html: |
+      <p>Search Console's <a href="https://support.google.com/webmasters/answer/17011165" target="_blank" rel="noopener">advanced filtering</a> accepts a custom regular expression on the Query or Page filter. It uses RE2 syntax, matches anywhere in the text unless you use ^ or $, and since 2021 you can pick <a href="https://developers.google.com/search/blog/2021/06/regex-negative-match" target="_blank" rel="noopener">"Doesn't match regex"</a> to exclude a pattern. A few of the 27 patterns in the kit:</p>
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Find</th><th>Regex</th></tr></thead>
+        <tbody>
+          <tr><td>Questions</td><td><code>^(who|what|when|where|why|how|which|can|does|do|is|are|should|will)\b</code></td></tr>
+          <tr><td>Long queries (5 or more words)</td><td><code>^(\S+\s){4,}\S+$</code></td></tr>
+          <tr><td>Comparisons</td><td><code>\b(vs|versus|alternative|alternatives|compare|comparison)\b</code></td></tr>
+          <tr><td>Templates and tools</td><td><code>\b(template|calculator|checker|generator|tool|spreadsheet)\b</code></td></tr>
+          <tr><td>Your brand (built from Settings)</td><td><code>(?i)(ledgerleaf|ledger leaf|ledgerleef)</code></td></tr>
+          <tr><td>Your site only</td><td><code>^https://(www\.)?ledgerleaf\.example/</code></td></tr>
+        </tbody>
+      </table></div>
+      <p>Search Console regex ignores upper and lower case by default. Start a pattern with <code>(?-i)</code> to make it case sensitive. The <code>(?i)</code> in the built patterns does no harm and keeps them case insensitive in other tools. Use the brand pattern with "Doesn't match regex" for non branded data on properties where the built in branded filter is not available. Test patterns first with our free <a href="/tools/analytics-tools/ga4-regex-tester/">regex tester</a> in its Search Console mode. It flags syntax that RE2 does not support.</p>
+  - h: Fixes for each opportunity
+    html: |
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Opportunity</th><th>Fix</th></tr></thead>
+        <tbody>
+          <tr><td>Cannibalisation</td><td>Pick one page for the query, make it the best answer, and merge or link the other page to it.</td></tr>
+          <tr><td>Decline</td><td>Compare the two periods: position, page changes, new SERP features or an AI Overview, seasonality.</td></tr>
+          <tr><td>Low CTR</td><td>Rewrite the title and meta description around the query, check rich results and the date shown.</td></tr>
+          <tr><td>Striking distance</td><td>Answer the query early on the page, add depth and examples, add internal links with descriptive anchors.</td></tr>
+          <tr><td>Question gap</td><td>Add a clear, direct answer under a question heading, or write a focused page.</td></tr>
+          <tr><td>Long shot</td><td>Needs a stronger, dedicated page. Park it unless the business value is high.</td></tr>
+        </tbody>
+      </table></div>
+      <p>For snippets, our <a href="/resources/seo-aeo-assets/title-tag-optimization/">Title Tag Kit</a> helps with low CTR rows, and the <a href="/resources/seo-aeo-assets/content-refreshes/">Content Refresh Kit</a> pairs with declines.</p>
+  - h: Did it work? The Change Log
+    html: |
+      <p>Every change gets a row with the clicks and position for the 28 days before. After the review wait on Settings (28 days), add the 28 days after:</p>
+      <ul>
+        <li>The cash flow template got a new title on 12 October: clicks rose from 520 to 700, <strong>+35%: Win</strong>.</li>
+        <li>The sole trader deductions post lost its examples section on 20 October: 150 to 100 clicks, <strong>minus 33%: Loss</strong>. Consider undoing it.</li>
+        <li>The bookkeeping guide got a new section: 230 to 250, <strong>+9%: Flat</strong>.</li>
+        <li>New internal links to /features/ on 20 November: <strong>Wait until 18 Dec 2026</strong>.</li>
+      </ul>
+      <p>A win is a rise of 20% or more (Settings). Compare the same number of days, and note seasonal dates, core updates and data anomalies before calling a result.</p>
+  - h: Your first 30 days with this kit
+    html: |
+      <ul>
+        <li><strong>Week 1: data.</strong> Set up Settings, export two periods of query and page data, paste it in and clear every Data check.</li>
+        <li><strong>Week 2: snippets.</strong> Rewrite titles and descriptions for every P1 and P2 Low CTR row. Log each change.</li>
+        <li><strong>Week 3: pages.</strong> Improve the top striking distance pages and fix one cannibalised query by choosing a single page.</li>
+        <li><strong>Week 4: questions and declines.</strong> Answer the question gaps and investigate each decline. Save the regex patterns you use most as Search Console comparisons.</li>
+      </ul>
+      <p>Then repeat monthly and review the Change Log after each 28 day wait.</p>
+  - h: The chained prompt workflow (from an export to a fix list)
+    html: |
+      <p>Prompts 19 to 23 below are designed to run in order in one AI chat:</p>
+      <ol>
+        <li><strong>Brief the assistant</strong> on your site, brand terms and rules.</li>
+        <li><strong>Group the export</strong> you paste by theme and query type.</li>
+        <li><strong>Find the quick wins</strong> with the same rules as the workbook.</li>
+        <li><strong>Draft the fixes</strong>: titles, descriptions and answer paragraphs.</li>
+        <li><strong>Write the monthly summary</strong>.</li>
+      </ol>
+      <p>Never paste personal data, and check every number the assistant quotes against the export.</p>
+  - h: Search Console mistakes to avoid
+    html: |
+      <ul>
+        <li><strong>Judging CTR against someone else's benchmark.</strong> Use your own curve.</li>
+        <li><strong>Mixing branded and non branded data.</strong> Brand clicks hide real SEO growth or loss.</li>
+        <li><strong>Acting on tiny numbers.</strong> Set a minimum impressions line and stick to it.</li>
+        <li><strong>Changing five things on one page at once.</strong> You will not know what worked.</li>
+        <li><strong>Deleting a page that shares a query</strong> without a redirect or merge plan.</li>
+        <li><strong>Forgetting the 1,000 row limit.</strong> Big sites need the API or Looker Studio.</li>
+      </ul>
+prompts:
+  - t: Write a regex for a query group
+    p: |
+      Write a Search Console regex (RE2 syntax) that matches queries about [topic], including these variants: [list]. Exclude queries about
+      [unrelated topic]. Give 5 queries it should match and 5 it should not.
+  - t: Build a brand regex
+    p: |
+      My brand is [brand]. Product names: [list]. Common misspellings I have seen: [list]. Write one case insensitive RE2 regex that matches
+      all of them as whole words, and list 5 near misses it should not match.
+  - t: Explain a regex
+    p: |
+      Explain in plain words what this regex matches, part by part, and give 3 examples that match and 3 that do not: [paste regex].
+  - t: Fix a regex that matches nothing
+    p: |
+      This Search Console regex returns no rows: [paste]. These queries should match: [paste 5]. Find the problem (escaping, anchors, case,
+      unsupported syntax) and give a corrected pattern.
+  - t: Group queries by theme
+    p: |
+      Here are 200 queries with clicks and impressions: [paste]. Group them into 8 to 12 themes. For each theme give total clicks, total
+      impressions and a regex that captures the theme in Search Console.
+  - t: Spot cannibalisation
+    p: |
+      Here are queries with the pages that rank for them: [paste query, page, clicks, position]. List queries where two or more pages compete,
+      say which page should own each query and why, and what to do with the other page.
+  - t: Rewrite a low CTR title
+    p: |
+      Query: [query]. Page: [URL]. Position: [position]. CTR: [ctr]. Current title: [title]. Current description: [description]. Write 5 new
+      titles under 60 characters and 3 descriptions under 155 characters that match the query and give a real reason to click. No clickbait.
+  - t: Improve a striking distance page
+    p: |
+      My page [URL] ranks at [position] for [query]. Here is the page outline: [paste headings]. Here are the top 3 results' outlines: [paste].
+      What is missing from my page? Give the 5 changes with the biggest effect first.
+  - t: Answer a question gap
+    p: |
+      People search "[question]" and my site ranks at [position]. Write a direct answer of 40 to 60 words, then 3 supporting points, from
+      these facts only: [paste facts]. Suggest which existing page should hold it.
+  - t: Investigate a decline
+    p: |
+      Query [query] fell from [clicks before] to [clicks after] clicks and from position [before] to [after] between [period 1] and [period 2].
+      List the likely causes to check, in order, and what evidence in Search Console or on the results page would confirm each one.
+  - t: Separate seasonality from loss
+    p: |
+      Here are monthly clicks for [query or page] for 16 months: [paste]. Is the recent drop seasonal, a trend or a one time event? Explain
+      your reasoning and what to compare next.
+  - t: Read the AI report next to the Performance report
+    p: |
+      Here are my pages with Performance report clicks and impressions and the Generative AI report impressions and clicks: [paste]. Which
+      pages get AI visibility without clicks, and which lose classic clicks while AI impressions rise? What should I check on each?
+  - t: Find question queries for FAQ content
+    p: |
+      From these queries [paste], list the real questions people ask, merge near duplicates, and group them by the page that should answer
+      each one: [list of pages].
+  - t: Plan internal links for striking distance pages
+    p: |
+      These pages rank between 4 and 20 for their main query: [paste page, query]. Here are my other pages with their topics: [paste].
+      Suggest 3 internal links to each striking distance page, with a natural anchor text.
+  - t: Prioritise the Action Plan
+    p: |
+      Here are my top 20 Action Plan rows: [paste]. I have [hours] hours this month. Pick the work that gives the most value for the time,
+      explain the order, and say what to leave for next month.
+  - t: Write a change log note
+    p: |
+      I changed [what] on [page] on [date] for [query]. Before (28 days): [clicks, position]. After (28 days): [clicks, position]. Write a
+      2 sentence note on whether it worked, with any caveats such as seasonality or a core update.
+  - t: Explain branded and non branded trends
+    p: |
+      Branded clicks went from [a] to [b] and non branded clicks from [c] to [d] over [period]. Explain what each trend likely means for
+      the business in plain words, and what to watch next month.
+  - t: Write the monthly Search Console report
+    p: |
+      Here are this month's Dashboard numbers and top 10 Action Plan rows: [paste]. Write a short report for a manager: what changed, what we
+      fixed, what worked, and the next 3 actions. Under 200 words.
+  - t: "Workflow 1 of 5: brief the assistant"
+    p: |
+      You are my Search Console analyst. Site: [domain], [what we do]. Brand terms: [list]. Money pages: [list]. Rules: never invent numbers,
+      always say which rows a claim comes from, keep branded and non branded data apart. Confirm, then wait.
+  - t: "Workflow 2 of 5: group the export"
+    p: |
+      Here is my query and page export for two periods: [paste]. Group the rows by theme and query type (question, comparison, template or
+      tool, commercial, topic) and give totals for each group.
+  - t: "Workflow 3 of 5: find the quick wins"
+    p: |
+      Using these rules: striking distance = positions 4 to 20; low CTR = positions 1 to 10 with CTR well below the rest of my site at that
+      position; decline = clicks down 30% or more. List the top 15 quick wins with the query, page, rule and estimated extra clicks.
+  - t: "Workflow 4 of 5: draft the fixes"
+    p: |
+      For each quick win, draft the fix: new titles and descriptions for low CTR rows, missing sections for striking distance rows, and an
+      answer paragraph for question rows. Use only facts from my pages: [paste page summaries].
+  - t: "Workflow 5 of 5: write the summary"
+    p: |
+      Write the monthly summary: the 3 biggest opportunities, the fixes planned, what to measure and when to review each change (28 days
+      after it goes live). Under 200 words.
+checklist:
+  - Set Today, brand, domain, brand terms with misspellings and competitor names on Settings
+  - Exported query and page data for this period and the previous one
+  - Pasted the rows into Query Data and cleared every Data check
+  - Added a page type and a business value to every row
+  - Saved the brand and non brand regex patterns as Search Console filters
+  - Rewrote titles and descriptions for every P1 and P2 Low CTR row
+  - Improved the top striking distance pages for their main query
+  - Chose one page for every cannibalised query and merged or linked the other
+  - Investigated every decline before changing the page
+  - Answered the top question gaps on the right pages
+  - Logged every change on the Change Log with the before numbers
+  - Reviewed changes after the 28 day wait and kept wins, undid losses
+  - Compared the assumed CTR curve with your real one and updated it
+  - Checked the Generative AI report for pages with AI impressions but few clicks
+faq:
+  - q: Is this search console regex kit really free?
+    a: "Yes. The Excel workbook, regex library, PDF guide, prompts and printable checklist are free to download and use for your own site and for clients, with no sign up."
+  - q: What regex syntax does Search Console use?
+    a: "RE2. Use the Custom (regex) option on the Query or Page filter, choose Matches regex or Doesn't match regex. Matching ignores case by default; start the pattern with (?-i) to make it case sensitive."
+  - q: What is striking distance in SEO?
+    a: "Queries where a page already ranks just outside the top results. The kit uses positions 4 to 20 by default because those pages already rank and often need improvement rather than a new page. Change the range on Settings."
+  - q: Where does the expected CTR come from?
+    a: "It is an assumption of the kit, not Google data. Settings shows your own non branded CTR for each position band right next to it. Replace the assumption with your numbers once a band has enough impressions."
+  - q: Does Search Console show AI Overview and AI Mode data?
+    a: "Clicks and impressions from AI Overviews and AI Mode are counted in the regular Performance report totals. The separate Generative AI performance report shows impressions for links in AI Overviews and AI Mode, and since 1 December 2026 clicks and CTR too, but not individual AI queries."
+  - q: Does the workbook work in Google Sheets?
+    a: "Yes. Upload the .xlsx file to Google Drive and open it with Google Sheets. Formulas, dropdowns and colours carry over. The charts may need a quick refresh."
+related: [title-tag-optimization, content-refreshes, search-intent]
+reads:
+  - t: "Search Console performance report: 5 essential metrics"
+    url: /search-console-performance-report/
+  - t: "Google Search Console data pulls with Python"
+    url: /google-search-console-data-pulls-with-python/
+  - t: "Branded vs non branded filter in Google Search Console"
+    url: /branded-queries-filter-in-search-console/
+tools:
+  - t: GA4 Regex Tester
+    url: /tools/analytics-tools/ga4-regex-tester/
+  - t: SERP Snippet Preview
+    url: /tools/seo-tools/serp-snippet-preview/
+  - t: Meta Tag Generator
+    url: /tools/seo-tools/meta-tag-generator/
+sources:
+  - t: "Search Console Help: Performance report (Search results)"
+    url: https://support.google.com/webmasters/answer/7576553
+  - t: "Search Console Help: What are impressions, position, and clicks?"
+    url: https://support.google.com/webmasters/answer/7042828
+  - t: "Search Console Help: Performance report advanced filtering and comparison"
+    url: https://support.google.com/webmasters/answer/17011165
+  - t: "Google Search Central Blog: Introducing the branded queries filter in Search Console"
+    url: https://developers.google.com/search/blog/2025/11/search-console-branded-filter
+  - t: "Search Console Help: Generative AI performance report"
+    url: https://support.google.com/webmasters/answer/16984139
+  - t: "Google Search Central Blog: Deeper insights into your Search generative AI and property group performance in Search Console"
+    url: https://developers.google.com/search/blog/2026/12/search-generative-ai-insights

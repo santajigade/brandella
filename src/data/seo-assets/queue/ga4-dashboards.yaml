@@ -1,0 +1,315 @@
+seoTitle: "GA4 Dashboard Template: Organic and AI Traffic Kit"
+h1: "GA4 Dashboards Kit: Organic Landing Page Dashboard, AI Traffic Tracker, 15 Report Recipes and AI Prompts"
+focusKeyword: GA4 dashboard template
+description: "Free GA4 dashboard template in Excel: compare organic landing pages, track AI assistant traffic, flag declining pages and build 15 ready GA4 reports."
+published: 2026-12-07
+updated: 2026-12-07
+time: About 2 hours to set up, then about 1 hour a month to update
+level: Beginner to advanced
+kit: true
+tabs: 11
+intro:
+  - "GA4 has all the numbers an SEO needs, but they are spread across reports, explorations and the Search Console collection, and none of them tell you which page to fix first. This free <strong>GA4 dashboard template</strong> is a complete working kit: paste two periods of organic and AI assistant numbers, and it flags declining, leaking, low CTR and tracking problem pages, ranks them in an action plan and charts organic search next to AI traffic."
+  - "It is built for search with AI answers on top. Visitors now arrive from Google, from AI Overviews and AI Mode, and from assistants such as ChatGPT, Gemini and Perplexity. So the kit tracks AI assistant visits as their own line, compares GA4's own AI Assistant channel with a regex channel you control, and includes 15 ready report and exploration recipes so the data is the same every month."
+kitContents:
+  - t: "Excel workbook, 11 tabs"
+    d: "Landing Pages (500 rows with 16 automatic columns), Channel Trend (24 months), Report Recipes (15 ready reports and explorations), Channel Rules with a regex builder and source tester, an Action Plan that sorts itself, a Dashboard with two charts, Settings, AI Prompts, Checklist and Sources. Opens in Excel and Google Sheets."
+  - t: "Worked demo inside"
+    d: "14 landing pages, 12 months of channel trend and 12 traffic sources for a fictional online pet store, so you see every rate, score, status and chart working."
+  - t: "15 GA4 report recipes"
+    d: "Standard reports, free form, funnel, path, cohort and segment overlap explorations, each with the exact dimensions, metrics and filters to use."
+  - t: "Full guide (PDF)"
+    d: "This complete guide as a printable PDF, to share with your team or client."
+  - t: "24 AI prompts"
+    d: "Prompts to read GA4 exports, explain drops, compare AI and search visitors, fix leaking pages and write the monthly update, including a 5 prompt chained workflow."
+  - t: "Printable checklist"
+    d: "The GA4 dashboard setup and monthly routine on one page."
+steps:
+  - t: Set your periods and rules
+    d: "On Settings, set Today, the labels for this period and the previous one, and the thresholds for declining, growing, leaking, converting and low CTR pages."
+  - t: Link Search Console
+    d: "In GA4, link your Search Console property to your web data stream, then publish the Search Console collection from the Library so its reports appear in the menu."
+  - t: Build the report recipes
+    d: "Build the Must have recipes on Report Recipes once and save them. Mark each one Built so the team knows what exists."
+  - t: Set up an AI channel you control
+    d: "Copy the ready regex from Channel Rules into a custom channel group or an exploration filter, and paste your real sources into the tester to see what it catches."
+  - t: Paste two periods of numbers
+    d: "Each month, export the organic and AI assistant landing page reports for this period and the previous one, plus Search Console clicks, impressions and position, into Landing Pages."
+  - t: Work the Action Plan
+    d: "Start with priority 1 (tracking checks and declining pages), then low CTR and leaking pages. The plan re-sorts itself when the numbers change."
+  - t: Review the Dashboard monthly
+    d: "Add a Channel Trend row, read the Dashboard and the two charts, and note what you changed so next month's numbers can be judged."
+sections:
+  - h: GA4 dashboards in the AI search era
+    html: |
+      <p>Search traffic now arrives through more doors. Since December 1, 2026, Search Console shows <a href="https://developers.google.com/search/blog/2026/12/search-generative-ai-insights" target="_blank" rel="noopener">clicks and CTR</a> from AI Overviews and AI Mode next to impressions (see our post on <a href="/search-console-ai-clicks-live/">Search Console AI clicks</a>). Assistants such as ChatGPT, Gemini, Claude and Perplexity send visits too, and in 2026 Google Analytics added an <strong>AI Assistant</strong> channel to its default channel group, as <a href="https://www.searchenginejournal.com/google-analytics-adds-ai-assistant-as-default-channel-group/574974/" target="_blank" rel="noopener">Search Engine Journal reported</a>.</p>
+      <p>Those visitors can be valuable. On Cyber Monday 2026, <a href="https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record" target="_blank" rel="noopener">Adobe</a> said traffic from AI sources to US retail sites converted 72% better than other traffic (our <a href="/cyber-monday-ai-traffic-2026/">Cyber Monday AI traffic summary</a> has the details). That is Adobe's retail average, not your number, which is exactly why a dashboard should show AI visits and their key event rate next to organic search.</p>
+      <p>Search Engine Journal has also argued that <a href="https://www.searchenginejournal.com/ga4s-ai-assistant-channel-undercounts-your-ai-traffic-how-to-build-one-that-doesnt/580133/"target="_blank" rel="noopener">the AI Assistant channel can undercount AI traffic</a>. So this kit keeps both: GA4's own channel and a regex channel built from a source list you edit, side by side on Channel Trend.</p>
+  - h: What is inside the GA4 dashboard workbook
+    html: |
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Tab</th><th>What it does</th><th>What you type</th></tr></thead>
+        <tbody>
+          <tr><td>Landing Pages</td><td>Session change, engagement rate, key event rate (both periods), revenue per session, AI share, AI key event rate, CTR, sessions per Search Console click, Value Score, status, AI signal, next action, priority and a data check.</td><td>Page, type, organic and AI numbers for two periods, Search Console clicks, impressions and position</td></tr>
+          <tr><td>Channel Trend</td><td>Key event rates, AI share, month on month change, the regex gap and a flag, with a chart.</td><td>Monthly totals</td></tr>
+          <tr><td>Report Recipes</td><td>15 reports and explorations with where to find them, dimensions, metrics, filters and status.</td><td>Built? and owner</td></tr>
+          <tr><td>Channel Rules</td><td>A ready regex for AI sources, and a tester that classes your sources as AI assistant, search engine, social or other.</td><td>Source lists, your real sources and sessions</td></tr>
+          <tr><td>Action Plan</td><td>The top 30 pages to work on, sorted by priority and Value Score.</td><td>Nothing</td></tr>
+          <tr><td>Dashboard</td><td>22 key numbers, results by page type and two charts.</td><td>Nothing</td></tr>
+        </tbody>
+      </table></div>
+      <p>Yellow cells are inputs. Grey cells under green headers are formulas. Every threshold and weight sits on Settings.</p>
+  - h: How the page statuses work (worked example)
+    html: |
+      <p>In the demo, Pawpath (a fictional online pet supplies store) compares November 2026 with October 2026 for 14 organic landing pages. The sheet checks each page in this order and shows the first status that fits:</p>
+      <ul>
+        <li><strong>/blog/why-do-cats-knead/</strong> had 60 and 70 sessions, below the 100 session floor: <strong>Too little data</strong>.</li>
+        <li><strong>/cat-food/</strong> had 1,200 organic sessions but 2,900 Search Console clicks. Sessions are only 41% of clicks, below the 50% check: <strong>Check tracking</strong>. A new page template in October is the likely suspect.</li>
+        <li><strong>/cat-litter/</strong> fell from 4,300 to 3,100 sessions: <strong>Declining: organic sessions down 28%</strong>. <strong>/fish-tanks/</strong> fell 38%.</li>
+        <li><strong>/blog/best-dog-harness/</strong> ranks at position 4.6 but gets 2,300 clicks from 160,000 impressions: <strong>Low CTR: 1.4% at position 4.6</strong>.</li>
+        <li><strong>/blog/how-much-to-feed-a-puppy/</strong> had 8,800 sessions but only 3,600 engaged sessions: <strong>Leaking: engagement rate 41%</strong>.</li>
+        <li><strong>/products/orthopedic-dog-bed/</strong> turned 950 sessions into 57 key events: <strong>Converter: key event rate 6.0%</strong>.</li>
+        <li><strong>/blog/puppy-training-schedule/</strong> rose from 3,000 to 3,900: <strong>Growing: organic sessions up 30%</strong>.</li>
+      </ul>
+      <p>The floor, the 20% decline and growth lines, the 45% engagement line, the 5% converter line, the 3% CTR at position 5 check and the 50% tracking check are kit assumptions on Settings. Tune them to your site.</p>
+  - h: The Value Score and the Action Plan
+    html: |
+      <p>The Value Score shows how much a page matters, from 0 to 100: traffic 30 (full marks at 5,000 sessions), conversion 30 (full marks at a 4% key event rate), revenue 20 (full marks at 10,000), momentum 10 (full when growing, half when steady, none when declining) and AI share 10 (full marks at 10%).</p>
+      <p><strong>/dog-food/</strong> had 6,200 sessions (up 22% from 5,100), 248 key events (4.0%), revenue of 21,080 and 210 AI sessions (3.3% AI share). Traffic 30 + conversion 30 + revenue 20 + momentum 10 + AI 3.3 = <strong>93</strong>.</p>
+      <p>The Action Plan sorts every page with a priority: 1 for tracking checks and declining pages, 2 for low CTR and leaking pages, 3 for converters and growing pages to build on, and the Value Score breaks ties. In the demo the top four are <strong>/cat-litter/</strong> (priority 1, score 55), <strong>/cat-food/</strong> (1, 53), <strong>/fish-tanks/</strong> (1, 25) and <strong>/blog/best-dog-harness/</strong> (2, 52).</p>
+  - h: Tracking AI assistant traffic
+    html: |
+      <p>Two columns on Landing Pages hold AI assistant sessions and key events. The <strong>AI signal</strong> column turns them into a short note once a page has at least 50 AI sessions (a Settings assumption):</p>
+      <ul>
+        <li><strong>/tools/dog-age-calculator/</strong> got 640 AI sessions after none in October: <strong>New AI referrals: check which assistants link here</strong>.</li>
+        <li><strong>/dog-food/</strong> got 210 AI sessions with 12 key events (5.7%) against 4.0% from search: <strong>AI visitors convert better than search visitors</strong>.</li>
+        <li><strong>/blog/can-dogs-eat-grapes/</strong> got 900 AI sessions next to 6,400 organic: <strong>AI share 12%</strong>.</li>
+      </ul>
+      <p>Across the demo, the top pages had 45,810 organic sessions (up 6.3% from 43,080) and 2,612 AI assistant sessions, a 5.4% AI share. The AI key event rate was 1.68% against 1.99% for organic, because most AI visits landed on blog posts that rarely sell. The Dashboard's page type table makes that visible.</p>
+  - h: Building an AI channel you control
+    html: |
+      <p>Channel Rules turns an editable list of AI assistant domains into a regex for the <code>Session source</code> dimension. With the demo list it reads:</p>
+      <p><code>^(.*\.)?(chatgpt\.com|chat\.openai\.com|perplexity\.ai|gemini\.google\.com|copilot\.microsoft\.com|claude\.ai|chat\.deepseek\.com|grok\.com|meta\.ai|you\.com|poe\.com|chat\.mistral\.ai)$</code></p>
+      <p>The <code>(.*\.)?</code> part also catches subdomains such as www.perplexity.ai. Use it as a condition in a <a href="https://support.google.com/analytics/answer/13051316?hl=en" target="_blank" rel="noopener">custom channel group</a> and place that channel above Referral, because traffic goes to the first channel it matches in the group order. Or use it as a filter in the AI source detail exploration. Set Include to No to leave a source out; the tester then shows it as <strong>AI assistant (left out)</strong>.</p>
+      <p>The tester classes the sources you paste. In the demo, 12 sources add up to 41,710 search engine sessions, 1,930 AI assistant sessions (ChatGPT alone 1,480), 1,250 social and 2,220 other, so AI is 4.4% of search plus AI. Our <a href="/tools/analytics-tools/ga4-regex-tester/">GA4 regex tester</a> checks any pattern in the browser before you save it in GA4.</p>
+      <p>On Channel Trend, Pawpath's regex channel found 1,928 AI sessions in November against 1,620 in GA4's AI Assistant channel: a <strong>19% gap</strong>, so the flag says to keep your own channel. The flag starts at a 15% gap, a kit assumption.</p>
+  - h: Search Console inside GA4
+    html: |
+      <p>Google's help page on <a href="https://support.google.com/analytics/answer/10737381?hl=en" target="_blank" rel="noopener">connecting Search Console to Google Analytics</a> explains the link: one Search Console property to one web data stream. It adds two reports, <strong>Google Organic Search Queries</strong> and <strong>Google Organic Search Traffic</strong>, in a Search Console collection. The collection is unpublished by default, so publish it from the Library before you look for it in the menu.</p>
+      <p>The kit uses those numbers in three columns: clicks, impressions and average position. Sessions per Search Console click is a quick health check. GA4 organic sessions include other search engines and Search Console counts only Google clicks, so the two will never match, but a page where sessions fall far below clicks (like /cat-food/ at 41%) usually has a tagging, consent or redirect problem worth checking. For the Search Console side, our guide to the <a href="/search-console-performance-report/">Search Console performance report</a> covers the core metrics.</p>
+  - h: The 15 report recipes
+    html: |
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Recipe</th><th>Where</th><th>Answers</th></tr></thead>
+        <tbody>
+          <tr><td>Organic landing pages</td><td>Landing page report, filtered to Organic Search</td><td>Which pages bring search visitors, and do they convert?</td></tr>
+          <tr><td>AI assistant landing pages</td><td>Landing page report, filtered to AI Assistant</td><td>Where do assistants send people?</td></tr>
+          <tr><td>Organic vs AI vs referral by month</td><td>Free form</td><td>Is AI traffic growing, and does it convert like search?</td></tr>
+          <tr><td>AI source detail</td><td>Free form with the regex</td><td>Which assistants send visits?</td></tr>
+          <tr><td>Search Console queries and pages</td><td>Search Console collection</td><td>Which searches and pages win clicks?</td></tr>
+          <tr><td>Organic landing page trend</td><td>Free form, months as columns</td><td>Which pages rise or slide?</td></tr>
+          <tr><td>Organic checkout funnel</td><td>Funnel exploration</td><td>Where do search and AI visitors drop out?</td></tr>
+          <tr><td>Paths from organic landing pages</td><td>Path exploration</td><td>Where do they go next?</td></tr>
+          <tr><td>New and returning, retention, overlap</td><td>Free form, cohort, segment overlap</td><td>Does search bring new customers who come back?</td></tr>
+          <tr><td>Page type, device and country</td><td>Free form</td><td>Which page kinds, devices or countries hold results back?</td></tr>
+          <tr><td>Unassigned traffic check</td><td>Free form</td><td>Is tagging sending visits to the wrong channel?</td></tr>
+        </tbody>
+      </table></div>
+      <p>The workbook lists all 15 with exact dimension and metric names. Google's <a href="https://support.google.com/analytics/answer/7579450?hl=en" target="_blank" rel="noopener">Explorations help</a> describes each technique. Three limits matter (see our <a href="/ga4-free-form-exploration/">GA4 free form exploration guide</a>): the data retention setting affects explorations, and properties keep 2 months of data by default (standard properties can choose 14 months, and old data is deleted each month); an exploration may use sampled data once a query includes more than 10 million events; and each user can create up to 200 explorations per property. Set retention to 14 months on day one, under Admin, Data settings, Data retention (see Google's <a href="https://support.google.com/analytics/answer/7667196?hl=en" target="_blank" rel="noopener">data retention help</a>). In the demo, 6 of 15 recipes are built.</p>
+  - h: Column guide for Landing Pages
+    html: |
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Column</th><th>Where it comes from</th></tr></thead>
+        <tbody>
+          <tr><td>Organic sessions, engaged sessions, key events, revenue</td><td>Organic landing pages recipe, this period and the previous one</td></tr>
+          <tr><td>AI assistant sessions and key events</td><td>AI assistant landing pages recipe</td></tr>
+          <tr><td>Search Console clicks, impressions, average position</td><td>Google Organic Search Traffic report, or Search Console itself</td></tr>
+          <tr><td>Key event rate</td><td>Key events divided by sessions. GA4 now calls the actions that matter to your business <a href="https://support.google.com/analytics/answer/13965727?hl=en" target="_blank" rel="noopener">key events</a>; a conversion is a key event used to measure ad campaigns (see our <a href="/ga4-events-vs-conversions-difference/">events vs conversions guide</a>)</td></tr>
+          <tr><td>Engagement rate</td><td>Engaged sessions divided by sessions</td></tr>
+          <tr><td>AI share</td><td>AI sessions divided by organic plus AI sessions</td></tr>
+        </tbody>
+      </table></div>
+      <p>Use the same date ranges for both periods (a full month against the month before, or the same month last year for seasonal sites) and the same landing page dimension in every export.</p>
+  - h: Your first 30 days with this kit
+    html: |
+      <ul>
+        <li><strong>Week 1: settings.</strong> Set event data retention to 14 months, link Search Console, publish its collection and mark your key events.</li>
+        <li><strong>Week 2: recipes and channels.</strong> Build the 8 Must have recipes and the regex AI channel. Test your real sources in Channel Rules.</li>
+        <li><strong>Week 3: first dashboard.</strong> Paste last month and the month before into Landing Pages and 12 months into Channel Trend. Fix every Data check message.</li>
+        <li><strong>Week 4: act.</strong> Work the Action Plan from the top and write down what you changed, so next month's numbers can be judged against it.</li>
+      </ul>
+      <p>For pages that slide month after month, the <a href="/resources/seo-aeo-assets/content-refreshes/">Content Refreshes Kit</a> plans the update. For pages that should win AI answers, see the <a href="/resources/seo-aeo-assets/ai-overview-targeting/">AI Overview Targeting Kit</a>.</p>
+  - h: The chained prompt workflow (from GA4 exports to a monthly update)
+    html: |
+      <p>Prompts 20 to 24 below are designed to run in order in one AI chat:</p>
+      <ol>
+        <li><strong>Brief the assistant</strong> on your site, key events and periods.</li>
+        <li><strong>Read the landing page export</strong> and find the biggest changes.</li>
+        <li><strong>Explain the drops</strong> using Search Console numbers you paste.</li>
+        <li><strong>Compare AI and search visitors</strong> page by page.</li>
+        <li><strong>Write the monthly update</strong> with actions in order.</li>
+      </ol>
+      <p>Paste numbers, not screenshots, and check every figure the assistant repeats against the sheet. Never paste personal data from GA4 into an AI tool.</p>
+  - h: GA4 dashboard mistakes to avoid
+    html: |
+      <ul>
+        <li><strong>Leaving retention at 2 months.</strong> Explorations cannot look back further, and older data is deleted each month, so change it early.</li>
+        <li><strong>Hiding AI visits inside Referral.</strong> Give them their own channel so you can see their conversion rate.</li>
+        <li><strong>Comparing different date ranges.</strong> Compare like with like, and mind seasonal peaks such as Black Friday.</li>
+        <li><strong>Treating GA4 sessions and Search Console clicks as the same number.</strong> Watch the ratio, not the gap.</li>
+        <li><strong>Chasing every small page.</strong> Use the session floor so tiny pages do not fill the Action Plan.</li>
+        <li><strong>Building a dashboard nobody acts on.</strong> Every month should end with written actions.</li>
+      </ul>
+prompts:
+  - t: Read a landing page export
+    p: |
+      Here is a GA4 export of organic landing pages for [this period] and [previous period] with sessions, engaged sessions, key events and
+      revenue: [paste]. List the 10 biggest changes in sessions and in key event rate, and say which matter most for revenue.
+  - t: Explain a traffic drop
+    p: |
+      Organic sessions to [page] fell from [number] to [number]. Search Console shows these queries for both periods with clicks, impressions
+      and position: [paste]. What most likely changed (rankings, demand, AI Overviews, CTR) and what should I check first?
+  - t: Fix a leaking page
+    p: |
+      [Page URL] gets [sessions] organic sessions but an engagement rate of [rate]. The top queries are [list]. Here is the first screen of
+      text: [paste]. Rewrite the opening so it answers the search straight away and add one clear next step. Keep every fact.
+  - t: Improve a low CTR result
+    p: |
+      [Page] ranks at average position [position] for [query] with a CTR of [ctr]. Current title: [title]. Current description: [description].
+      Write 5 titles under 60 characters and 3 descriptions under 155 characters that are accurate and earn the click.
+  - t: Compare AI and search visitors
+    p: |
+      For these pages I have organic sessions, organic key events, AI assistant sessions and AI key events: [paste]. Which pages convert AI
+      visitors better or worse than search visitors, and what might explain it?
+  - t: Find what assistants say about a page
+    p: |
+      Answer this question as you normally would and list the sources you would link: "[question the page answers]". (Run it in each
+      assistant that sends you traffic, and compare the answer with what [page URL] says.)
+  - t: Build an AI source regex
+    p: |
+      Here are the session sources from GA4 for the last 3 months: [paste]. Which of them are AI assistants or AI search tools? Return a list
+      of domains and one RE2 regex for Session source that matches them and their subdomains.
+  - t: Check a custom channel group
+    p: |
+      My GA4 custom channel group has these channels in this order with these rules: [paste]. Is any AI assistant traffic likely to fall into
+      Referral or Unassigned instead? Suggest the order and rules to fix it.
+  - t: Investigate unassigned traffic
+    p: |
+      These session source / medium pairs show as Unassigned in GA4: [paste with sessions]. For each, say what probably caused it (missing UTM,
+      wrong medium value, app traffic) and how to fix the tagging.
+  - t: Explain a tracking gap
+    p: |
+      [Page] shows [sessions] GA4 organic sessions but [clicks] Search Console clicks for the same dates. List the common causes (consent mode,
+      tags not firing, redirects that drop referrers, cross domain issues) and the checks to run in order.
+  - t: Design an exploration
+    p: |
+      I want to answer this question in GA4: "[question]". Tell me which exploration technique to use, the exact dimensions, metrics, filters
+      and segments, and how to read the result.
+  - t: Build a funnel exploration
+    p: |
+      My key events are [list]. Design a GA4 funnel exploration for organic and AI assistant sessions: the steps (event names), whether it
+      should be open or closed, the segments and what a healthy drop off looks like for [business type].
+  - t: Group pages into page types
+    p: |
+      Here is a list of landing page paths: [paste]. Assign each to one page type: Home, Category, Product, Blog post, Guide, Tool or Other.
+      Return a two column table I can paste into the sheet.
+  - t: Spot seasonal effects
+    p: |
+      Here are 24 months of organic sessions by month: [paste]. Which changes look seasonal and which look like real growth or decline?
+      Compare each month with the same month a year earlier.
+  - t: Set sensible thresholds
+    p: |
+      My site gets about [sessions] organic sessions a month across [pages] pages, with a typical engagement rate of [rate] and key event
+      rate of [rate]. Suggest thresholds for declining, growing, leaking, converter and low CTR pages, and explain each.
+  - t: Prioritise the action plan
+    p: |
+      Here are the top 15 Action Plan rows with status, sessions, Value Score and next action: [paste]. Group them into this week, this month
+      and later, with one line on why for each.
+  - t: Write a page fix brief
+    p: |
+      Write a short brief for a writer to fix [page]: the problem from the dashboard ([status]), the top queries [list], what visitors want,
+      what to change on the page and how we will judge success next month.
+  - t: Explain the dashboard to a manager
+    p: |
+      Here are this month's Dashboard key numbers: [paste]. Write 5 plain sentences for a manager: what happened, why, what AI assistants add,
+      what we will do and what we need from them.
+  - t: Check data quality
+    p: |
+      Here are this month's Data check messages and any odd numbers I noticed: [paste]. Which ones could mislead the dashboard, and how do I
+      fix each one in GA4 or in the export?
+  - t: "Workflow 1 of 5: brief the assistant"
+    p: |
+      You are my GA4 analyst. Site: [domain], [what we sell or do]. Key events: [list]. Periods: [this period] vs [previous period]. Rules:
+      only use the numbers I paste, show your working, and say when the data is too thin to judge. Confirm, then wait.
+  - t: "Workflow 2 of 5: read the export"
+    p: |
+      Here are the Landing Pages rows with sessions, change, engagement rate, key event rate, AI sessions and status: [paste]. Find the 10
+      changes that matter most and group them by cause.
+  - t: "Workflow 3 of 5: explain the drops"
+    p: |
+      For each declining page, here are the Search Console queries for both periods: [paste]. Explain the most likely cause for each page:
+      lower rankings, lower demand, a lower CTR, or AI features taking clicks.
+  - t: "Workflow 4 of 5: compare AI and search"
+    p: |
+      Here are the pages with AI assistant sessions and key events: [paste]. Which assistants and pages bring valuable visits, and which
+      pages should we improve for AI visitors first?
+  - t: "Workflow 5 of 5: write the update"
+    p: |
+      Write the monthly SEO and AI traffic update in under 250 words: headline numbers, the 3 biggest wins, the 3 biggest problems, the
+      actions for next month in order, and one question for the team.
+checklist:
+  - Set event data retention to 14 months under Admin
+  - Marked the key events that matter for the business
+  - Linked Search Console to the web data stream and published its collection
+  - Set Today, the period labels and the thresholds on Settings
+  - Built the 8 Must have report recipes and marked them Built
+  - Set up an AI channel from the Channel Rules regex, above Referral
+  - Tested real session sources in the Channel Rules tester
+  - Pasted two periods of organic and AI landing page numbers into Landing Pages
+  - Added Search Console clicks, impressions and position for each page
+  - Cleared every Data check message
+  - Added this month's row to Channel Trend and read the flag
+  - Worked the priority 1 rows of the Action Plan
+  - Checked the Unassigned traffic recipe for tagging problems
+  - Shared the Dashboard and wrote down this month's actions
+faq:
+  - q: Is this GA4 dashboard template really free?
+    a: "Yes. The Excel workbook, PDF guide, report recipes, prompts and printable checklist are free to download and use for your own site and for clients, with no sign up."
+  - q: Why use a spreadsheet when GA4 has reports?
+    a: "GA4 shows the numbers; the sheet compares two periods page by page, applies your thresholds, adds Search Console and AI assistant numbers in one row and sorts the pages you should work on first. It also keeps a record month after month."
+  - q: How do I track ChatGPT and other AI traffic in GA4?
+    a: "GA4 now has an AI Assistant channel in its default channel group. For more control, copy the regex from Channel Rules into a custom channel group placed above Referral, or use it as a Session source filter in an exploration, and compare both on Channel Trend."
+  - q: Why do GA4 sessions and Search Console clicks not match?
+    a: "They measure different things: GA4 counts sessions from every search engine after its tag loads and consent rules apply, while Search Console counts clicks on Google results. Watch the ratio. A page where sessions fall far below clicks often has a tracking problem."
+  - q: Why can my explorations only see 2 months of data?
+    a: "The data retention setting affects explorations, and properties keep 2 months of data by default. Change it to 14 months under Admin, Data settings, Data retention. A longer period applies to data you have not already deleted, so change it as early as you can."
+  - q: Does the workbook work in Google Sheets?
+    a: "Yes. Upload the .xlsx file to Google Drive and open it with Google Sheets. Formulas, dropdowns and colours carry over. The charts may need a quick refresh."
+related: [content-refreshes, ai-overview-targeting, citation-opportunities]
+reads:
+  - t: "GA4 free form exploration: 5 easy steps to build reports"
+    url: /ga4-free-form-exploration/
+  - t: "Google Analytics 4 metrics explained for beginners"
+    url: /google-analytics-4-metrics-explained-beginners/
+  - t: "GA4 events vs conversions: what's the difference?"
+    url: /ga4-events-vs-conversions-difference/
+tools:
+  - t: GA4 Regex Tester
+    url: /tools/analytics-tools/ga4-regex-tester/
+  - t: UTM Builder
+    url: /tools/analytics-tools/utm-builder/
+  - t: GA4 Event Generator
+    url: /tools/analytics-tools/ga4-event-generator/
+sources:
+  - t: "Google Analytics Help: Connect Search Console to Google Analytics"
+    url: https://support.google.com/analytics/answer/10737381?hl=en
+  - t: "Google Analytics Help: Get started with Explorations"
+    url: https://support.google.com/analytics/answer/7579450?hl=en
+  - t: "Google Analytics Help: Data retention"
+    url: https://support.google.com/analytics/answer/7667196?hl=en
+  - t: "Google Analytics Help: Default channel group"
+    url: https://support.google.com/analytics/answer/9756891?hl=en
+  - t: "Google Analytics Help: Custom channel groups"
+    url: https://support.google.com/analytics/answer/13051316?hl=en
+  - t: "Adobe: US Cyber Monday hits record"
+    url: https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record

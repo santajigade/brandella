@@ -46,7 +46,7 @@ a.ra-card:hover { border-color: var(--green); box-shadow: 0 8px 24px rgba(0, 0, 
 .ra-prose ol, .ra-prose ul { margin: 0 0 16px; padding-left: 24px; }
 .ra-prose li { margin: 6px 0; }
 .ra-prose a { color: var(--green-deep); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
-.ra-prose code { background: #f1f1f1; padding: 1px 6px; border-radius: 4px; font-size: 15px; }
+.ra-prose code { background: #f1f1f1; padding: 1px 6px; border-radius: 4px; font-size: 15px; overflow-wrap: anywhere; }
 .ra-faq { border: 1px solid var(--line); border-radius: 10px; margin-bottom: 12px; overflow: hidden; }
 .ra-faq summary { list-style: none; cursor: pointer; padding: 14px 16px; font-weight: 700; font-size: 16.5px; display: flex; gap: 12px; align-items: flex-start; }
 .ra-faq summary::-webkit-details-marker { display: none; }

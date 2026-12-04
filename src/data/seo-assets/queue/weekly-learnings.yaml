@@ -1,0 +1,308 @@
+seoTitle: "SEO Experiment Tracker: Test Log, Playbook and Weekly Notes"
+h1: "Weekly Learnings Kit: SEO Experiment Tracker, Idea Backlog, Weekly Journal, Playbook and AI Prompts"
+focusKeyword: SEO experiment tracker
+description: "Free SEO experiment tracker in Excel: log tests with control groups, read the net lift and confidence, keep a weekly lessons journal and a playbook of wins."
+published: 2026-12-10
+updated: 2026-12-10
+time: About 1 hour to set up, then about 15 minutes a week to update
+level: Beginner to advanced
+kit: true
+tabs: 10
+intro:
+  - "Most SEO teams change titles, add FAQs, move links and refresh pages every week, and three months later nobody can say which change worked. This free <strong>SEO experiment tracker</strong> turns every change into a small test with a hypothesis and a control group, reads the result for you, labels how far you can trust it and builds a playbook of what really works on your site."
+  - "It is built for search with AI answers on top. Search Console now shows AI clicks next to regular clicks, core updates arrive with little warning, and AI written changes are easy to ship at scale. A weekly habit of testing, reading and writing down one lesson is how you keep the changes that help and drop the ones that do not."
+kitContents:
+  - t: "Excel workbook, 10 tabs"
+    d: "Test Log (500 rows with 12 automatic columns), Idea Backlog with ICE scores (200 rows), Weekly Journal (52 weeks), Playbook by change type, Dashboard with two charts, Settings, AI Prompts, Checklist and Sources. Opens in Excel and Google Sheets."
+  - t: "Worked demo inside"
+    d: "12 tests, 10 ideas and 13 weeks of journal for a fictional home lighting store, so you see every net lift, confidence label, decision and lesson working."
+  - t: "Plain confidence rules"
+    d: "Every result gets High, Medium or Low with the reason in words: no control group, too few pages, too few clicks, a core update in the window, a change smaller than noise or a short window."
+  - t: "Full guide (PDF)"
+    d: "This complete guide as a printable PDF, to share with your team or client."
+  - t: "23 AI prompts"
+    d: "Prompts to write hypotheses, choose control groups, check the test window, read results, write lessons and plan the next test, including a 5 prompt chained workflow."
+  - t: "Printable checklist"
+    d: "The weekly testing routine on one page."
+steps:
+  - t: Set your rules
+    d: "On Settings, set Today, your brand and domain, the default measure window, the fewest pages and clicks per test and the smallest lift that counts."
+  - t: Fill the Idea Backlog
+    d: "List every change you want to make. Score impact, confidence and ease from 1 to 10 and write the evidence behind the confidence score."
+  - t: Plan the top ideas
+    d: "Start with the ideas the sheet marks Plan this test next. Skip types that already lost on your site and roll out types that are already proven."
+  - t: Log each test before you start
+    d: "Write the hypothesis, choose the changed pages and a control group of similar pages you leave alone, and log the start date and the main metric."
+  - t: Read the result
+    d: "When the Status says the window is over, add before and after numbers for both groups from Search Console and note anything else that happened in the window."
+  - t: Decide and write the lesson
+    d: "Read the net lift, confidence and suggested decision. Log your decision and one lesson in plain words."
+  - t: Keep the weekly habit
+    d: "Every Friday, fill one Weekly Journal row. Every month, read the Playbook and the Dashboard and plan the next round."
+sections:
+  - h: SEO testing in the AI search era
+    html: |
+      <p>Three things make a written testing habit more useful than ever. First, results take time and the window is noisy. Google's <a href="https://developers.google.com/search/docs/fundamentals/seo-starter-guide" target="_blank" rel="noopener">SEO Starter Guide</a> says some changes take effect in a few hours and others take several months, and that you likely want to wait a few weeks before you judge whether your work helped.</p>
+      <p>Second, ranking updates land in the middle of tests. Google posts pre-announcements, rollout start dates and completion notices on its Search Status Dashboard (see its <a href="https://developers.google.com/search/docs/ranking/stay-informed" target="_blank" rel="noopener">stay informed page</a>). It advises waiting until an update is complete plus at least a week of post rollout data before judging changes, as we covered in our report on the <a href="/google-december-2026-core-update/">December 2026 core update</a>. The November 2026 update ran from 10 to 24 November, so any test that overlapped it needs a second look.</p>
+      <p>Third, there is a new metric to test against. Since 1 December 2026, Search Console shows clicks and CTR from AI Overviews and AI Mode next to impressions (see our article on <a href="/search-console-ai-clicks-live/">Search Console AI clicks</a>). AI clicks is a metric in the kit's dropdown, so answer block and structured content tests can track it from now on.</p>
+  - h: What is inside the SEO experiment tracker
+    html: |
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Tab</th><th>What it does</th><th>What you type</th></tr></thead>
+        <tbody>
+          <tr><td>Test Log</td><td>End date, status, changed and control change, net lift, confidence, result, suggested decision, decision check, read in week and a data check.</td><td>ID, name, change type, hypothesis, design, pages, start date, window, metric, before and after numbers, other events, decision, lesson</td></tr>
+          <tr><td>Idea Backlog</td><td>ICE score, past results for the change type, rank among open ideas and the next step.</td><td>Idea, change type, pages, impact, confidence, ease, evidence, status</td></tr>
+          <tr><td>Weekly Journal</td><td>Tests started, read and won each week, and a status that flags weeks with no lesson.</td><td>The first Monday, then a win, a lesson, a tag and a next action each week</td></tr>
+          <tr><td>Playbook</td><td>Tests, wins, reliable wins, losses, win rate, average lift, a verdict and the latest lesson for each change type.</td><td>Nothing</td></tr>
+          <tr><td>Dashboard</td><td>19 key numbers, tests by status, results by change type and two charts.</td><td>Nothing</td></tr>
+        </tbody>
+      </table></div>
+      <p>Yellow cells are inputs. Grey cells under green headers are formulas. Every threshold sits on Settings.</p>
+  - h: How the net lift works (worked example)
+    html: |
+      <p>In the demo, Lumen Lane (a fictional home lighting store) logs 12 tests. Today on Settings is 10 December 2026. Each test compares the same length of time before and after the change, for the changed pages and for a control group of similar pages left alone.</p>
+      <p><strong>Net lift = (1 + change on the changed pages) / (1 + change on the control pages) - 1.</strong> A sitewide rise or a seasonal dip hits both groups, so it cancels out.</p>
+      <ul>
+        <li><strong>T01, benefit and year in 40 category titles</strong>: changed pages went from 4,000 to 4,600 clicks (+15%), the 40 control pages from 4,100 to 4,182 (+2%). Net lift = 1.15 / 1.02 - 1 = <strong>12.7%</strong>. Confidence <strong>High</strong>, result <strong>Win</strong>, suggested decision <strong>Roll out to similar pages</strong>.</li>
+        <li><strong>T12, related product links in guides</strong>, measured on average position, where lower is better: the changed pages moved from 12.0 to 9.6 (20% better), the control pages from 11.5 to 11.27 (2% better). Net lift = 1.20 / 1.02 - 1 = <strong>17.6%</strong>, High.</li>
+        <li><strong>T02, FAQ blocks on guides</strong>: +5% against +3% on the control pages, a net lift of <strong>1.9%</strong>. That is below the 5% smallest lift on Settings, so the result is <strong>Flat</strong> with <strong>Low: change smaller than noise</strong>. The suggestion is to keep the cheaper version and log the lesson.</li>
+        <li><strong>T04, AI written meta descriptions on 50 pages</strong>: -8% against +1% on the control pages, a net lift of <strong>-8.9%</strong>: <strong>Loss, High, Revert the change</strong>.</li>
+      </ul>
+  - h: How the confidence label works
+    html: |
+      <p>The label is a plain rule you can read, not a statistical test. The sheet checks in this order and stops at the first problem:</p>
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Check</th><th>Label</th><th>Demo example</th></tr></thead>
+        <tbody>
+          <tr><td>Something else happened in the window</td><td>Low: core update in the window (or the event you chose)</td><td>T05, Product schema, read on 23 November: +14.3%, but the November core update overlapped it</td></tr>
+          <tr><td>No control group</td><td>Low: no control group</td><td>T03, internal links, before and after only: +25%</td></tr>
+          <tr><td>Fewer than 20 pages in a group</td><td>Low: too few pages</td><td>T11, alt text on 8 pages: +10%</td></tr>
+          <tr><td>Fewer than 1,000 clicks before</td><td>Low: too few clicks</td><td></td></tr>
+          <tr><td>Net lift smaller than 5% either way</td><td>Low: change smaller than noise</td><td>T02, FAQ blocks: 1.9%</td></tr>
+          <tr><td>Window shorter than 28 days</td><td>Medium: short window</td><td>T09, a 40 word answer at the top of guides, 21 days: +14.3%</td></tr>
+          <tr><td>All checks passed</td><td>High</td><td>T01, T04, T10, T12</td></tr>
+        </tbody>
+      </table></div>
+      <p>The 20 pages, 1,000 clicks, 5% and 28 days are kit assumptions on Settings, not Google numbers. A low label does not mean the change failed. It means you cannot trust the number yet, so the suggestion is to retest, ideally with a control group or in a quiet month.</p>
+  - h: Decisions, lessons and the weekly journal
+    html: |
+      <p>The Decision check column compares what you decided with what the data says:</p>
+      <ul>
+        <li><strong>T02</strong> has no decision yet: <strong>Decide and log it</strong>.</li>
+        <li><strong>T03</strong> was rolled out on a before and after result: <strong>Check: rolling out a low confidence result</strong>.</li>
+        <li><strong>T10</strong>, benefit titles on product pages, won with a net lift of <strong>10%</strong>, but nobody wrote the lesson: <strong>Write the lesson</strong>.</li>
+        <li><strong>T06</strong> started on 25 November with a 21 day window: <strong>Running: 6 days left</strong>. <strong>T07</strong> ended but has no after numbers: <strong>Add the after numbers</strong>.</li>
+      </ul>
+      <p>The Weekly Journal counts tests by the week they were read. In the week of 19 October, 3 tests were read and 2 won. The weeks of 16 and 23 November have no lesson, so both show <strong>Missing: write the lesson</strong>. Ten minutes every Friday is enough to keep the habit.</p>
+  - h: The Idea Backlog and ICE scores
+    html: |
+      <p>ICE stands for Impact, Confidence and Ease, each scored from 1 to 10. Sean Ellis created the model, and the classic version multiplies the three scores (see <a href="https://www.productplan.com/glossary/ice-scoring-model/" target="_blank" rel="noopener">ProductPlan's ICE glossary</a>). The kit averages the three by default; choose Multiply on Settings if you prefer. Then it checks the Playbook:</p>
+      <ul>
+        <li><strong>Benefit and year in every category title</strong>: ICE <strong>8.7</strong>, rank <strong>1</strong>. Title tags are proven on this site, so the next step is <strong>Proven on this site: roll it out, then check in 4 weeks</strong>.</li>
+        <li><strong>40 word answer on the top 50 guides</strong> and <strong>Link related products from every guide</strong> both score <strong>6.7</strong>. Ties go to the row that came first: ranks <strong>2</strong> and <strong>3</strong>, both <strong>Plan this test next</strong>.</li>
+        <li><strong>Refresh all 2024 guides</strong> scores 6.0, rank 4: <strong>Keep in the backlog</strong>.</li>
+        <li><strong>Rewrite meta descriptions with AI again</strong>: <strong>Lost before: skip it or change the angle</strong>. <strong>Product schema on accessories</strong> has confidence 3 and ICE 4.3: <strong>Find evidence first</strong>.</li>
+      </ul>
+  - h: The Playbook and the Dashboard
+    html: |
+      <div class="ra-sheet-wrap"><table class="ra-sheet">
+        <thead><tr><th>Change type</th><th>Demo tests</th><th>What we know</th></tr></thead>
+        <tbody>
+          <tr><td>Title tag</td><td>T01 and T10, 2 reliable wins, average lift 11.4%</td><td>Proven: roll it out widely</td></tr>
+          <tr><td>Internal links</td><td>T12 reliable win, T03 low confidence win</td><td>Promising: test it again</td></tr>
+          <tr><td>FAQ or answer block</td><td>T09 medium win, T02 flat</td><td>Promising: test it again</td></tr>
+          <tr><td>Meta description</td><td>T04 reliable loss</td><td>Not working for us: try another angle</td></tr>
+          <tr><td>Schema markup</td><td>T05 win during a core update</td><td>Unclear: retest with a control group</td></tr>
+          <tr><td>Page speed</td><td>T06 still running</td><td>Waiting for results</td></tr>
+        </tbody>
+      </table></div>
+      <p>Proven needs 2 or more reliable wins (High or Medium confidence) and Promising needs 1. On the Dashboard, the demo shows <strong>12 tests logged</strong>, <strong>9 read</strong>, <strong>7 wins</strong> (a <strong>78%</strong> win rate), but only <strong>4 reliable wins</strong> (<strong>44%</strong>), with an average net lift of <strong>13.7%</strong>. The gap between the two win rates is the reason to log confidence at all.</p>
+  - h: Test design rules from Google
+    html: |
+      <p>If you test with two versions of a URL, Google's guide to <a href="https://developers.google.com/search/docs/crawling-indexing/website-testing" target="_blank" rel="noopener">minimizing A/B testing impact in Google Search</a> gives four best practices:</p>
+      <ul>
+        <li>Do not cloak: never show one set of URLs to Googlebot and a different set to people.</li>
+        <li>Use <code>rel="canonical"</code> on variant URLs pointing to the original.</li>
+        <li>Use a 302 (temporary) redirect, not a 301, when you redirect users to a variant URL.</li>
+        <li>Run the experiment only as long as necessary.</li>
+      </ul>
+      <p>Most SEO tests in this kit do not need variant URLs at all: you change a group of real pages and compare them with a similar group you leave alone. To pull before and after numbers, use the compare option in the Search Console Performance report and filter by page (see <a href="https://support.google.com/webmasters/answer/17011165" target="_blank" rel="noopener">Google's help on filtering and comparison</a>). The Performance report goes back 16 months (Google's guide to <a href="https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops" target="_blank" rel="noopener">debugging traffic drops</a>), so export what you need, as our guide to the <a href="/search-console-performance-report/">Search Console performance report</a> explains.</p>
+  - h: Your first 30 days with this kit
+    html: |
+      <ul>
+        <li><strong>Week 1: backlog.</strong> List 15 to 20 ideas, score them with ICE and write the evidence for each confidence score.</li>
+        <li><strong>Week 2: first test.</strong> Pick the top idea, write the hypothesis, choose at least 20 changed pages and 20 similar control pages, export the before numbers and make the change.</li>
+        <li><strong>Week 3: second test and journal.</strong> Start a test on a different page type and fill the Weekly Journal every Friday. Check the Search Status Dashboard for updates.</li>
+        <li><strong>Week 4: plan the reading.</strong> Your first window ends in week 6 with the default 28 days. Add a calendar reminder for each end date and mark any update or campaign that lands in the window.</li>
+      </ul>
+      <p>The <a href="/resources/seo-aeo-assets/title-tag-optimization/">Title Tag Kit</a> and the <a href="/resources/seo-aeo-assets/content-refreshes/">Content Refresh Kit</a> are good sources of first test ideas.</p>
+  - h: The chained prompt workflow (from an idea to a lesson)
+    html: |
+      <p>Prompts 19 to 23 below are designed to run in order in one AI chat:</p>
+      <ol>
+        <li><strong>Brief the assistant</strong> on your site, the test and your rules.</li>
+        <li><strong>Sharpen the hypothesis</strong> and the one metric that will judge it.</li>
+        <li><strong>Choose the control group</strong> from the page list you paste.</li>
+        <li><strong>Read the result</strong> from the numbers you paste, with the net lift and the risks.</li>
+        <li><strong>Write the lesson and the next test.</strong></li>
+      </ol>
+      <p>Never let the assistant invent numbers or declare a winner the data does not support. Paste the numbers, check its arithmetic against the sheet, and keep your own judgement.</p>
+  - h: SEO testing mistakes to avoid
+    html: |
+      <ul>
+        <li><strong>No control group.</strong> A before and after rise can be seasonality, a core update or a sitewide change.</li>
+        <li><strong>Reading too early.</strong> Wait for the full window and for any update to finish.</li>
+        <li><strong>Too few pages.</strong> Small groups swing on a few queries.</li>
+        <li><strong>Changing two things at once.</strong> You will not know which one worked.</li>
+        <li><strong>Not writing the lesson.</strong> A test without a lesson is a change you will repeat by mistake.</li>
+        <li><strong>Rolling out every win.</strong> Roll out reliable wins; retest the rest.</li>
+      </ul>
+prompts:
+  - t: Write a testable hypothesis
+    p: |
+      I want to change [what] on [page type] at [site]. Write a hypothesis in the form "We believe that [change] on [pages] will [lift metric]
+      because [reason]". Suggest the one main metric to judge it and what result would prove it wrong.
+  - t: Turn a vague idea into a test
+    p: |
+      Our team wants to "[vague idea]". Turn it into 3 specific, testable changes for [page type], each with a hypothesis, the pages it applies
+      to and the metric to watch.
+  - t: Choose a control group
+    p: |
+      Here are [number] pages of the same type with their clicks for the last 28 days: [paste]. Split them into a test group and a control group
+      of similar size with similar total clicks and similar page types. Explain how you balanced them.
+  - t: Check the test window
+    p: |
+      My test runs from [start] to [end]. List what could distort the result: Google ranking updates (I will check the Search Status Dashboard),
+      seasonality for [industry], our own campaigns [list], site changes [list]. Which should I mark in the tracker?
+  - t: Calculate the net lift
+    p: |
+      Changed pages: [before] to [after] [metric]. Control pages: [before] to [after]. Calculate the change for each group and the net lift with
+      (1 + changed) / (1 + control) - 1. Show the arithmetic. If the metric is average position, treat lower as better.
+  - t: Read a result honestly
+    p: |
+      Here is a test row: [paste hypothesis, design, pages, window, numbers, other events]. Is the result a win, a loss or flat? What are the 3
+      biggest reasons it could be wrong? Would you roll it out, revert it or retest it?
+  - t: Explain a flat result
+    p: |
+      Our test of [change] on [pages] gave a net lift of [number] over [days] days. Suggest 5 reasons a change like this might not move clicks,
+      and what we could test instead.
+  - t: Write the lesson
+    p: |
+      Test: [name]. Result: [net lift, confidence, decision]. Write one lesson in one plain sentence that a new team member could act on, and
+      one sentence on where it does not apply.
+  - t: Score the backlog with ICE
+    p: |
+      Here is our idea backlog: [paste ideas with pages affected and any evidence]. Score impact, confidence and ease from 1 to 10 for each, with
+      one line of reasoning. Lower confidence where there is no evidence.
+  - t: Find test ideas in Search Console
+    p: |
+      Here are queries and pages from Search Console with clicks, impressions, CTR and position for the last 3 months: [paste]. Suggest 8 test
+      ideas, each with the pages it would change and the metric to watch.
+  - t: Plan an AI search test
+    p: |
+      We want to test whether [answer blocks, clearer headings, tables] on [page type] help with AI Overviews and AI Mode. Design a split test
+      using Search Console AI clicks and regular clicks as metrics, with the pages, control group and window.
+  - t: Plan a title tag test
+    p: |
+      Here are 20 page titles with their main query and CTR: [paste]. Suggest one consistent title pattern to test, rewrite the 20 titles with it
+      and list 20 similar pages to keep as a control group.
+  - t: Write the weekly summary
+    p: |
+      This week's Test Log and Journal rows: [paste]. Write a 5 line weekly learnings note: tests started, tests read, the biggest win, the one
+      lesson, and the next action.
+  - t: Write the monthly playbook update
+    p: |
+      Here is our Playbook tab: [paste]. Write a short update for the team: what is proven, what is promising, what to stop doing and what to
+      test next month. Under 200 words.
+  - t: Explain results to a manager
+    p: |
+      Explain this test result to a manager who does not know SEO: [paste row]. Say what we changed, what happened, how sure we are and what we
+      will do next. Under 100 words, no jargon.
+  - t: Plan a retest
+    p: |
+      This test was low confidence because [reason]: [paste row]. Design a retest that fixes the problem: pages, control group, window and the
+      metric to watch.
+  - t: Check a rollout plan
+    p: |
+      We plan to roll out [change] to [number] pages after this result: [paste]. List the risks, the pages to exclude and what to check 4 weeks
+      after the rollout.
+  - t: Spot changes made outside tests
+    p: |
+      Here is our change log from the CMS for the last month: [paste]. Which changes could affect search traffic and should have been logged as
+      tests? Group them by change type.
+  - t: "Workflow 1 of 5: brief the assistant"
+    p: |
+      You are my SEO testing assistant. Site: [domain], [what we sell], main page types: [list]. Rules: every test has a hypothesis, one main
+      metric, a control group of similar pages and a fixed window of [28] days; never invent numbers. Confirm, then wait.
+  - t: "Workflow 2 of 5: sharpen the hypothesis"
+    p: |
+      Here is the idea: [idea] for [page type]. Write the hypothesis, the one main metric, the smallest lift that would matter to us and the
+      result that would prove it wrong.
+  - t: "Workflow 3 of 5: choose the pages"
+    p: |
+      Here are candidate pages with their clicks for the last 28 days: [paste]. Pick a test group and a control group of at least [20] pages
+      each with similar clicks and page types. Show the totals for each group.
+  - t: "Workflow 4 of 5: read the result"
+    p: |
+      The window is over. Changed pages: [before] to [after]. Control pages: [before] to [after]. Other events in the window: [list]. Calculate
+      the net lift, name the risks and say whether you would roll out, revert or retest.
+  - t: "Workflow 5 of 5: write the lesson and the next test"
+    p: |
+      Write the lesson in one sentence, the journal entry for this week (win, lesson, next action) and the next test this result suggests,
+      with its hypothesis.
+checklist:
+  - Set Today, brand, domain and the test rules on Settings
+  - Listed at least 15 ideas in the Idea Backlog with evidence for each confidence score
+  - Wrote the hypothesis before making the change
+  - Chose one main metric for each test
+  - Picked a control group of similar pages and left it untouched
+  - Used at least 20 pages in each group where the site allows
+  - Exported the before numbers for both groups before the change
+  - Checked the Search Status Dashboard and the team calendar for the test window
+  - Waited for the full window before reading the result
+  - Added the after numbers for both groups and marked any other event
+  - Logged a decision and one lesson for every test that was read
+  - Rolled out only High or Medium confidence wins
+  - Filled the Weekly Journal row every Friday
+  - Read the Playbook and Dashboard once a month and replanned the backlog
+faq:
+  - q: Is this SEO experiment tracker really free?
+    a: "Yes. The Excel workbook, PDF guide, prompts and printable checklist are free to download and use for your own site and for clients, with no sign up."
+  - q: How long should an SEO test run?
+    a: "Long enough for Google to recrawl the pages and for the data to settle. Google's SEO Starter Guide says you likely want to wait a few weeks before judging a change. The kit uses 28 days by default, an assumption you can change on Settings."
+  - q: Why do I need a control group?
+    a: "Because traffic moves for reasons that have nothing to do with your change: seasonality, core updates and sitewide changes. Comparing changed pages with similar unchanged pages cancels most of that out."
+  - q: What if a core update happens during my test?
+    a: "Mark it in the Something else in the window column. The result is labelled Low confidence and the sheet suggests a retest. Google advises waiting until an update finishes plus at least a week of data before judging changes."
+  - q: Can I test changes for AI Overviews and AI Mode?
+    a: "Yes. Since 1 December 2026, Search Console shows clicks and CTR from AI Overviews and AI Mode. Choose AI clicks as the metric and run the same split test with a control group."
+  - q: Does the workbook work in Google Sheets?
+    a: "Yes. Upload the .xlsx file to Google Drive and open it with Google Sheets. Formulas, dropdowns and colours carry over. The charts may need a quick refresh."
+related: [title-tag-optimization, content-refreshes, ai-overview-targeting]
+reads:
+  - t: "Search Console performance report: 5 essential metrics"
+    url: /search-console-performance-report/
+  - t: "Search Console AI clicks now live for AI Overviews and AI Mode"
+    url: /search-console-ai-clicks-live/
+  - t: "Google December 2026 core update preannounced: what to know"
+    url: /google-december-2026-core-update/
+tools:
+  - t: A/B Test Sample Size Calculator
+    url: /tools/analytics-tools/ab-test-sample-size-calculator/
+  - t: GA4 Regex Tester
+    url: /tools/analytics-tools/ga4-regex-tester/
+  - t: Diff Checker
+    url: /tools/developer-tools/diff-checker/
+sources:
+  - t: "Google Search Central: Minimize A/B testing impact in Google Search"
+    url: https://developers.google.com/search/docs/crawling-indexing/website-testing
+  - t: "Google Search Central: SEO Starter Guide"
+    url: https://developers.google.com/search/docs/fundamentals/seo-starter-guide
+  - t: "Google Search Central: How to stay informed on Google Search ranking updates"
+    url: https://developers.google.com/search/docs/ranking/stay-informed
+  - t: "Search Console Help: Performance report advanced filtering and comparison"
+    url: https://support.google.com/webmasters/answer/17011165
+  - t: "Google Search Central Blog: Deeper insights into your Search generative AI and property group performance in Search Console"
+    url: https://developers.google.com/search/blog/2026/12/search-generative-ai-insights
+  - t: "ProductPlan: ICE scoring model"
+    url: https://www.productplan.com/glossary/ice-scoring-model/
