@@ -17,6 +17,8 @@ export const SITE = {
     sidebar: '3796577999',
     category: '8857332989',
     inArticle: '7600091636',
+    // In-content display ads between article sections (responsive display; the fluid in-article unit 7600091636 rarely filled).
+    inContent: '3796577999',
     resources: '5413232797',
     multiplexArticle: '8490822277',
     multiplexSidebar: '2187982856',

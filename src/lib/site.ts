@@ -182,7 +182,7 @@ export function withInArticleAds(html: string, words: number, client: string, sl
     picks = [heads[2]];
   }
   if (words >= 2000 && heads.length >= 6) picks.push(heads[Math.round((heads.length * 2) / 3)]);
-  const ad = `<div class="ad-slot ad-in-article"><span class="ad-label">Advertisement</span><ins class="adsbygoogle" style="display:block; text-align:center;" data-ad-layout="in-article" data-ad-format="fluid" data-ad-client="${client}" data-ad-slot="${slot}"></ins><script>if (window.self === window.top) { (adsbygoogle = window.adsbygoogle || []).push({}); }</script></div>\n`;
+  const ad = `<div class="ad-slot ad-in-article"><span class="ad-label">Advertisement</span><ins class="adsbygoogle" style="display:block" data-ad-client="${client}" data-ad-slot="${slot}" data-ad-format="auto" data-full-width-responsive="true"></ins><script>if (window.self === window.top) { (adsbygoogle = window.adsbygoogle || []).push({}); }</script></div>\n`;
   let out = html;
   for (const at of [...new Set(picks)].sort((a, b) => b - a)) out = out.slice(0, at) + ad + out.slice(at);
   return out;
