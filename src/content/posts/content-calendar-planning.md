@@ -2,487 +2,264 @@
 title: "Content Planning: Build a Content Calendar in 7 Steps"
 slug: "content-calendar-planning"
 date: "2026-10-14T05:47:48"
-updated: "2026-11-13T11:45:00"
+updated: "2026-12-07T09:00:00+05:30"
 author: "santajigade"
 categories: ["content"]
 primaryCategory: "content"
-description: "Content planning made simple: set goals, pick a content planner tool, map SEO topics and build a content calendar with approvals in 7 practical steps."
+tags: ["content planning", "content calendar", "editorial calendar", "content workflow"]
+description: "Content planning guide: set goals, pick a content planner, map SEO topics, then build a content calendar with owners, approvals and monthly reporting."
 focusKeyword: "content planning"
 takeaways:
-  - "Content planning decides what to create and why, while the content calendar sets when each piece goes live and who owns it."
-  - "Set goals, audience and channels before you put a single date on the calendar."
-  - "Choose a tool your team will actually open every day; a shared spreadsheet is enough to start."
-  - "Map every entry to a campaign, season or SEO target, and build approval steps into the workflow."
-  - "Review the calendar regularly and schedule refreshes of older posts, not only new content."
+  - "Content planning decides what you create and why. The content calendar decides when each piece goes live and who owns it."
+  - "Give every calendar row an owner, a status, a due date and a publish date, plus format specific fields such as keywords for blog posts."
+  - "Place tentpole dates first, then fill the gaps with evergreen and SEO topics, starting with pages already ranking on page two."
+  - "A shared spreadsheet is enough to start; move to Trello, Notion, Asana or CoSchedule when approvals and handoffs slow you down."
+  - "Check KPIs in the first week, again two to four weeks later, and review the whole calendar every month."
 image: "/wp-content/uploads/2026/10/content-calendar-planning.webp"
 imageAlt: "content calendar planning"
-words: 2472
+words: 3108
 views: 17
-format: "html"
+format: "md"
+kind: "guide"
 ---
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<style>
-@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap');
-
-#bx-article, #bx-article * { box-sizing: border-box; }
-#bx-article {
-  --bx-disp: 'Open Sans', sans-serif;
-  --bx-body: 'Open Sans', sans-serif;
-  --bx-green: #5DB92E;
-  --bx-green-deep: #4a9e24;
-  --bx-charcoal: #2b2b2b;
-  --bx-charcoal-soft: #4a4a4a;
-  --bx-dark: #20272C;
-  font-family: var(--bx-body);
-  font-weight: 400;
-  font-size: 17px;
-  line-height: 1.75;
-  color: var(--bx-charcoal);
-  max-width: 860px;
-  margin: 0 auto;
-  padding: 10px 18px 40px;
-}
-#bx-article a { color: var(--bx-green-deep); text-decoration: none; font-weight: 600; }
-#bx-article a:hover { color: var(--bx-charcoal); }
-#bx-article p { font-size: 17px; margin: 0 0 16px; }
-#bx-article img, #bx-article svg { max-width: 100%; height: auto; }
-
-.bx-pills { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 20px; }
-.bx-pill {
-  font-family: var(--bx-disp); font-size: 13px; font-weight: 700;
-  color: var(--bx-green-deep); background: #eef8e6; border: 1px solid var(--bx-green);
-  padding: 5px 14px; border-radius: 30px; letter-spacing: .3px;
-}
-
-.bx-lede {
-  font-style: italic; font-size: 17px; color: var(--bx-charcoal-soft);
-  border-left: 4px solid var(--bx-green); padding: 6px 20px; margin: 0 0 28px;
-}
-
-.bx-section-head { margin: 46px 0 18px; }
-.bx-num {
-  font-family: var(--bx-disp); font-weight: 800; font-size: 15px; color: var(--bx-green-deep);
-  letter-spacing: 2px; display: block; margin-bottom: 4px;
-}
-#bx-article h2.bx-h2 {
-  font-family: var(--bx-disp); font-weight: 700; font-size: 25px; color: var(--bx-charcoal);
-  margin: 0 0 10px; line-height: 1.35;
-}
-.bx-rule { width: 64px; height: 4px; background: var(--bx-green); border-radius: 2px; }
-
-h3.bx-h3 { font-family: var(--bx-disp); font-weight: 700; font-size: 20px; color: var(--bx-charcoal); margin: 26px 0 12px; }
-
-.bx-code-wrap { margin: 18px 0 26px; border-radius: 10px; overflow: hidden; background: #1e1e2e; box-shadow: 0 2px 10px rgba(0,0,0,.15); }
-.bx-code-title {
-  background: #171724; color: #a9adc1; font-family: 'Courier New', monospace; font-size: 13px;
-  padding: 10px 16px; border-bottom: 1px solid #2f2f45; letter-spacing: .3px;
-}
-.bx-code-wrap pre { margin: 0; padding: 18px 20px; overflow-x: auto; }
-.bx-code-wrap code { font-family: 'Courier New', Consolas, monospace; font-size: 16px; line-height: 1.65; color: #e4e4f0; white-space: pre; }
-.tok-kw { color: #c792ea; }
-.tok-fn { color: #82aaff; }
-.tok-str { color: #f5d76e; }
-.tok-val { color: #f78c50; }
-.tok-cm  { color: #7c7f93; font-style: italic; }
-.tok-sel { color: #9ece6a; }
-.tok-prop{ color: #7fdbca; }
-
-.bx-shot { margin: 18px 0 28px; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 10px rgba(0,0,0,.15); }
-.bx-shot img { display: block; width: 100%; }
-.bx-shot-caption { font-size: 14px; color: var(--bx-charcoal-soft); text-align: center; margin: 8px 0 0; font-style: italic; }
-
-.bx-tip { background: #eef8e6; border-left: 4px solid var(--bx-green); border-radius: 8px; padding: 16px 20px; margin: 20px 0 26px; }
-.bx-tip-label {
-  display: flex; align-items: center; gap: 8px; font-family: var(--bx-disp); font-weight: 800;
-  font-size: 14px; letter-spacing: 1.2px; color: var(--bx-green-deep); text-transform: uppercase; margin: 0 0 6px;
-}
-.bx-tip-label::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--bx-green); display: inline-block; }
-.bx-tip p { margin: 0; font-size: 17px; color: var(--bx-charcoal); }
-
-.bx-fact { background: #eef8e6; border: 1px solid #d9edcd; border-radius: 10px; padding: 16px 20px 16px 60px; margin: 20px 0 26px; position: relative; }
-.bx-fact::before {
-  content: "?"; position: absolute; left: 16px; top: 18px; width: 28px; height: 28px; border-radius: 50%;
-  background: var(--bx-charcoal); color: var(--bx-green); font-family: var(--bx-disp); font-weight: 800; font-size: 15px;
-  display: flex; align-items: center; justify-content: center;
-}
-.bx-fact-label {
-  display: block; font-family: var(--bx-disp); font-weight: 800; font-size: 14px;
-  letter-spacing: 1.2px; color: var(--bx-charcoal-soft); text-transform: uppercase; margin: 0 0 4px;
-}
-.bx-fact p { margin: 0; font-size: 17px; color: var(--bx-charcoal); }
-
-.bx-table-wrap { overflow-x: auto; margin: 20px 0 30px; border-radius: 10px; }
-table.bx-table { width: 100%; border-collapse: collapse; font-size: 17px; min-width: 620px; }
-table.bx-table thead tr { background: #2b2b2b !important; }
-table.bx-table thead th { background: #2b2b2b !important; color: #ffffff !important; font-family: var(--bx-disp); font-weight: 700; text-align: left; padding: 13px 14px; font-size: 17px; }
-table.bx-table tbody td { padding: 12px 14px; font-size: 17px; border-bottom: 1px solid #e7f2dd; }
-table.bx-table tbody tr:nth-child(odd) { background: #f4faef; }
-table.bx-table tbody tr:nth-child(even) { background: #ffffff; }
-
-.bx-checklist { list-style: none; margin: 18px 0 28px; padding: 0; display: grid; gap: 12px; }
-.bx-checklist li {
-  background: #fff; border: 1px solid #e9e9e9; border-left: 4px solid var(--bx-green);
-  border-radius: 8px; padding: 14px 16px 14px 44px; position: relative; font-size: 17px;
-}
-.bx-checklist li::before {
-  content: "✓"; position: absolute; left: 14px; top: 13px; color: var(--bx-green-deep); font-weight: 800; font-size: 17px;
-}
-.bx-checklist b { color: var(--bx-charcoal); }
-
-.bx-faq { margin: 20px 0 30px; display: grid; gap: 12px; }
-.bx-faq-item {
-  border: 1px solid #e6efe0; border-radius: 12px; background: #fff;
-  transition: border-color .2s ease, box-shadow .2s ease;
-}
-.bx-faq-item.open { border-color: var(--bx-green); box-shadow: 0 2px 12px rgba(93,185,46,.1); }
-.bx-faq-q {
-  width: 100%; text-align: left; background: none; border: none; cursor: pointer;
-  display: flex; align-items: center; gap: 14px;
-  font-family: var(--bx-disp); font-weight: 700; font-size: 17px; color: var(--bx-charcoal);
-  padding: 16px 44px 16px 16px; position: relative;
-}
-.bx-faq-num {
-  flex-shrink: 0; width: 30px; height: 30px; border-radius: 50%; background: var(--bx-green);
-  color: #fff; font-family: var(--bx-disp); font-weight: 800; font-size: 13px;
-  display: flex; align-items: center; justify-content: center;
-}
-.bx-faq-q::after {
-  content: "+"; position: absolute; right: 16px; top: 50%; transform: translateY(-50%);
-  color: var(--bx-green-deep); font-size: 22px; font-weight: 400; transition: transform .25s ease;
-}
-.bx-faq-item.open .bx-faq-q::after { transform: translateY(-50%) rotate(45deg); }
-.bx-faq-a { max-height: 0; overflow: hidden; transition: max-height .3s ease; }
-.bx-faq-a p {
-  margin: 0 16px 16px 60px; padding: 2px 0 2px 16px; font-size: 17px; color: var(--bx-charcoal-soft);
-  border-left: 3px solid #d9edcd;
-}
-
-.bx-related { margin: 34px 0; }
-.bx-related h3 {
-  font-family: var(--bx-disp); font-size: 19px; color: var(--bx-charcoal); margin: 0 0 16px;
-  display: flex; align-items: center; gap: 10px;
-}
-.bx-related h3::before {
-  content: ""; width: 22px; height: 4px; background: var(--bx-green); border-radius: 2px; display: inline-block;
-}
-.bx-related-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-.bx-related-card {
-  display: flex; align-items: center; gap: 12px; background: #fff;
-  border: 1px solid #e6efe0; border-left: 4px solid var(--bx-green); border-radius: 10px;
-  padding: 15px 16px; transition: box-shadow .2s ease, border-color .2s ease;
-}
-.bx-related-card:hover { border-color: var(--bx-green); box-shadow: 0 2px 12px rgba(93,185,46,.12); }
-.bx-related-title { font-family: var(--bx-disp); font-weight: 700; font-size: 15px; color: var(--bx-charcoal); line-height: 1.4; }
-.bx-related-arrow { margin-left: auto; color: var(--bx-green-deep); font-size: 18px; flex-shrink: 0; }
-@media (max-width: 640px) { .bx-related-grid { grid-template-columns: 1fr; } }
-
-.bx-learn { margin: 34px 0 8px; }
-.bx-learn h2 { font-family: var(--bx-disp); font-size: 22px; color: var(--bx-charcoal); margin-bottom: 14px; }
-.bx-learn-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-.bx-learn-card {
-  border: 1px solid #e3efdc; border-radius: 10px; padding: 12px 14px 12px 18px; background: #fbfefa;
-  display: flex; gap: 10px; align-items: flex-start; position: relative; overflow: hidden;
-}
-.bx-learn-card::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 4px; background: var(--bx-green); }
-.bx-learn-num {
-  flex-shrink: 0; width: 28px; height: 28px; border-radius: 50%; background: var(--bx-green);
-  color: #fff; font-family: var(--bx-disp); font-weight: 800; font-size: 13px;
-  display: flex; align-items: center; justify-content: center;
-}
-.bx-learn-card h4 { margin: 0 0 3px; font-family: var(--bx-disp); font-size: 15px; color: var(--bx-charcoal); }
-.bx-learn-card p { margin: 0; font-size: 15px; line-height: 1.5; color: var(--bx-charcoal-soft); }
-@media (max-width: 640px) { .bx-learn-grid { grid-template-columns: 1fr; } }
-
-.bx-cta {
-  background: linear-gradient(120deg, var(--bx-green) 0%, var(--bx-green-deep) 100%);
-  border-radius: 14px; padding: 38px 32px; text-align: center; margin: 40px 0 20px; color: #fff;
-}
-.bx-cta h3 { font-family: var(--bx-disp); font-size: 24px; margin: 0 0 10px; color: #fff; }
-.bx-cta p { color: #eafbe0; margin: 0 0 22px; font-size: 17px; }
-.bx-cta-btns { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
-.bx-cta-btns a {
-  background: #fff; color: var(--bx-green-deep) !important; font-family: var(--bx-disp); font-weight: 700;
-  padding: 12px 26px; border-radius: 30px; font-size: 15px;
-}
-.bx-cta-btns a.bx-cta-outline { background: transparent; color: #fff !important; border: 2px solid #fff; }
-
-.bx-ad { text-align: center; margin: 34px 0; padding: 18px 0; border-top: 1px dashed #cfcfcf; border-bottom: 1px dashed #cfcfcf; }
-
-.bx-author {
-  margin: 40px 0 20px; background: #fff; border: 1px solid #e6efe0; border-left: 4px solid var(--bx-green);
-  border-radius: 12px; padding: 24px; display: flex; gap: 20px; align-items: flex-start;
-}
-.bx-author-photo { width: 84px; height: 84px; border-radius: 50%; object-fit: cover; flex-shrink: 0; border: 3px solid #eef8e6; }
-.bx-author-label {
-  font-family: var(--bx-disp); font-weight: 800; font-size: 12px; letter-spacing: 1.2px;
-  color: var(--bx-green-deep); text-transform: uppercase; margin: 0 0 4px;
-}
-.bx-author-name { font-family: var(--bx-disp); font-size: 19px; margin: 0 0 4px; }
-.bx-author-name a { color: var(--bx-charcoal); }
-.bx-author-role { font-size: 14px; color: var(--bx-charcoal-soft); margin: 0 0 10px; font-weight: 600; }
-.bx-author-bio { font-size: 15px; color: var(--bx-charcoal-soft); margin: 0 0 14px; line-height: 1.6; }
-.bx-author-links { display: flex; gap: 10px; flex-wrap: wrap; }
-.bx-author-links a {
-  font-size: 13px; font-weight: 700; background: #eef8e6; color: var(--bx-green-deep) !important;
-  padding: 8px 16px; border-radius: 30px;
-}
-.bx-author-links a:hover { background: var(--bx-green); color: #fff !important; }
-@media (max-width: 640px) {
-  .bx-author { flex-direction: column; align-items: center; text-align: center; }
-  .bx-author-links { justify-content: center; }
-}
-</style>
-
-<div id="bx-article">
-
-<div class="bx-pills">
-  <span class="bx-pill">Content</span>
-</div>
-
-<p>Hey! If you've ever stared at a blank document on a Monday morning trying to remember what you were supposed to publish this week, this one's for you. Content calendar planning sounds like a chore, but a little structure up front saves a lot of scrambling later.</p>
-
-<p class="bx-lede"><em>Picture this: it's Thursday afternoon, a campaign launches in three days, and nobody on the team can say for sure which blog post, email, or social caption is supposed to go out first. That scramble is exactly what content calendar planning is built to prevent, and once you see how the pieces fit together, it stops feeling like busywork and starts feeling like the one habit that keeps your content program from running on panic.</em></p>
-
-<div class="bx-section-head">
-  <span class="bx-num">01</span>
-  <h2 class="bx-h2" id="what-content-calendar-planning-actually-involves">What Content Calendar Planning Actually Involves</h2>
-  <div class="bx-rule"></div>
-</div>
-
-<p>Content calendar planning is the practice of mapping what you publish, where it goes, and who owns each piece, laid out far enough ahead that the team is never guessing. Semrush describes an editorial calendar as a visual document that helps you plan and manage your content production workflow on a set schedule. <a href="https://semrush.com/blog/editorial-calendar" target="_blank" rel="noopener">Semrush</a> lists topic, content type, due date, publish date, owner, and status as the core fields worth tracking.</p>
-
-<p>Backlinko frames it more simply as a written schedule of when and where you plan to publish upcoming content, split into four parts: the editorial lineup, the promotional plan around each piece, a backlog of future ideas, and the platform it lives on. <a href="https://backlinko.com/hub/content/calendar" target="_blank" rel="noopener">Backlinko</a> notes that teams who skip the backlog tend to lose good ideas the moment a brainstorm ends.</p>
-
-<p>Good content calendar planning is not a one person task bolted onto a writer's to do list. It is a shared system a founder, an editor, and a social manager can all open and understand without a meeting.</p>
-
-
-<div class="bx-section-head">
-  <span class="bx-num">02</span>
-  <h2 class="bx-h2" id="content-planning-vs-content-calendar">Content Planning vs Content Calendar: How They Fit Together</h2>
-  <div class="bx-rule"></div>
-</div>
-
-<p>Content planning is the bigger decision: what you will create, for which audience, to reach which goal, and on which channels. The content calendar is the tool that turns that plan into dates, owners and deadlines. Planning answers "what and why", the calendar answers "when and who".</p>
-
-<table class="bx-table">
-  <thead><tr style="background:#2b2b2b !important;"><th TH>Point</th><th TH>Content planning</th><th TH>Content calendar</th></tr></thead>
-  <tbody>
-    <tr><td>Question it answers</td><td>What should we create and why?</td><td>When does each piece go live and who owns it?</td></tr>
-    <tr><td>Time frame</td><td>Quarter or year</td><td>Weeks and months</td></tr>
-    <tr><td>Inputs</td><td>Goals, audience research, keyword research, competitor gaps</td><td>The approved plan, team capacity, campaign and holiday dates</td></tr>
-    <tr><td>Output</td><td>Topic list, pillar pages, channel mix, KPIs</td><td>Scheduled tasks, deadlines, approval status</td></tr>
-  </tbody>
-</table>
-
-<p>For SEO content planning, start from search demand. Group keywords into topic clusters, pick one pillar page per cluster, then add supporting articles that each answer one specific question. Our guide to <a href="/content-gap-analysis/">content gap analysis</a> shows how to find the topics competitors cover that you are missing.</p>
-
-<div class="bx-section-head">
-  <span class="bx-num">03</span>
-  <h2 class="bx-h2" id="content-planning-tools-and-a-simple-template">Content Planning Tools and a Simple Template</h2>
-  <div class="bx-rule"></div>
-</div>
-
-<p>The best content planner is the one your team opens every day. Start simple and only move to paid software when the spreadsheet becomes the bottleneck.</p>
-
-<table class="bx-table">
-  <thead><tr style="background:#2b2b2b !important;"><th style="background:#2b2b2b !important; color:#ffffff !important;">Tool</th><th style="background:#2b2b2b !important; color:#ffffff !important;">Best for</th></tr></thead>
-  <tbody>
-    <tr><td>Google Sheets</td><td>Solo creators and small teams who want a free, flexible content plan</td></tr>
-    <tr><td>Notion</td><td>Teams that want the plan, briefs and drafts in one shared workspace</td></tr>
-    <tr><td>Trello</td><td>Visual boards that move each piece from idea to published</td></tr>
-    <tr><td>Asana</td><td>Larger teams that need task owners, dependencies and approvals</td></tr>
-    <tr><td>CoSchedule</td><td>Marketing teams that plan blog, email and social on one calendar</td></tr>
-  </tbody>
-</table>
-
-<p>Whatever tool you choose, give every piece of content the same columns:</p>
-
-<div class="bx-checklist">
-  <li><b>Title and target keyword.</b> The working headline plus the main search term it should rank for.</li>
-  <li><b>Goal and funnel stage.</b> Awareness, consideration or conversion, so every piece has a job.</li>
-  <li><b>Format and channel.</b> Blog post, video, email or social, and where it will be published.</li>
-  <li><b>Owner and due dates.</b> One writer, one reviewer, a draft date and a publish date.</li>
-  <li><b>Status.</b> Idea, briefed, drafting, in review, scheduled, published.</li>
-  <li><b>URL and results.</b> Add the live URL after publishing and note clicks or leads a month later, so the plan learns from what worked.</li>
-</div>
-
-<div class="bx-tip">
-  <p class="bx-tip-label">Tip</p>
-  <p>The most common content calendar management problem is a plan that is too ambitious. Plan about 70% of your capacity and keep the rest free for news, updates to older posts and last minute requests.</p>
-</div>
-
-<div class="bx-section-head">
-  <span class="bx-num">04</span>
-  <h2 class="bx-h2" id="step-one-set-goals-before-you-touch-a-calendar">Step One: Set Goals Before You Touch a Calendar</h2>
-  <div class="bx-rule"></div>
-</div>
-
-<p>Backlinko's build order for a calendar starts with strategy, not spreadsheets: define goals, audience personas, channels, and distribution before a single date goes on the page. Only then does it recommend assessing budget, team capacity, and existing content you could repurpose. If you have not written any of that down yet, our <a href="/complete-content-marketing-strategy-guide-2026/" target="_blank" rel="noopener">content marketing strategy guide</a> walks through the framework first.</p>
-
-<p>This is also where you decide what counts as a win. Traffic, leads, signups, and brand awareness each call for a different content mix, and content calendar planning done without a goal attached turns into a list nobody can prioritize. Pick one primary goal per quarter and let it filter the ideas.</p>
-
-<div class="bx-tip">
-  <p class="bx-tip-label">Tip</p>
-  <p>Before adding a single date, list your last ten published pieces and tag each one by goal. If most were "just because it seemed interesting," that is your sign content calendar planning needs a goal filter, not more ideas.</p>
-</div>
-
-<div class="bx-section-head">
-  <span class="bx-num">05</span>
-  <h2 class="bx-h2" id="step-two-choose-a-cadence-and-a-tool-your-team-will-actually-use">Step Two: Choose a Cadence and a Tool Your Team Will Actually Use</h2>
-  <div class="bx-rule"></div>
-</div>
-
-<p>There is no single correct cadence. Backlinko's team plans roughly six months ahead but leaves room to adjust, while some companies plan a full year out and solo bloggers sometimes plan only a week ahead. The goal is not a specific number of months; it is one place everyone can see what is coming next.</p>
-
-<p>Tool choice matters more than most teams admit. A 2026 Hootsuite comparison of calendar platforms shows how differently these are built: Trello offers boards, lists, and cards with an unlimited free plan but no native social features, while Notion gives customizable databases and calendar views but needs setup work. <a href="https://blog.hootsuite.com/content-calendar-tools/" target="_blank" rel="noopener">Hootsuite</a> also notes that Google Sheets remains a free, flexible option many teams reach for when they just need something simple.</p>
-
-<p>Asana's own content calendar page shows how far a dedicated setup can go: calendar and AI powered views, custom fields for approval status, rules that assign tasks automatically, and one click approve, reject, or request edit actions for stakeholders. <a href="https://asana.com/uses/content-calendar" target="_blank" rel="noopener">Asana</a> also connects to scheduling tools like Buffer and Hootsuite so planning and publishing live closer together. CoSchedule takes a similar approach with Kanban, table, and saved calendar views built for marketing teams juggling campaigns, according to its own <a href="https://coschedule.com/announcements/introducing-coschedules-new-content-calendar-the-most-powerful-calendar-software-for-marketing-teams" target="_blank" rel="noopener">product announcement</a>.</p>
-
-<table class="bx-table">
-  <thead><tr style="background:#2b2b2b !important;"><th style="background:#2b2b2b !important; color:#ffffff !important;">Tool</th><th style="background:#2b2b2b !important; color:#ffffff !important;">Best Fit</th><th style="background:#2b2b2b !important; color:#ffffff !important;">Starting Price</th></tr></thead>
-  <tbody>
-    <tr><td>Google Sheets</td><td>Solo creators, very small teams</td><td>Free</td></tr>
-    <tr><td>Trello</td><td>Small teams, simple boards</td><td>Free, paid plans from about $5/user/mo</td></tr>
-    <tr><td>Notion</td><td>Flexible individual or team setups</td><td>Free, paid plans from about $10/user/mo</td></tr>
-    <tr><td>Asana</td><td>Mid size to large marketing teams</td><td>Free, paid plans from about $11/user/mo</td></tr>
-    <tr><td>CoSchedule</td><td>Dedicated marketing calendar needs</td><td>Free calendar, paid plans available</td></tr>
-    <tr><td>HubSpot</td><td>Mid size to enterprise and B2B teams</td><td>Free and paid plans</td></tr>
-  </tbody>
-</table>
-
-<p>None of these tools do content calendar planning for you. They give the plan a home. The planning still has to come from a human who understands the goals from step one.</p>
-
-
-<div class="bx-section-head">
-  <span class="bx-num">06</span>
-  <h2 class="bx-h2" id="step-three-map-content-to-campaigns-seasons-and-seo-targets">Step Three: Map Content to Campaigns, Seasons, and SEO Targets</h2>
-  <div class="bx-rule"></div>
-</div>
-
-<p>Once a calendar has a home, the next job is making sure every entry earns its spot. Semrush's approach leans on keyword research: find topics, check search volume and keyword difficulty, then filter for commercial or transactional intent. <a href="https://semrush.com/blog/editorial-calendar" target="_blank" rel="noopener">Semrush</a> also recommends grouping related keywords into topic clusters, which pairs naturally with how we approach <a href="/how-to-build-topic-clusters-that-rank/" target="_blank" rel="noopener">building topic clusters that rank</a>.</p>
-
-<p>Seasonal and campaign mapping works the same way: plot launches, sales periods, and industry events onto the calendar first, then fill the gaps with evergreen and SEO driven topics. This turns a calendar into a story that supports the business all year instead of a wall of unrelated posts. If you have older posts tied to past campaigns, a <a href="/content-audit-explained-improve-rankings/" target="_blank" rel="noopener">content audit</a> is the fastest way to see what is worth mapping forward.</p>
-
-<div class="bx-fact">
-  <span class="bx-fact-label">Did You Know</span>
-  <p>According to Semrush, 80% of companies that call their content marketing successful have a documented content strategy, versus only 52% of companies that call their content marketing unsuccessful. <a href="https://semrush.com/blog/editorial-calendar" target="_blank" rel="noopener">Semrush</a> ties that gap directly to whether teams plan ahead or publish on instinct.</p>
-</div>
-
-<p>Not every piece needs a fresh keyword target either. Some of your best posts are evergreen by design, and content calendar planning should leave room to revisit them rather than always chasing something new. Our guide to <a href="/evergreen-content-explained/" target="_blank" rel="noopener">evergreen content</a> covers which topics deserve that ongoing slot.</p>
-
-<div class="bx-section-head">
-  <span class="bx-num">07</span>
-  <h2 class="bx-h2" id="step-four-build-a-workflow-with-real-approval-steps">Step Four: Build a Workflow With Real Approval Steps</h2>
-  <div class="bx-rule"></div>
-</div>
-
-<p>A calendar without a workflow just tells you dates; it does not tell you who is doing what. HubSpot splits teams into two patterns: task based workflows, where each stage has detailed instructions and suit newer teams, and status based workflows, labeled simply as unassigned, writing, ready for approval, or published, which suit experienced teams. <a href="https://blog.hubspot.com/marketing/content-workflow" target="_blank" rel="noopener">HubSpot</a> lists six general stages for blog content: strategizing, planning, creating, editing, publishing, and analyzing.</p>
-
-<p>Approval steps are the part teams skip most often. HubSpot's own example, built around a video series, has creators produce the work, editors check quality, then senior editors or project managers give final approval before anything launches. Translate that to blog content: a writer drafts, an editor reviews, and one named owner signs off before the publish date actually happens.</p>
-
-<p>Cross functional visibility matters too. HubSpot notes a documented workflow helps prevent missed deadlines and preserves institutional knowledge when a team member leaves, reason enough to write the steps down even if your team feels small.</p>
-
-<div class="bx-tip">
-  <p class="bx-tip-label">Tip</p>
-  <p>Give every workflow stage an owner's name, not a department. "Marketing reviews this" gets ignored; "Priya reviews this by Thursday" gets done.</p>
-</div>
-
-
-<div class="bx-section-head">
-  <span class="bx-num">08</span>
-  <h2 class="bx-h2" id="step-five-fill-the-calendar-and-schedule-the-work">Step Five: Fill the Calendar and Schedule the Work</h2>
-  <div class="bx-rule"></div>
-</div>
-
-<p>With goals, a tool, a content map, and a workflow in place, filling the calendar becomes fast. Backlinko's advice is to set a realistic publishing frequency first (a blog might run three to four posts a month while social needs several posts a day), then place dates against that frequency, breaking larger pieces into scheduled production steps rather than one due date.</p>
-
-<p>This is also the point to plan promotion, not just publishing. A piece that goes live without a distribution plan rarely performs the way a well promoted one does. Build in repurposing from day one: a long guide can become social posts, a short video script, and an email over the following weeks. Our guide on how to <a href="/repurpose-blog-content-maximum-reach/" target="_blank" rel="noopener">repurpose blog content for maximum reach</a> covers how to split one piece into several.</p>
-
-<p>Scheduling tools help, but they are not a substitute for the plan itself. CoSchedule's table view lets a team sort deadlines by priority, which is useful once content calendar planning has already decided what belongs on the list.</p>
-
-<div class="bx-section-head">
-  <span class="bx-num">09</span>
-  <h2 class="bx-h2" id="step-six-and-seven-review-refresh-and-avoid-the-common-mistakes">Step Six and Seven: Review, Refresh, and Avoid the Common Mistakes</h2>
-  <div class="bx-rule"></div>
-</div>
-
-<p>A calendar is never finished; it gets reviewed. Backlinko recommends treating existing content as part of the calendar too, with regular passes to refresh older posts rather than only slotting in new ones. Our piece on <a href="/how-to-refresh-old-content-without-losing-rankings/" target="_blank" rel="noopener">refreshing old content without losing rankings</a> is a useful companion once a post has been live a year or more, especially if you are watching for <a href="/content-decay-explained-why-rankings-drop/" target="_blank" rel="noopener">content decay</a> in your analytics.</p>
-
-<p>Most failed calendars do not fail from lack of effort; they fail from repeatable mistakes.</p>
-
-<div class="bx-checklist">
-  <li><b>Tracking only a title and a date.</b> Add an owner, a status, and a step breakdown for anything bigger than a short post.</li>
-  <li><b>Letting brainstormed ideas disappear.</b> Keep a backlog column so good topics survive past the meeting.</li>
-  <li><b>Skipping a documented workflow.</b> Even a four stage version (research, write, edit, publish) beats memory.</li>
-  <li><b>Never revisiting old content.</b> Build refresh passes into the same calendar, not a separate project.</li>
-  <li><b>Planning content with no goal.</b> If a topic can't tie to traffic, leads, or awareness, question why it's on the calendar.</li>
-</div>
-
-<p>The teams that keep content calendar planning working long term treat it like their actual content: review it on a schedule, update what's stale, and adjust before the next quarter instead of scrapping the whole system. Consistent small reviews beat one heroic rebuild.</p>
-
-
-<div class="bx-faq">
-  <div class="bx-faq-item open">
-    <button class="bx-faq-q"><span class="bx-faq-num">1</span>How far ahead should content calendar planning go?</button>
-    <div class="bx-faq-a"><p>There is no universal answer. Backlinko's team plans about six months out, some companies plan a full year ahead, and solo creators sometimes plan just a week at a time. Pick a horizon your team can realistically fill with researched, approved content.</p></div>
-  </div>
-  <div class="bx-faq-item open">
-    <button class="bx-faq-q"><span class="bx-faq-num">2</span>What is the best free tool for content calendar planning?</button>
-    <div class="bx-faq-a"><p>Google Sheets remains a popular free choice for solo creators and small teams because it is flexible and easy to share, per Hootsuite's 2026 tool comparison. Trello and Notion also offer usable free tiers, though both need some setup first.</p></div>
-  </div>
-  <div class="bx-faq-item open">
-    <button class="bx-faq-q"><span class="bx-faq-num">3</span>Should social posts and blog posts live on the same calendar?</button>
-    <div class="bx-faq-a"><p>They can, but many teams keep separate calendars per format and link them together, which Backlinko also recommends. What matters more is that every calendar tracks promotion alongside the content itself, so a post never publishes without a traffic plan.</p></div>
-  </div>
-  <div class="bx-faq-item open">
-    <button class="bx-faq-q"><span class="bx-faq-num">4</span>How do I map SEO keywords into a content calendar?</button>
-    <div class="bx-faq-a"><p>Research keywords first, filter for ones with real search volume and achievable difficulty for your site, then group related terms into topic clusters before you add a date. Semrush recommends this order so the calendar fills with topics that can actually rank.</p></div>
-  </div>
-  <div class="bx-faq-item open">
-    <button class="bx-faq-q"><span class="bx-faq-num">5</span>What is the single biggest mistake in content calendar planning?</button>
-    <div class="bx-faq-a"><p>Skipping a documented workflow. HubSpot's research found teams that only track a title and a date, without owners or approval steps, are the ones most likely to miss deadlines and quietly stop publishing on schedule.</p></div>
-  </div>
-</div>
-
-<div class="bx-learn">
-  <h2 id="learn-today">Learn Today</h2>
-  <div class="bx-learn-grid">
-    <div class="bx-learn-card"><span class="bx-learn-num">1</span><div><h4>Editorial Calendar</h4><p>A scheduled plan of what content publishes, when, and where, often used interchangeably with a content calendar.</p></div></div>
-    <div class="bx-learn-card"><span class="bx-learn-num">2</span><div><h4>Content Backlog</h4><p>A running list of unscheduled ideas kept separate from the live calendar so good topics are never lost.</p></div></div>
-    <div class="bx-learn-card"><span class="bx-learn-num">3</span><div><h4>Topic Cluster</h4><p>A group of related articles built around one core topic and linked together to support search rankings.</p></div></div>
-    <div class="bx-learn-card"><span class="bx-learn-num">4</span><div><h4>Content Workflow</h4><p>The defined sequence of stages, from idea to publish, that a piece of content moves through with a clear owner at each step.</p></div></div>
-    <div class="bx-learn-card"><span class="bx-learn-num">5</span><div><h4>Publishing Cadence</h4><p>How often new content goes live, whether that is daily social posts or a few blog posts each month.</p></div></div>
-    <div class="bx-learn-card"><span class="bx-learn-num">6</span><div><h4>Content Repurposing</h4><p>Turning one piece of content into several formats, such as a guide becoming social posts, an email, and a short video.</p></div></div>
-  </div>
-</div>
-
-<div class="bx-cta">
-  <h3>Ready to start content calendar planning for real?</h3>
-  <p>Explore more Brandella Journal guides on SEO and digital marketing.</p>
-  <div class="bx-cta-btns">
-    <a href="/">Browse All Guides</a>
-    <a class="bx-cta-outline" href="/complete-content-marketing-strategy-guide-2026/">Build Your Content Strategy</a>
-  </div>
-</div>
-
-
-</div>
-
-<script>
-document.querySelectorAll('.bx-faq-item').forEach(function(item){
-  var q = item.querySelector('.bx-faq-q');
-  var a = item.querySelector('.bx-faq-a');
-  a.style.maxHeight = a.scrollHeight + 'px';
-  q.addEventListener('click', function(){
-    var isOpen = item.classList.contains('open');
-    if (isOpen) {
-      item.classList.remove('open');
-      a.style.maxHeight = '0px';
-    } else {
-      item.classList.add('open');
-      a.style.maxHeight = a.scrollHeight + 'px';
-    }
-  });
-});
-</script>
+
+Content planning is the process of turning a content strategy into a schedule: which topics you will publish, in which format, on which channel, by when, and how you will judge the results. The content calendar is where that plan lives. It shows every piece with its owner, status and dates, so nobody on the team has to guess what goes out next.
+
+Planning answers "what and why". The calendar answers "when and who". Below you will find the difference between a content plan and a content calendar, the columns to track, the 7 step content planning process, SEO content planning, tools, the usual content calendar management problems and how to build reporting into the workflow.
+
+## What is content planning?
+
+Shopify's guide to [content planning](https://www.shopify.com/blog/content-planning) defines it as turning a content strategy into an actionable schedule. It covers idea generation, publishing dates, production timelines, distribution and success metrics. (In German the same work is usually called "Content Planung".)
+
+Three terms get mixed up, so it helps to separate them:
+
+- **Content strategy** is the high level framework: who your audience is, the broad subjects or campaigns you cover, and the channels you use.
+- **Content plan** is the tactical road map for a set period, with specific topics, formats and publication dates.
+- **Content calendar** (also called an editorial calendar) is the tool that shows when and where each piece goes live.
+
+Backlinko describes a content calendar as "a written schedule of when and where you plan to publish upcoming content". It splits one into the editorial part (what you publish), the promotional part (how you promote it), a list of future ideas and the platform that hosts it. If you have not written down your strategy yet, start with our [content marketing strategy guide](/complete-content-marketing-strategy-guide-2026/) and come back here once you know your goals and audience.
+
+## Content planning vs content calendar
+
+Planning comes first and covers a longer period. The calendar turns the approved plan into tasks with dates.
+
+| Point | Content planning | Content calendar |
+|---|---|---|
+| Question it answers | What should we create and why? | When does each piece go live and who owns it? |
+| Time frame | Quarter or year | Weeks and months |
+| Inputs | Goals, audience research, keyword research, competitor gaps | The approved plan, team capacity, campaign and holiday dates |
+| Output | Topic list, pillar pages, channel mix, KPIs | Scheduled tasks, deadlines, approval status |
+| Who uses it most | Marketing lead, SEO lead | Writers, editors, designers, social team |
+
+Search Engine Land's content calendar guide puts it bluntly: a spreadsheet that holds only publish dates is "a wish list", not a content calendar.
+
+![Comparison of content planning and a content calendar: questions, time frame, inputs and outputs](/images/infographics/ig-content-calendar-planning-2.webp)
+
+## What a content calendar should include
+
+Semrush's [content calendar guide](https://www.semrush.com/blog/content-calendar) lists the fields almost every team needs, then adds extra fields for each format. Here they are in one table.
+
+| Format | Fields to track |
+|---|---|
+| Every piece | Publish date, due date, owner, status, title or topic, content type, link to files |
+| Blog post | Primary and secondary keywords, URL slug, title and meta description, featured image |
+| Podcast | Link to script, interviewee details, audio files |
+| Video | Link to script, interviewee details, video files, captions, thumbnail |
+
+On top of those, we add three columns to our own planner: the goal or funnel stage, the channel, and the live URL with its results a month after publishing. That last column is what lets the plan learn from what worked.
+
+If you plan in Google Sheets or Excel, you can paste this header row into the first line of a new sheet and start filling it in:
+
+```csv
+Title,Primary keyword,Secondary keywords,Goal,Funnel stage,Format,Channel,Owner,Reviewer,Status,Due date,Publish date,URL slug,Meta description,Files link,Live URL,Clicks after 30 days,Notes
+```
+
+For the Status column, use a short fixed list such as Idea, Briefed, Writing, Ready for approval, Scheduled, Published. A dropdown keeps everyone using the same words, which makes filtering and reporting much easier later.
+
+Backlinko suggests separate spreadsheet tabs for channels, for example "blog vs. LinkedIn", and colour coding promotional items rather than keeping a second calendar for them.
+
+## How to build a content calendar in 7 steps
+
+This is the content planning process we use. It pulls together the steps from Shopify, Search Engine Land, Semrush and HubSpot into one order.
+
+![The 7 step content planning process from goals to monthly reporting](/images/infographics/ig-content-calendar-planning-1.webp)
+
+### Step 1: Set goals and KPIs
+
+Decide what the content has to achieve before you put a date on anything. Search Engine Land recommends SMART goals that cover SEO, engagement and lead generation, and lists traffic, engagement, conversion and revenue as the KPI groups to choose from.
+
+It also cites the Content Marketing Institute's 2025 Outlook: one third of B2B marketers find their strategy lacking because of unclear goals, no data or poor message market fit. Shopify notes that in 2024, top performing content marketers credited goals aligned with the organisation, effective measurement and a documented strategy, among other factors.
+
+### Step 2: Audit what you already have
+
+Your existing content is part of the plan. Search Engine Land suggests reviewing analytics and SEO performance, then sorting every piece into performing well, needs improvement or not performing. Its advice is to prioritise content already sitting on page two.
+
+Our [content audit guide](/content-audit-explained-improve-rankings/) walks through this in detail, and a [content gap analysis](/content-gap-analysis/) shows which topics competitors cover that you do not.
+
+### Step 3: Choose your planning window
+
+There is no single right horizon. Shopify says fast moving industries may plan a month out while more stable ones plan a quarter ahead. Backlinko's team says "We try to plan things six months ahead", while leaving room to change course.
+
+Pick the window your team can fill with researched, approved topics. A three month plan the team follows is more useful than a twelve month plan nobody opens.
+
+### Step 4: Set tentpoles, then fill the gaps
+
+Shopify calls major marketing events (sales, product launches, in store events) tentpoles. Its example is a plant store that uses Earth Day as the anchor for a content campaign. Put these dates on the calendar first.
+
+Then fill the gaps with evergreen and SEO topics. Search Engine Land suggests that early on, more than half your content should be evergreen, built as topic clusters around pillar pages, with timely pieces added for launches, seasons and conferences.
+
+### Step 5: Build the calendar and set a cadence
+
+Now place each piece on the calendar with its owner and dates. Backlinko gives examples of how much cadence varies: a blog might run three to four posts a month, while social can need several posts a day.
+
+Search Engine Land cites Orbit Media's 2024 Blogger Survey for a minimum of two blog posts a week, and Hootsuite starting points for social: Instagram 3 to 5 posts a week, Facebook 1 to 2 a day, X 2 to 3 a day and LinkedIn 1 to 2 a day. Treat these as references, not targets. Semrush's advice is to focus on quality over quantity.
+
+For bigger pieces, build a workback schedule: start from the publish date and map every task backwards. Search Engine Land's baseline is 2 to 3 days for research and planning, 5 to 7 days for creation and 3 to 4 days for review. So a guide due on the 20th should be briefed around the 3rd or 4th.
+
+### Step 6: Write down the workflow and approvals
+
+HubSpot's guide to [content workflow](https://blog.hubspot.com/marketing/content-workflow) lists six stages for blog content: strategizing, planning, creating, editing, publishing and analyzing. It describes two types of workflow:
+
+- **Task based**: every stage is a task with detailed instructions, which suits new teams.
+- **Status based**: every stage is a status, such as "Unassigned", "Writing", "Ready for Approval" and "Published", which more experienced teams often prefer.
+
+Name the approver for every piece. In HubSpot's video series example, senior editors or project managers give the final approval to launch each episode. HubSpot warns that without a workflow, teams are "more likely to miss deadlines, make errors", and that when people leave, "all that institutional knowledge leaves with them".
+
+Semrush also recommends sharing the finished calendar with the team in a short walkthrough meeting.
+
+### Step 7: Report, review and refresh
+
+Search Engine Land recommends checking KPIs within the first week after launch, again two to four weeks later, and reviewing performance monthly. Semrush says weekly or monthly, depending on team capacity.
+
+Backlinko adds that for content you can easily edit, you "should include future updates in your calendar". Our guide on how to [refresh old content without losing rankings](/how-to-refresh-old-content-without-losing-rankings/) explains what to change and what to leave alone.
+
+## SEO content planning: from keyword to calendar slot
+
+SEO content planning is the same process with search demand as the main input. The order matters:
+
+1. Research keywords and group related terms into topic clusters. Our guide on [building topic clusters that rank](/how-to-build-topic-clusters-that-rank/) covers this step.
+2. Pick one pillar page per cluster and list the supporting articles, each answering one specific question.
+3. Check which of your pages already get impressions but sit low in results. Those updates are often faster wins than new posts.
+4. Give each new or updated page its own calendar row with primary keyword, slug, title and meta description filled in before writing starts.
+
+Google Search Console is the free way to do step 3. Google's help page on [Performance report tasks](https://support.google.com/webmasters/answer/17010961?hl=en) explains how to sort the Pages tab by CTR ascending to find low CTR pages, and suggests updating the title and description when CTR is low. You can add a URL filter to track one page's average position, and compare two date ranges and sort by the Difference column to spot big changes. Our [Search Console Performance report guide](/search-console-performance-report/) explains the metrics.
+
+Planning for search does not mean planning for search engines only. Google's guidance on [helpful, people first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content) asks whether you are "changing the date of pages to make them seem fresh when the content has not substantially changed". So schedule real updates, not date changes. The same page describes using automation or generative AI to produce large amounts of text without oversight as little to no effort, and using it mainly to manipulate rankings breaks Google's spam policies. If AI helps fill your calendar, keep a human edit and review step in the workflow.
+
+## Content planning tools compared
+
+The best content planner is the one your team opens every day. Hootsuite's comparison of [content calendar tools](https://blog.hootsuite.com/content-calendar-tools/), last updated on 19 October 2026, gives this picture (prices as listed there; check each vendor before you buy):
+
+| Tool | Best for | Price as listed |
+|---|---|---|
+| Google Sheets | Custom, hand built calendars; no publishing, approvals or analytics | Free |
+| Trello | Solopreneurs and small marketing teams | Free to $17.50 per user a month |
+| Notion | Flexible individual or team setups | Free to $20 per user a month |
+| Asana | Mid to large teams that need project and workflow management | Free to $24.99 per user a month |
+| CoSchedule | A dedicated marketing calendar with social scheduling | Free calendar, paid plans available |
+| Airtable | Larger teams that need flexible data modelling | Free to $45 per seat a month |
+
+Trello's free plan includes unlimited cards and up to 10 boards per workspace, and Notion's free plan includes calendar and board views for individual use, according to the same comparison. Hootsuite wrote that article, so read its own entry as promotional.
+
+Semrush's tips for choosing: look for integrations with the tools you already use, make sure it fits your workflow (for example built in review features if you need approvals), test with a free trial before you commit, and ask your team.
+
+### Can content calendar software assign tasks automatically?
+
+Yes, in the project management tools. Asana's content calendar page says custom rules can assign, hand off and follow up on content pieces, and stakeholders can approve, reject or request edits with one click. Search Engine Land also mentions Zapier for automation between tools. In a spreadsheet, the closest you get is dropdowns for categories and formats plus filters.
+
+## Content calendar management: 7 challenges and fixes
+
+Asana's article on content calendar management challenges lists seven causes of calendar chaos. Here they are with the fix for each.
+
+| Challenge | What fixes it |
+|---|---|
+| No visibility into published and upcoming content | One hub with go live dates, status, owner, asset type and live links, plus a calendar view |
+| Hard to manage resources | A view of everyone's workload so you can rebalance and forecast |
+| Trouble prioritising projects | Link each piece to a company goal and label it by audience, channel, stage and launch date |
+| Slow workflows and publishing | Standard request forms, reusable templates and automated rules |
+| Poor collaboration across teams | Regular or automatic status updates and work kept in one place |
+| Feedback gets lost | Turn feedback into tasks with clear direction and due dates |
+| Performance not measured | Set KPIs first, connect work to goals and track progress |
+
+The most common problem we see is a calendar that is too full. Search Engine Land lists overloading the calendar with unrealistic deadlines as a top mistake and recommends buffer time. Leave part of each month unbooked for news, updates and late requests.
+
+## How to integrate reporting into content calendar workflows
+
+Put reporting inside the calendar itself rather than in a separate spreadsheet someone updates once a quarter.
+
+- **Add result columns.** Keep "Live URL" and a results column (clicks, leads or whatever your KPI is) in the same row as the plan.
+- **Schedule the checks.** Add two dated tasks to every piece when it goes live: a first week KPI check and a second check two to four weeks later, following Search Engine Land's timing.
+- **Build a dashboard view.** Asana's content calendar page suggests custom dashboards that show what is launching by channel, audience and more. In a spreadsheet, a pivot table by status, channel and month does the same job.
+- **Hold a monthly review.** Shopify describes candle brand Hotel Lobby Candle holding monthly postmortems and asking "How many places, and in how many different ways, can this one piece of content live?" Use the review to move underperformers into the refresh backlog and plan repurposing for the winners.
+- **Mark changes.** Google's Search Console help suggests checking whether search gains line up with your site changes using comparison periods and annotations. Log the update date of every refreshed page in the calendar so you can do that.
+
+## A worked example: one quarter for a small B2B blog
+
+Here is how the steps fit together for a fictional company: a two person marketing team at a small software firm that publishes one blog post a week.
+
+| Week | Calendar entry | Why it is there |
+|---|---|---|
+| 1 | Update the pricing guide that sits on page two | Audit found it close to page one |
+| 2 | New supporting article for the main pillar page | Fills a gap in the topic cluster |
+| 3 | Product launch post plus email and social posts | Tentpole date |
+| 4 | Buffer week: news, fixes or a late request | Keeps the plan realistic |
+| 5 to 8 | Two new cluster articles, one refresh, one case study | Mix of evergreen and timely |
+| 9 to 12 | Repeat, swapping topics based on the monthly review | Results feed back into the plan |
+
+Each row has an owner, a reviewer, a due date about two weeks before publishing and a results column filled in after 30 days. A shared spreadsheet handles all of it.
+
+## Common content planning mistakes
+
+- **Tracking only a title and a date.** Add an owner, a status and production steps for anything bigger than a short post.
+- **Planning with no goal.** Search Engine Land warns against content that is not aligned with business goals; map every piece to a funnel stage and review goals monthly.
+- **Ignoring past data.** Relying on gut feeling instead of performance data is another mistake on Search Engine Land's list.
+- **Overbooking the calendar.** Unrealistic deadlines break the plan within weeks. Build in buffer time.
+- **Losing ideas.** Keep a future ideas list, as Backlinko suggests, so good topics survive past the brainstorm.
+- **Never revisiting old posts.** Put refreshes on the same calendar as new content.
+- **Changing dates without changing content.** Google lists this as a sign of content made for search engines rather than people.
+
+## Content planning checklist
+
+Use this before you publish a new quarter's calendar:
+
+- [ ] One main goal and the KPI that proves it are written at the top of the plan
+- [ ] Existing content audited and sorted into performing, needs improvement and not performing
+- [ ] Planning window chosen (month, quarter or six months)
+- [ ] Tentpole dates added first
+- [ ] Evergreen and SEO topics fill the gaps, grouped into clusters
+- [ ] Every row has owner, reviewer, status, due date and publish date
+- [ ] Blog rows have primary keyword, slug, title and meta description
+- [ ] Workflow stages and approvers are written down
+- [ ] Buffer time left in every month
+- [ ] KPI checks scheduled for week one and two to four weeks after publishing
+- [ ] Monthly review booked, with refreshes added to the calendar
+
+## FAQ about content planning
+
+### What is content planning?
+
+Content planning is turning a content strategy into a schedule. It covers what topics you will create, in which format and channel, when each piece is due and published, who owns it, and how you will measure success.
+
+### What is the difference between a content plan and a content calendar?
+
+A content plan decides what to create and why, usually for a quarter or a year. A content calendar is the tool that schedules each approved piece with dates, owners and status, usually week by week.
+
+### How far ahead should you plan content?
+
+It depends on how fast your industry moves. Shopify says fast moving industries may plan a month ahead and stable ones a quarter, and Backlinko's team plans about six months ahead with room to adjust.
+
+### What is the best free content planning tool?
+
+Google Sheets is free and flexible but has no publishing, approvals or analytics. Trello and Notion both have free plans with board or calendar views, which suit solo creators and small teams.
+
+### What should a content calendar include?
+
+At minimum: publish date, due date, owner, status, title or topic, content type and a link to files. Blog posts also need keywords, URL slug, title, meta description and featured image.
+
+### How do you integrate reporting into a content calendar workflow?
+
+Keep results in the same row as the plan, schedule a KPI check in the first week and another two to four weeks after publishing, and hold a monthly review that feeds refreshes and new ideas back into the calendar.
+
+### How often should you review your content calendar?
+
+Search Engine Land recommends monthly performance reviews, and Semrush suggests weekly or monthly depending on your team's capacity.
