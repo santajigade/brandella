@@ -111,8 +111,8 @@ def check(slug):
             warns.append("slug does not contain the focus keyword")
     heads = re.findall(r"^(#{2,3})\s+(.+)$", body, re.M)
     h2 = [h for lvl, h in heads if lvl == "##"]
-    if len(h2) < 4:
-        fails.append("needs at least 4 H2 sections (has %d)" % len(h2))
+    if len(h2) < 2:
+        fails.append("needs at least 2 H2 sections (has %d)" % len(h2))
     if re.search(r"^#\s", body, re.M):
         fails.append("do not use H1 in the body")
     for _, h in heads:
@@ -159,8 +159,6 @@ def check(slug):
             warns.append("takeaway too long: " + str(x)[:60])
     if len(title) > 60:
         warns.append("title is %d chars, over 60 it gets cut in Google results" % len(title))
-    if not re.search(r"(?im)^##\s+.*(faq|frequently asked)", body):
-        warns.append("no FAQ section (recommended, it becomes FAQ schema)")
     if kw:
         for o in others:
             oraw = open(os.path.join(POSTS, o + ".md"), encoding="utf-8").read(3000)

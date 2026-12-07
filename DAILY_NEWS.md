@@ -41,11 +41,19 @@ These follow Google Search Central guidance: helpful people-first content, E-E-A
 Read each finished post once as an editor and fix it if any answer is no:
 1. Does the intro say clearly what happened, when, and who it affects?
 2. Is every fact traceable to a linked or opened source?
-3. Does the practical section give steps a reader can do today?
+3. Does the post tell readers what they can do today (in its own section or woven into the story)?
 4. Is it clearly different from the competitor article that inspired the topic and from our own older posts?
 5. Does the title promise exactly what the post delivers?
 
 ## 4. Write the article
+
+### Vary the structure (Santaji, 2026-12-07)
+Google can spot a repeating template across a site. Never push every story through the same sections. Let each story pick its own shape and drop or merge sections that do not fit naturally:
+- Mix shapes across a run: a short explainer with 2 or 3 sections, a deeper analysis, a Q and A style post, a timeline, a comparison, or a story that ends on what to do.
+- Within one run, no two posts may share the same section sequence (for example intro, graphic, table, what changed, what to do, FAQ).
+- Before writing, look at the last 6 posts (`python3 scripts/list_posts.py recent 6`, open them) and choose a different shape.
+- Vary intro length, heading style (statements, questions, names of the thing), whether there is a table, FAQ or graphic, and where the practical advice sits.
+- Never add a section only to fill a pattern. A missing FAQ or table is fine.
 File: `src/content/posts/<slug>.md`, Markdown, front matter exactly like this:
 
 ```yaml
@@ -76,9 +84,9 @@ format: "md"
 
 Body (800 to 1,200 words, plain clear English):
 - Intro of 2 or 3 short paragraphs: what happened, who it affects, why it matters. Focus keyword in the first paragraph.
-- 4 to 6 story specific `##` headings (never Conclusion, Summary, Final Thoughts, Overview). The focus keyword in at least one heading.
-- Always include a practical section such as "What advertisers should do now" or "How to check if your site was hit", with steps or a checklist. This is Brandella's own angle and the main value over competitors.
-- An FAQ section (`## FAQ about <topic>` with 3 to 5 `###` questions ending in "?" and short answers) when readers will have follow up questions. It becomes FAQ schema automatically.
+- 2 to 6 story specific `##` headings, as many as the story needs (never Conclusion, Summary, Final Thoughts, Overview). The focus keyword in at least one heading.
+- Practical advice is required (Brandella's own angle), but its form varies: a numbered checklist, a short "what to do" section, advice woven into the story sections, a worked example, or a decision table.
+- FAQ only when readers have real follow up questions the body does not already answer (`## FAQ about <topic>` with 2 to 5 `###` questions ending in "?"). It becomes FAQ schema automatically. Most posts should not have one.
 - A table where it genuinely helps (old vs new, dates, who is affected).
 - Paragraphs of 2 or 3 sentences. No H1 in the body.
 - Links inside sentences, no Sources or References section:
@@ -90,10 +98,10 @@ Body (800 to 1,200 words, plain clear English):
 `python3 scripts/make_cover.py <slug> "<short headline, max about 70 chars>" "<primary category name>" "<top section name>"`
 Then look at `public/images/covers/<slug>.webp` with the Read tool. Shorten the headline if it wraps badly.
 
-## 5b. In-article infographics (1 or 2 per post)
+## 5b. In-article infographics (0 to 2 per post)
 Santaji asked for related infographics between the paragraphs of every article.
 - Write a JSON spec in the scratchpad (not in the repo) and run `python3 scripts/make_infographic.py <spec.json>`. Types: `stats` (2 to 4 key numbers), `compare` (before vs now or feature table, 2 to 6 rows), `steps` (the "what to do now" checklist, 3 to 7 short steps). See the script header for the keys. Name them `<slug>-1`, `<slug>-2`; the script saves them as `ig-<slug>-1.webp` (keep the `ig-` prefix, otherwise the featured image is hidden on the article page).
-- Good default: one `stats` or `compare` graphic right after the intro (before the first `##`), and one `steps` graphic at the start of the practical section.
+- Place graphics where they help the reader, not in fixed slots. Vary the type and position between posts; a short post may need one graphic or none.
 - Only facts that are already in the article and come from a source opened in this run. Put the source in the `source` line, or "Brandella recommendations" for our own advice. No dashes.
 - Insert as Markdown with descriptive alt text (at least 10 characters): `![Alt text describing the graphic](/images/infographics/ig-<slug>-1.webp)`.
 - The featured image (cover) must still show at the top of the article: after the build, `grep -c post-hero dist/<slug>/index.html` must print 1.

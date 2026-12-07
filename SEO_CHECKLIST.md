@@ -19,7 +19,7 @@ Santaji's standing rule: every article, news or evergreen, new or updated, must 
 - No H1 in the body (the title is the H1). Clear H2 and H3 headings, never "Conclusion" or "Summary".
 - Original value: practical steps, a checklist, a table, examples or our own analysis. Never just restate a source.
 - Short paragraphs of 2 or 3 sentences.
-- An FAQ section (`## FAQ about <topic>` with `###` questions ending in "?") when readers have real follow up questions. The site turns it into FAQ schema automatically.
+- An FAQ section (`## FAQ about <topic>` with `###` questions ending in "?") only when readers have real follow up questions; not in every post. Vary article structure (see DAILY_NEWS.md). The site turns it into FAQ schema automatically.
 - Every fact from a source you opened; link the official source inside the sentence.
 - No em dash or en dash characters anywhere.
 
