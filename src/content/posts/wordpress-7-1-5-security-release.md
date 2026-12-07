@@ -85,7 +85,7 @@ WordPress says you can update from Dashboard, then Updates in your admin area, o
 7. If you do not use XML-RPC, ask your developer or host whether it can be disabled at the server level.
 8. Update plugins at the same time. Plugins carry risk too, as the recent [Rank Math vulnerabilities](/rank-math-vulnerabilities-2026/) show.
 
-A hacked site can also hurt search. Attackers often inject spam pages or redirects, as covered in our post on [Gootloader SEO poisoning](/gootloader-seo-poisoning-fbi-wordpress/). After updating, check Search Console for security issues and unexpected new URLs. If you write custom code for WordPress, our guide to [PHP file upload security](/php-file-upload-security/) covers related hardening basics.
+A hacked site can also hurt search. Attackers often inject spam pages or redirects, as covered in our post on [Gootloader SEO poisoning](/gootloader-seo-poisoning-fbi-wordpress/). After updating, check Search Console for security issues and unexpected new URLs. If you write custom code for WordPress, our guide to [PHP file upload security](/php-file-upload-security/) covers related hardening basics. For the wider encryption question, see what the [OpenAI Anthropic cryptography statement](/openai-anthropic-cryptography-weaknesses/) means for site owners.
 
 ## FAQ about the WordPress 7.1.5 security release
 

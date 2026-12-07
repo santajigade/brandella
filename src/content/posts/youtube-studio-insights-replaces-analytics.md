@@ -21,7 +21,7 @@ format: "md"
 
 YouTube Studio Insights is the new name for the Analytics section of YouTube Studio on desktop. YouTube announced the change on November 13, 2026, together with a new Research tab that replaces Trends and a mobile version of its Ask Studio assistant. The updated [Get started with YouTube Insights](https://support.google.com/youtube/answer/9002587) help page says Studio Insights "delivers personalized performance summaries" and tailored advice in a simpler layout.
 
-This matters to anyone who runs a brand channel, reports on YouTube results to a client, or plans content with creators. The numbers you know are still there, but where you find them, how they are explained and how you research new video ideas have all changed.
+This matters to anyone who runs a brand channel, reports on YouTube results to a client, or plans content with creators. The numbers you know are still there, but where you find them, how they are explained and how you research new video ideas have all changed. Advertisers have a separate tool with a similar name, [YouTube Insights](/youtube-insights-advertisers/), which replaced Insights Finder in December 2026.
 
 Here is what is new, what stays the same, and how to adjust your weekly YouTube routine.
 

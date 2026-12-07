@@ -24,7 +24,7 @@ The example in the newsletter was a business that closes 10 deals a month and ta
 
 ## The 15 conversion bar for low volume lead gen
 
-Search Engine Journal reports Marvin saying Google "typically recommends at least 15 conversions across the account in the past 30 days for the action you bid toward." Ideally that action happens within seven days of the ad click. The 10 closed deals in the example fail on both counts: there are fewer than 15, and they land weeks after the click.
+Search Engine Journal reports Marvin saying Google "typically recommends at least 15 conversions across the account in the past 30 days for the action you bid toward." Ideally that action happens within seven days of the ad click. It is the same kind of bar Google sets before adding a target CPA to [pay-per-lead Performance Max campaigns](/google-ads-pay-per-lead-goals-terms/). The 10 closed deals in the example fail on both counts: there are fewer than 15, and they land weeks after the click.
 
 So the closed deal cannot be the primary goal for that account. A booked consultation or a qualified lead can be, if it happens often enough and soon enough. SEJ quotes the guidance that booked consultations "may be a better fit if they happen sooner and often enough."
 
@@ -59,7 +59,7 @@ Then there's spam. If junk submissions fire your conversion tag, Smart Bidding l
 
 It's tempting to give each lead a score and switch to Maximize Conversion Value. SEJ quotes Marvin's warning that Smart Bidding "treats passed conversion values as ground truth" and cannot check whether a predicted score matches real revenue.
 
-The advice is to stay on Maximize Conversions or Target CPA, bidding on a qualified action, until you have enough history to back up your values. Our explainer on [value based bidding in Google Ads](/value-based-bidding-google-ads-explained/) covers when the switch makes sense.
+The advice is to stay on Maximize Conversions or [Target CPA](/google-ads-bidding-change-target-cpa/), bidding on a qualified action, until you have enough history to back up your values. Our explainer on [value based bidding in Google Ads](/value-based-bidding-google-ads-explained/) covers when the switch makes sense.
 
 ## A setup checklist for low volume accounts
 

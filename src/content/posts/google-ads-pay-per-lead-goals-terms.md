@@ -73,7 +73,7 @@ These steps are Brandella's recommendations, not official Google instructions.
 
 ## Bidding and budget tips from Google's help pages
 
-Google's [best practices page](https://support.google.com/google-ads/answer/17326561) recommends Maximize Conversions. It suggests adding a target CPA only after launch, and only if you get more than 15 leads a month and your cost per lead is higher than you want, because a target CPA may limit delivery.
+Google's [best practices page](https://support.google.com/google-ads/answer/17326561) recommends Maximize Conversions. It suggests adding a target CPA only after launch, and only if you get more than 15 leads a month and your cost per lead is higher than you want, because a target CPA may limit delivery. Google's later advice on [Smart Bidding for low volume lead gen](/smart-bidding-low-volume-lead-gen/) uses a similar bar of 15 conversions in 30 days.
 
 Daily spend can also move with demand, so expect some variation. Google says message leads typically cost less than phone leads, and that service areas should not go beyond a two hour drive from your business.
 
