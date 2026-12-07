@@ -1,0 +1,115 @@
+{
+ "sheet": "Landing Pages",
+ "columns": [
+  "Landing page",
+  "Organic sessions",
+  "Session change",
+  "Key event rate",
+  "Value Score (0 to 100)",
+  "Status"
+ ],
+ "rows": [
+  [
+   "/",
+   4200,
+   "5%",
+   "3%",
+   72,
+   "Steady"
+  ],
+  [
+   "/dog-food/",
+   6200,
+   "22%",
+   "4%",
+   93,
+   "Growing: organic sessions up 22%"
+  ],
+  [
+   "/cat-litter/",
+   3100,
+   "-28%",
+   "3%",
+   55,
+   "Declining: organic sessions down 28%"
+  ],
+  [
+   "/blog/how-much-to-feed-a-puppy/",
+   8800,
+   "6%",
+   "0%",
+   47,
+   "Leaking: engagement rate 41%"
+  ],
+  [
+   "/blog/best-dog-harness/",
+   2400,
+   "2%",
+   "3%",
+   52,
+   "Low CTR: 1.4% at position 4.6"
+  ],
+  [
+   "/tools/dog-age-calculator/",
+   5600,
+   "8%",
+   "0%",
+   49,
+   "Steady"
+  ],
+  [
+   "/cat-food/",
+   1200,
+   "4%",
+   "5%",
+   53,
+   "Check tracking: organic sessions are only 41% of Search Console clicks"
+  ],
+  [
+   "/blog/why-do-cats-knead/",
+   60,
+   "-14%",
+   "0%",
+   9,
+   "Too little data"
+  ],
+  [
+   "/products/orthopedic-dog-bed/",
+   950,
+   "6%",
+   "6%",
+   61,
+   "Converter: key event rate 6.0%"
+  ],
+  [
+   "/fish-tanks/",
+   800,
+   "-38%",
+   "2%",
+   25,
+   "Declining: organic sessions down 38%"
+  ],
+  [
+   "/blog/puppy-training-schedule/",
+   3900,
+   "30%",
+   "1%",
+   47,
+   "Growing: organic sessions up 30%"
+  ],
+  [
+   "/bird-cages/",
+   400,
+   "-2%",
+   "2%",
+   24,
+   "Steady"
+  ]
+ ],
+ "formulaCols": [
+  2,
+  3,
+  4,
+  5
+ ]
+}

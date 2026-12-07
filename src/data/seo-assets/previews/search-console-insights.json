@@ -1,0 +1,114 @@
+{
+ "sheet": "Query Data",
+ "columns": [
+  "Query",
+  "Clicks",
+  "Average position",
+  "CTR",
+  "Opportunity",
+  "Potential extra clicks"
+ ],
+ "rows": [
+  [
+   "ledgerleaf",
+   900,
+   1.1,
+   "45%",
+   "Branded: monitor",
+   0
+  ],
+  [
+   "ledgerleaf login",
+   400,
+   1,
+   "44%",
+   "Branded: monitor",
+   0
+  ],
+  [
+   "small business accounting software",
+   120,
+   6.4,
+   "1%",
+   "Low CTR",
+   240
+  ],
+  [
+   "accounting software for freelancers",
+   60,
+   11.5,
+   "2%",
+   "Striking distance",
+   240
+  ],
+  [
+   "how to do bookkeeping for a small business",
+   250,
+   4.8,
+   "5%",
+   "Striking distance",
+   250
+  ],
+  [
+   "invoice template",
+   300,
+   8.2,
+   "2%",
+   "Striking distance",
+   900
+  ],
+  [
+   "invoice template",
+   40,
+   14.3,
+   "1%",
+   "Cannibalisation",
+   0
+  ],
+  [
+   "payroll software uk",
+   30,
+   18.6,
+   "1%",
+   "Striking distance",
+   220
+  ],
+  [
+   "quickbooks alternative",
+   80,
+   5.2,
+   "2%",
+   "Decline",
+   80
+  ],
+  [
+   "what is double entry bookkeeping",
+   20,
+   24,
+   "1%",
+   "Question gap",
+   130
+  ],
+  [
+   "vat return deadline",
+   5,
+   9,
+   "8%",
+   "Too little data",
+   0
+  ],
+  [
+   "ledgerleaf pricing",
+   220,
+   1.4,
+   "37%",
+   "Branded: monitor",
+   0
+  ]
+ ],
+ "formulaCols": [
+  3,
+  4,
+  5
+ ]
+}
