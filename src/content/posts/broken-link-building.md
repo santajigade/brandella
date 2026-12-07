@@ -1,413 +1,305 @@
 ---
-title: "Broken Link Building: 5 Proven Steps to Earn Real Backlinks"
+title: "Broken Link Building: 5 Steps to Earn Real Backlinks"
 slug: "broken-link-building"
 date: "2026-10-01T05:13:49"
-updated: "2026-10-01T05:14:25"
+updated: "2026-12-07T08:50:00+05:30"
 author: "santajigade"
 categories: ["link-building"]
 primaryCategory: "link-building"
-description: "Broken link building turns dead pages on other sites into real backlinks for yours. Here are the 5 steps that make the outreach actually land."
+tags: ["broken link building", "link building", "backlinks", "outreach"]
+description: "Broken link building in 2026: how to find dead pages with backlinks, vet them, build a better replacement and send outreach emails that get replies."
 focusKeyword: "broken link building"
 takeaways:
-  - "Broken link building means finding a dead page that still has backlinks, publishing a better replacement, and asking linking sites to swap in your page."
-  - "Ahrefs Site Explorer finds dead links across whole domains, Check My Links audits a single page for free, and the Wayback Machine shows what the dead page contained."
-  - "Your replacement page must closely match the original intent and be genuinely better, or site owners have no good reason to update their link."
-  - "A Backlinko and Pitchbox study of 12 million emails found only 8.5 percent get any reply, but personalization lifted responses by roughly 32 percent."
-  - "Sending one polite follow up increased reply rates by roughly 66 percent, and a dozen quality backlinks from one campaign is a realistic, solid outcome."
+  - "Broken link building means finding a dead page that other sites still link to, publishing a better replacement and asking those sites to swap their link to yours."
+  - "Competitor 404 pages, resource pages found with search operators and Wikipedia dead link tags are the three most reliable places to find opportunities."
+  - "Vet every prospect: keep dofollow links from relevant sites with real traffic, and skip dead pages built on original research you cannot recreate."
+  - "Only 8.5% of outreach emails get a reply, but one follow up lifted replies by 65.8% and a personalized body by 32.7% in a 12 million email study."
+  - "It is white hat when you offer a genuine fix; paying for the swap turns it into link spam under Google's policies."
 image: "/wp-content/uploads/2026/10/broken-link-building.webp"
 imageAlt: "broken link building"
-words: 2143
+words: 3131
 views: 15
-format: "html"
+kind: "guide"
+format: "md"
 ---
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<style>
-@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap');
-
-#bx-article, #bx-article * { box-sizing: border-box; }
-#bx-article {
-  --bx-disp: 'Open Sans', sans-serif;
-  --bx-body: 'Open Sans', sans-serif;
-  --bx-green: #5DB92E;
-  --bx-green-deep: #4a9e24;
-  --bx-charcoal: #2b2b2b;
-  --bx-charcoal-soft: #4a4a4a;
-  --bx-dark: #20272C;
-  font-family: var(--bx-body);
-  font-weight: 400;
-  font-size: 17px;
-  line-height: 1.75;
-  color: var(--bx-charcoal);
-  max-width: 860px;
-  margin: 0 auto;
-  padding: 10px 18px 40px;
-}
-#bx-article a { color: var(--bx-green-deep); text-decoration: none; font-weight: 600; }
-#bx-article a:hover { color: var(--bx-charcoal); }
-#bx-article p { font-size: 17px; margin: 0 0 16px; }
-#bx-article img, #bx-article svg { max-width: 100%; height: auto; }
-
-.bx-pills { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 20px; }
-.bx-pill {
-  font-family: var(--bx-disp); font-size: 13px; font-weight: 700;
-  color: var(--bx-green-deep); background: #eef8e6; border: 1px solid var(--bx-green);
-  padding: 5px 14px; border-radius: 30px; letter-spacing: .3px;
-}
-
-.bx-lede {
-  font-style: italic; font-size: 17px; color: var(--bx-charcoal-soft);
-  border-left: 4px solid var(--bx-green); padding: 6px 20px; margin: 0 0 28px;
-}
-
-.bx-section-head { margin: 46px 0 18px; }
-.bx-num {
-  font-family: var(--bx-disp); font-weight: 800; font-size: 15px; color: var(--bx-green-deep);
-  letter-spacing: 2px; display: block; margin-bottom: 4px;
-}
-#bx-article h2.bx-h2 {
-  font-family: var(--bx-disp); font-weight: 700; font-size: 25px; color: var(--bx-charcoal);
-  margin: 0 0 10px; line-height: 1.35;
-}
-.bx-rule { width: 64px; height: 4px; background: var(--bx-green); border-radius: 2px; }
-
-h3.bx-h3 { font-family: var(--bx-disp); font-weight: 700; font-size: 20px; color: var(--bx-charcoal); margin: 26px 0 12px; }
-
-.bx-code-wrap { margin: 18px 0 26px; border-radius: 10px; overflow: hidden; background: #1e1e2e; box-shadow: 0 2px 10px rgba(0,0,0,.15); }
-.bx-code-title {
-  background: #171724; color: #a9adc1; font-family: 'Courier New', monospace; font-size: 13px;
-  padding: 10px 16px; border-bottom: 1px solid #2f2f45; letter-spacing: .3px;
-}
-.bx-code-wrap pre { margin: 0; padding: 18px 20px; overflow-x: auto; }
-.bx-code-wrap code { font-family: 'Courier New', Consolas, monospace; font-size: 16px; line-height: 1.65; color: #e4e4f0; white-space: pre; }
-.tok-kw { color: #c792ea; }
-.tok-fn { color: #82aaff; }
-.tok-str { color: #f5d76e; }
-.tok-val { color: #f78c50; }
-.tok-cm  { color: #7c7f93; font-style: italic; }
-.tok-sel { color: #9ece6a; }
-.tok-prop{ color: #7fdbca; }
-
-.bx-shot { margin: 18px 0 28px; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 10px rgba(0,0,0,.15); }
-.bx-shot img { display: block; width: 100%; }
-.bx-shot-caption { font-size: 14px; color: var(--bx-charcoal-soft); text-align: center; margin: 8px 0 0; font-style: italic; }
-
-.bx-tip { background: #eef8e6; border-left: 4px solid var(--bx-green); border-radius: 8px; padding: 16px 20px; margin: 20px 0 26px; }
-.bx-tip-label {
-  display: flex; align-items: center; gap: 8px; font-family: var(--bx-disp); font-weight: 800;
-  font-size: 14px; letter-spacing: 1.2px; color: var(--bx-green-deep); text-transform: uppercase; margin: 0 0 6px;
-}
-.bx-tip-label::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--bx-green); display: inline-block; }
-.bx-tip p { margin: 0; font-size: 17px; color: var(--bx-charcoal); }
-
-.bx-fact { background: #eef8e6; border: 1px solid #d9edcd; border-radius: 10px; padding: 16px 20px 16px 60px; margin: 20px 0 26px; position: relative; }
-.bx-fact::before {
-  content: "?"; position: absolute; left: 16px; top: 18px; width: 28px; height: 28px; border-radius: 50%;
-  background: var(--bx-charcoal); color: var(--bx-green); font-family: var(--bx-disp); font-weight: 800; font-size: 15px;
-  display: flex; align-items: center; justify-content: center;
-}
-.bx-fact-label {
-  display: block; font-family: var(--bx-disp); font-weight: 800; font-size: 14px;
-  letter-spacing: 1.2px; color: var(--bx-charcoal-soft); text-transform: uppercase; margin: 0 0 4px;
-}
-.bx-fact p { margin: 0; font-size: 17px; color: var(--bx-charcoal); }
-
-.bx-table-wrap { overflow-x: auto; margin: 20px 0 30px; border-radius: 10px; }
-table.bx-table { width: 100%; border-collapse: collapse; font-size: 17px; min-width: 620px; }
-table.bx-table thead tr { background: #2b2b2b !important; }
-table.bx-table thead th { background: #2b2b2b !important; color: #ffffff !important; font-family: var(--bx-disp); font-weight: 700; text-align: left; padding: 13px 14px; font-size: 17px; }
-table.bx-table tbody td { padding: 12px 14px; font-size: 17px; border-bottom: 1px solid #e7f2dd; }
-table.bx-table tbody tr:nth-child(odd) { background: #f4faef; }
-table.bx-table tbody tr:nth-child(even) { background: #ffffff; }
-
-.bx-checklist { list-style: none; margin: 18px 0 28px; padding: 0; display: grid; gap: 12px; }
-.bx-checklist li {
-  background: #fff; border: 1px solid #e9e9e9; border-left: 4px solid var(--bx-green);
-  border-radius: 8px; padding: 14px 16px 14px 44px; position: relative; font-size: 17px;
-}
-.bx-checklist li::before {
-  content: "✓"; position: absolute; left: 14px; top: 13px; color: var(--bx-green-deep); font-weight: 800; font-size: 17px;
-}
-.bx-checklist b { color: var(--bx-charcoal); }
-
-.bx-faq { margin: 20px 0 30px; display: grid; gap: 12px; }
-.bx-faq-item {
-  border: 1px solid #e6efe0; border-radius: 12px; background: #fff;
-  transition: border-color .2s ease, box-shadow .2s ease;
-}
-.bx-faq-item.open { border-color: var(--bx-green); box-shadow: 0 2px 12px rgba(93,185,46,.1); }
-.bx-faq-q {
-  width: 100%; text-align: left; background: none; border: none; cursor: pointer;
-  display: flex; align-items: center; gap: 14px;
-  font-family: var(--bx-disp); font-weight: 700; font-size: 17px; color: var(--bx-charcoal);
-  padding: 16px 44px 16px 16px; position: relative;
-}
-.bx-faq-num {
-  flex-shrink: 0; width: 30px; height: 30px; border-radius: 50%; background: var(--bx-green);
-  color: #fff; font-family: var(--bx-disp); font-weight: 800; font-size: 13px;
-  display: flex; align-items: center; justify-content: center;
-}
-.bx-faq-q::after {
-  content: "+"; position: absolute; right: 16px; top: 50%; transform: translateY(-50%);
-  color: var(--bx-green-deep); font-size: 22px; font-weight: 400; transition: transform .25s ease;
-}
-.bx-faq-item.open .bx-faq-q::after { transform: translateY(-50%) rotate(45deg); }
-.bx-faq-a { max-height: 0; overflow: hidden; transition: max-height .3s ease; }
-.bx-faq-a p {
-  margin: 0 16px 16px 60px; padding: 2px 0 2px 16px; font-size: 17px; color: var(--bx-charcoal-soft);
-  border-left: 3px solid #d9edcd;
-}
-
-.bx-related { margin: 34px 0; }
-.bx-related h3 {
-  font-family: var(--bx-disp); font-size: 19px; color: var(--bx-charcoal); margin: 0 0 16px;
-  display: flex; align-items: center; gap: 10px;
-}
-.bx-related h3::before {
-  content: ""; width: 22px; height: 4px; background: var(--bx-green); border-radius: 2px; display: inline-block;
-}
-.bx-related-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-.bx-related-card {
-  display: flex; align-items: center; gap: 12px; background: #fff;
-  border: 1px solid #e6efe0; border-left: 4px solid var(--bx-green); border-radius: 10px;
-  padding: 15px 16px; transition: box-shadow .2s ease, border-color .2s ease;
-}
-.bx-related-card:hover { border-color: var(--bx-green); box-shadow: 0 2px 12px rgba(93,185,46,.12); }
-.bx-related-title { font-family: var(--bx-disp); font-weight: 700; font-size: 15px; color: var(--bx-charcoal); line-height: 1.4; }
-.bx-related-arrow { margin-left: auto; color: var(--bx-green-deep); font-size: 18px; flex-shrink: 0; }
-@media (max-width: 640px) { .bx-related-grid { grid-template-columns: 1fr; } }
-
-.bx-learn { margin: 34px 0 8px; }
-.bx-learn h2 { font-family: var(--bx-disp); font-size: 22px; color: var(--bx-charcoal); margin-bottom: 14px; }
-.bx-learn-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-.bx-learn-card {
-  border: 1px solid #e3efdc; border-radius: 10px; padding: 12px 14px 12px 18px; background: #fbfefa;
-  display: flex; gap: 10px; align-items: flex-start; position: relative; overflow: hidden;
-}
-.bx-learn-card::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 4px; background: var(--bx-green); }
-.bx-learn-num {
-  flex-shrink: 0; width: 28px; height: 28px; border-radius: 50%; background: var(--bx-green);
-  color: #fff; font-family: var(--bx-disp); font-weight: 800; font-size: 13px;
-  display: flex; align-items: center; justify-content: center;
-}
-.bx-learn-card h4 { margin: 0 0 3px; font-family: var(--bx-disp); font-size: 15px; color: var(--bx-charcoal); }
-.bx-learn-card p { margin: 0; font-size: 15px; line-height: 1.5; color: var(--bx-charcoal-soft); }
-@media (max-width: 640px) { .bx-learn-grid { grid-template-columns: 1fr; } }
-
-.bx-cta {
-  background: linear-gradient(120deg, var(--bx-green) 0%, var(--bx-green-deep) 100%);
-  border-radius: 14px; padding: 38px 32px; text-align: center; margin: 40px 0 20px; color: #fff;
-}
-.bx-cta h3 { font-family: var(--bx-disp); font-size: 24px; margin: 0 0 10px; color: #fff; }
-.bx-cta p { color: #eafbe0; margin: 0 0 22px; font-size: 17px; }
-.bx-cta-btns { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
-.bx-cta-btns a {
-  background: #fff; color: var(--bx-green-deep) !important; font-family: var(--bx-disp); font-weight: 700;
-  padding: 12px 26px; border-radius: 30px; font-size: 15px;
-}
-.bx-cta-btns a.bx-cta-outline { background: transparent; color: #fff !important; border: 2px solid #fff; }
-
-.bx-ad { text-align: center; margin: 34px 0; padding: 18px 0; border-top: 1px dashed #cfcfcf; border-bottom: 1px dashed #cfcfcf; }
-</style>
-
-<div id="bx-article">
-
-<div class="bx-pills">
-  <span class="bx-pill">SEO</span>
-  <span class="bx-pill">Link Building</span>
-</div>
-
-<p>Hey! If you have ever clicked an old link on a trusted site and landed on a dead page, you have already met the opportunity this guide is about. Most people just hit the back button. A few people turn that dead page into a backlink.</p>
-
-<p class="bx-lede"><em>Picture a resource page that has been linked to from dozens of sites for years, except the page itself went offline a while back and nobody ever noticed. Every one of those old links is now pointing at nothing. Broken link building is the practice of finding pages exactly like that one, building something better in their place, and asking the sites that linked to the original to send that traffic your way instead.</em></p>
-
-<div class="bx-section-head">
-  <span class="bx-num">01</span>
-  <h2 class="bx-h2" id="what-is-broken-link-building">What Is Broken Link Building?</h2>
-  <div class="bx-rule"></div>
-</div>
-
-<p>Broken link building is a link acquisition tactic built around a simple fact: pages die constantly, but the links pointing at them usually do not get cleaned up. <a href="https://ahrefs.com/blog/broken-link-building/">Ahrefs describes the process</a> as finding a dead page with backlinks, creating a similar or better page of your own, then asking the sites linking to the dead page to swap that link for yours.</p>
-
-<p>It works in three parts. First you find a page that now returns a 404 or some other error but still has real sites linking to it. Second you publish a page covering the same ground, ideally better than what was lost. Third you email the webmasters who linked to the dead page and point out that their link is broken, with your page offered as the fix.</p>
-
-<p>This is different from most <a href="/what-is-link-building/">link building</a> tactics because you are not asking for a favor out of nowhere. You are flagging a genuine problem on someone else's site and handing them a ready made solution, which is exactly why this approach keeps showing up in SEO guides more than a decade after it was first popularized.</p>
-
-<div class="bx-section-head">
-  <span class="bx-num">02</span>
-  <h2 class="bx-h2" id="why-broken-link-building-still-works-in-2026">Why Broken Link Building Still Works in 2026</h2>
-  <div class="bx-rule"></div>
-</div>
-
-<p>A dead link is a small but real problem for whoever owns the page it sits on. It sends visitors to an error page, it wastes the <a href="/link-equity-explained/">link equity</a> that page once passed along, and on a resource list it makes the whole page look unmaintained.</p>
-
-<p>Broken link building succeeds because you are not interrupting someone's day with an unrelated request. You are telling them something they would want to know anyway and offering the easiest possible fix, a single find and replace in their own content management system.</p>
-
-<p>That is also why this tactic reads as a genuinely white hat approach rather than a trick. <a href="https://www.semrush.com/blog/broken-link-building">Semrush frames it plainly</a>: broken link building is the process of finding dead links on other sites and convincing the people who run those sites to replace them with working links to your own content.</p>
-
-<div class="bx-tip">
-  <p class="bx-tip-label">Tip</p>
-  <p>Keep a short, polite tone in every email. You found a real issue on their site. You are not asking for charity, you are doing them a small favor first.</p>
-</div>
-
-
-<div class="bx-section-head">
-  <span class="bx-num">03</span>
-  <h2 class="bx-h2" id="step-1-find-broken-pages-with-real-backlinks">Step 1: Find Broken Pages With Real Backlinks</h2>
-  <div class="bx-rule"></div>
-</div>
-
-<p>Everything starts with finding a dead page that other sites still link to. A handful of real tools make this practical rather than a guessing game.</p>
-
-<p>The most direct route is Ahrefs Site Explorer. Drop in a competitor's domain or a relevant resource page, filter outgoing links by status code, and you get a list of every link on that page or domain that now returns a 404 or similar error, along with how many sites link to each one. <a href="https://respona.com/blog/ahrefs-broken-link-building/">Respona's own walkthrough of the process</a> notes that defunct websites with a large backlink profile are especially good targets, since a single abandoned domain can surface a dozen broken pages at once, each with its own set of linking sites.</p>
-
-<p>For checking a single page rather than a whole domain, the free Check My Links browser extension does the job in seconds. <a href="https://daily.dev/blog/check-my-links-a-developers-guide/">It scans every link on the page you are viewing</a>, color coding working links green and broken ones red, with the specific error code shown next to each one. The project is open source and actively maintained on <a href="https://github.com/PageModifiedOfficial/Check-My-Links">GitHub</a>, so it is worth running directly against resource pages and link roundups in your niche.</p>
-
-<table class="bx-table">
-  <thead><tr style="background:#2b2b2b !important;"><th style="background:#2b2b2b !important; color:#ffffff !important;">Tool</th><th style="background:#2b2b2b !important; color:#ffffff !important;">What It Finds</th><th style="background:#2b2b2b !important; color:#ffffff !important;">Best Use</th></tr></thead>
-  <tbody>
-    <tr><td>Ahrefs Broken Link Checker</td><td>Dead outgoing links on any domain, plus how many sites link to each one</td><td>Scanning competitors and whole resource hubs at once</td></tr>
-    <tr><td>Check My Links</td><td>Every broken link on the single page open in your browser</td><td>Quickly auditing one resource page or article</td></tr>
-    <tr><td>Wayback Machine</td><td>Archived snapshots of what a dead page used to contain</td><td>Matching your replacement page to the original content</td></tr>
-  </tbody>
-</table>
-
-<div class="bx-tip">
-  <p class="bx-tip-label">Tip</p>
-  <p>Resource and link pages are the richest hunting ground for this tactic. They exist purely to collect outbound links, so a single old roundup can contain several dead pages worth pursuing at once.</p>
-</div>
-
-<div class="bx-section-head">
-  <span class="bx-num">04</span>
-  <h2 class="bx-h2" id="step-2-vet-every-opportunity-before-you-pitch">Step 2: Vet Every Opportunity Before You Pitch</h2>
-  <div class="bx-rule"></div>
-</div>
-
-<p>Not every dead page is worth chasing. A site that only has a handful of weak, spammy links pointing to it is not going to move the needle, so check the authority and relevance of the linking sites before you invest time in a replacement page.</p>
-
-<p>Equally important is understanding what the dead page actually covered, since your replacement needs to match that intent closely, not just the general topic. This is where the <a href="https://web.archive.org/">Wayback Machine</a> earns its place in every broken link building workflow. Pulling up an archived snapshot shows you the original headings, the data it cited, and the exact angle it took, so your new page can genuinely replace it rather than loosely resemble it.</p>
-
-<p>Checking the <a href="/anchor-text-optimization-best-practices/">anchor text</a> the dead link used on each referring page is worth the extra minute too. If a dozen sites all linked using the same phrase, that tells you exactly what those readers expected to find when they clicked, and your pitch should speak to that expectation directly.</p>
-
-<div class="bx-fact">
-  <span class="bx-fact-label">Did You Know</span>
-  <p>The Internet Archive rolled out a dedicated browser extension in 2026 built specifically to tackle the web's broken link problem, automatically offering an archived version of a page the moment it detects a dead link, per <a href="https://techcrunch.com/2026/02/04/the-wayback-machine-debuts-a-new-plugin-designed-to-fix-the-internets-broken-links-problem/">TechCrunch's coverage of the launch</a>.</p>
-</div>
-
-<div class="bx-section-head">
-  <span class="bx-num">05</span>
-  <h2 class="bx-h2" id="step-3-build-a-replacement-page-that-is-actually-better">Step 3: Build a Replacement Page That Is Actually Better</h2>
-  <div class="bx-rule"></div>
-</div>
-
-<p>This step is where most broken link building campaigns quietly fail before a single email is sent. If your replacement page is thinner, older, or less useful than what disappeared, nobody has a good reason to link to it.</p>
-
-<p>Semrush's own research into why site owners respond to this kind of pitch is blunt about it: they are more likely to update a link when the new page is contextually relevant and genuinely high quality, and less likely to respond if a better alternative already exists elsewhere or the replacement looks outdated.</p>
-
-<p>Use what you pulled from the archived snapshot as a floor, not a ceiling. Cover everything the original page did, then add what it was missing, a clearer structure, more current data, a simpler explanation, or examples the old page never had.</p>
-
-
-<div class="bx-section-head">
-  <span class="bx-num">06</span>
-  <h2 class="bx-h2" id="step-4-find-the-right-contact-and-send-a-personal-pitch">Step 4: Find the Right Contact and Send a Personal Pitch</h2>
-  <div class="bx-rule"></div>
-</div>
-
-<p>With a finished replacement page ready, the next step is finding an actual person to email, not a generic contact form. An editor, a content manager, or whoever wrote the page with the broken link is a far better recipient than a general info address.</p>
-
-<p>Your email needs three things to land: the exact broken URL you found, a one line note on what your page covers, and a link to it. Mention the specific page their link sits on, since that single detail proves you actually looked at their site rather than mass mailing a template.</p>
-
-<p>Response rates for outreach like this are modest by nature, which is worth knowing going in. An analysis of 12 million outreach emails by Backlinko and Pitchbox found that <a href="https://backlinko.com/email-outreach-study">only 8.5 percent of outreach emails receive any reply at all</a>, and the same study found that outreach specifically about link building, guest posts, and resource roundups performed above that overall average.</p>
-
-<div class="bx-tip">
-  <p class="bx-tip-label">Tip</p>
-  <p>The same Backlinko and Pitchbox research found that a personalized message body lifted response rates by roughly 32 percent on its own. Spend that extra minute per email, it pays for itself.</p>
-</div>
-
-<div class="bx-section-head">
-  <span class="bx-num">07</span>
-  <h2 class="bx-h2" id="step-5-follow-up-avoid-these-mistakes-and-scale-what-works">Step 5: Follow Up, Avoid These Mistakes, and Scale What Works</h2>
-  <div class="bx-rule"></div>
-</div>
-
-<p>A quiet inbox does not always mean no. The same large scale outreach study found that sending a single polite follow up message increased reply rates by roughly 66 percent, so one short nudge a week later is worth the thirty seconds it takes to write.</p>
-
-<p>Most broken link building pitches that get ignored fail for the same handful of reasons, and they are easy to spot once you know what to look for.</p>
-
-<div class="bx-checklist">
-  <li><b>Sending a generic template with no specifics.</b> Name the exact broken page and the exact page it sits on, every single time.</li>
-  <li><b>Pitching a replacement that is not actually relevant.</b> If your page only loosely overlaps the dead one, the webmaster has no real reason to switch.</li>
-  <li><b>Offering content that is not genuinely better.</b> A thinner or older replacement than what was lost gives them nothing to gain.</li>
-  <li><b>Skipping the archived version entirely.</b> Without checking what the original page actually said, your pitch can miss the point readers expected.</li>
-  <li><b>Never following up.</b> A first email that gets no reply is not a no, it is just an inbox that got busy.</li>
-</div>
-
-<p>Once a handful of pitches start landing, keep a simple log of which prospects responded, which niches reply most often, and which email framing worked best. This approach rewards patience far more than volume, a dozen genuinely relevant, well matched placements from one campaign is a realistic, solid outcome.</p>
-
-
-<p>Treat broken link building as one tool in a wider kit rather than your only source of links. Running a <a href="/how-to-analyze-your-backlink-profile/">backlink profile analysis</a> on a few competitors first often surfaces several dead pages worth pursuing before you even start building a replacement.</p>
-
-
-<div class="bx-faq">
-  <div class="bx-faq-item open">
-    <button class="bx-faq-q"><span class="bx-faq-num">1</span>Is broken link building still effective in 2026?</button>
-    <div class="bx-faq-a"><p>Yes, though it works best as a steady, ongoing tactic rather than a one time push. Pages keep going offline every day, so there is always a fresh supply of dead links with real backlinks attached, and the core appeal, a genuinely helpful heads up plus a ready made fix, has not changed.</p></div>
-  </div>
-  <div class="bx-faq-item open">
-    <button class="bx-faq-q"><span class="bx-faq-num">2</span>How long does a broken link building campaign usually take?</button>
-    <div class="bx-faq-a"><p>Finding opportunities and building a replacement page can take anywhere from a few days to a couple of weeks depending on the topic. Outreach itself tends to trickle in over a month or more, since most webmasters only check their inbox occasionally and a follow up round adds extra time.</p></div>
-  </div>
-  <div class="bx-faq-item open">
-    <button class="bx-faq-q"><span class="bx-faq-num">3</span>What makes a broken link building pitch get ignored?</button>
-    <div class="bx-faq-a"><p>A generic, unpersonalized email is the single biggest reason. Pitching a replacement that is not actually relevant to the dead page, or offering content that is weaker than what was lost, are close behind. Both come across as a request for a favor rather than a genuine fix.</p></div>
-  </div>
-  <div class="bx-faq-item open">
-    <button class="bx-faq-q"><span class="bx-faq-num">4</span>Do I need a paid tool to find broken pages with backlinks?</button>
-    <div class="bx-faq-a"><p>Not strictly. The Check My Links browser extension is free and can audit a single resource page in seconds, and the Wayback Machine is free as well. A paid tool like Ahrefs mostly speeds up finding dead pages across an entire domain or competitor at once, which matters more once you are running this at real scale.</p></div>
-  </div>
-  <div class="bx-faq-item open">
-    <button class="bx-faq-q"><span class="bx-faq-num">5</span>How many backlinks can one broken link building campaign realistically get?</button>
-    <div class="bx-faq-a"><p>Expect modest numbers per campaign rather than a flood. A dozen or so quality backlinks from a single focused campaign, targeting one dead page with a strong backlink profile, is a genuinely good outcome, and quality here matters far more than raw count.</p></div>
-  </div>
-</div>
-
-<div class="bx-learn">
-  <h2 id="learn-today">Learn Today</h2>
-  <div class="bx-learn-grid">
-    <div class="bx-learn-card"><span class="bx-learn-num">1</span><div><h4>Broken Link Building</h4><p>Finding dead pages that still have backlinks and pitching your own content as the replacement.</p></div></div>
-    <div class="bx-learn-card"><span class="bx-learn-num">2</span><div><h4>404 Error</h4><p>The status code a server returns when a requested page no longer exists.</p></div></div>
-    <div class="bx-learn-card"><span class="bx-learn-num">3</span><div><h4>Link Equity</h4><p>The ranking value a link passes from the linking page to the page it points to.</p></div></div>
-    <div class="bx-learn-card"><span class="bx-learn-num">4</span><div><h4>Resource Page</h4><p>A page built specifically to list and link out to helpful content on a given topic.</p></div></div>
-    <div class="bx-learn-card"><span class="bx-learn-num">5</span><div><h4>Anchor Text</h4><p>The clickable, visible words a hyperlink uses, often describing the page it leads to.</p></div></div>
-    <div class="bx-learn-card"><span class="bx-learn-num">6</span><div><h4>Outreach Email</h4><p>A direct message sent to a site owner asking them to add, update, or swap a link.</p></div></div>
-  </div>
-</div>
-
-<div class="bx-cta">
-  <h3>Ready to Turn Dead Pages Into Real Backlinks?</h3>
-  <p>Explore more Brandella Journal guides on SEO and digital marketing.</p>
-  <div class="bx-cta-btns">
-    <a href="/">Browse All Guides</a>
-    <a class="bx-cta-outline" href="/digital-pr-vs-traditional-link-building/">Compare Link Building Tactics</a>
-  </div>
-</div>
-
-</div>
-
-<script>
-document.querySelectorAll('.bx-faq-item').forEach(function(item){
-  var q = item.querySelector('.bx-faq-q');
-  var a = item.querySelector('.bx-faq-a');
-  a.style.maxHeight = a.scrollHeight + 'px';
-  q.addEventListener('click', function(){
-    var isOpen = item.classList.contains('open');
-    if (isOpen) {
-      item.classList.remove('open');
-      a.style.maxHeight = '0px';
-    } else {
-      item.classList.add('open');
-      a.style.maxHeight = a.scrollHeight + 'px';
-    }
-  });
-});
-</script>
+
+Broken link building is a link building tactic where you find a page that has gone dead but still has backlinks, publish a better page on the same topic, and ask the sites linking to the dead page to point to yours instead. The site owner gets a working link back and you get a relevant backlink.
+
+You have probably met the raw material already. You click a link on a trusted resource page and land on a 404. Most people hit the back button. This guide shows how to turn that dead end into a link, step by step, with search operators, an email template, the numbers from a 12 million email outreach study and the mistakes that sink most campaigns.
+
+## What is broken link building?
+
+[Ahrefs describes broken link building](https://ahrefs.com/blog/broken-link-building) as finding a dead page with backlinks, creating a similar or better page, and asking the people who link to the dead page to link to you. [Semrush puts it](https://www.semrush.com/blog/broken-link-building) as finding dead links on other sites and persuading the owners to replace them with working links to your content.
+
+It works because pages die all the time while the links pointing at them stay put. A 2024 Pew Research study, cited by TechCrunch, found that nearly 40% of links that existed in 2013 were no longer active. Every one of those dead pages with backlinks is a possible opportunity.
+
+The method has three parts:
+
+1. Find a page that now returns a 404 or another error but still has real sites linking to it.
+2. Publish a page that covers the same ground better.
+3. Email the people who linked to the dead page, tell them the link is broken and offer your page as the fix.
+
+If you are new to links in general, start with our guide to [what link building is](/what-is-link-building/) and come back.
+
+### A quick example
+
+Say a popular marketing blog once published a page of local SEO statistics. The page was deleted, but 200 sites still link to it. You check an archived copy, see it listed 30 statistics from 2019, and publish a page with current statistics, sources and a chart. Then you email the sites that linked to the old page.
+
+Each owner has a broken link they did not know about, and you hand them a ready replacement. Fixing it is one edit in their CMS. In HTML, the whole change looks like this:
+
+```html
+<!-- Before: the link points to a page that returns 404 -->
+<a href="https://old-site.example/local-seo-stats/">local SEO statistics</a>
+
+<!-- After: the owner swaps in your working page -->
+<a href="https://yoursite.example/local-seo-statistics/">local SEO statistics</a>
+```
+
+## Is broken link building still worth it in 2026?
+
+Yes, with realistic expectations. Ahrefs cites an Aira survey of more than 250 marketers that ranked broken link building as the fifth most widely used link building tactic. The same Ahrefs guide is honest that it "isn't easy. Sometimes, it works well. Sometimes, it doesn't."
+
+[Search Engine Journal's broken link building guide](https://www.searchenginejournal.com/link-building-guide/broken-link-building/) says the hard part has moved. Finding broken links is easy; converting them is harder than ever, because webmasters get these requests constantly and template emails convert far worse than they used to. SEJ suggests working on it monthly and expecting results over 4 to 12 months.
+
+Here is how it compares with other common tactics:
+
+| Tactic | What you offer | Effort | Main risk |
+|---|---|---|---|
+| Broken link building | A fix for a dead link plus a better page | Medium to high | Low reply rates if the page or pitch is weak |
+| Guest posting | A free article for their site | High | Paid or keyword stuffed guest post links count as link spam |
+| Digital PR | Data or a story journalists want | High | Unpredictable pickup |
+| Resource page outreach | A useful addition to their list | Medium | Easy to ignore without a reason to update |
+
+For a deeper look at the last two, see our [digital PR vs traditional link building](/digital-pr-vs-traditional-link-building/) comparison.
+
+### Is broken link building white hat?
+
+It is white hat when you do it honestly. [Google's spam policies](https://developers.google.com/search/docs/essentials/spam-policies) define link spam as creating links "primarily for the purpose of manipulating search rankings", and the examples include buying or selling links, excessive link exchanges and automated link creation. Pointing out a real broken link and offering a relevant replacement is none of those.
+
+It stops being white hat when you pay for the swap, offer a link back in exchange, or automate thousands of identical emails. If money changes hands, Google says the link must carry `rel="nofollow"` or `rel="sponsored"`.
+
+![Broken link building in 5 steps: find dead pages with backlinks, vet linking sites, build a better replacement, send a specific email, follow up once](/images/infographics/ig-broken-link-building-1.webp)
+
+## Step 1: Find dead pages that still have backlinks
+
+You need a page that returns an error and still has real sites linking to it. There are five dependable ways to find one.
+
+### Method 1: Your competitors' 404 pages
+
+In Ahrefs Site Explorer, enter a competitor's domain, open the "Best by links" report, filter for "404 not found" and sort by referring domains. Ahrefs found 134 dead pages on Content Marketing Institute's site this way, some with more than 50 referring domains.
+
+Semrush users can do the same with the Backlinks tool and the Broken Pages report. Not sure who your competitors are? Our guide to [competitor backlink analysis](/competitor-backlink-analysis/) shows how to list them and pull their link profiles.
+
+### Method 2: Broken pages on a topic
+
+In Ahrefs Content Explorer, enter a broad topic, set the search mode to "In title", filter for broken pages and require 20 or more referring domains. Check the "Page traffic" column too. Ahrefs notes that a page with past traffic usually had stronger backlinks than one that never got visits.
+
+### Method 3: Broken outbound links on competitor sites
+
+Big sites link out to thousands of pages, and some of those die. In Site Explorer, open a competitor's "Broken Links" report, export it and paste the URLs into Batch Analysis to see which dead targets have the most referring domains. One example Ahrefs found this way was Google's discontinued mobile friendly test, with 2,654 referring domains.
+
+### Method 4: Resource pages with search operators
+
+Resource pages exist to link out, so they collect dead links over time. Backlinko points out that a page with 187 external links is far more likely to contain a dead one than a page with 5. Find them with Google search operators like these:
+
+```text
+KEYWORD intitle:resources inurl:links.html
+KEYWORD inurl:resources intitle:resources
+"KEYWORD" intitle:links
+"KEYWORD" "useful resources"
+"KEYWORD" "helpful resources"
+"useful links" AND KEYWORD
+```
+
+Open each result and scan it with a free checker. Check My Links is a Chrome extension with about 100K users and a 4.8 rating that highlights valid, broken and redirected links on the page. The free Ahrefs SEO Toolbar does the same from its "Links" tab. If you would rather script it, see our [Python script to check broken links](/python-script-to-check-broken-links/).
+
+### Method 5: Wikipedia dead links
+
+Wikipedia tags references that no longer work with "dead link". Backlinko suggests this search, using a broad keyword such as "marketing" rather than "SEO":
+
+```text
+site:wikipedia.org "KEYWORD" intext:"dead link"
+```
+
+Do not try to add your own link to Wikipedia; those links are nofollow and get removed quickly. Instead, take the dead URL into a backlink tool and pitch the other sites that link to it.
+
+### Which tool to use
+
+| Tool | What it finds | Cost | Best use |
+|---|---|---|---|
+| Ahrefs Site Explorer and Content Explorer | Dead pages on any domain or topic, with referring domains and traffic history | Paid | Scanning competitors and whole topics at once |
+| Semrush Backlinks and Site Audit | Broken pages and broken external links on a domain | Paid | Same job inside Semrush |
+| Check My Links | Every broken link on the page open in Chrome | Free | Auditing one resource page quickly |
+| Ahrefs SEO Toolbar | Link status on the page you are viewing | Free | Checking resource pages without a paid plan |
+| Wayback Machine | Archived copies of what a dead page contained | Free | Matching your replacement to the original |
+| Screaming Frog | Broken links across a crawled site | Free and paid | Larger audits |
+
+## Step 2: Vet every opportunity before you build anything
+
+Not every dead page is worth a new article. Check two things: the quality of the links and the reasons people linked.
+
+### Check link quality
+
+Ahrefs' filter set is a good starting point. Open the backlinks to the dead URL, show one link per domain, hide lost links, then keep only dofollow links, exclude subdomains, and require a Domain Rating of 5 or more and domain traffic of 20 or more. In the Ahrefs example, this cut 100 backlinks down to 29 that were worth pitching.
+
+Semrush suggests sorting by Authority Score, a 0 to 100 scale, then reading each link in context. Skip abandoned sites; Backlinko notes that dead sites rarely reply. To understand which metrics matter, see our guide on [how to analyze your backlink profile](/how-to-analyze-your-backlink-profile/), and our explainer on [link equity](/link-equity-explained/) for why a dofollow link from a relevant page carries more value.
+
+### Find out why people linked
+
+Ahrefs splits linkers into two groups:
+
+- **General linkers** recommend the page without saying why.
+- **Deep linkers** mention a specific point, such as a statistic or a method.
+
+Look at the anchor text and the sentence around each link. If a dozen sites link with the same phrase, that tells you what their readers expected to find. Our guide to [anchor text optimization](/anchor-text-optimization-best-practices/) explains how to read these patterns. Note each reason and how many links share it.
+
+### Know when to walk away
+
+Ahrefs advises skipping dead pages whose links depend on original research you cannot repeat, such as a study of 1 million top ranking pages. Semrush lists other reasons owners will not switch: a better alternative is easy to find, your content looks outdated, you are a competitor, the original link was sponsored or went to a partner, or the link sits in user generated content.
+
+## Step 3: Build a replacement that is clearly better
+
+Most campaigns fail here before a single email goes out. If your page is thinner or older than what disappeared, nobody has a reason to switch.
+
+Start with the Wayback Machine. An archived copy shows the old headings, the data it cited and the angle it took. Use it as a floor, not something to copy. Backlinko says to write a better, updated version and not copy the original, and that a very close replacement can lift conversion rates two, three or even five times.
+
+Build your outline around the dead page's purpose, then add every "deep link" reason you found in Step 2, since those are the points people actually linked for. Ahrefs suggests four ways to make the new page better:
+
+| Approach | What it means | Example |
+|---|---|---|
+| Simplify | Explain the topic more clearly | Shorter steps, plain definitions |
+| Visualize | Add charts, diagrams or tables | A chart of the statistics the old page only listed |
+| Templatize | Give a ready to use template | A spreadsheet or checklist readers can copy |
+| Rectify | Fix errors and outdated data | Replace 2019 statistics with current ones and cite sources |
+
+Ahrefs also stresses accuracy: replace outdated statistics with current ones.
+
+## Step 4: Find the right person and send a specific pitch
+
+Send your email to the person who maintains the page: the author, an editor or the site's content manager. Generic addresses like info@ or sales@ rarely work, according to SEJ. Semrush recommends a staff writer or another named person.
+
+### Shotgun, sniper or hybrid outreach
+
+Ahrefs describes three approaches. Shotgun outreach sends the same email to everyone; it converts poorly and can burn bridges. Sniper outreach personalizes every email; it converts better but is slow. Ahrefs recommends a hybrid: group your prospects by the reason they linked, then write one template per group.
+
+### What 12 million outreach emails tell us
+
+The [Backlinko and Pitchbox email outreach study](https://backlinko.com/email-outreach-study) analyzed 12 million emails. Only 8.5% got any reply, so 91.5% were ignored. Link building, guest post and roundup pitches did better than average.
+
+| Finding | Effect on replies |
+|---|---|
+| Personalized email body | 32.7% more replies |
+| Personalized subject line | 30.5% more replies |
+| One extra follow up | 65.8% more replies |
+| Emailing several contacts at the same organization | 93% more replies than one contact |
+| Subject line of 36 to 50 characters | Best performing length |
+| Weekdays vs weekends | Weekdays did 23.3% better |
+
+![Outreach email statistics: 8.5% reply rate, 65.8% more replies from one follow up, 32.7% from a personalized body, 93% from emailing several contacts](/images/infographics/ig-broken-link-building-2.webp)
+
+### Broken link building email template
+
+Keep it short, name the exact page and the exact dead link, and make the fix easy. SEJ suggests a plain subject line. Here is a template for a deep linker, built from the Ahrefs and Semrush advice. Change every bracket before you send it.
+
+```text
+Subject: Broken link on your [topic] guide
+
+Hi [first name],
+
+I was reading your post "[their article title]" and found that the link
+to [dead page name] in the [section name] section goes to a 404 page.
+I have attached a screenshot so you can see where it is.
+
+You linked to it for [the specific point they cited]. We published a
+guide that covers the same point with [what is better: current data,
+a template, a clearer chart]: [your URL]
+
+If it fits, it could be a quick swap for the dead link. Either way,
+thanks for a useful post.
+
+[Your name]
+[Your role, site]
+```
+
+For general linkers, use one shorter template that lists two or three ways your page is better than the old one. Backlinko also suggests mentioning every broken link you found on their page, not only the one you want replaced, so your email reads as help first.
+
+## Step 5: Follow up, track and scale
+
+A quiet inbox is not a no. Semrush suggests following up if nothing changes after three working days, and the outreach study found one follow up lifted replies by 65.8%. Keep it to one or two lines and stay polite; Backlinko warns against being pushy.
+
+Keep a simple log with these columns: prospect URL, contact, reason segment, date sent, follow up date, reply and result. After a few campaigns you will see which niches reply, which templates work and which dead pages were worth the effort.
+
+### Broken link building checklist
+
+- [ ] The dead page returns a 404 or similar error and has links from relevant, live sites.
+- [ ] Links are filtered to dofollow, non subdomain sites with real traffic.
+- [ ] You checked the archived copy and listed the reasons people linked.
+- [ ] The dead page was not built on original research you cannot repeat.
+- [ ] Your replacement matches the original intent and is clearly better.
+- [ ] Every statistic on your page is current and links to its source.
+- [ ] Prospects are grouped by link reason, with one template per group.
+- [ ] Each email names the exact page, the dead link and your replacement.
+- [ ] You are emailing a named person, not info@ or sales@.
+- [ ] One follow up is scheduled for about three working days later.
+- [ ] No payment or link exchange is offered for the swap.
+
+## Common broken link building mistakes
+
+1. **Sending a generic template.** Name the exact broken link and the page it sits on every time. Personalized bodies got 32.7% more replies in the outreach study.
+2. **Pitching a loose match.** If your page only partly overlaps the dead one, the owner has no reason to switch. Backlinko says a very close replacement converts far better.
+3. **Offering a weaker page.** A thinner or older replacement gives the owner nothing. Use the four improvements from Step 3.
+4. **Skipping the archive.** Without the archived copy you are guessing what readers expected when they clicked.
+5. **Ignoring link quality.** Chasing every link wastes time. Filter as in Step 2 first.
+6. **Pitching dead or abandoned sites.** Nobody is there to update the link.
+7. **Never following up.** One polite follow up lifted replies by 65.8%.
+8. **Paying for the swap.** Under Google's spam policies a paid link that passes ranking credit is link spam.
+
+### Fix broken links on your own site too
+
+The same idea works in reverse. Semrush suggests starting with your own broken backlinks: pages on your site that others link to but that now return errors. Google's [404 errors help page](https://support.google.com/webmasters/answer/2445990?hl=en) says 404s do not harm indexing or ranking, but "if the content has moved, add a redirect". It also warns against redirecting deleted pages to the homepage, which creates soft 404s.
+
+So if a page with backlinks moved, redirect it to its new URL and you keep those links working. Our guide to [HTTP status codes for SEO](/http-status-codes-for-seo-explained/) explains when to use 301, 404 and 410.
+
+There is a 2026 twist as well. In February, the Internet Archive and Automattic released the Wayback Machine Link Fixer, a WordPress plugin that checks outbound links in your posts and sends readers to an archived copy when a linked page goes offline. It scans every three days by default. Sites that use it may show fewer visible 404s, so always open the link yourself before you pitch.
+
+## Key terms
+
+| Term | Meaning |
+|---|---|
+| Broken link | A link that points to a page returning an error, usually 404 |
+| 404 error | The status code a server returns when a page does not exist |
+| Referring domain | A unique website that links to a page |
+| Link equity | The ranking value a link passes from one page to another |
+| Resource page | A page built to list and link to helpful content on a topic |
+| Anchor text | The clickable words of a link |
+| Link rot | Links on the web going dead over time |
+
+## FAQ about broken link building
+
+### What is broken link building in SEO?
+
+It is a way to earn backlinks by finding dead pages that other sites still link to, publishing a better page on the same topic and asking those sites to replace the broken link with yours. The site owner fixes a dead link and you gain a relevant backlink.
+
+### Is broken link building still effective in 2026?
+
+Yes, but it is slower than it used to be. Pages keep going offline, so new opportunities appear all the time. Webmasters get many of these emails, though, so generic templates convert poorly. SEJ suggests working on it monthly and expecting results over 4 to 12 months.
+
+### Is broken link building white hat?
+
+Yes, when you offer a genuine fix and a relevant page. Google's spam policies count paid links, excessive link exchanges and automated link creation as link spam, so never pay for the swap or offer a link in return.
+
+### How do I find broken link building opportunities for free?
+
+Use search operators such as `KEYWORD intitle:resources inurl:links.html` to find resource pages, then scan them with the free Check My Links extension or the Ahrefs SEO Toolbar. The Wikipedia search `site:wikipedia.org "KEYWORD" intext:"dead link"` also surfaces dead pages, and the Wayback Machine shows what they contained.
+
+### What should a broken link building email say?
+
+Name the article and the exact dead link, say briefly what your replacement covers and why it is better, include your URL and keep the tone polite. A screenshot of the broken link helps. Send it to a named person and follow up once after about three working days.
+
+### How long does a broken link building campaign take?
+
+Finding prospects and building a replacement page can take days to a few weeks, depending on the topic. Replies arrive slowly, and SEJ's guide puts the timeframe for results at 4 to 12 months for an ongoing monthly effort.
+
+### Do I need Ahrefs or Semrush for broken link building?
+
+No. Free tools cover single pages: Check My Links, the Ahrefs SEO Toolbar, Google search operators and the Wayback Machine. Paid tools mainly save time when you want to scan whole competitor domains or topics and check referring domains in bulk.

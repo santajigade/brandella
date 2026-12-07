@@ -1,443 +1,285 @@
 ---
-title: "Meta Advantage Plus Campaigns: 5 Proven Setup Tips"
+title: "Meta Advantage Plus Campaigns: 2026 Setup Guide"
 slug: "meta-advantage-plus-campaigns"
 date: "2026-10-08T11:52:45"
-updated: "2026-10-08T11:53:14"
+updated: "2026-12-07T08:55:00+05:30"
 author: "santajigade"
 categories: ["meta-ads"]
 primaryCategory: "meta-ads"
-description: "Learn how Meta Advantage Plus campaigns handle audience expansion, creative automation, and budget allocation, with 5 proven setup tips for 2026."
+tags: ["Meta Advantage+", "Advantage+ sales campaigns", "Meta Ads"]
+description: "Meta Advantage Plus campaigns explained for 2026: the 3 settings that keep Advantage+ on, audience controls, setup steps, mistakes and FAQs."
 focusKeyword: "Meta Advantage Plus campaigns"
 takeaways:
-  - "Advantage+ Shopping Campaigns use a sales objective and a single ad set carrying the full budget, with audience, placement and creative handled by the system."
-  - "Location, minimum age, language and exclusions stay as hard controls, while gender, detailed targeting and lookalikes are only suggestions the system can expand past."
-  - "The format allows up to 150 creative combinations versus 50 in a manual catalog setup, but visually similar ads get grouped and compete with each other."
-  - "The existing customer budget percentage is the main budget lever and needs active monitoring to stop spend drifting toward repeat buyers."
-  - "Meta's figures suggest roughly 12 to 20% lower cost per action, but an independent analysis found average ROAS fell 7% during a major system update."
+  - "A Sales, App or Leads campaign is Advantage+ on only while campaign budget, Advantage+ audience and Advantage+ placements all stay enabled."
+  - "Advantage+ sales replaced Advantage+ shopping: unlimited ad sets, up to 50 ads per ad set and no existing customer budget cap."
+  - "Location, minimum age, language and custom audience exclusions are hard controls; gender, lookalikes and detailed targeting are only suggestions."
+  - "To limit spend on past buyers, run one ad set for existing customers and exclude them from a second prospecting ad set."
+  - "Meta reports lower costs in its tests, but a Confect study found average ROAS fell 7% during the 2025 Andromeda rollout."
 image: "/wp-content/uploads/2026/10/Meta-Advantage-Plus-campaigns.webp"
 imageAlt: "Meta Advantage Plus campaigns"
-words: 2105
+words: 3014
 views: 18
-format: "html"
+kind: "guide"
+format: "md"
 ---
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<style>
-@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap');
 
-#bx-article, #bx-article * { box-sizing: border-box; }
-#bx-article {
-  --bx-disp: 'Open Sans', sans-serif;
-  --bx-body: 'Open Sans', sans-serif;
-  --bx-green: #5DB92E;
-  --bx-green-deep: #4a9e24;
-  --bx-charcoal: #2b2b2b;
-  --bx-charcoal-soft: #4a4a4a;
-  --bx-dark: #20272C;
-  font-family: var(--bx-body);
-  font-weight: 400;
-  font-size: 17px;
-  line-height: 1.75;
-  color: var(--bx-charcoal);
-  max-width: 860px;
-  margin: 0 auto;
-  padding: 10px 18px 40px;
+Meta Advantage Plus campaigns are Sales, App promotion or Leads campaigns in Meta Ads Manager where Meta's AI controls the budget split, the audience and the placements. A campaign counts as Advantage+ when three settings stay on: Advantage+ campaign budget, Advantage+ audience in at least one ad set, and Advantage+ placements in every ad set.
+
+That is a big change from the old setup. Until 2025, "Advantage+" mostly meant Advantage+ shopping campaigns (ASC), a separate campaign type with one ad set. Meta has since folded ASC into normal Sales campaigns and renamed it Advantage+ sales. This guide explains how the current version works, how to set one up, what you still control and the mistakes that waste budget.
+
+## What are Meta Advantage Plus campaigns?
+
+Advantage+ is Meta's name for its AI automation in ads. Meta [announced Advantage+ shopping campaigns in August 2022](https://about.fb.com/news/2022/08/introducing-new-automation-tools-to-increase-sales-and-drive-growth/), saying they could automate up to 150 creative combinations at once. In a study of 15 A/B tests, Meta reported 12% lower cost per purchase than advertisers' usual ads.
+
+The name now covers two things:
+
+- **Advantage+ campaigns:** Sales, App promotion and Leads campaigns that meet Meta's three automation settings. Ads Manager shows these as Advantage+ on.
+- **Advantage+ features:** single settings you can use in any campaign, such as Advantage+ audience, Advantage+ placements and Advantage+ creative enhancements.
+
+According to [Meta's Marketing API guide to the Advantage+ campaign experience](https://developers.facebook.com/documentation/ads-commerce/marketing-api/advantage-campaigns.md), the new setup is "an updated, streamlined version" of Advantage+ shopping campaigns and Advantage+ app campaigns. It covers three objectives:
+
+| Objective | Advantage+ name | Replaces |
+|---|---|---|
+| Sales | Advantage+ sales campaign | Advantage+ shopping campaign (ASC) |
+| App promotion | Advantage+ app campaign | Advantage+ app campaign (AAC) |
+| Leads | Advantage+ leads campaign | Manual leads campaigns |
+
+Traffic, Engagement and Awareness campaigns are not part of it. Jon Loomer's guide to Advantage+ campaign creation notes that those objectives keep the older manual options, "at least for now".
+
+## How the Advantage+ campaign setup changed in 2025 and 2026
+
+Meta [extended the streamlined Advantage+ setup to sales and app campaigns on 29 May 2025](https://developers.facebook.com/blog/post/2025/06/03/advantage-plus-campaign-experience-for-sales-and-app/). At first only some advertisers got it, with a wider rollout promised "in the coming months". Advertisers no longer pick between an automated and a manual campaign at the start. Every Sales campaign begins with Advantage+ on, and you decide what to change.
+
+Earlier, in February 2025, Meta had announced the same setup for leads campaigns. [Search Engine Land reported](https://searchengineland.com/meta-advantage-campaign-setup-leads-campaigns-451713) that early tests showed a 10% lower cost per qualified lead than campaigns without these AI features. Meta also said Advantage+ shopping campaigns grew 70% year over year in the fourth quarter.
+
+The old ASC format is now being shut down. Meta's developer documentation gives this timeline:
+
+| Marketing API version | What happens |
+|---|---|
+| v24.0 | New ASC campaigns with the automated shopping flag can no longer be created on v24.0 (v23.0 still allowed it) |
+| v25.0 | Creating ASC or AAC campaigns returns an error on any API version; unmigrated legacy campaigns can only be migrated |
+| v26.0 | All legacy ASC and AAC campaigns are blocked from edits, and campaigns that use the existing customer budget percentage are paused |
+
+Meta's blog placed v24.0 in September or October 2025 and v25.0 in the first quarter of 2026. If you still run an old shopping campaign, rebuild it as an Advantage+ sales campaign now rather than waiting for it to pause.
+
+![Comparison of Advantage+ shopping campaigns and Advantage+ sales campaigns: ad sets, ad limits, budget cap and audience control](/images/infographics/ig-meta-advantage-plus-campaigns-1.webp)
+
+### Advantage+ shopping vs Advantage+ sales
+
+Meta calls this a rename, but the format underneath is different. Jon Loomer describes Advantage+ sales as "essentially a manual Sales campaign with defaults kept".
+
+| Feature | Advantage+ shopping (old) | Advantage+ sales (now) |
+|---|---|---|
+| Ad sets | One, built into the campaign | Unlimited |
+| Ads | Up to 150 | Up to 50 per ad set (150 or more across several ad sets) |
+| Existing customer budget cap | Yes | No, use a separate ad set |
+| Audience inputs | Very little control | Audience controls plus suggestions |
+| Custom audience exclusions | Limited | Yes, as a hard control |
+| How you get it | Choose it at campaign creation | Keep three settings on in any Sales campaign |
+
+Loomer adds that Meta discourages more than six ad sets, even though there is no hard limit.
+
+## The three settings that keep a campaign Advantage+ on
+
+The [Marketing API documentation](https://developers.facebook.com/documentation/ads-commerce/marketing-api/advantage-campaigns.md) calls these the three automation levers. A read-only field called `advantage_state` checks them. If all three are enabled, the campaign reads `ADVANTAGE_PLUS_SALES`, `ADVANTAGE_PLUS_APP` or `ADVANTAGE_PLUS_LEADS`. If any one is off, it reads `DISABLED`. You cannot set this field yourself.
+
+### 1. Advantage+ campaign budget
+
+The budget sits at campaign level and Meta spreads it across your ad sets. Meta renamed Advantage campaign budget to Advantage+ campaign budget. The supported bid strategies are:
+
+- `LOWEST_COST_WITHOUT_CAP` (no cap, which Meta recommends)
+- `COST_CAP` (a cost per result goal)
+- `LOWEST_COST_WITH_BID_CAP` (a bid cap)
+- `LOWEST_COST_WITH_MIN_ROAS` (a minimum ROAS goal)
+
+Loomer points out that with campaign budget on, the bid strategy and budget scheduling move to campaign level. If you switch to ad set budgets with more than one ad set, Advantage+ turns off. With a single ad set it behaves the same either way.
+
+### 2. Advantage+ audience
+
+At least one ad set must use Advantage+ audience. In the API that is `targeting_automation.advantage_audience = 1`. Meta's [Advantage+ audience reference](https://developers.facebook.com/docs/marketing-api/audiences/reference/targeting-expansion/advantage-audience/) says it builds "the broadest possible audience to search within".
+
+### 3. Advantage+ placements
+
+No placement targeting or exclusions on any ad set, so every placement is eligible. Account level placement exclusions are still allowed. Loomer found that most placement edits, such as limiting delivery to Android on Wi-Fi or excluding skippable videos, turn Advantage+ off.
+
+## What you still control: audience controls vs suggestions
+
+This is where most confusion sits. Advantage+ audience splits your targeting into two groups, and they behave very differently.
+
+| Input | Type | What Meta does with it |
+|---|---|---|
+| Location | Control | Never goes outside it |
+| Minimum age | Control | Never goes below it (you can set 18 to 25) |
+| Language | Control | Never goes outside it |
+| Custom audience exclusions | Control | Never shows ads to those people |
+| Maximum age | Suggestion | May go beyond it |
+| Gender | Suggestion | May go beyond it |
+| Custom audiences and lookalikes | Suggestion | Looks there first, then goes broader |
+| Detailed targeting | Suggestion | Looks there first, then goes broader |
+
+Meta's documentation puts it plainly: "Non-negotiable business constraints are NOT expanded." Those constraints are location, minimum age, language and custom audience exclusions. With Advantage+ audience on, the minimum age can only be set between 18 and 25, and the maximum age is fixed at 65 as a hard limit.
+
+Two practical results follow from this.
+
+First, an exclusion only works when it sits under controls. Agency Linear Design warns that if you put past buyers in the suggestions area instead, you may pay to win back customers you already have.
+
+Second, true remarketing is not possible here. A website visitor list added as a suggestion is used first, but once it runs out Meta moves on to new people. If you need ads shown only to a custom audience, you have to turn Advantage+ off for that ad set.
+
+Meta has also changed exclusions this year. Ecommerce agency Common Thread Collective reports that Meta removed detailed targeting exclusions earlier in 2026 and launched exclusion only custom audiences on 10 August 2026. These audiences are locked to suppression at creation, cannot be used for targeting, and work with all campaign types, including Advantage+ campaigns.
+
+## How to set up an Advantage+ sales campaign step by step
+
+Here is a practical setup for an online store. The same flow works for Leads and App promotion with their own conversion events.
+
+![Six steps to keep a Meta campaign Advantage+ on: objective, campaign budget, audience, placements, exclusions and final check](/images/infographics/ig-meta-advantage-plus-campaigns-2.webp)
+
+1. **Fix tracking first.** Check that your Meta pixel and Conversions API both send purchase events. Our guide to [Meta's one-click Conversions API and pixel setup](/meta-one-click-conversions-api-pixel-setup/) walks through it. Every automated decision depends on this signal.
+2. **Choose the Sales objective.** Ads Manager no longer asks you to choose automated or manual. Advantage+ is on by default.
+3. **Set the campaign budget and bid strategy.** Keep Advantage+ campaign budget on. Start with no cap unless you have a firm cost or ROAS target from past data.
+4. **Build the audience.** Set location, minimum age and language. Add your exclusions (recent buyers, employees, opted out contacts) as custom audience exclusions under controls. Add any suggestions you like, such as a lookalike or an interest.
+5. **Leave placements on Advantage+.** Use account level exclusions for brand safety instead of ad set edits.
+6. **Add varied creative.** Upload different angles: a product image, a lifestyle image, a short video, a demo. Each ad set can hold up to 50 ads.
+7. **Review Advantage+ creative enhancements.** Turn on the ones that fit your brand and switch off any you would not approve by hand.
+8. **Check the status before you publish.** If the campaign no longer shows Advantage+ on, one of the three settings has changed. Decide whether that was on purpose.
+
+### How to cap spend on existing customers now
+
+The old existing customer budget percentage is gone from new campaigns. Meta's API documentation gives a replacement: build two ad sets with the same creative. One ad set targets a custom audience of existing customers with relaxation turned off. The other excludes that audience. The budget stays at campaign level with Advantage+ campaign budget.
+
+Here is how that looks in the API for the existing customer ad set:
+
+```json
+{
+  "name": "Existing customers",
+  "targeting": {
+    "geo_locations": { "countries": ["IN"] },
+    "custom_audiences": [{ "id": "<EXISTING_CUSTOMERS_AUDIENCE_ID>" }],
+    "targeting_relaxation_types": { "custom_audience": 0 }
+  }
 }
-#bx-article a { color: var(--bx-green-deep); text-decoration: none; font-weight: 600; }
-#bx-article a:hover { color: var(--bx-charcoal); }
-#bx-article p { font-size: 17px; margin: 0 0 16px; }
-#bx-article img, #bx-article svg { max-width: 100%; height: auto; }
-
-.bx-pills { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 20px; }
-.bx-pill {
-  font-family: var(--bx-disp); font-size: 13px; font-weight: 700;
-  color: var(--bx-green-deep); background: #eef8e6; border: 1px solid var(--bx-green);
-  padding: 5px 14px; border-radius: 30px; letter-spacing: .3px;
-}
-
-.bx-lede {
-  font-style: italic; font-size: 17px; color: var(--bx-charcoal-soft);
-  border-left: 4px solid var(--bx-green); padding: 6px 20px; margin: 0 0 28px;
-}
-
-.bx-section-head { margin: 46px 0 18px; }
-.bx-num {
-  font-family: var(--bx-disp); font-weight: 800; font-size: 15px; color: var(--bx-green-deep);
-  letter-spacing: 2px; display: block; margin-bottom: 4px;
-}
-#bx-article h2.bx-h2 {
-  font-family: var(--bx-disp); font-weight: 700; font-size: 25px; color: var(--bx-charcoal);
-  margin: 0 0 10px; line-height: 1.35;
-}
-.bx-rule { width: 64px; height: 4px; background: var(--bx-green); border-radius: 2px; }
-
-h3.bx-h3 { font-family: var(--bx-disp); font-weight: 700; font-size: 20px; color: var(--bx-charcoal); margin: 26px 0 12px; }
-
-.bx-code-wrap { margin: 18px 0 26px; border-radius: 10px; overflow: hidden; background: #1e1e2e; box-shadow: 0 2px 10px rgba(0,0,0,.15); }
-.bx-code-title {
-  background: #171724; color: #a9adc1; font-family: 'Courier New', monospace; font-size: 13px;
-  padding: 10px 16px; border-bottom: 1px solid #2f2f45; letter-spacing: .3px;
-}
-.bx-code-wrap pre { margin: 0; padding: 18px 20px; overflow-x: auto; }
-.bx-code-wrap code { font-family: 'Courier New', Consolas, monospace; font-size: 16px; line-height: 1.65; color: #e4e4f0; white-space: pre; }
-.tok-kw { color: #c792ea; }
-.tok-fn { color: #82aaff; }
-.tok-str { color: #f5d76e; }
-.tok-val { color: #f78c50; }
-.tok-cm  { color: #7c7f93; font-style: italic; }
-.tok-sel { color: #9ece6a; }
-.tok-prop{ color: #7fdbca; }
-
-.bx-shot { margin: 18px 0 28px; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 10px rgba(0,0,0,.15); }
-.bx-shot img { display: block; width: 100%; }
-.bx-shot-caption { font-size: 14px; color: var(--bx-charcoal-soft); text-align: center; margin: 8px 0 0; font-style: italic; }
-
-.bx-tip { background: #eef8e6; border-left: 4px solid var(--bx-green); border-radius: 8px; padding: 16px 20px; margin: 20px 0 26px; }
-.bx-tip-label {
-  display: flex; align-items: center; gap: 8px; font-family: var(--bx-disp); font-weight: 800;
-  font-size: 14px; letter-spacing: 1.2px; color: var(--bx-green-deep); text-transform: uppercase; margin: 0 0 6px;
-}
-.bx-tip-label::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--bx-green); display: inline-block; }
-.bx-tip p { margin: 0; font-size: 17px; color: var(--bx-charcoal); }
-
-.bx-fact { background: #eef8e6; border: 1px solid #d9edcd; border-radius: 10px; padding: 16px 20px 16px 60px; margin: 20px 0 26px; position: relative; }
-.bx-fact::before {
-  content: "?"; position: absolute; left: 16px; top: 18px; width: 28px; height: 28px; border-radius: 50%;
-  background: var(--bx-charcoal); color: var(--bx-green); font-family: var(--bx-disp); font-weight: 800; font-size: 15px;
-  display: flex; align-items: center; justify-content: center;
-}
-.bx-fact-label {
-  display: block; font-family: var(--bx-disp); font-weight: 800; font-size: 14px;
-  letter-spacing: 1.2px; color: var(--bx-charcoal-soft); text-transform: uppercase; margin: 0 0 4px;
-}
-.bx-fact p { margin: 0; font-size: 17px; color: var(--bx-charcoal); }
-
-.bx-table-wrap { overflow-x: auto; margin: 20px 0 30px; border-radius: 10px; }
-table.bx-table { width: 100%; border-collapse: collapse; font-size: 17px; min-width: 620px; }
-table.bx-table thead tr { background: #2b2b2b !important; }
-table.bx-table thead th { background: #2b2b2b !important; color: #ffffff !important; font-family: var(--bx-disp); font-weight: 700; text-align: left; padding: 13px 14px; font-size: 17px; }
-table.bx-table tbody td { padding: 12px 14px; font-size: 17px; border-bottom: 1px solid #e7f2dd; }
-table.bx-table tbody tr:nth-child(odd) { background: #f4faef; }
-table.bx-table tbody tr:nth-child(even) { background: #ffffff; }
-
-.bx-checklist { list-style: none; margin: 18px 0 28px; padding: 0; display: grid; gap: 12px; }
-.bx-checklist li {
-  background: #fff; border: 1px solid #e9e9e9; border-left: 4px solid var(--bx-green);
-  border-radius: 8px; padding: 14px 16px 14px 44px; position: relative; font-size: 17px;
-}
-.bx-checklist li::before {
-  content: "✓"; position: absolute; left: 14px; top: 13px; color: var(--bx-green-deep); font-weight: 800; font-size: 17px;
-}
-.bx-checklist b { color: var(--bx-charcoal); }
-
-.bx-faq { margin: 20px 0 30px; display: grid; gap: 12px; }
-.bx-faq-item {
-  border: 1px solid #e6efe0; border-radius: 12px; background: #fff;
-  transition: border-color .2s ease, box-shadow .2s ease;
-}
-.bx-faq-item.open { border-color: var(--bx-green); box-shadow: 0 2px 12px rgba(93,185,46,.1); }
-.bx-faq-q {
-  width: 100%; text-align: left; background: none; border: none; cursor: pointer;
-  display: flex; align-items: center; gap: 14px;
-  font-family: var(--bx-disp); font-weight: 700; font-size: 17px; color: var(--bx-charcoal);
-  padding: 16px 44px 16px 16px; position: relative;
-}
-.bx-faq-num {
-  flex-shrink: 0; width: 30px; height: 30px; border-radius: 50%; background: var(--bx-green);
-  color: #fff; font-family: var(--bx-disp); font-weight: 800; font-size: 13px;
-  display: flex; align-items: center; justify-content: center;
-}
-.bx-faq-q::after {
-  content: "+"; position: absolute; right: 16px; top: 50%; transform: translateY(-50%);
-  color: var(--bx-green-deep); font-size: 22px; font-weight: 400; transition: transform .25s ease;
-}
-.bx-faq-item.open .bx-faq-q::after { transform: translateY(-50%) rotate(45deg); }
-.bx-faq-a { max-height: 0; overflow: hidden; transition: max-height .3s ease; }
-.bx-faq-a p {
-  margin: 0 16px 16px 60px; padding: 2px 0 2px 16px; font-size: 17px; color: var(--bx-charcoal-soft);
-  border-left: 3px solid #d9edcd;
-}
-
-.bx-related { margin: 34px 0; }
-.bx-related h3 {
-  font-family: var(--bx-disp); font-size: 19px; color: var(--bx-charcoal); margin: 0 0 16px;
-  display: flex; align-items: center; gap: 10px;
-}
-.bx-related h3::before {
-  content: ""; width: 22px; height: 4px; background: var(--bx-green); border-radius: 2px; display: inline-block;
-}
-.bx-related-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-.bx-related-card {
-  display: flex; align-items: center; gap: 12px; background: #fff;
-  border: 1px solid #e6efe0; border-left: 4px solid var(--bx-green); border-radius: 10px;
-  padding: 15px 16px; transition: box-shadow .2s ease, border-color .2s ease;
-}
-.bx-related-card:hover { border-color: var(--bx-green); box-shadow: 0 2px 12px rgba(93,185,46,.12); }
-.bx-related-title { font-family: var(--bx-disp); font-weight: 700; font-size: 15px; color: var(--bx-charcoal); line-height: 1.4; }
-.bx-related-arrow { margin-left: auto; color: var(--bx-green-deep); font-size: 18px; flex-shrink: 0; }
-@media (max-width: 640px) { .bx-related-grid { grid-template-columns: 1fr; } }
-
-.bx-learn { margin: 34px 0 8px; }
-.bx-learn h2 { font-family: var(--bx-disp); font-size: 22px; color: var(--bx-charcoal); margin-bottom: 14px; }
-.bx-learn-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-.bx-learn-card {
-  border: 1px solid #e3efdc; border-radius: 10px; padding: 12px 14px 12px 18px; background: #fbfefa;
-  display: flex; gap: 10px; align-items: flex-start; position: relative; overflow: hidden;
-}
-.bx-learn-card::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 4px; background: var(--bx-green); }
-.bx-learn-num {
-  flex-shrink: 0; width: 28px; height: 28px; border-radius: 50%; background: var(--bx-green);
-  color: #fff; font-family: var(--bx-disp); font-weight: 800; font-size: 13px;
-  display: flex; align-items: center; justify-content: center;
-}
-.bx-learn-card h4 { margin: 0 0 3px; font-family: var(--bx-disp); font-size: 15px; color: var(--bx-charcoal); }
-.bx-learn-card p { margin: 0; font-size: 15px; line-height: 1.5; color: var(--bx-charcoal-soft); }
-@media (max-width: 640px) { .bx-learn-grid { grid-template-columns: 1fr; } }
-
-.bx-cta {
-  background: linear-gradient(120deg, var(--bx-green) 0%, var(--bx-green-deep) 100%);
-  border-radius: 14px; padding: 38px 32px; text-align: center; margin: 40px 0 20px; color: #fff;
-}
-.bx-cta h3 { font-family: var(--bx-disp); font-size: 24px; margin: 0 0 10px; color: #fff; }
-.bx-cta p { color: #eafbe0; margin: 0 0 22px; font-size: 17px; }
-.bx-cta-btns { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
-.bx-cta-btns a {
-  background: #fff; color: var(--bx-green-deep) !important; font-family: var(--bx-disp); font-weight: 700;
-  padding: 12px 26px; border-radius: 30px; font-size: 15px;
-}
-.bx-cta-btns a.bx-cta-outline { background: transparent; color: #fff !important; border: 2px solid #fff; }
-
-.bx-ad { text-align: center; margin: 34px 0; padding: 18px 0; border-top: 1px dashed #cfcfcf; border-bottom: 1px dashed #cfcfcf; }
-
-.bx-author {
-  margin: 40px 0 20px; background: #fff; border: 1px solid #e6efe0; border-left: 4px solid var(--bx-green);
-  border-radius: 12px; padding: 24px; display: flex; gap: 20px; align-items: flex-start;
-}
-.bx-author-photo { width: 84px; height: 84px; border-radius: 50%; object-fit: cover; flex-shrink: 0; border: 3px solid #eef8e6; }
-.bx-author-label {
-  font-family: var(--bx-disp); font-weight: 800; font-size: 12px; letter-spacing: 1.2px;
-  color: var(--bx-green-deep); text-transform: uppercase; margin: 0 0 4px;
-}
-.bx-author-name { font-family: var(--bx-disp); font-size: 19px; margin: 0 0 4px; }
-.bx-author-name a { color: var(--bx-charcoal); }
-.bx-author-role { font-size: 14px; color: var(--bx-charcoal-soft); margin: 0 0 10px; font-weight: 600; }
-.bx-author-bio { font-size: 15px; color: var(--bx-charcoal-soft); margin: 0 0 14px; line-height: 1.6; }
-.bx-author-links { display: flex; gap: 10px; flex-wrap: wrap; }
-.bx-author-links a {
-  font-size: 13px; font-weight: 700; background: #eef8e6; color: var(--bx-green-deep) !important;
-  padding: 8px 16px; border-radius: 30px;
-}
-.bx-author-links a:hover { background: var(--bx-green); color: #fff !important; }
-@media (max-width: 640px) {
-  .bx-author { flex-direction: column; align-items: center; text-align: center; }
-  .bx-author-links { justify-content: center; }
-}
-</style>
-
-<div id="bx-article">
-
-<div class="bx-pills">
-  <span class="bx-pill">Paid Media</span>
-  <span class="bx-pill">Meta Ads</span>
-</div>
-
-<p>Hey! If you keep seeing that green "Advantage+" badge every time you open Ads Manager and you are not quite sure whether to trust it with your budget, this one is for you.</p>
-
-<p class="bx-lede"><em>Picture this: you open a fresh campaign, and instead of the usual wall of targeting checkboxes, Meta just asks for your catalog and a budget. That is the whole pitch behind Meta Advantage Plus campaigns, and it is worth understanding before you hand over the wheel.</em></p>
-
-<div class="bx-section-head">
-  <span class="bx-num">01</span>
-  <h2 class="bx-h2" id="getting-started-with-meta-advantage-plus-campaigns">Getting Started With Meta Advantage Plus Campaigns</h2>
-  <div class="bx-rule"></div>
-</div>
-
-<p>Meta's official name for the shopping version of this automation is <code>Advantage+ Shopping Campaigns</code>, and the setup flow is genuinely shorter than a manual campaign. According to <a href="https://developers.facebook.com/docs/marketing-api/guides/advantage-shopping-campaigns">Meta's own marketing API documentation</a>, creating one means setting the campaign objective to sales, flagging the promotion type as automated, and building exactly one ad set underneath it, compared with the several ad sets a standard catalog campaign usually needs.</p>
-
-<p>That single ad set carries your daily or lifetime budget, your pixel and <a href="/meta-one-click-conversions-api-pixel-setup/">Conversions API setup</a>, and one country level targeting input. Everything else, audience, placement, and creative rotation, is handled by the system once the campaign goes live.</p>
-
-<p>Before you launch Meta Advantage Plus campaigns for the first time, Meta recommends defining your existing customers through a website audience, a customer list, or your product catalog, so the algorithm has a clear line between new and returning shoppers from day one.</p>
-
-<div class="bx-tip">
-  <p class="bx-tip-label">Tip</p>
-  <p>Confirm your Pixel and Conversions API are both firing cleanly before you launch. Our <a href="/meta-one-click-conversions-api-pixel-setup/">Conversions API and pixel setup guide</a> walks through the exact steps, and clean signal here is what the whole automated setup leans on.</p>
-</div>
-
-
-<div class="bx-section-head">
-  <span class="bx-num">02</span>
-  <h2 class="bx-h2" id="audience-expansion-versus-manual-controls">Audience Expansion Versus Manual Controls</h2>
-  <div class="bx-rule"></div>
-</div>
-
-<p>Meta's own <a href="https://developers.facebook.com/docs/marketing-api/audiences/reference/targeting-expansion/advantage-audience/">developer documentation on targeting expansion</a> describes <code>Advantage+ Audience</code> as a setting that broadens the pool the system searches within, while a short list of hard constraints, location, minimum age, language, and your own exclusions, always stays fixed. Everything else you enter, including gender, detailed targeting, and any lookalike you upload, is treated as a suggestion the system can move past.</p>
-
-<p>That distinction matters more than it sounds. Agency writeup <a href="https://lineardesign.com/blog/metas-advantage-audience/">Lineardesign</a> notes that exclusions only behave as a hard control if you actually place them under that setting; park a list of past purchasers under suggestions instead and Meta may still pay to reach them again. The same piece points out that true one to one remarketing is not really possible inside this structure either, since once a priority list is exhausted the system simply moves on to new people.</p>
-
-<p>Meta also rolled out a dedicated exclusion only audience type in August 2026, built specifically to restore suppression control after detailed targeting exclusions were retired earlier in the year, according to ecommerce consultancy <a href="https://commonthreadco.com/blogs/coachs-corner/meta-exclusion-only-audiences-ecommerce-2026">Common Thread Collective</a>. It works alongside both Advantage+ Shopping Campaigns and Advantage+ Audience ad sets, so it is worth building into any automated shopping setup that needs to keep certain lists out entirely.</p>
-
-<div class="bx-fact">
-  <span class="bx-fact-label">Did You Know</span>
-  <p>Meta told advertisers its Advantage+ shopping campaign adoption grew 70% year over year by the fourth quarter, part of the push behind simplifying setup across sales, app, and leads campaigns, per <a href="https://searchengineland.com/meta-advantage-campaign-setup-leads-campaigns-451713">Search Engine Land</a>.</p>
-</div>
-
-<div class="bx-section-head">
-  <span class="bx-num">03</span>
-  <h2 class="bx-h2" id="creative-automation-behind-the-scenes">Creative Automation Behind The Scenes</h2>
-  <div class="bx-rule"></div>
-</div>
-
-<p>Creative is where this format earns the "automated" label most visibly. Meta's documentation allows up to 150 unique creative combinations inside Advantage+ Shopping Campaigns, roughly three times the 50 allowed in a manual catalog setup, mixing dynamic catalog ads with static images or video you upload directly.</p>
-
-<p><a href="https://www.socialmediaexaminer.com/using-meta-advantage-to-simplify-your-facebook-campaigns/">Social Media Examiner's hands on walkthrough</a> of the broader Advantage format found that per person creative optimization is switched on by default, meaning Meta can swap text between fields, reorder elements, or generate a short video from a set of still images for a given viewer. You can turn that behavior off if you need tighter creative control, but it is active unless you say otherwise.</p>
-
-<p>There is a real limit worth knowing before you flood a campaign with assets. Lineardesign's writeup on the underlying Andromeda recommendation system explains that visually similar ads get grouped under one entity ID, so near duplicate creative ends up competing against itself for the same impression rather than reaching separate audiences. Genuinely distinct angles, not twelve crops of one product photo, is what actually expands reach.</p>
-
-<div class="bx-tip">
-  <p class="bx-tip-label">Tip</p>
-  <p>Build a small modular library, a few lifestyle shots, a demo video, and a couple of plain product images, rather than many near identical variations. Pair that with a refreshed <a href="/instagram-marketing-guide-businesses/">Instagram content strategy</a> so Reels and feed placements both have native feeling assets to pull from.</p>
-</div>
-
-
-<div class="bx-section-head">
-  <span class="bx-num">04</span>
-  <h2 class="bx-h2" id="how-budget-allocation-actually-works">How Budget Allocation Actually Works</h2>
-  <div class="bx-rule"></div>
-</div>
-
-<p>Because a single ad set carries the whole budget, there is no manual Campaign Budget Optimization to configure, and bidding defaults to Meta's lowest cost or highest value strategy rather than a manual cap you set per ad set. The one direct lever advertisers keep is the existing customer budget percentage, a setting that caps how much of total spend can go toward people Meta already recognizes as past buyers. That cap needs active monitoring, since these campaigns have been observed over delivering to existing customers when the cap is left loose.</p>
-
-<p>Ecommerce platform <a href="https://adwisely.com/glossary/advantage-plus-shopping/">Adwisely</a> describes the practical effect plainly: the algorithm decides in real time how much flows to cold prospecting versus warm retargeting, constrained only by the cap you set, with that split reported back as a new versus existing customer breakdown rather than a per audience report.</p>
-
-<p>Advertisers running mature catalogs often raise budget for campaigns that clear a performance threshold and reallocate from underperforming ones, while still setting an overall budget cap for risk control, since the system will spend confidently once it has enough signal.</p>
-
-<div class="bx-section-head">
-  <span class="bx-num">05</span>
-  <h2 class="bx-h2" id="meta-advantage-plus-campaigns-versus-standard-campaigns">Meta Advantage Plus Campaigns Versus Standard Campaigns</h2>
-  <div class="bx-rule"></div>
-</div>
-
-<p>The clearest way to see the tradeoff is side by side. A standard, manually built catalog campaign gives you more granular control; Meta Advantage Plus campaigns trade some of that control for scale and less day to day management.</p>
-
-<table class="bx-table">
-  <thead>
-    <tr style="background:#2b2b2b !important;">
-      <th style="background:#2b2b2b !important; color:#ffffff !important;">Element</th>
-      <th style="background:#2b2b2b !important; color:#ffffff !important;">Standard Manual Campaign</th>
-      <th style="background:#2b2b2b !important; color:#ffffff !important;">Advantage Plus Shopping Campaign</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr><td>Ad sets</td><td>Multiple, split by audience</td><td>One, carrying the full budget</td></tr>
-    <tr><td>Audience inputs</td><td>Direct targeting you fully control</td><td>Starting suggestions the system can expand past</td></tr>
-    <tr><td>Reporting detail</td><td>Per ad set and per segment</td><td>Campaign level, new versus existing split</td></tr>
-    <tr><td>Creative combinations</td><td>Up to 50</td><td>Up to 150</td></tr>
-    <tr><td>Bidding</td><td>Advertiser chosen strategy</td><td>Lowest cost or highest value by default</td></tr>
-  </tbody>
-</table>
-
-<p>Independent agency testing cited by Adwisely puts Meta's internal figures at roughly 12 to 20% lower cost per action for the automated format, though the same source is careful to note results vary by account, and niche or high priced catalogs sometimes still perform better with a manual structure.</p>
-
-
-<div class="bx-section-head">
-  <span class="bx-num">06</span>
-  <h2 class="bx-h2" id="documented-pros-cons-and-setup-mistakes">Documented Pros, Cons, And Setup Mistakes</h2>
-  <div class="bx-rule"></div>
-</div>
-
-<p>The upside is real but not universal. Meta's own numbers point to adoption growth and lower reported cost per action, yet an independent analysis of 834 million dollars in ad spend, referenced by Lineardesign, found average return on ad spend fell 7% during a major update to the underlying recommendation system, hitting already strong accounts the hardest. Treat platform claims and independent audits as two different data points, not one confirmed fact.</p>
-
-<p>Most setup mistakes trace back to a handful of repeatable errors. Here is where they show up most often with Meta Advantage Plus campaigns:</p>
-
-<div class="bx-checklist">
-  <li><b>Putting exclusions under suggestions instead of hard controls.</b> Move purchaser, employee, and opted out lists into the exclusion only audience setting so they are actually honored.</li>
-  <li><b>Expecting strict one to one remarketing.</b> Once a priority retargeting list is used up, the system moves on to new prospects, so build a separate manual campaign for anything that must stay narrow.</li>
-  <li><b>Uploading near duplicate creative.</b> Visually similar ads get grouped and compete with each other instead of expanding reach, so prioritize genuinely different angles.</li>
-  <li><b>Judging results before the learning phase settles.</b> Frequent edits reset learning, so give a new setup several days of stable spend before comparing it against anything else.</li>
-  <li><b>Ignoring the existing customer budget cap.</b> Leaving it unset can let spend drift heavily toward repeat buyers instead of net new acquisition.</li>
-</div>
-
-<div class="bx-section-head">
-  <span class="bx-num">07</span>
-  <h2 class="bx-h2" id="five-proven-tips-for-setting-up-meta-advantage-plus-campaigns">Five Proven Tips For Setting Up Meta Advantage Plus Campaigns</h2>
-  <div class="bx-rule"></div>
-</div>
-
-<p>Pulling the research together, five habits consistently separate accounts that get value from this format from ones that just turn it on and hope.</p>
-
-<p><b>One, feed it clean signal first.</b> Confirm Pixel and Conversions API events before launch, since every automated decision this format makes depends on that data being accurate, not patched together afterward.</p>
-
-<p><b>Two, set the existing customer cap deliberately.</b> Do not leave it at a default you have not checked; decide how much spend toward repeat buyers is actually worth it for your margins.</p>
-
-<p><b>Three, build genuinely distinct creative.</b> A handful of real variations beats a dozen near identical crops, since similar assets get grouped and compete with each other rather than expanding your reach.</p>
-
-<p><b>Four, put real exclusions under controls, not suggestions.</b> Use the dedicated exclusion only audience type for purchaser, employee, and opt out lists so they are treated as a hard rule.</p>
-
-<p><b>Five, give it time and a comparison point.</b> Keep a small manual campaign running alongside so you have a genuine baseline, and review <a href="/social-media-kpis-every-marketer-should-track/">the right KPIs</a> rather than first touch return on ad spend alone, since blended and incremental numbers tell a fuller story.</p>
-
-<p>Run through those five and most of the common setup mistakes above simply will not happen. The format rewards advertisers who treat it as a system to feed well, not a button you press once and forget.</p>
-
-
-<div class="bx-faq">
-  <div class="bx-faq-item open">
-    <button class="bx-faq-q"><span class="bx-faq-num">1</span>What exactly are Meta Advantage Plus campaigns?</button>
-    <div class="bx-faq-a"><p>It is Meta's umbrella term for AI managed campaign types, including the shopping focused <code>Advantage+ Shopping Campaigns</code> format, which automates audience, creative rotation, and budget pacing inside a single ad set rather than the several ad sets a manual catalog campaign typically needs.</p></div>
-  </div>
-  <div class="bx-faq-item open">
-    <button class="bx-faq-q"><span class="bx-faq-num">2</span>Can I still control targeting in Meta Advantage Plus campaigns?</button>
-    <div class="bx-faq-a"><p>Partially. Location, minimum age, language, and your exclusions remain hard controls the system always respects. Gender, detailed targeting, and lookalike or custom audience inputs are treated as suggestions the algorithm can expand beyond when it predicts better results elsewhere.</p></div>
-  </div>
-  <div class="bx-faq-item open">
-    <button class="bx-faq-q"><span class="bx-faq-num">3</span>How many ad sets does one Advantage Plus Shopping campaign use?</button>
-    <div class="bx-faq-a"><p>Just one. Meta's marketing API documentation confirms that each automated shopping campaign is built around a single ad set carrying the full daily or lifetime budget, which is also why manual Campaign Budget Optimization is not available inside this format.</p></div>
-  </div>
-  <div class="bx-faq-item open">
-    <button class="bx-faq-q"><span class="bx-faq-num">4</span>What is the biggest documented downside of Meta Advantage Plus campaigns?</button>
-    <div class="bx-faq-a"><p>Independent audits have found average return on ad spend dropping during major updates to the underlying system, with already strong accounts affected the most, so platform reported gains should be checked against your own account history rather than assumed automatically.</p></div>
-  </div>
-  <div class="bx-faq-item open">
-    <button class="bx-faq-q"><span class="bx-faq-num">5</span>Does this automated Meta format work for every ecommerce catalog?</button>
-    <div class="bx-faq-a"><p>Not universally. Multiple sources note that niche catalogs, very high priced products, and brand new accounts with thin conversion data sometimes perform better on a focused manual structure, at least until there is enough signal for the automation to work from.</p></div>
-  </div>
-</div>
-
-<div class="bx-learn">
-  <h2 id="learn-today">Learn Today</h2>
-  <div class="bx-learn-grid">
-    <div class="bx-learn-card"><span class="bx-learn-num">1</span><div><h4>Advantage+ Shopping Campaign</h4><p>Meta's automated ecommerce campaign type that runs on one ad set for audience, creative, and budget together.</p></div></div>
-    <div class="bx-learn-card"><span class="bx-learn-num">2</span><div><h4>Existing Customer Budget Percentage</h4><p>The cap controlling how much campaign spend can go toward people Meta already recognizes as past buyers.</p></div></div>
-    <div class="bx-learn-card"><span class="bx-learn-num">3</span><div><h4>Exclusion Only Audience</h4><p>A Meta audience type built purely to suppress delivery to a chosen list, restored after detailed exclusions were retired.</p></div></div>
-    <div class="bx-learn-card"><span class="bx-learn-num">4</span><div><h4>Targeting Expansion</h4><p>The setting that lets Meta search beyond your suggested audience inputs when it predicts stronger results elsewhere.</p></div></div>
-    <div class="bx-learn-card"><span class="bx-learn-num">5</span><div><h4>Creative Entity Grouping</h4><p>How Meta's recommendation system clusters visually similar ads together, so near duplicates compete rather than expand reach.</p></div></div>
-    <div class="bx-learn-card"><span class="bx-learn-num">6</span><div><h4>Conversions API</h4><p>A server side connection that sends purchase and signup events straight to Meta, backing up pixel data for better optimization.</p></div></div>
-  </div>
-</div>
-
-<div class="bx-cta">
-  <h3>Ready to put Meta Advantage Plus campaigns to work?</h3>
-  <p>Explore more Brandella Journal guides on SEO and digital marketing.</p>
-  <div class="bx-cta-btns">
-    <a href="/">Browse All Guides</a>
-    <a class="bx-cta-outline" href="/facebook-marketing-2026-whats-working/">See What's Working on Facebook</a>
-  </div>
-</div>
-
-
-</div>
-
-<script>
-document.querySelectorAll('.bx-faq-item').forEach(function(item){
-  var q = item.querySelector('.bx-faq-q');
-  var a = item.querySelector('.bx-faq-a');
-  a.style.maxHeight = a.scrollHeight + 'px';
-  q.addEventListener('click', function(){
-    var isOpen = item.classList.contains('open');
-    if (isOpen) {
-      item.classList.remove('open');
-      a.style.maxHeight = '0px';
-    } else {
-      item.classList.add('open');
-      a.style.maxHeight = a.scrollHeight + 'px';
+```
+
+The prospecting ad set then lists the same audience under `excluded_custom_audiences`. Jon Loomer reports that Meta's Help Center offers the same two options: one ad set that excludes existing customers (the same as a 0% cap), or two split ad sets, with an ad set spending limit if you want to keep a ceiling on the existing customer side.
+
+A practical tip from Top Growth Marketing: give the existing customer ad set a small daily budget and exclude those people from the main ad set.
+
+### Advantage+ campaign setup in the Marketing API
+
+If you build campaigns through the API or a tool, the key fields are these. The `advantage_state_info` field is readable from v23.0 onward.
+
+```json
+{
+  "campaign": {
+    "objective": "OUTCOME_SALES",
+    "daily_budget": 500000,
+    "bid_strategy": "LOWEST_COST_WITHOUT_CAP"
+  },
+  "ad_set": {
+    "targeting": {
+      "geo_locations": { "countries": ["IN"] },
+      "targeting_automation": { "advantage_audience": 1 }
     }
-  });
-});
-</script>
+  }
+}
+```
+
+Leave out any placement fields so Advantage+ placements apply, since that is the API default. To move an old ASC campaign, Meta offers two calls: `POST /{AD_CAMPAIGN_ID}/copies?migrate_to_advantage_plus=true` makes a new campaign, and `POST /{AD_CAMPAIGN_ID}?migrate_to_advantage_plus=true` keeps the same ID. Either way the campaign goes back into learning. ASC campaigns that use the existing customer budget percentage cannot be migrated through the API; duplicate them in Ads Manager instead. ASC campaigns with more than 50 ads in an ad set cannot be migrated either.
+
+## Advantage+ creative: what Meta can change in your ads
+
+Advantage+ creative is separate from the three campaign settings, but it often runs in the same campaigns. Meta's [Advantage+ creative documentation](https://developers.facebook.com/documentation/ads-commerce/marketing-api/creative/advantage-creative/get-started.md) lists each enhancement as a feature you opt in or out of. Some of the most visible ones:
+
+| Enhancement | What it does |
+|---|---|
+| Image touch-ups | Crops and expands images to fit more placements |
+| Image animation | Turns a static image into a short AI animation |
+| Image background generation | Creates other AI backgrounds for product images |
+| Text optimizations | Uses your text options as primary text, headline or description |
+| Text translation | Translates ad copy |
+| Translated voiceover | Adds an AI voiceover to video (English to Spanish only) |
+| Inline comment | Shows a relevant comment under the ad |
+| Product extensions | Shows catalog items next to your media |
+| Video auto crop | Crops and expands video to fit placements |
+
+Since Marketing API v22.0, the "standard enhancements" bundle is deprecated. You now opt in to each feature on its own. Meta also says ads with AI generated features must be created paused, previewed and then set active.
+
+Creative variety matters more than volume. Linear Design explains that Meta's Andromeda retrieval system groups visually similar ads under one entity ID. Ten ads with the same product photo and different headlines count as one ad. So a few truly different concepts reach more people than many near copies. For ideas on native feeling assets for Reels and feed, see our [Instagram marketing guide for businesses](/instagram-marketing-guide-businesses/).
+
+## Do Advantage+ campaigns perform better?
+
+Meta's own figures are positive. Beyond the 12% and 10% results above, Meta shared in February 2025 that advertisers who followed Opportunity Score recommendations saw a 5% median drop in cost per result. CEO Mark Zuckerberg said on the third quarter 2025 earnings call that Meta's end to end AI ad tools, including Advantage+, had passed a $60 billion annual revenue run rate.
+
+Independent data is more mixed. Linear Design cites a Confect study of 3,014 ecommerce advertisers in 73 countries, covering $834 million in spend during the 2025 Andromeda rollout. Average ROAS fell 7%, and the advertisers who had been doing best were hit hardest.
+
+Agency split tests also vary. Top Growth Marketing published three tests where Advantage+ beat manual campaigns on ROAS by 12.4%, 16.3% and 63.2%. Those are single accounts, not a rule.
+
+The fair reading: Advantage+ often lowers cost per result, but results differ by account. Treat Meta's figures and outside audits as two separate data points, and test against your own baseline.
+
+### When to switch Advantage+ off
+
+Linear Design lists cases where overriding Advantage+ audience can make sense:
+
+- Special Ad Category campaigns (housing, employment, credit, social issues)
+- Products with a strict age range
+- True remarketing to one list only
+- Discount campaigns where you must exclude existing customers to protect margin
+- New accounts, very local campaigns, niche B2B or budgets under about $30 a day
+- Lead campaigns where cheap leads do not turn into sales
+
+Lead quality is the most common complaint. In a WordStream article, Brett McHale of Empiric Marketing describes a B2B client who got a flood of junk leads until the setting was removed.
+
+## Common mistakes with Meta Advantage Plus campaigns
+
+- **Exclusions placed under suggestions.** Past buyers or employees in the suggestions area can still see your ads. Put them under custom audience exclusions, or use an exclusion only audience.
+- **Expecting strict remarketing.** Once a priority list is used up, Meta moves to new people. Run a separate manual ad set for anything that must stay narrow.
+- **Uploading near copies.** Similar ads are grouped and compete with each other. Use different angles, formats and hooks.
+- **Editing too early.** Big changes restart the learning phase. Jon Loomer notes that Meta's documentation still describes the exit point as about 50 optimization events in seven days, so give a new campaign a stable week before you judge it.
+- **Running an old ASC campaign until it stops.** Legacy campaigns that use the existing customer budget percentage are paused at API v26.0. Rebuild them on your own schedule.
+- **Switching to ad set budgets by accident.** With several ad sets, this turns Advantage+ off.
+- **Judging only by in-platform ROAS.** Track blended results and new customer numbers too. Our guide to [social media KPIs every marketer should track](/social-media-kpis-every-marketer-should-track/) covers which ones matter.
+- **Leaving every creative enhancement on without a look.** Check each preview, especially AI backgrounds, translations and voiceovers.
+
+## Advantage+ launch checklist
+
+Use this before every new Advantage+ campaign:
+
+- Pixel and Conversions API both send the main conversion event
+- Objective is Sales, App promotion or Leads
+- Advantage+ campaign budget is on, with a bid strategy you chose on purpose
+- Location, minimum age and language are set under controls
+- Existing customers, employees and opted out contacts are excluded under controls
+- Existing customer spend is handled with a separate ad set if you need a limit
+- Placements are left on Advantage+, with brand safety set at account level
+- At least a few truly different creative concepts are loaded
+- Each Advantage+ creative enhancement has been previewed
+- The campaign shows Advantage+ on, or you know why it does not
+- A small manual campaign runs alongside as a baseline
+- You will not make major edits for the first seven days
+
+For the wider picture on what works on the platform, read [Facebook marketing in 2026: what's working now](/facebook-marketing-2026-whats-working/). If you run app campaigns, Meta's newer [28-day value optimization for Android app ads](/meta-28-day-value-optimization/) is also worth a look.
+
+## FAQ about Meta Advantage Plus campaigns
+
+### What is an Advantage+ campaign on Meta?
+
+It is a Sales, App promotion or Leads campaign where Meta's AI manages budget, audience and placements. A campaign is Advantage+ on when Advantage+ campaign budget, Advantage+ audience in at least one ad set and Advantage+ placements in all ad sets are enabled.
+
+### Is Advantage+ shopping the same as Advantage+ sales?
+
+Meta presents Advantage+ sales as the new name, but the format changed. Advantage+ sales allows unlimited ad sets, up to 50 ads per ad set, audience controls and suggestions, and it has no existing customer budget cap. The old shopping campaign had one ad set and up to 150 ads.
+
+### Can you still target an audience with Advantage+?
+
+Partly. Location, minimum age, language and custom audience exclusions are hard controls Meta always respects. Maximum age, gender, custom audiences, lookalikes and detailed targeting are suggestions that Meta can go beyond.
+
+### How do you limit spend on existing customers in Advantage+ sales?
+
+Build two ad sets with the same creative: one for existing customers with relaxation off, and one that excludes them. Keep the budget at campaign level, and add an ad set spending limit if you want a ceiling on existing customer spend.
+
+### Does changing a setting turn Advantage+ off?
+
+Yes, if it affects one of the three settings. Switching to ad set budgets with several ad sets, restricting the audience and unticking suggestions, or editing most placements will turn it off. The campaign still runs; it just no longer counts as Advantage+.
+
+### Are Advantage+ campaigns worth it for small budgets?
+
+Sometimes. Meta reports lower cost per result in its tests, but an independent study found average ROAS fell 7% during the 2025 Andromeda rollout. Linear Design suggests detailed targeting can still make sense for budgets under about $30 a day, new accounts and niche B2B.

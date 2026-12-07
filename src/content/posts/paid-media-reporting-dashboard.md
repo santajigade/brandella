@@ -1,461 +1,251 @@
 ---
-title: "Paid Media Dashboard: 7 Essential Metrics to Report"
+title: "Paid Media Reporting Dashboard: Metrics, Tools and Setup"
 slug: "paid-media-reporting-dashboard"
 date: "2026-10-08T11:54:12"
-updated: "2026-10-08T11:54:40"
+updated: "2026-12-07T08:45:54+05:30"
 author: "santajigade"
 categories: ["paid-media-analytics"]
 primaryCategory: "paid-media-analytics"
-description: "Build a paid media reporting dashboard clients trust: the 7 core metrics, blended vs platform reporting, the best tools and mistakes to avoid."
+tags: ["paid media", "PPC reporting", "Looker Studio", "ROAS", "attribution"]
+description: "Build a paid media reporting dashboard people trust: the core metrics, a 7 step Looker Studio setup, blended ROAS, attribution gaps and common mistakes."
 focusKeyword: "paid media reporting dashboard"
 takeaways:
-  - "A paid media reporting dashboard pulls spend, conversions and efficiency numbers from every ad platform into one view above the native reports."
-  - "Six core metrics do most of the work: ROAS, CPA, CTR, conversion rate, spend pacing and impression share."
-  - "Common build options are Looker Studio connectors, native platform APIs and spreadsheet based reporting, often used together with consistent field naming."
-  - "Default attribution windows differ, with Google Ads up to 30 day click and Meta 7 day click, so summing platform conversions overcounts sales."
-  - "Match metrics to the campaign goal, since quality score and raw impressions are vanity metrics for sales accounts but core metrics for brand awareness."
+  - "A paid media reporting dashboard puts spend, results and efficiency from every ad platform in one view that sits above the native reports."
+  - "Six metrics do most of the work: ROAS, CPA, CTR, conversion rate, spend pacing and impression share, chosen to match the campaign goal."
+  - "Google Ads counts conversions up to 30 days after a click by default and Meta 7 days, so adding platform totals together overcounts sales."
+  - "In Looker Studio you can blend up to five data sources, and a manager account can report on up to 50 Google Ads sub accounts in one source."
+  - "Check the dashboard against each platform's own numbers every week, because a sudden gap usually means a broken connector, not a change in performance."
 image: "/wp-content/uploads/2026/10/paid-media-reporting-dashboard.webp"
 imageAlt: "paid media reporting dashboard"
-words: 2196
+words: 2916
 views: 16
-format: "html"
+kind: "guide"
+format: "md"
 ---
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<style>
-@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap');
-
-#bx-article, #bx-article * { box-sizing: border-box; }
-#bx-article {
-  --bx-disp: 'Open Sans', sans-serif;
-  --bx-body: 'Open Sans', sans-serif;
-  --bx-green: #5DB92E;
-  --bx-green-deep: #4a9e24;
-  --bx-charcoal: #2b2b2b;
-  --bx-charcoal-soft: #4a4a4a;
-  --bx-dark: #20272C;
-  font-family: var(--bx-body);
-  font-weight: 400;
-  font-size: 17px;
-  line-height: 1.75;
-  color: var(--bx-charcoal);
-  max-width: 860px;
-  margin: 0 auto;
-  padding: 10px 18px 40px;
-}
-#bx-article a { color: var(--bx-green-deep); text-decoration: none; font-weight: 600; }
-#bx-article a:hover { color: var(--bx-charcoal); }
-#bx-article p { font-size: 17px; margin: 0 0 16px; }
-#bx-article img, #bx-article svg { max-width: 100%; height: auto; }
-
-.bx-pills { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 20px; }
-.bx-pill {
-  font-family: var(--bx-disp); font-size: 13px; font-weight: 700;
-  color: var(--bx-green-deep); background: #eef8e6; border: 1px solid var(--bx-green);
-  padding: 5px 14px; border-radius: 30px; letter-spacing: .3px;
-}
-
-.bx-lede {
-  font-style: italic; font-size: 17px; color: var(--bx-charcoal-soft);
-  border-left: 4px solid var(--bx-green); padding: 6px 20px; margin: 0 0 28px;
-}
-
-.bx-section-head { margin: 46px 0 18px; }
-.bx-num {
-  font-family: var(--bx-disp); font-weight: 800; font-size: 15px; color: var(--bx-green-deep);
-  letter-spacing: 2px; display: block; margin-bottom: 4px;
-}
-#bx-article h2.bx-h2 {
-  font-family: var(--bx-disp); font-weight: 700; font-size: 25px; color: var(--bx-charcoal);
-  margin: 0 0 10px; line-height: 1.35;
-}
-.bx-rule { width: 64px; height: 4px; background: var(--bx-green); border-radius: 2px; }
-
-h3.bx-h3 { font-family: var(--bx-disp); font-weight: 700; font-size: 20px; color: var(--bx-charcoal); margin: 26px 0 12px; }
-
-.bx-code-wrap { margin: 18px 0 26px; border-radius: 10px; overflow: hidden; background: #1e1e2e; box-shadow: 0 2px 10px rgba(0,0,0,.15); }
-.bx-code-title {
-  background: #171724; color: #a9adc1; font-family: 'Courier New', monospace; font-size: 13px;
-  padding: 10px 16px; border-bottom: 1px solid #2f2f45; letter-spacing: .3px;
-}
-.bx-code-wrap pre { margin: 0; padding: 18px 20px; overflow-x: auto; }
-.bx-code-wrap code { font-family: 'Courier New', Consolas, monospace; font-size: 16px; line-height: 1.65; color: #e4e4f0; white-space: pre; }
-.tok-kw { color: #c792ea; }
-.tok-fn { color: #82aaff; }
-.tok-str { color: #f5d76e; }
-.tok-val { color: #f78c50; }
-.tok-cm  { color: #7c7f93; font-style: italic; }
-.tok-sel { color: #9ece6a; }
-.tok-prop{ color: #7fdbca; }
-
-.bx-shot { margin: 18px 0 28px; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 10px rgba(0,0,0,.15); }
-.bx-shot img { display: block; width: 100%; }
-.bx-shot-caption { font-size: 14px; color: var(--bx-charcoal-soft); text-align: center; margin: 8px 0 0; font-style: italic; }
-
-.bx-tip { background: #eef8e6; border-left: 4px solid var(--bx-green); border-radius: 8px; padding: 16px 20px; margin: 20px 0 26px; }
-.bx-tip-label {
-  display: flex; align-items: center; gap: 8px; font-family: var(--bx-disp); font-weight: 800;
-  font-size: 14px; letter-spacing: 1.2px; color: var(--bx-green-deep); text-transform: uppercase; margin: 0 0 6px;
-}
-.bx-tip-label::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--bx-green); display: inline-block; }
-.bx-tip p { margin: 0; font-size: 17px; color: var(--bx-charcoal); }
-
-.bx-fact { background: #eef8e6; border: 1px solid #d9edcd; border-radius: 10px; padding: 16px 20px 16px 60px; margin: 20px 0 26px; position: relative; }
-.bx-fact::before {
-  content: "?"; position: absolute; left: 16px; top: 18px; width: 28px; height: 28px; border-radius: 50%;
-  background: var(--bx-charcoal); color: var(--bx-green); font-family: var(--bx-disp); font-weight: 800; font-size: 15px;
-  display: flex; align-items: center; justify-content: center;
-}
-.bx-fact-label {
-  display: block; font-family: var(--bx-disp); font-weight: 800; font-size: 14px;
-  letter-spacing: 1.2px; color: var(--bx-charcoal-soft); text-transform: uppercase; margin: 0 0 4px;
-}
-.bx-fact p { margin: 0; font-size: 17px; color: var(--bx-charcoal); }
-
-.bx-table-wrap { overflow-x: auto; margin: 20px 0 30px; border-radius: 10px; }
-table.bx-table { width: 100%; border-collapse: collapse; font-size: 17px; min-width: 620px; }
-table.bx-table thead tr { background: #2b2b2b !important; }
-table.bx-table thead th { background: #2b2b2b !important; color: #ffffff !important; font-family: var(--bx-disp); font-weight: 700; text-align: left; padding: 13px 14px; font-size: 17px; }
-table.bx-table tbody td { padding: 12px 14px; font-size: 17px; border-bottom: 1px solid #e7f2dd; }
-table.bx-table tbody tr:nth-child(odd) { background: #f4faef; }
-table.bx-table tbody tr:nth-child(even) { background: #ffffff; }
-
-.bx-checklist { list-style: none; margin: 18px 0 28px; padding: 0; display: grid; gap: 12px; }
-.bx-checklist li {
-  background: #fff; border: 1px solid #e9e9e9; border-left: 4px solid var(--bx-green);
-  border-radius: 8px; padding: 14px 16px 14px 44px; position: relative; font-size: 17px;
-}
-.bx-checklist li::before {
-  content: "✓"; position: absolute; left: 14px; top: 13px; color: var(--bx-green-deep); font-weight: 800; font-size: 17px;
-}
-.bx-checklist b { color: var(--bx-charcoal); }
-
-.bx-faq { margin: 20px 0 30px; display: grid; gap: 12px; }
-.bx-faq-item {
-  border: 1px solid #e6efe0; border-radius: 12px; background: #fff;
-  transition: border-color .2s ease, box-shadow .2s ease;
-}
-.bx-faq-item.open { border-color: var(--bx-green); box-shadow: 0 2px 12px rgba(93,185,46,.1); }
-.bx-faq-q {
-  width: 100%; text-align: left; background: none; border: none; cursor: pointer;
-  display: flex; align-items: center; gap: 14px;
-  font-family: var(--bx-disp); font-weight: 700; font-size: 17px; color: var(--bx-charcoal);
-  padding: 16px 44px 16px 16px; position: relative;
-}
-.bx-faq-num {
-  flex-shrink: 0; width: 30px; height: 30px; border-radius: 50%; background: var(--bx-green);
-  color: #fff; font-family: var(--bx-disp); font-weight: 800; font-size: 13px;
-  display: flex; align-items: center; justify-content: center;
-}
-.bx-faq-q::after {
-  content: "+"; position: absolute; right: 16px; top: 50%; transform: translateY(-50%);
-  color: var(--bx-green-deep); font-size: 22px; font-weight: 400; transition: transform .25s ease;
-}
-.bx-faq-item.open .bx-faq-q::after { transform: translateY(-50%) rotate(45deg); }
-.bx-faq-a { max-height: 0; overflow: hidden; transition: max-height .3s ease; }
-.bx-faq-a p {
-  margin: 0 16px 16px 60px; padding: 2px 0 2px 16px; font-size: 17px; color: var(--bx-charcoal-soft);
-  border-left: 3px solid #d9edcd;
-}
-
-.bx-related { margin: 34px 0; }
-.bx-related h3 {
-  font-family: var(--bx-disp); font-size: 19px; color: var(--bx-charcoal); margin: 0 0 16px;
-  display: flex; align-items: center; gap: 10px;
-}
-.bx-related h3::before {
-  content: ""; width: 22px; height: 4px; background: var(--bx-green); border-radius: 2px; display: inline-block;
-}
-.bx-related-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-.bx-related-card {
-  display: flex; align-items: center; gap: 12px; background: #fff;
-  border: 1px solid #e6efe0; border-left: 4px solid var(--bx-green); border-radius: 10px;
-  padding: 15px 16px; transition: box-shadow .2s ease, border-color .2s ease;
-}
-.bx-related-card:hover { border-color: var(--bx-green); box-shadow: 0 2px 12px rgba(93,185,46,.12); }
-.bx-related-title { font-family: var(--bx-disp); font-weight: 700; font-size: 15px; color: var(--bx-charcoal); line-height: 1.4; }
-.bx-related-arrow { margin-left: auto; color: var(--bx-green-deep); font-size: 18px; flex-shrink: 0; }
-@media (max-width: 640px) { .bx-related-grid { grid-template-columns: 1fr; } }
-
-.bx-learn { margin: 34px 0 8px; }
-.bx-learn h2 { font-family: var(--bx-disp); font-size: 22px; color: var(--bx-charcoal); margin-bottom: 14px; }
-.bx-learn-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-.bx-learn-card {
-  border: 1px solid #e3efdc; border-radius: 10px; padding: 12px 14px 12px 18px; background: #fbfefa;
-  display: flex; gap: 10px; align-items: flex-start; position: relative; overflow: hidden;
-}
-.bx-learn-card::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 4px; background: var(--bx-green); }
-.bx-learn-num {
-  flex-shrink: 0; width: 28px; height: 28px; border-radius: 50%; background: var(--bx-green);
-  color: #fff; font-family: var(--bx-disp); font-weight: 800; font-size: 13px;
-  display: flex; align-items: center; justify-content: center;
-}
-.bx-learn-card h4 { margin: 0 0 3px; font-family: var(--bx-disp); font-size: 15px; color: var(--bx-charcoal); }
-.bx-learn-card p { margin: 0; font-size: 15px; line-height: 1.5; color: var(--bx-charcoal-soft); }
-@media (max-width: 640px) { .bx-learn-grid { grid-template-columns: 1fr; } }
-
-.bx-cta {
-  background: linear-gradient(120deg, var(--bx-green) 0%, var(--bx-green-deep) 100%);
-  border-radius: 14px; padding: 38px 32px; text-align: center; margin: 40px 0 20px; color: #fff;
-}
-.bx-cta h3 { font-family: var(--bx-disp); font-size: 24px; margin: 0 0 10px; color: #fff; }
-.bx-cta p { color: #eafbe0; margin: 0 0 22px; font-size: 17px; }
-.bx-cta-btns { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
-.bx-cta-btns a {
-  background: #fff; color: var(--bx-green-deep) !important; font-family: var(--bx-disp); font-weight: 700;
-  padding: 12px 26px; border-radius: 30px; font-size: 15px;
-}
-.bx-cta-btns a.bx-cta-outline { background: transparent; color: #fff !important; border: 2px solid #fff; }
-
-.bx-ad { text-align: center; margin: 34px 0; padding: 18px 0; border-top: 1px dashed #cfcfcf; border-bottom: 1px dashed #cfcfcf; }
-
-.bx-author {
-  margin: 40px 0 20px; background: #fff; border: 1px solid #e6efe0; border-left: 4px solid var(--bx-green);
-  border-radius: 12px; padding: 24px; display: flex; gap: 20px; align-items: flex-start;
-}
-.bx-author-photo { width: 84px; height: 84px; border-radius: 50%; object-fit: cover; flex-shrink: 0; border: 3px solid #eef8e6; }
-.bx-author-label {
-  font-family: var(--bx-disp); font-weight: 800; font-size: 12px; letter-spacing: 1.2px;
-  color: var(--bx-green-deep); text-transform: uppercase; margin: 0 0 4px;
-}
-.bx-author-name { font-family: var(--bx-disp); font-size: 19px; margin: 0 0 4px; }
-.bx-author-name a { color: var(--bx-charcoal); }
-.bx-author-role { font-size: 14px; color: var(--bx-charcoal-soft); margin: 0 0 10px; font-weight: 600; }
-.bx-author-bio { font-size: 15px; color: var(--bx-charcoal-soft); margin: 0 0 14px; line-height: 1.6; }
-.bx-author-links { display: flex; gap: 10px; flex-wrap: wrap; }
-.bx-author-links a {
-  font-size: 13px; font-weight: 700; background: #eef8e6; color: var(--bx-green-deep) !important;
-  padding: 8px 16px; border-radius: 30px;
-}
-.bx-author-links a:hover { background: var(--bx-green); color: #fff !important; }
-@media (max-width: 640px) {
-  .bx-author { flex-direction: column; align-items: center; text-align: center; }
-  .bx-author-links { justify-content: center; }
-}
-</style>
-
-<div id="bx-article">
-
-<div class="bx-pills">
-  <span class="bx-pill">Paid Media</span>
-  <span class="bx-pill">Paid Media Analytics</span>
-</div>
-
-<p>Hey! If you have ever pulled an all nighter stitching together three export files from three different ad platforms just to answer "how did we do last month," this one is for you.</p>
-
-<p class="bx-lede"><em>Picture this: your boss asks for last week's numbers, and you have four browser tabs open, two spreadsheets mid export, and a nagging feeling that none of the totals actually agree with each other. A real paid media reporting dashboard is the fix, and it is a lot more achievable than it sounds.</em></p>
-
-<div class="bx-section-head">
-  <span class="bx-num">01</span>
-  <h2 class="bx-h2" id="what-is-a-paid-media-reporting-dashboard-really">What Is a Paid Media Reporting Dashboard, Really?</h2>
-  <div class="bx-rule"></div>
-</div>
-
-<p>A paid media reporting dashboard is a single view that pulls spend, conversions, and efficiency numbers from every ad platform you run, so you can see performance without logging into Google Ads, Meta Ads Manager, and LinkedIn Campaign Manager separately.</p>
-
-<p>It is not just a prettier version of native reports. It lines up numbers that were never designed to sit side by side in the first place.</p>
-
-<p>As of October 2026, connector tools and native APIs are more mature than a few years ago, which helps. The growing number of campaign types and attribution settings across platforms makes the job harder at the same time.</p>
-
-<p>Most teams building a paid media reporting dashboard for the first time underestimate how much of the work is deciding what NOT to show, not just what to include.</p>
-
-<div class="bx-section-head">
-  <span class="bx-num">02</span>
-  <h2 class="bx-h2" id="the-core-metrics-that-actually-belong-on-it">The Core Metrics That Actually Belong On It</h2>
-  <div class="bx-rule"></div>
-</div>
-
-<p>Six numbers do most of the real work across almost every paid channel. The rest is usually there to make a report look busy.</p>
-
-<table class="bx-table">
-  <thead><tr style="background:#2b2b2b !important;"><th style="background:#2b2b2b !important; color:#ffffff !important;">Metric</th><th style="background:#2b2b2b !important; color:#ffffff !important;">What It Actually Tells You</th></tr></thead>
-  <tbody>
-    <tr><td>ROAS</td><td>Revenue returned per unit of spend, the headline efficiency number for ecommerce style accounts</td></tr>
-    <tr><td>CPA</td><td>What one conversion costs, the number most lead generation accounts should watch first</td></tr>
-    <tr><td>CTR</td><td>How well your ad copy and targeting earn a click once someone sees the ad</td></tr>
-    <tr><td>Conversion rate</td><td>How well the click actually turns into a result once someone lands on your page</td></tr>
-    <tr><td>Spend pacing</td><td>Whether a budget is on track to finish on time, early, or run out before the cycle ends</td></tr>
-    <tr><td>Impression share</td><td>The share of available impressions your ads actually captured versus what you were eligible for</td></tr>
-  </tbody>
-</table>
-
-<p>Impression share is worth sitting with for a second, since it is the one marketers tend to skip. Per <a href="https://support.google.com/adwords/answer/2497703">Google Ads Help</a>, it is simply impressions divided by total eligible impressions, which means it tells you how much of your own addressable audience you are even showing up for before CTR or conversion rate get a chance to matter.</p>
-
-<div class="bx-tip">
-  <p class="bx-tip-label">Tip</p>
-  <p>Do not report CPA or ROAS in isolation. Pair each one with spend pacing on the same screen of your paid media reporting dashboard, since a great CPA sitting on a badly underspent budget is not actually a win. Our <a href="/google-ads-performance-max-reporting/">Performance Max reporting guide</a> walks through why this pairing matters even more once Google is making automated budget decisions for you.</p>
-</div>
-
-
-<div class="bx-section-head">
-  <span class="bx-num">03</span>
-  <h2 class="bx-h2" id="platform-native-reporting-vs-a-blended-dashboard">Platform Native Reporting vs a Blended Dashboard</h2>
-  <div class="bx-rule"></div>
-</div>
-
-<p>Google Ads, Meta Ads Manager, and LinkedIn Campaign Manager each give solid reporting for their own platform. The problem shows up the moment you run all three at once.</p>
-
-<p>LinkedIn's own native reporting is a good example of what gets stuck. It covers impressions, clicks, CTR, cost per lead, and useful audience breakdowns by job title, but that data stays inside Campaign Manager, so combining it with Google Ads or Meta numbers still usually means a manual CSV export.</p>
-
-<p>Meta Ads Manager has the same limitation in reverse. It shows Meta specific results well, but has no concept of your Google Ads spend that same week.</p>
-
-<p>A blended paid media reporting dashboard exists specifically to close that gap. It does not replace the native reports, it sits above them, pulling one ROAS number, one CPA number, and one spend total that actually represents the whole account, not just one slice of it.</p>
-
-
-<div class="bx-section-head">
-  <span class="bx-num">04</span>
-  <h2 class="bx-h2" id="the-real-tools-people-use-to-build-one">The Real Tools People Use to Build One</h2>
-  <div class="bx-rule"></div>
-</div>
-
-<p>Three approaches cover almost every real paid media reporting dashboard in production today, and most teams end up using more than one of them together.</p>
-
-<p><b>Google Looker Studio connectors.</b> Google's own connector pulls Google Ads data directly into Looker Studio, and manager accounts can report on up to 50 sub accounts from one data source using its combined Overall Account Fields list. Some older fields have since been deprecated, including location extension fields retired in May 2026 and the Auction Insights fields removed in 2024.</p>
-
-<p><b>Native platform APIs.</b> For more control than a connector gives, the <a href="https://developers.google.com/google-ads/api/docs/reporting/overview">Google Ads API</a> lets a developer query almost any performance data point down to the keyword level using its own query language. Meta and LinkedIn both expose comparable marketing APIs, which is how most third party tools get their data in the first place.</p>
-
-<p><b>Spreadsheet based reporting.</b> Still the most common entry point for smaller accounts. Tools built around this model pull live platform data straight into rows and columns, then layer dashboards or an assistant on top once the numbers are flowing in correctly.</p>
-
-<div class="bx-tip">
-  <p class="bx-tip-label">Tip</p>
-  <p>Whichever tool you pick, give every pulled field a consistent naming convention before you build a single chart. A messy source table makes every chart downstream harder to trust, and it also makes it much easier to accidentally double count a conversion. Our guide on <a href="/utm-parameters-explained/">UTM parameters</a> is a good companion read here, since clean UTM tagging is what keeps a blended dashboard's traffic source column actually accurate.</p>
-</div>
-
-<div class="bx-fact">
-  <span class="bx-fact-label">Did You Know</span>
-  <p>Google's own Looker Studio Google Ads connector removed support for Auction Insights fields back in 2024, and several location extension fields followed in May 2026. <a href="https://docs.cloud.google.com/data-studio/connect-to-google-ads">Google's Looker Studio documentation</a> notes these changes directly, which means an older, unmaintained template can quietly go stale without throwing any visible error.</p>
-</div>
-
-
-<div class="bx-section-head">
-  <span class="bx-num">05</span>
-  <h2 class="bx-h2" id="attribution-window-mismatches-the-pitfall-nobody-warns-you-about">Attribution Window Mismatches: The Pitfall Nobody Warns You About</h2>
-  <div class="bx-rule"></div>
-</div>
-
-<p>This is the single biggest reason a well built paid media reporting dashboard can still show numbers that do not add up, and it rarely gets explained clearly.</p>
-
-<p>Every platform decides for itself how long after an interaction it will still credit a conversion, and the defaults genuinely differ.</p>
-
-<table class="bx-table">
-  <thead><tr style="background:#2b2b2b !important;"><th style="background:#2b2b2b !important; color:#ffffff !important;">Platform</th><th style="background:#2b2b2b !important; color:#ffffff !important;">Default Attribution Window</th></tr></thead>
-  <tbody>
-    <tr><td>Google Ads</td><td>Up to a 30 day click window and a 1 day view window by default, adjustable from 1 up to 90 days depending on the conversion source</td></tr>
-    <tr><td>Meta Ads Manager</td><td>A 7 day click window and a 1 day view window by default, with narrower or no view through options available</td></tr>
-    <tr><td>LinkedIn Campaign Manager</td><td>Last click attribution, with far less flexibility to adjust the window than either Google or Meta</td></tr>
-  </tbody>
-</table>
-
-<p>Put plainly, a conversion that happens eight days after someone clicked a Meta ad will not be credited to Meta at all under its default window, even if that same person clicked a Google Ads campaign along the way and gets credited there instead, inside Google's longer default window. Neither platform is wrong. They are simply measuring on different clocks.</p>
-
-<div class="bx-fact">
-  <span class="bx-fact-label">Did You Know</span>
-  <p>Meta's default attribution setting in Ads Manager is a 7 day click and 1 day view window, meaning a conversion only counts if it happens within seven days of a click or one day of a view with no click at all. <a href="https://www.jonloomer.com/meta-ads-attribution-setting-a-complete-guide/">Jon Loomer's attribution setting guide</a> breaks this down in detail, and notes the comparison report can add a 28 day click column if you want to see the gap for yourself.</p>
-</div>
-
-<p>If your blended dashboard just sums the conversion columns from each platform without accounting for this, you will overcount. Two platforms can legitimately claim the same real world sale. A proper dashboard either labels platform reported conversions as directional, or layers in a separate, platform agnostic attribution model, like the ones explained in our <a href="/attribution-models-explained-digital-marketers/">attribution models guide</a> and our breakdown of <a href="/marketing-attribution-first-last-data-driven/">first click, last click, and data driven attribution</a>.</p>
-
-
-<div class="bx-section-head">
-  <span class="bx-num">06</span>
-  <h2 class="bx-h2" id="how-to-avoid-vanity-metrics-in-your-paid-media-reports">How to Avoid Vanity Metrics in Your Paid Media Reports</h2>
-  <div class="bx-rule"></div>
-</div>
-
-<p>Not every number a platform offers deserves a spot on your dashboard, and some actively mislead the reader.</p>
-
-<p>A useful way to sort metrics, <a href="https://www.searchenginejournal.com/which-ppc-metrics-should-you-focus-on/374213">as PPC strategist Navah Hopkins lays out in Search Engine Journal</a>, splits them into three buckets: core metrics that are real success or failure indicators, directional metrics that guide decisions without carrying accountability, and vanity metrics that mostly just make a report look busy.</p>
-
-<p>For a sales focused account, conversions, CPA, ROAS, and conversion rate sit in the core bucket, while CTR and impression share are directional. Quality score and raw impressions land in the vanity bucket for that goal, even though they are not meaningless numbers overall.</p>
-
-<p>The classification flips for a brand awareness campaign, where impression share and raw impressions move up into the core bucket instead. Match the metric to the actual campaign goal before deciding what counts as a win.</p>
-
-<div class="bx-section-head">
-  <span class="bx-num">07</span>
-  <h2 class="bx-h2" id="common-mistakes-to-avoid-when-reporting-on-paid-media">Common Mistakes to Avoid When Reporting on Paid Media</h2>
-  <div class="bx-rule"></div>
-</div>
-
-<p>Most dashboard problems trace back to one of a handful of repeat mistakes, not a tooling failure.</p>
-
-<div class="bx-checklist">
-  <li><b>Treating every platform's conversion number as additive.</b> Build in attribution window context from section 05 before you ever sum two platforms' totals together.</li>
-  <li><b>Tracking spend only, never spend pacing.</b> A budget that looks fine on the 28th day of the month can have been wildly under or over paced the entire time leading up to it.</li>
-  <li><b>Letting vanity metrics headline the report.</b> Quality score and raw impression counts rarely belong at the top of a sales focused report.</li>
-  <li><b>Skipping a review cadence.</b> A dashboard nobody checks weekly becomes a dashboard nobody trusts by the time a real problem shows up in it.</li>
-</div>
-
-<p>Spend pacing deserves special attention, since it is the metric most likely to be missing entirely from a first draft dashboard. Per <a href="https://www.ninjacat.io/blog/ppc-budget-pacing">NinjaCat's own breakdown of budget pacing</a>, tracking cycle length, budget cap, and spend to date lets you catch an overspend or underspend days before the cycle ends. Our own look at a recent <a href="/google-ads-budget-pacing-update-2026/">Google Ads budget pacing update</a> covers a closely related change worth knowing about.</p>
-
-<div class="bx-tip">
-  <p class="bx-tip-label">Tip</p>
-  <p>Schedule a recurring half hour every week purely to sanity check your paid media reporting dashboard against each platform's native numbers. Small drift between the two is normal given attribution differences, but a large, sudden drift usually means a connector broke, not that performance actually changed.</p>
-</div>
-
-<!-- FAQ -->
-<div class="bx-faq">
-  <div class="bx-faq-item open">
-    <button class="bx-faq-q"><span class="bx-faq-num">1</span>What should a paid media reporting dashboard include at minimum?</button>
-    <div class="bx-faq-a"><p>At minimum, cover spend, ROAS or CPA depending on your goal, CTR, conversion rate, spend pacing, and impression share, pulled from every platform you actually run campaigns on rather than just your largest one.</p></div>
-  </div>
-  <div class="bx-faq-item open">
-    <button class="bx-faq-q"><span class="bx-faq-num">2</span>Why do Google Ads and Meta show different conversion totals for the same campaign?</button>
-    <div class="bx-faq-a"><p>Google Ads defaults to a 30 day click and 1 day view attribution window, while Meta Ads Manager defaults to a 7 day click and 1 day view window. A sale happening on day 8 after a Meta click simply will not get credited there, even if Google's longer window still catches it.</p></div>
-  </div>
-  <div class="bx-faq-item open">
-    <button class="bx-faq-q"><span class="bx-faq-num">3</span>Is Looker Studio alone enough to build one?</button>
-    <div class="bx-faq-a"><p>For many accounts, yes, especially using Google's own Google Ads connector alongside partner connectors for Meta and LinkedIn. Larger or more complex setups often add the native platform APIs or a spreadsheet layer underneath for extra control.</p></div>
-  </div>
-  <div class="bx-faq-item open">
-    <button class="bx-faq-q"><span class="bx-faq-num">4</span>What counts as a vanity metric in paid media reporting?</button>
-    <div class="bx-faq-a"><p>Any metric that looks impressive but is not actually tied to your campaign's real goal. Quality score and raw impression counts are classic examples for a sales focused campaign, even though those same numbers can be genuinely core for a brand awareness goal instead.</p></div>
-  </div>
-  <div class="bx-faq-item open">
-    <button class="bx-faq-q"><span class="bx-faq-num">5</span>How often should it be reviewed?</button>
-    <div class="bx-faq-a"><p>Weekly at minimum for any actively spending account, with a quick daily glance at spend pacing specifically during the first and last few days of a budget cycle, when overspend or underspend risk is highest.</p></div>
-  </div>
-</div>
-
-<!-- Learn Today -->
-<div class="bx-learn">
-  <h2 id="learn-today">Learn Today</h2>
-  <div class="bx-learn-grid">
-    <div class="bx-learn-card"><span class="bx-learn-num">1</span><div><h4>ROAS</h4><p>Revenue generated per unit of ad spend, the primary efficiency metric for ecommerce campaigns.</p></div></div>
-    <div class="bx-learn-card"><span class="bx-learn-num">2</span><div><h4>CPA</h4><p>Cost per acquisition, what one conversion actually costs you on average.</p></div></div>
-    <div class="bx-learn-card"><span class="bx-learn-num">3</span><div><h4>Impression Share</h4><p>Impressions you actually received divided by the total impressions you were eligible for.</p></div></div>
-    <div class="bx-learn-card"><span class="bx-learn-num">4</span><div><h4>Spend Pacing</h4><p>Tracking whether a budget is on track to finish on time across its full cycle.</p></div></div>
-    <div class="bx-learn-card"><span class="bx-learn-num">5</span><div><h4>Attribution Window</h4><p>The length of time after a click or view that a platform will still credit a conversion.</p></div></div>
-    <div class="bx-learn-card"><span class="bx-learn-num">6</span><div><h4>Blended Dashboard</h4><p>A single report combining data from multiple ad platforms into one comparable view.</p></div></div>
-  </div>
-</div>
-
-<!-- Related Articles -->
-<div class="bx-cta">
-  <h3>Ready to Build a Paid Media Reporting Dashboard That Actually Holds Up?</h3>
-  <p>Explore more Brandella Journal guides on SEO and digital marketing.</p>
-  <div class="bx-cta-btns">
-    <a href="/">Browse All Guides</a>
-    <a class="bx-cta-outline" href="/google-ads-budget-pacing-update-2026/">Read the Budget Pacing Update</a>
-  </div>
-</div>
-
-
-</div>
-
-<script>
-document.querySelectorAll('.bx-faq-item').forEach(function(item){
-  var q = item.querySelector('.bx-faq-q');
-  var a = item.querySelector('.bx-faq-a');
-  a.style.maxHeight = a.scrollHeight + 'px';
-  q.addEventListener('click', function(){
-    var isOpen = item.classList.contains('open');
-    if (isOpen) {
-      item.classList.remove('open');
-      a.style.maxHeight = '0px';
-    } else {
-      item.classList.add('open');
-      a.style.maxHeight = a.scrollHeight + 'px';
-    }
-  });
-});
-</script>
+
+A paid media reporting dashboard is one report that pulls spend, conversions and efficiency numbers from every ad platform you run, so you can judge performance without logging into Google Ads, Meta Ads Manager and LinkedIn Campaign Manager one by one. A good one shows a handful of metrics tied to the business goal, adds spend pacing, and explains why platform numbers will never add up neatly.
+
+This guide covers which metrics belong on the dashboard, how to build it in Looker Studio or a spreadsheet, how attribution windows distort totals, and the mistakes that make people stop trusting the report.
+
+## What a paid media reporting dashboard is (and is not)
+
+A paid media dashboard is not a prettier copy of the native reports. Each ad platform reports its own results well. The problem starts when you run three of them at once and the boss wants one number for the whole account.
+
+A blended dashboard sits above the native reports. It lines up numbers that were never designed to sit side by side: one spend total, one CPA, one ROAS across channels, plus a view per channel for the people who manage each one.
+
+Most teams building one for the first time underestimate how much of the work is deciding what NOT to show.
+
+### Who reads it
+
+Different readers need different views of the same data, so plan for at least two pages:
+
+| Reader | What they need to see | Typical refresh |
+|---|---|---|
+| Owner, CMO or client | Total spend vs plan, revenue or leads, blended ROAS or CPA, trend vs last period | Weekly or monthly |
+| Channel specialist | Campaign and ad group detail, CTR, CPC, impression share, budget pacing, creative results | Daily or weekly |
+| Finance | Spend by channel against budget, cost per sale or lead, payback | Monthly |
+
+## The core metrics that belong on it
+
+Six numbers do most of the real work across almost every paid channel. The rest usually makes a report look busy.
+
+| Metric | Formula | What it tells you |
+|---|---|---|
+| ROAS | Conversion value / ad spend | Revenue returned per unit of spend, the headline number for ecommerce accounts |
+| CPA | Ad spend / conversions | What one conversion costs, the number most lead generation accounts should watch first |
+| CTR | Clicks / impressions | How well ad copy and targeting earn a click once someone sees the ad |
+| Conversion rate | Conversions / clicks | How well the click turns into a result once someone lands on your page |
+| Spend pacing | Spend to date vs expected spend to date | Whether a budget will finish on time, early, or run out before the cycle ends |
+| Impression share | Impressions / total eligible impressions | How much of your addressable audience you actually reached |
+
+Impression share is the one marketers tend to skip. [Google Ads Help defines impression share](https://support.google.com/google-ads/answer/2497703?hl=en) as the impressions you received divided by the total impressions you were eligible to get, estimated from your targeting, approval status and quality. It tells you how often you even show up before CTR or conversion rate get a chance to matter.
+
+A few limits matter for reporting. Google shows impression share for campaigns, ad groups, product groups and keywords, the data can take 24 to 48 hours to update, and search partners are not included. For Performance Max it covers Search and Shopping impressions only. Our [Performance Max reporting guide](/google-ads-performance-max-reporting/) covers what else you can see for those campaigns.
+
+### Pair efficiency with pacing
+
+Do not report CPA or ROAS on their own. Put spend pacing on the same screen, because a great CPA on a badly underspent budget is not a win. It usually means you bought only the cheapest conversions.
+
+## Core, directional and vanity metrics
+
+Not every number a platform offers deserves a spot, and some actively mislead the reader. PPC strategist Navah Hopkins, writing in Search Engine Journal, sorts metrics into three buckets and says they are her own view, not official ad network labels: core metrics that show success or failure, directional metrics that guide decisions, and vanity metrics.
+
+| Campaign goal | Core | Directional | Vanity |
+|---|---|---|---|
+| Leads or sales | Conversions, CPA, ROAS, conversion rate | CTR, impression share, top of page rate, average CPC | Quality score, impressions, optimization score |
+| Brand awareness | Impression share (including top and absolute top), impressions, views, brand lift | Conversions, assisted conversions, earned views, CTR | Quality score, optimization score |
+
+The classification flips with the goal. Raw impressions are vanity for a sales account but core for an awareness campaign. So write the goal at the top of the dashboard, and choose the headline scorecards from the core column for that goal.
+
+## Platform native reporting vs a blended dashboard
+
+Google Ads, Meta Ads Manager and LinkedIn Campaign Manager each give solid reporting for their own platform. LinkedIn covers impressions, clicks, CTR, cost per lead and audience breakdowns by job title, but that data stays inside Campaign Manager. Meta has the same limit the other way round: it shows Meta results well and knows nothing about your Google Ads spend that week.
+
+| Question | Native platform report | Blended dashboard |
+|---|---|---|
+| How did this campaign do? | Best answer, with full detail | Summary only |
+| What did all paid media return this month? | Cannot answer | Main purpose |
+| Which channel should get more budget? | Each platform argues for itself | Compares channels on one rule |
+| Did a sale come from ads at all? | Claims credit inside its own window | Can use your shop, CRM or GA4 as the judge |
+| Setup effort | None | Connectors, naming rules, upkeep |
+
+A blended dashboard does not replace the native reports. Specialists still optimise inside each platform. The dashboard gives everyone else one honest view of the whole account.
+
+## Tools to build a paid media reporting dashboard
+
+Three approaches cover almost every dashboard in use today, and many teams combine them.
+
+### Looker Studio connectors
+
+Google's own Google Ads connector pulls data straight into Looker Studio. According to the [Looker Studio Google Ads connector docs](https://docs.cloud.google.com/data-studio/connect-to-google-ads?hl=en), a manager account can include up to 50 sub accounts in one data source, and the Overall Account Fields option puts every Google Ads field in one list so you can mix dimensions and metrics from any report. Viewers need access to the manager account and every selected sub account too.
+
+The same docs list fields that no longer work. Auction Insights fields became unavailable for new data sources on 24 August 2024 and for existing ones on 23 September 2024. From 4 May 2026, the Affiliate location and Store location fields stopped serving data and return errors, and Google says to switch to the Asset location fields. An old template you copied years ago can go stale this way without anyone noticing.
+
+Meta, LinkedIn and TikTok need partner connectors in Looker Studio, which are often paid.
+
+### Native platform APIs
+
+For more control than a connector gives, the Google Ads API lets a developer query performance data down to the keyword level. Meta and LinkedIn have comparable marketing APIs, and most third party reporting tools get their data from them. This route suits teams with a data warehouse or a developer on hand.
+
+### Spreadsheets
+
+Spreadsheets are still the most common starting point for small accounts. Pull or paste each platform's data into tabs with the same columns, then build charts on top. If you already automate SEO reports, the same approach in our [Python and Pandas reporting guide](/python-and-pandas-seo-reporting/) works for ad data too.
+
+### GA4 as a neutral referee
+
+GA4 can hold non Google ad costs too. Its [campaign data import](https://support.google.com/analytics/answer/10071305) (formerly cost data import) brings in daily cost, clicks and impressions from other platforms and joins them with your GA4 revenue and key events. You then see return on non Google ad spend under Reports, Acquisition, Non Google campaign.
+
+The match is strict. Campaign source and medium are required and must exactly match the UTM values visitors arrived with, so "Facebook" and "facebook" do not match. Data can take up to 24 hours to appear. Clean tagging matters, and our guide to [UTM parameters](/utm-parameters-explained/) shows how to set it up.
+
+A sample upload file looks like this (you map the columns to GA4 fields during import):
+
+```csv
+utm_source,utm_medium,utm_campaign,utm_id,date,currency,cost,clicks,impressions
+facebook,paid_social,winter_sale,fb_1042,2026-12-01,INR,18500,1240,96000
+linkedin,paid_social,webinar_q4,li_2210,2026-12-01,INR,22000,310,41000
+```
+
+![Seven steps to build a paid media reporting dashboard, from choosing KPIs to weekly checks](/images/infographics/ig-paid-media-reporting-dashboard-1.webp)
+
+## How to build it in 7 steps
+
+1. **Write down the goal and 5 or 6 KPIs.** Pick them from the core column for that goal. Everything else goes on a detail page or nowhere.
+2. **Connect every source.** Google Ads, Meta, LinkedIn and anything else you pay for, plus your source of truth for revenue or leads (shop, CRM or GA4).
+3. **Rename fields to one convention.** "Cost", "Amount spent" and "Spend" should all become `spend`. Do it before you build a single chart, because a messy source table makes double counting easy.
+4. **Blend by date and channel.** In Looker Studio a blend can combine up to five data sources, joined only on matching values, per the [guide to how blends work](https://docs.cloud.google.com/looker/docs/studio/how-blends-work-in-looker-studio). Rows are grouped by their dimensions first, so identical rows can collapse unless each table has a field that makes rows unique. A blend cannot be shared across reports.
+5. **Put scorecards and pacing at the top.** Search Engine Land's Looker Studio PPC checklist starts with titles and context (date range and data source on every chart), then KPI scorecards and goal pacing.
+6. **Add trends, a campaign table and attribution notes.** Show this period vs the last one, a monthly trend line, and a table of campaigns with a few metrics. Note which conversion columns are platform reported.
+7. **Check it weekly.** Compare totals against each platform for the same dates. Small gaps are normal; a large, sudden one usually means a broken connector.
+
+### Calculated fields you will need
+
+These are typical Looker Studio calculated fields. Change the field names to match your blend.
+
+```text
+Blended ROAS     = SUM(conversion_value) / SUM(spend)
+Blended CPA      = SUM(spend) / SUM(conversions)
+Expected spend   = monthly_budget * day_of_month / days_in_month
+Pacing %         = SUM(spend) / Expected spend
+```
+
+### Worked example: is this account on pace?
+
+Say a client has a monthly budget of ₹3,00,000 across Google and Meta, and it is day 12 of a 30 day month. Expected spend so far is 3,00,000 × 12 / 30 = ₹1,20,000. If actual spend is ₹96,000, pacing is 80%. The account is underspending, and unless someone acts it will end the month about ₹60,000 short.
+
+Now say Google reports ₹2,10,000 of conversion value and Meta ₹1,50,000, while the shop recorded ₹2,70,000 in sales from paid traffic. Adding the platforms gives ₹3,60,000, which is ₹90,000 more than what actually came in. The next section explains why, and why the shop number should be the headline.
+
+## Attribution windows: why the totals never match
+
+This is the biggest reason a well built dashboard can still show numbers that do not add up. Every platform decides for itself how long after an interaction it still credits a conversion, and the defaults differ.
+
+![Google Ads and Meta default attribution windows compared](/images/infographics/ig-paid-media-reporting-dashboard-2.webp)
+
+| Platform | Default setting | Options |
+|---|---|---|
+| Google Ads | 30 day click-through, 3 day engaged-view, 1 day view-through | Click window from 1 day up to 30, 60 or 90 days depending on the conversion source |
+| Meta Ads Manager | 7 day click-through, 1 day engage-through, 1 day view-through | Click 7 day or 1 day; engage-through and view-through 1 day or none |
+| LinkedIn | Last touch by campaign in its Conversions API examples | Post-click windows of 1, 7, 28, 30 or 90 days, plus 180 and 365 days for some conversion types |
+
+The Google Ads figures come from Google's page [about conversion windows](https://support.google.com/google-ads/answer/3123169?hl=en). It also notes that a window change only applies from the day you make it and is not retroactive, so a dashboard comparing months can shift when someone edits a setting.
+
+Meta changed its definitions in March 2026, according to [Jon Loomer's 2026 attribution guide](https://www.jonloomer.com/meta-ads-attribution-2026/). Click-through now counts only clicks on the ad link. Likes, comments, shares, saves and other non link clicks moved to a new engage-through window. The 28 day click window is no longer an optimisation option, though you can still view it with Compare Attribution Settings.
+
+A sale eight days after a Meta click is not credited to Meta under its default window. If that person also clicked a Google ad, Google can still claim it inside its 30 day window. Neither platform is wrong; they measure on different clocks, and both can claim the same sale.
+
+### What to do about it
+
+- Label platform reported conversions as "platform reported" and treat them as directional.
+- Use one source of truth for the headline number: shop orders, CRM deals, or GA4 with imported cost data.
+- If you need a cross channel model, read our [attribution models guide](/attribution-models-explained-digital-marketers/) and our comparison of [first click, last click and data driven attribution](/marketing-attribution-first-last-data-driven/) before picking one.
+
+## Spend pacing: the metric most dashboards miss
+
+Spend pacing is the metric most likely to be missing from a first draft. NinjaCat's guide to PPC budget pacing suggests a budget report with the cycle length, budget cap, spend to date, budget remaining, percentage spent and key KPIs. With those on screen you can catch overspend or underspend days before the cycle ends, and spot errors such as a mistyped budget.
+
+Google Ads also has budget pacing insights on the account level Insights page. They show how campaigns, including those on shared budgets, have spent and are forecast to spend this month, with a status of "Limited by budget", "Budget remaining" or "On track". Our article on the [Google Ads budget pacing update](/google-ads-budget-pacing-update-2026/) covers a related 2026 change.
+
+## Paid media dashboard checklist
+
+Use this before you share the dashboard with anyone:
+
+- [ ] The campaign goal is written at the top of page one.
+- [ ] No more than six headline scorecards, all from the core bucket for that goal.
+- [ ] Spend pacing sits next to CPA or ROAS.
+- [ ] Every chart shows its date range and data source.
+- [ ] Field names follow one convention across platforms.
+- [ ] Platform reported conversions are labelled, and the headline uses one source of truth.
+- [ ] UTM values match exactly across ads, GA4 and any cost import.
+- [ ] No deprecated fields (Auction Insights, old location extension fields).
+- [ ] Viewers have access to every account behind the data source.
+- [ ] A weekly check against native reports is on someone's calendar.
+
+## Common mistakes in paid media reporting
+
+Most dashboard problems come from a few repeat mistakes, not from the tool.
+
+- **Adding platform conversions together.** Two platforms can claim the same sale, as the worked example shows.
+- **Tracking spend but not pacing.** A budget that looks fine on day 28 can have been badly under or over paced all month.
+- **Letting vanity metrics headline the report.** Quality score and raw impressions rarely belong at the top of a sales report.
+- **Too many metrics.** If every chart has twelve columns, nobody can find the one that changed.
+- **Daily trends for monthly decisions.** Search Engine Land's checklist suggests looking at trends monthly rather than daily, which smooths out noise.
+- **Copying an old template blindly.** Deprecated fields return errors or blanks, and nobody notices until a client asks.
+- **No review cadence.** A dashboard nobody checks weekly becomes one nobody trusts by the time a real problem shows up.
+
+## FAQ about paid media reporting dashboards
+
+### What should a paid media reporting dashboard include?
+
+At minimum: spend, ROAS or CPA depending on the goal, CTR, conversion rate, spend pacing and impression share, from every platform you run campaigns on rather than just the biggest one. Add a trend against the previous period and a campaign table.
+
+### Why do Google Ads and Meta show different conversion totals?
+
+They use different attribution windows. Google Ads defaults to 30 days after a click, while Meta defaults to 7 days after a click, so a sale on day 8 after a Meta click is not credited to Meta, but Google's longer window can still catch it.
+
+### Is Looker Studio enough to build a paid media dashboard?
+
+For many accounts, yes. Google's own connector covers Google Ads for free, and partner connectors add Meta and LinkedIn. Larger setups often add the platform APIs, a data warehouse or a spreadsheet layer underneath.
+
+### What is blended ROAS?
+
+Blended ROAS is total revenue divided by total ad spend across all channels, usually using revenue from your shop or CRM instead of each platform's own claims. It avoids double counting the same sale.
+
+### What counts as a vanity metric in paid media reporting?
+
+Any metric that looks good but is not tied to the campaign goal. Quality score and raw impressions are classic examples for a sales campaign, even though impressions are a core metric for brand awareness.
+
+### How often should a paid media dashboard be reviewed?
+
+Weekly at minimum for any account that is spending, with a quick daily look at spend pacing in the first and last few days of a budget cycle, when the risk of overspend or underspend is highest.
+
+### Can I add Meta and LinkedIn costs to GA4?
+
+Yes. GA4's campaign data import brings in cost, clicks and impressions from non Google platforms. Source and medium must match your UTM values exactly, and the data can take up to 24 hours to appear.
+
+## Key terms
+
+- **ROAS:** revenue from ads divided by ad spend.
+- **CPA:** ad spend divided by conversions.
+- **Impression share:** impressions received divided by total eligible impressions.
+- **Spend pacing:** whether spend to date is on track for the budget cycle.
+- **Attribution window:** how long after a click or view a platform still credits a conversion.
+- **Blended dashboard:** one report combining data from several ad platforms.

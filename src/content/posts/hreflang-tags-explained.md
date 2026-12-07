@@ -1,403 +1,285 @@
 ---
-title: "Hreflang Tags Explained: 5 Essential Rules for Global SEO"
+title: "Hreflang Tags Explained: Examples, Code and Common Mistakes"
 slug: "hreflang-tags-explained"
 date: "2026-10-01T04:21:30"
-updated: "2026-10-01T04:38:55"
+updated: "2026-12-07T08:45:53+05:30"
 author: "santajigade"
 categories: ["technical-seo"]
 primaryCategory: "technical-seo"
-description: "Hreflang tags tell Google which language and country version of a page to show. Learn the 5 rules that stop the wrong page ranking in the wrong market."
+description: "Hreflang tags tell Google which language and country version of a page to show. See HTML, sitemap and header examples, x-default and the mistakes to avoid."
 focusKeyword: "hreflang tags"
 takeaways:
-  - "Hreflang tags tell search engines which language and country each version of a page is meant for."
-  - "Every hreflang link must be confirmed by a return tag on the other page, or Google ignores the pair."
-  - "Use x-default for the version shown when no language or country annotation matches the visitor."
-  - "You can add hreflang in the HTML head, in HTTP headers or in the XML sitemap; Google treats all three equally."
-  - "Use a crawler to audit hreflang regularly, especially after adding locales, renaming pages or migrating."
+  - "Hreflang tags tell Google which language and region each version of a page serves, so searchers see the right one."
+  - "Every version must list itself and all the others, and links must go both ways, or Google ignores the pair."
+  - "Codes are an ISO 639-1 language plus an optional ISO 3166-1 region: en-GB works, en-UK and a region alone do not."
+  - "HTML head tags, HTTP headers and XML sitemaps are equal to Google, so pick one method and keep it in sync."
+  - "Ahrefs found 67% of 374,756 domains using hreflang had at least one issue, so audit after every change."
 image: "/wp-content/uploads/2026/10/hreflang-tags.webp"
 imageAlt: "hreflang tags"
-words: 1842
+words: 2785
 views: 22
-format: "html"
+kind: "guide"
+format: "md"
 ---
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<style>
-@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap');
 
-#bx-article, #bx-article * { box-sizing: border-box; }
-#bx-article {
-  --bx-disp: 'Open Sans', sans-serif;
-  --bx-body: 'Open Sans', sans-serif;
-  --bx-green: #5DB92E;
-  --bx-green-deep: #4a9e24;
-  --bx-charcoal: #2b2b2b;
-  --bx-charcoal-soft: #4a4a4a;
-  --bx-dark: #20272C;
-  font-family: var(--bx-body);
-  font-weight: 400;
-  font-size: 17px;
-  line-height: 1.75;
-  color: var(--bx-charcoal);
-  max-width: 860px;
-  margin: 0 auto;
-  padding: 10px 18px 40px;
-}
-#bx-article a { color: var(--bx-green-deep); text-decoration: none; font-weight: 600; }
-#bx-article a:hover { color: var(--bx-charcoal); }
-#bx-article p { font-size: 17px; margin: 0 0 16px; }
-#bx-article img, #bx-article svg { max-width: 100%; height: auto; }
+Hreflang tags are small pieces of markup that tell search engines which language, and optionally which country, each version of a page is written for. When a page exists in English for the UK, English for the US and German, hreflang tags let Google show each searcher the version that fits them.
 
-.bx-pills { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 20px; }
-.bx-pill {
-  font-family: var(--bx-disp); font-size: 13px; font-weight: 700;
-  color: var(--bx-green-deep); background: #eef8e6; border: 1px solid var(--bx-green);
-  padding: 5px 14px; border-radius: 30px; letter-spacing: .3px;
-}
+If you run a site in more than one language, or keep separate pages for different countries, this is the markup that keeps your French page out of Canadian results and your US prices away from UK shoppers. This guide covers what the tags do, the exact code for all three methods, how x-default works, the rules Google enforces and the mistakes that break most setups.
 
-.bx-lede {
-  font-style: italic; font-size: 17px; color: var(--bx-charcoal-soft);
-  border-left: 4px solid var(--bx-green); padding: 6px 20px; margin: 0 0 28px;
-}
+Everything here is checked against Google's own guide, [Tell Google about localized versions of your page](https://developers.google.com/search/docs/specialty/international/localized-versions), last updated in September 2026.
 
-.bx-section-head { margin: 46px 0 18px; }
-.bx-num {
-  font-family: var(--bx-disp); font-weight: 800; font-size: 15px; color: var(--bx-green-deep);
-  letter-spacing: 2px; display: block; margin-bottom: 4px;
-}
-#bx-article h2.bx-h2 {
-  font-family: var(--bx-disp); font-weight: 700; font-size: 25px; color: var(--bx-charcoal);
-  margin: 0 0 10px; line-height: 1.35;
-}
-.bx-rule { width: 64px; height: 4px; background: var(--bx-green); border-radius: 2px; }
+## What are hreflang tags?
 
-h3.bx-h3 { font-family: var(--bx-disp); font-weight: 700; font-size: 20px; color: var(--bx-charcoal); margin: 26px 0 12px; }
+Hreflang is an attribute on a link that points to an alternate version of the same page. Each annotation pairs a URL with a language code, such as `en-GB` or `de`. Google might find your language versions without help, but its documentation still recommends that you mark them up explicitly.
 
-.bx-code-wrap { margin: 18px 0 26px; border-radius: 10px; overflow: hidden; background: #1e1e2e; box-shadow: 0 2px 10px rgba(0,0,0,.15); }
-.bx-code-title {
-  background: #171724; color: #a9adc1; font-family: 'Courier New', monospace; font-size: 13px;
-  padding: 10px 16px; border-bottom: 1px solid #2f2f45; letter-spacing: .3px;
-}
-.bx-code-wrap pre { margin: 0; padding: 18px 20px; overflow-x: auto; }
-.bx-code-wrap code { font-family: 'Courier New', Consolas, monospace; font-size: 16px; line-height: 1.65; color: #e4e4f0; white-space: pre; }
-.tok-kw { color: #c792ea; }
-.tok-fn { color: #82aaff; }
-.tok-str { color: #f5d76e; }
-.tok-val { color: #f78c50; }
-.tok-cm  { color: #7c7f93; font-style: italic; }
-.tok-sel { color: #9ece6a; }
-.tok-prop{ color: #7fdbca; }
+You need hreflang when you have the same content in several languages, or the same language written for different regions. The second case is the one teams forget: a US page and a UK page in English look almost identical to a crawler, and without hreflang Google has to guess which one to show in each country.
 
-.bx-shot { margin: 18px 0 28px; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 10px rgba(0,0,0,.15); }
-.bx-shot img { display: block; width: 100%; }
-.bx-shot-caption { font-size: 14px; color: var(--bx-charcoal-soft); text-align: center; margin: 8px 0 0; font-style: italic; }
+One thing hreflang does not do is tell Google what language a page is in. Google says it uses the visible content of the page for that, and it does not use the hreflang attribute or the HTML `lang` attribute to detect language. Hreflang only describes how the versions relate to each other and who each one is for.
 
-.bx-tip { background: #eef8e6; border-left: 4px solid var(--bx-green); border-radius: 8px; padding: 16px 20px; margin: 20px 0 26px; }
-.bx-tip-label {
-  display: flex; align-items: center; gap: 8px; font-family: var(--bx-disp); font-weight: 800;
-  font-size: 14px; letter-spacing: 1.2px; color: var(--bx-green-deep); text-transform: uppercase; margin: 0 0 6px;
-}
-.bx-tip-label::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--bx-green); display: inline-block; }
-.bx-tip p { margin: 0; font-size: 17px; color: var(--bx-charcoal); }
+### Hreflang meaning in one line
 
-.bx-fact { background: #eef8e6; border: 1px solid #d9edcd; border-radius: 10px; padding: 16px 20px 16px 60px; margin: 20px 0 26px; position: relative; }
-.bx-fact::before {
-  content: "?"; position: absolute; left: 16px; top: 18px; width: 28px; height: 28px; border-radius: 50%;
-  background: var(--bx-charcoal); color: var(--bx-green); font-family: var(--bx-disp); font-weight: 800; font-size: 15px;
-  display: flex; align-items: center; justify-content: center;
-}
-.bx-fact-label {
-  display: block; font-family: var(--bx-disp); font-weight: 800; font-size: 14px;
-  letter-spacing: 1.2px; color: var(--bx-charcoal-soft); text-transform: uppercase; margin: 0 0 4px;
-}
-.bx-fact p { margin: 0; font-size: 17px; color: var(--bx-charcoal); }
+`rel="alternate"` says "another version of this page exists", `hreflang` says "this version is for these readers" and `href` says where it lives. Read together, `<link rel="alternate" hreflang="de" href="...">` means "the German version of this page is at this URL".
 
-.bx-table-wrap { overflow-x: auto; margin: 20px 0 30px; border-radius: 10px; }
-table.bx-table { width: 100%; border-collapse: collapse; font-size: 17px; min-width: 620px; }
-table.bx-table thead tr { background: #2b2b2b !important; }
-table.bx-table thead th { background: #2b2b2b !important; color: #ffffff !important; font-family: var(--bx-disp); font-weight: 700; text-align: left; padding: 13px 14px; font-size: 17px; }
-table.bx-table tbody td { padding: 12px 14px; font-size: 17px; border-bottom: 1px solid #e7f2dd; }
-table.bx-table tbody tr:nth-child(odd) { background: #f4faef; }
-table.bx-table tbody tr:nth-child(even) { background: #ffffff; }
+### Do hreflang tags stop duplicate content problems?
 
-.bx-checklist { list-style: none; margin: 18px 0 28px; padding: 0; display: grid; gap: 12px; }
-.bx-checklist li {
-  background: #fff; border: 1px solid #e9e9e9; border-left: 4px solid var(--bx-green);
-  border-radius: 8px; padding: 14px 16px 14px 44px; position: relative; font-size: 17px;
-}
-.bx-checklist li::before {
-  content: "✓"; position: absolute; left: 14px; top: 13px; color: var(--bx-green-deep); font-weight: 800; font-size: 17px;
-}
-.bx-checklist b { color: var(--bx-charcoal); }
+Partly. Google says localized versions of a page are only considered duplicates if the main content stays untranslated. So a properly translated German page is not a duplicate of the English one. Two English pages for the US and the UK, however, can look like duplicates, and hreflang is how you tell Google they serve different audiences. If you are still unsure where hreflang ends and canonical tags begin, our guide on [what a canonical tag is](/what-is-canonical-tag/) explains the canonical side.
 
-.bx-faq { margin: 20px 0 30px; display: grid; gap: 12px; }
-.bx-faq-item {
-  border: 1px solid #e6efe0; border-radius: 12px; background: #fff;
-  transition: border-color .2s ease, box-shadow .2s ease;
-}
-.bx-faq-item.open { border-color: var(--bx-green); box-shadow: 0 2px 12px rgba(93,185,46,.1); }
-.bx-faq-q {
-  width: 100%; text-align: left; background: none; border: none; cursor: pointer;
-  display: flex; align-items: center; gap: 14px;
-  font-family: var(--bx-disp); font-weight: 700; font-size: 17px; color: var(--bx-charcoal);
-  padding: 16px 44px 16px 16px; position: relative;
-}
-.bx-faq-num {
-  flex-shrink: 0; width: 30px; height: 30px; border-radius: 50%; background: var(--bx-green);
-  color: #fff; font-family: var(--bx-disp); font-weight: 800; font-size: 13px;
-  display: flex; align-items: center; justify-content: center;
-}
-.bx-faq-q::after {
-  content: "+"; position: absolute; right: 16px; top: 50%; transform: translateY(-50%);
-  color: var(--bx-green-deep); font-size: 22px; font-weight: 400; transition: transform .25s ease;
-}
-.bx-faq-item.open .bx-faq-q::after { transform: translateY(-50%) rotate(45deg); }
-.bx-faq-a { max-height: 0; overflow: hidden; transition: max-height .3s ease; }
-.bx-faq-a p {
-  margin: 0 16px 16px 60px; padding: 2px 0 2px 16px; font-size: 17px; color: var(--bx-charcoal-soft);
-  border-left: 3px solid #d9edcd;
-}
+## How hreflang tags work: the rules Google applies
 
-.bx-related { margin: 34px 0; }
-.bx-related h3 {
-  font-family: var(--bx-disp); font-size: 19px; color: var(--bx-charcoal); margin: 0 0 16px;
-  display: flex; align-items: center; gap: 10px;
-}
-.bx-related h3::before {
-  content: ""; width: 22px; height: 4px; background: var(--bx-green); border-radius: 2px; display: inline-block;
-}
-.bx-related-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-.bx-related-card {
-  display: flex; align-items: center; gap: 12px; background: #fff;
-  border: 1px solid #e6efe0; border-left: 4px solid var(--bx-green); border-radius: 10px;
-  padding: 15px 16px; transition: box-shadow .2s ease, border-color .2s ease;
-}
-.bx-related-card:hover { border-color: var(--bx-green); box-shadow: 0 2px 12px rgba(93,185,46,.12); }
-.bx-related-title { font-family: var(--bx-disp); font-weight: 700; font-size: 15px; color: var(--bx-charcoal); line-height: 1.4; }
-.bx-related-arrow { margin-left: auto; color: var(--bx-green-deep); font-size: 18px; flex-shrink: 0; }
-@media (max-width: 640px) { .bx-related-grid { grid-template-columns: 1fr; } }
+Google's documentation sets out a short list of rules. Break one and Google may ignore part or all of the set.
 
-.bx-learn { margin: 34px 0 8px; }
-.bx-learn h2 { font-family: var(--bx-disp); font-size: 22px; color: var(--bx-charcoal); margin-bottom: 14px; }
-.bx-learn-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-.bx-learn-card {
-  border: 1px solid #e3efdc; border-radius: 10px; padding: 12px 14px 12px 18px; background: #fbfefa;
-  display: flex; gap: 10px; align-items: flex-start; position: relative; overflow: hidden;
-}
-.bx-learn-card::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 4px; background: var(--bx-green); }
-.bx-learn-num {
-  flex-shrink: 0; width: 28px; height: 28px; border-radius: 50%; background: var(--bx-green);
-  color: #fff; font-family: var(--bx-disp); font-weight: 800; font-size: 13px;
-  display: flex; align-items: center; justify-content: center;
-}
-.bx-learn-card h4 { margin: 0 0 3px; font-family: var(--bx-disp); font-size: 15px; color: var(--bx-charcoal); }
-.bx-learn-card p { margin: 0; font-size: 15px; line-height: 1.5; color: var(--bx-charcoal-soft); }
-@media (max-width: 640px) { .bx-learn-grid { grid-template-columns: 1fr; } }
+| Rule | What it means in practice |
+|---|---|
+| Self reference | Each version lists itself as well as every other version |
+| Return links | If page A points to page B, page B must point back to page A |
+| Same set everywhere | Every version carries the identical set of annotations |
+| Fully qualified URLs | Use `https://example.com/foo`, not `//example.com/foo` or `/foo` |
+| Valid codes | ISO 639-1 language first, optional ISO 3166-1 Alpha 2 region |
+| Fallback | Add `x-default` or a generic language page for everyone else |
 
-.bx-cta {
-  background: linear-gradient(120deg, var(--bx-green) 0%, var(--bx-green-deep) 100%);
-  border-radius: 14px; padding: 38px 32px; text-align: center; margin: 40px 0 20px; color: #fff;
-}
-.bx-cta h3 { font-family: var(--bx-disp); font-size: 24px; margin: 0 0 10px; color: #fff; }
-.bx-cta p { color: #eafbe0; margin: 0 0 22px; font-size: 17px; }
-.bx-cta-btns { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
-.bx-cta-btns a {
-  background: #fff; color: var(--bx-green-deep) !important; font-family: var(--bx-disp); font-weight: 700;
-  padding: 12px 26px; border-radius: 30px; font-size: 15px;
-}
-.bx-cta-btns a.bx-cta-outline { background: transparent; color: #fff !important; border: 2px solid #fff; }
+The return link rule is the one that trips up experienced teams. Google says that if two pages don't both point to each other, the tags will be ignored. That is deliberate: it stops another site from claiming your pages as its alternates. It also means one forgotten page in a cluster can quietly break the pairs around it.
 
-.bx-ad { text-align: center; margin: 34px 0; padding: 18px 0; border-top: 1px dashed #cfcfcf; border-bottom: 1px dashed #cfcfcf; }
-</style>
+Alternate pages don't have to sit on the same domain. A set can mix `example.de`, `fr.example.com` and `example.com/es/`, as long as every page in it carries the full set.
 
-<div id="bx-article">
+You can also leave some languages off some pages. If you add a new variant, Google asks that you link it both ways with your main language version, not only with the other new pages.
 
-<div class="bx-pills">
-  <span class="bx-pill">SEO</span>
-  <span class="bx-pill">Technical SEO</span>
-</div>
+## Hreflang code examples: three ways to add the tags
 
-<p>Hey! If you run a site in more than one language or ship separate pages for different countries, you have probably typed a block of link tags into your head section and hoped for the best. This one is for you.</p>
+There are three accepted places to declare hreflang. Google says the three methods are equivalent from its perspective, and using all of them at once gives no extra benefit in Search.
 
-<p class="bx-lede"><em>Picture this: your French page outranks your English page in France, except it is showing up for searchers in Canada instead, and your support inbox is full of confused messages. That mismatch is usually not a translation problem. It is a hreflang tags problem, and it is one of the most common ways international sites quietly lose traffic.</em></p>
+![Three ways to add hreflang tags: HTML link tags, HTTP Link headers and XML sitemaps compared](/images/infographics/ig-hreflang-tags-explained-1.webp)
 
-<div class="bx-section-head">
-  <span class="bx-num">01</span>
-  <h2 class="bx-h2" id="what-hreflang-tags-actually-do">What Hreflang Tags Actually Do</h2>
-  <div class="bx-rule"></div>
-</div>
+### 1. Hreflang HTML code in the head
 
-<p>Hreflang tags are a small piece of markup that tell search engines which language and which country a page is meant for. According to <a href="https://developers.google.com/search/docs/specialty/international/localized-versions">Google's own documentation</a>, the annotation exists so Google can point a searcher in Tokyo to the Japanese version of a page and a searcher in Madrid to the Spanish one, even when both pages are technically duplicates of each other.</p>
+This is the most common method. Put a `<link>` element in the `<head>` of every version, one per variant, including the page itself. Here is Google's own example for a page with UK English, US English, generic English and German versions plus a fallback:
 
-<p>Without hreflang tags, search engines are left guessing. They might index only one language, show the wrong country version in search results, or treat your localized pages as duplicate content competing against each other. That last outcome is the quiet killer, because it dilutes ranking signals across pages that should be working together.</p>
+```html
+<head>
+  <title>Widgets, Inc</title>
+  <link rel="alternate" hreflang="en-GB" href="https://en-gb.example.com/page.html" />
+  <link rel="alternate" hreflang="en-US" href="https://en-us.example.com/page.html" />
+  <link rel="alternate" hreflang="en" href="https://en.example.com/page.html" />
+  <link rel="alternate" hreflang="de" href="https://de.example.com/page.html" />
+  <link rel="alternate" hreflang="x-default" href="https://www.example.com/" />
+</head>
+```
 
+The exact same block goes on all five pages. Keep the `<head>` well formed, and don't add other attributes such as `media` to the same `<link>` element. If the `rel` values in general are new to you, our guide to the [link rel attribute](/link-rel-attribute-explained/) covers `alternate`, `canonical` and the rest.
 
-<p>Per <a href="https://en.wikipedia.org/wiki/Hreflang">Wikipedia's overview of the attribute</a>, hreflang covers three real world scenarios: the same country with different languages, different countries with the same language, and different countries with different languages. Most sites only plan for one of these and miss the other two.</p>
+### 2. Hreflang in HTTP headers
 
-<p>The scale of the problem is bigger than most teams expect. An audit of 374,756 domains found that 67 percent of sites using hreflang tags carried at least one unresolved error, meaning broken international targeting is closer to the norm than the exception. If your site has never been audited for this specifically, assume there is at least one mismatched pair somewhere in your clusters.</p>
+Files with no HTML head, such as PDFs, can carry hreflang in the HTTP response instead. The server returns a `Link` header with every variant, and each URL sits inside `<` and `>`:
 
-<div class="bx-tip">
-  <p class="bx-tip-label">Tip</p>
-  <p>Before you touch this setup, make sure your <a href="/what-is-canonical-tag/">canonical tags</a> are already correct for every locale. Hreflang built on top of a broken canonical setup just scales the confusion.</p>
-</div>
+```http
+Link: <https://example.com/file.pdf>; rel="alternate"; hreflang="en",
+      <https://de-ch.example.com/file.pdf>; rel="alternate"; hreflang="de-CH",
+      <https://de.example.com/file.pdf>; rel="alternate"; hreflang="de"
+```
 
-<div class="bx-section-head">
-  <span class="bx-num">02</span>
-  <h2 class="bx-h2" id="the-rule-nobody-reads-twice-return-tags-must-confirm">The Rule Nobody Reads Twice: Return Tags Must Confirm</h2>
-  <div class="bx-rule"></div>
-</div>
+As with the HTML method, the same header goes out for every version of the file.
 
-<p>This is the part of international SEO that trips up even experienced teams. Google states it plainly: if page A points to page B as an alternate, page B must point back to page A, or the whole pair is ignored. One direction is not enough.</p>
+### 3. Hreflang in an XML sitemap
 
-<p><a href="https://ahrefs.com/blog/hreflang-tags/">Ahrefs compares this to confirming a relationship status</a>, a declaration only counts once both sides agree. A page that lists five language versions but is not listed back on all five is effectively invisible to the system, even though the markup looks complete on the page you are staring at.</p>
+On large sites the sitemap is often easier, because one file can describe every language cluster without adding lines to each page. Declare the `xhtml` namespace, then give each `<url>` a child `<xhtml:link>` for every variant, including itself:
 
-<p>This return tag requirement is also why mismatches are so easy to create at scale. Add a new regional page, forget to update the other four, and you have broken a cluster that was working fine yesterday.</p>
+```xml
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://www.example.de/deutsch/page.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.example.de/deutsch/page.html"/>
+    <xhtml:link rel="alternate" hreflang="de-ch" href="https://www.example.de/schweiz-deutsch/page.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/english/page.html"/>
+  </url>
+  <url>
+    <loc>https://www.example.com/english/page.html</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.example.de/deutsch/page.html"/>
+    <xhtml:link rel="alternate" hreflang="de-ch" href="https://www.example.de/schweiz-deutsch/page.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/english/page.html"/>
+  </url>
+</urlset>
+```
 
-<div class="bx-section-head">
-  <span class="bx-num">03</span>
-  <h2 class="bx-h2" id="what-the-x-default-value-is-for-and-isn-t">What the x default Value Is For (and Isn't)</h2>
-  <div class="bx-rule"></div>
-</div>
+The Swiss German URL needs its own `<url>` block with the same three links. The order of the child elements doesn't matter. Google also notes that a sitemap can only list URLs that are descendants of the directory it is hosted in. For the basics of the file itself, see our explainer on [what an XML sitemap is](/what-is-xml-sitemap-ai-search-era/).
 
-<p>Alongside language and country codes, hreflang tags support one special value: <code>x-default</code>. Google describes it as the version shown when none of your other annotations match a visitor's browser settings, think of a language picker page or a global homepage that serves everyone before they choose a locale.</p>
+### Which method should you choose?
 
-<p><code>x-default</code> is not meant for your biggest market's homepage or your most heavily optimized page. It is meant for the fallback a visitor sees when nothing else fits, which is a narrower job than most teams assign it.</p>
+| Your situation | Sensible choice | Why |
+|---|---|---|
+| Small or mid sized site, pages built from templates | HTML head | Easy to add in a template, easy to see in the source |
+| PDFs or other non HTML files | HTTP header | There is no `<head>` to put tags in |
+| Thousands of URLs in many languages | XML sitemap | One file holds every cluster, page source stays light |
+| Already using one method | Stay with it | No ranking gain from a second copy, only more to keep in sync |
 
-<div class="bx-fact">
-  <span class="bx-fact-label">Did You Know</span>
-  <p>An audit of over 374,000 domains by <a href="https://ahrefs.com/blog/hreflang-study">Ahrefs</a> found that 56.3 percent of sites using hreflang tags were missing an <code>x-default</code> fallback entirely, making it the single most common gap in real world implementations.</p>
-</div>
+Pick one method and stick to it. Two copies in different places tend to drift apart over time, and then you are sending Google conflicting signals.
 
+## Hreflang language and region codes
 
-<div class="bx-section-head">
-  <span class="bx-num">04</span>
-  <h2 class="bx-h2" id="three-ways-to-add-hreflang">Three Ways to Add Hreflang</h2>
-  <div class="bx-rule"></div>
-</div>
+The value of the attribute follows a strict format. Google supports only language codes from ISO 639-1 and region codes from ISO 3166-1 Alpha 2. The language always comes first, and the region is optional.
 
-<p>There are three accepted places to declare hreflang tags, and Google treats them as functionally equal. You pick based on your site's shape, not based on which one ranks better.</p>
+| Value | Valid? | What it means |
+|---|---|---|
+| `en` | Yes | English speakers anywhere |
+| `en-GB` | Yes | English speakers in the United Kingdom |
+| `en-UK` | No | `UK` is a reserved code; use `GB` |
+| `de-CH` | Yes | German speakers in Switzerland |
+| `be` | Yes, but | This is Belarusian, not Belgium |
+| `es-419` | No | Not supported by Google |
+| `zh-Hant` | Yes | Chinese in Traditional script (ISO 15924 script code) |
+| `zh-Hans-US` | Yes | Simplified Chinese for readers in the US |
+| `x-default` | Yes | Fallback when nothing else matches |
 
-<p>The first is a <code>link</code> element inside the HTML head of each page, the most common choice for small to mid sized sites because it is easy to template. The second is an HTTP header, which matters for files that have no head section at all, like PDFs. The third is an XML sitemap entry, which <a href="https://www.screamingfrog.co.uk/seo-spider/tutorials/how-to-audit-hreflang/">Screaming Frog recommends</a> for large multilingual catalogs, since one sitemap file can describe hundreds of language clusters without bloating every page's markup.</p>
+A few details from Google's documentation are worth remembering:
 
-<p>If your site already maintains a sitemap for crawling, our guide on the difference between an <a href="/html-sitemap-vs-xml-sitemap-difference/">HTML sitemap and an XML sitemap</a> is a useful companion read before you decide where this annotation should live.</p>
+- You can't give the country on its own. `hreflang="be"` targets Belarusian speakers, not Belgium.
+- Codes are case insensitive, though region codes are usually written in capitals.
+- If you use a code reserved for something else, such as `EU`, `UN` or `UK`, Google ignores that part of the annotation.
+- `zh-TW` works without a script code, because Google infers the script from the region.
 
-<div class="bx-tip">
-  <p class="bx-tip-label">Tip</p>
-  <p>Pick one method and stick to it. Google explicitly says there is no ranking benefit to declaring hreflang tags in the sitemap and the HTML head at the same time, you just double your chances of the two copies drifting out of sync.</p>
-</div>
+Don't be more specific than you need to be. Yoast's hreflang guide gives the example of using `de` rather than `de-de` when the page serves all German speakers. Region codes only make sense when the content really changes between countries, such as prices, currency, spelling or delivery terms.
 
-<div class="bx-section-head">
-  <span class="bx-num">05</span>
-  <h2 class="bx-h2" id="5-mistakes-that-break-international-seo">5 Mistakes That Break International SEO</h2>
-  <div class="bx-rule"></div>
-</div>
+## What x-default does (and when to use it)
 
-<p>Now the part you came for. These five mistakes show up again and again in audits, and they are the reason this markup has a reputation for being fragile.</p>
+`x-default` is a reserved value with no language code. Google describes it as the version used when no other language or region matches the user's browser setting. It recommends it for language selector pages and for home pages that redirect visitors automatically.
 
-<p>A study of 20,000 multilingual sites by <a href="https://www.semrush.com/blog/the-most-common-hreflang-mistakes-infographic/">Semrush</a> found that 58 percent had hreflang conflicts somewhere in their source code, and missing self references showed up in 96 percent of the sites that had any source code conflict at all. These are not rare edge cases, they are the default state of most multilingual sites that have never been audited.</p>
+```html
+<link rel="alternate" hreflang="x-default" href="https://www.example.com/" />
+```
 
-<div class="bx-checklist">
-  <li><b>Missing return tags.</b> A page lists its alternates but is not listed back by all of them. Audit every cluster as a group, not one page at a time, so a one sided link cannot hide.</li>
-  <li><b>Wrong language or region codes.</b> Teams write <code>en-UK</code> when the correct region code is <code>GB</code>, or reverse the order and write the country before the language. Codes must follow <a href="https://www.w3.org/International/articles/bcp47/">the BCP 47 language tag standard</a>, language first, region second.</li>
-  <li><b>Pointing to a redirect or a non canonical URL.</b> If the target URL 301s somewhere else or is not the canonical version of that page, Google ignores the pair. Check your <a href="/http-status-codes-for-seo-explained/">HTTP status codes</a> for every hreflang target before you assume the setup works.</li>
-  <li><b>No <code>x-default</code> fallback.</b> Visitors whose language does not match any listed version land on whatever the server guesses, often the wrong country entirely.</li>
-  <li><b>Mixing methods inconsistently.</b> Declaring hreflang tags in both the sitemap and the page head with different values creates a direct conflict that search engines have to resolve on their own, usually by ignoring both.</li>
-</div>
+The fallback should be a page that works for anyone: a global home page, a "choose your country" page or a generic English version. It is not a label for your biggest market. If you have no selector page, Google says a generic language page such as `en` can do the job.
 
-<p>As Helen Pollitt, Head of SEO at Getty Images, put it in a <a href="https://www.searchenginejournal.com/ask-an-seo-what-are-the-most-common-hreflang-mistakes/556455/">Search Engine Journal interview</a>, getting hreflang tags right matters because "search engines being confused over which version of a page to show" is exactly the outcome you are trying to avoid.</p>
+Strictly, x-default is optional. In practice it is the most commonly missing piece. The [Ahrefs hreflang study](https://ahrefs.com/blog/hreflang-study) of 374,756 domains found that 56.3% of sites using hreflang had no x-default at all.
 
+## Hreflang and canonical tags together
 
-<div class="bx-section-head">
-  <span class="bx-num">06</span>
-  <h2 class="bx-h2" id="auditing-your-hreflang-setup-without-guessing">Auditing Your Hreflang Setup Without Guessing</h2>
-  <div class="bx-rule"></div>
-</div>
+Many hreflang setups break here. Every URL in a hreflang set should be the canonical version of that page, and each language version should normally canonicalize to itself.
 
-<p>You cannot eyeball every pair across a hundred pages and trust what you see. A crawler is the only realistic way to confirm every pair actually links back correctly.</p>
+The conflict is easy to create. If the UK page carries a canonical tag pointing to the US page, you are telling Google two opposite things: hreflang says "this is the UK version", while the canonical says "this page is not the real one, use the US page". Yoast's guide warns that pointing the `en-gb` page's canonical at another URL breaks the implementation.
 
-<p>Tools built for this job flag the same handful of problems every time: broken or redirected targets, missing reciprocal links, duplicate language codes pointing at more than one URL, and annotations that contradict a <a href="/meta-robots-tags-explained-2/">noindex directive</a> on the target page. Run that check after every content migration, not just once at launch, since a single URL change can quietly snap a whole cluster.</p>
+A clean setup for one cluster looks like this on the UK page:
 
-<p>It also helps to confirm your <a href="https://searchengineland.com/guide/international-seo">overall international site structure</a> before you fix individual tags, since this annotation layered on top of an inconsistent folder or subdomain structure tend to break again the next time someone reorganizes the site.</p>
+```html
+<link rel="canonical" href="https://www.example.com/en-gb/pricing/" />
+<link rel="alternate" hreflang="en-GB" href="https://www.example.com/en-gb/pricing/" />
+<link rel="alternate" hreflang="en-US" href="https://www.example.com/en-us/pricing/" />
+<link rel="alternate" hreflang="x-default" href="https://www.example.com/pricing/" />
+```
 
+The US page carries its own self canonical and the same three hreflang lines. For more worked canonical examples, see our [canonical tag implementation guide](/canonical-tag-implementation-guide/).
 
-<div class="bx-section-head">
-  <span class="bx-num">07</span>
-  <h2 class="bx-h2" id="keeping-your-hreflang-setup-healthy-long-term">Keeping Your Hreflang Setup Healthy Long Term</h2>
-  <div class="bx-rule"></div>
-</div>
+## Hreflang, redirects and URL structure
 
-<p>Hreflang tags are not a set it and forget it task. Every new locale, every page rename, and every migration is a chance to break a reciprocal link that was fine the week before.</p>
+Google's page on [managing multi-regional and multilingual sites](https://developers.google.com/search/docs/advanced/crawling/managing-multi-regional-sites) adds context that affects how hreflang behaves.
 
-<p>Build a habit of treating language clusters as a single unit. When one page in the group moves or redirects, update every other member of that cluster in the same change, not as a follow up ticket that might get skipped.</p>
+First, avoid redirecting people automatically by guessed language or location. Google says "Don't use IP analysis to adapt your content", and calls IP location analysis generally not reliable. Googlebot usually crawls from the USA and doesn't send an `Accept-Language` header, so automatic rerouting can hide your other versions from Google entirely. Let hreflang and a visible language switcher do the work instead.
 
-<p>Keep a simple reference sheet of your valid language and region codes so nobody on the team has to remember whether it is <code>pt-BR</code> or <code>br-PT</code>. Small clerical slips are the most common reason these tags fail, far more often than anything structurally complicated.</p>
+Second, every hreflang target should return a 200 status. A target that redirects or returns a 404 breaks the pair. Our guides to [HTTP status codes for SEO](/http-status-codes-for-seo-explained/) and [301 vs 302 redirects](/301-vs-302-redirects-google-ranking-signals/) cover how to check them.
 
-<div class="bx-tip">
-  <p class="bx-tip-label">Tip</p>
-  <p>Re run a full hreflang tags audit on a schedule, quarterly at minimum, and immediately after any domain or URL structure change.</p>
-</div>
+Third, your URL structure doesn't set the audience on its own. Google says a subdomain name like `en-gb` does not define who the page is for; hreflang has to state it. Google compares the options this way:
 
+| Structure | Example | Google's notes |
+|---|---|---|
+| Country domain | `example.de` | Clear geotargeting, but costly and can only target one country |
+| Subdomain | `de.example.com` | Easy to set up, but users may not see the targeting from the URL alone |
+| Subdirectory | `example.com/de/` | Easy to set up and low maintenance on one host |
+| URL parameter | `site.com?loc=de` | Not recommended |
 
-<div class="bx-faq">
-  <div class="bx-faq-item open">
-    <button class="bx-faq-q"><span class="bx-faq-num">1</span>What are hreflang tags used for?</button>
-    <div class="bx-faq-a"><p>Hreflang tags tell search engines which language and country a page targets, so the right localized version shows up for each searcher instead of search engines guessing or treating translated pages as duplicates.</p></div>
-  </div>
-  <div class="bx-faq-item open">
-    <button class="bx-faq-q"><span class="bx-faq-num">2</span>Do hreflang tags need to point both ways?</button>
-    <div class="bx-faq-a"><p>Yes. Google's documentation states that if two pages do not both point to each other, the annotation is ignored entirely. Every page in a language cluster must list every other page, and vice versa.</p></div>
-  </div>
-  <div class="bx-faq-item open">
-    <button class="bx-faq-q"><span class="bx-faq-num">3</span>What happens if I skip the x default value?</button>
-    <div class="bx-faq-a"><p>Visitors whose browser language does not match any of your listed hreflang tags get routed based on the server's own guess, which often lands them on the wrong country version. Ahrefs found over half of sites studied skip this fallback entirely.</p></div>
-  </div>
-  <div class="bx-faq-item open">
-    <button class="bx-faq-q"><span class="bx-faq-num">4</span>Should hreflang tags go in the sitemap or the page head?</button>
-    <div class="bx-faq-a"><p>Either works, Google treats them as equal. Small sites usually find HTML head tags easier to maintain, while large multilingual catalogs often prefer sitemap entries so one file can cover many pages without bloating every page's source code.</p></div>
-  </div>
-  <div class="bx-faq-item open">
-    <button class="bx-faq-q"><span class="bx-faq-num">5</span>Why do hreflang tags keep breaking after I fix them?</button>
-    <div class="bx-faq-a"><p>Usually because a related page in the cluster moved, redirected, or changed its canonical tag without every other version being updated at the same time. Treat the whole cluster as one unit whenever any page in it changes.</p></div>
-  </div>
-</div>
+## Common hreflang mistakes
 
-<div class="bx-learn">
-  <h2 id="learn-today">Learn Today</h2>
-  <div class="bx-learn-grid">
-    <div class="bx-learn-card"><span class="bx-learn-num">1</span><div><h4>Hreflang</h4><p>An HTML annotation that tells search engines the language and region a page targets.</p></div></div>
-    <div class="bx-learn-card"><span class="bx-learn-num">2</span><div><h4>X Default</h4><p>A fallback hreflang value shown when no listed language or region matches the visitor.</p></div></div>
-    <div class="bx-learn-card"><span class="bx-learn-num">3</span><div><h4>Return Tag</h4><p>The reciprocal hreflang link that a target page must send back to confirm a pairing.</p></div></div>
-    <div class="bx-learn-card"><span class="bx-learn-num">4</span><div><h4>BCP 47</h4><p>The standard combining ISO language and region codes used to format hreflang values correctly.</p></div></div>
-    <div class="bx-learn-card"><span class="bx-learn-num">5</span><div><h4>Language Cluster</h4><p>The full set of localized versions of one page that must all reference each other.</p></div></div>
-    <div class="bx-learn-card"><span class="bx-learn-num">6</span><div><h4>Canonical Conflict</h4><p>When a hreflang target is not the canonical version of a page, causing the signal to be ignored.</p></div></div>
-  </div>
-</div>
+Hreflang errors are common. The Ahrefs study found that 67% of domains using hreflang had at least one issue. A [Semrush study of 20,000 multilingual sites](https://www.semrush.com/blog/the-most-common-hreflang-mistakes-infographic/) found hreflang conflicts in the source code of 58% of them, and among sites with a conflict, 96% involved a missing self referencing tag.
 
-<div class="bx-cta">
-  <h3>Get Your International Site Speaking the Right Language to Google</h3>
-  <p>Explore more Brandella Journal guides on SEO and digital marketing.</p>
-  <div class="bx-cta-btns">
-    <a href="/">Browse All Guides</a>
-    <a class="bx-cta-outline" href="/what-is-canonical-tag/">Check Your Canonical Tags Next</a>
-  </div>
-</div>
+![How often hreflang goes wrong: 67% of sites have an issue, 56.3% miss x-default, 16.9% point to redirected or broken pages, 15.3% miss return tags](/images/infographics/ig-hreflang-tags-explained-2.webp)
 
-</div>
+These are the mistakes behind those numbers, roughly in the order Ahrefs found them:
 
-<script>
-document.querySelectorAll('.bx-faq-item').forEach(function(item){
-  var q = item.querySelector('.bx-faq-q');
-  var a = item.querySelector('.bx-faq-a');
-  a.style.maxHeight = a.scrollHeight + 'px';
-  q.addEventListener('click', function(){
-    var isOpen = item.classList.contains('open');
-    if (isOpen) {
-      item.classList.remove('open');
-      a.style.maxHeight = '0px';
-    } else {
-      item.classList.add('open');
-      a.style.maxHeight = a.scrollHeight + 'px';
-    }
-  });
-});
-</script>
+1. **No x-default.** Visitors whose language matches nothing in your set get whatever Google picks. Ahrefs counted this on 56.3% of domains.
+2. **No self reference.** Each page must list itself in its own set. Ahrefs found 18% missing it. Ahrefs quotes Google's John Mueller calling the self reference optional but good practice, so add it.
+3. **Pointing to redirected or broken pages.** 16.9% of domains in the Ahrefs study did this. Check that every target returns 200.
+4. **Missing return tags.** 15.3% of domains had one sided links, which Google ignores.
+5. **Pointing to non canonical URLs.** 8% of domains, per Ahrefs. The target should be the canonical URL, not a variant with parameters or a page that canonicalizes elsewhere.
+6. **Wrong codes.** Ahrefs found incorrect hreflang values on 4.6% of domains. Typical slips: `en-UK` instead of `en-GB`, a country code on its own, or the region before the language. Semrush's study lists underscores and reversed value order among the value errors.
+7. **One page for several languages, or several pages for one language.** Each showed up on 2.5% of domains in the Ahrefs study. Every language code should map to exactly one URL in a set.
+8. **Relative URLs.** Google's guide asks for fully qualified URLs with the protocol.
+9. **Forgetting the rest of the cluster.** Yoast lists not updating the other versions when a page is deleted or redirected. Change one page and you have to update every page that points to it.
+
+## How to check hreflang tags
+
+You can't eyeball every pair across hundreds of pages, so use a tool. The old International Targeting report in Search Console has gone: Google says [the report has been deprecated](https://support.google.com/webmasters/answer/12474899), while Google will continue to support and use hreflang tags on your pages.
+
+Options that work today:
+
+- **Site crawlers.** Semrush Site Audit and Ahrefs Site Audit both run hreflang checks across a whole site, which is the only practical way to confirm every return link.
+- **Single page testers.** Google's guide points to two third party tools: Aleyda Solis's hreflang generator and Merkle's hreflang testing tool for live pages. Yoast also mentions a Hreflang Tag Checker extension for Chrome.
+- **URL Inspection and DevTools.** Ahrefs suggests Google's URL Inspection tool and Chrome DevTools to see the tags in the rendered `<head>`, which matters when JavaScript adds them.
+
+### Hreflang tags checklist
+
+Run through this list before launch and after every migration, new locale or URL change:
+
+1. List every cluster: one row per page, one column per language or region.
+2. Confirm each URL returns 200 and is its own canonical.
+3. Check that every page lists itself and every other version.
+4. Check that every link has a return link from the other side.
+5. Validate each code: ISO 639-1 language first, optional ISO 3166-1 Alpha 2 region, no `UK` or `EU`.
+6. Add one `x-default` per cluster that points to a selector or generic page.
+7. Use absolute URLs with `https://`.
+8. Use one method only (head, header or sitemap).
+9. Remove automatic IP or language redirects and offer a visible switcher.
+10. Crawl the site with an hreflang checker and fix every one sided pair.
+11. Set the HTML `lang` attribute to match the page language.
+
+## Hreflang for Bing and other search engines
+
+Hreflang is mainly a Google signal. Bing treats it as a weak one: Fabrice Canel of Microsoft Bing said in 2020 that [hreflang is a far weaker signal than content-language at Bing](https://www.seroundtable.com/bing-hreflang-weak-signal-30099.html). Ahrefs adds that Yandex uses hreflang, while Baidu doesn't and relies on the content-language attribute.
+
+So if Bing traffic matters to you, also set the page language clearly, for example with the HTML `lang` attribute. Ahrefs notes that Google ignores `lang` but other search engines and browsers use it, so keep it consistent with your hreflang values.
+
+## FAQ about hreflang tags
+
+### What are hreflang tags used for?
+
+They tell search engines which language and region each version of a page is meant for, so Google can show the right version to each searcher. They are needed when you have translated pages or same language pages for different countries.
+
+### Do hreflang tags need to point both ways?
+
+Yes. Google says that if two pages don't both point to each other, the tags will be ignored. Every page in a cluster has to list every other page and itself.
+
+### What is x-default in hreflang?
+
+`x-default` is the fallback version Google uses when no other language or region in your set matches the user's browser setting. It usually points to a language selector or a global home page.
+
+### Is it en-UK or en-GB in hreflang?
+
+Use `en-GB`. `UK` is a reserved code, and Google ignores reserved region codes in hreflang annotations. Region codes must come from ISO 3166-1 Alpha 2.
+
+### Should hreflang go in the sitemap or the HTML head?
+
+Either works, because Google treats the HTML head, HTTP headers and XML sitemaps as equivalent. Small sites usually find head tags easier to manage, while large multilingual sites often prefer the sitemap.
+
+### Are hreflang tags still used by Google?
+
+Yes. When Google retired the International Targeting report in Search Console, it said it will continue to support and use hreflang tags on your pages. Its hreflang documentation was last updated in September 2026.
+
+### Can hreflang point to pages on another domain?
+
+Yes. Google says alternate versions don't need to be on the same domain, so `example.de` and `example.com/en/` can sit in one set, as long as both pages link to each other.

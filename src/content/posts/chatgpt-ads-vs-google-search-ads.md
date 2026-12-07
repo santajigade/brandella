@@ -1,36 +1,261 @@
 ---
-title: "ChatGPT Ads vs Google Search Ads: Should Marketing Leaders Invest in 2026?"
+title: "ChatGPT Ads vs Google Search Ads: 2026 Comparison Guide"
 slug: "chatgpt-ads-vs-google-search-ads"
 date: "2026-02-12T03:28:28"
-updated: "2026-08-09T08:31:50"
+updated: "2026-12-07T08:46:22+05:30"
 author: "santajigade"
 categories: ["paid-media", "ppc-strategy"]
 primaryCategory: "paid-media"
 tags: ["AI advertising", "ChatGPT ads", "Digital Marketing Strategy", "Google search ads"]
-description: "Should marketing leaders invest in ChatGPT ads? A simple comparison of ChatGPT ads vs Google Search ads, reach, targeting, cost and strategy insights."
+description: "ChatGPT ads vs Google Search ads in 2026: who sees each, targeting, bidding, costs, early performance data and a simple plan to test both."
 focusKeyword: "ChatGPT ads"
 takeaways:
-  - "ChatGPT ads will appear at the bottom of answers, labeled 'Sponsored', and only Free and Go users will see them, not users under 18."
-  - "Google has around 5 billion users, about 5 trillion searches per year, an average CTR of about 3.17% and a conversion rate around 7.5%."
-  - "ChatGPT has around 803 to 858 million unique users and 5.1 to 5.5 billion monthly visits, but its reachable ad audience is smaller."
-  - "Advertisers cannot access private conversation data, and it is still unclear whether ChatGPT will offer keyword bidding, intent categories or audience layers."
-  - "Consumer brands may benefit from early testing with small budgets, while B2B brands should be cautious because many decision-makers use paid plans."
+  - "ChatGPT ads appear below answers, labeled Sponsored, and only Free and Go users aged 18 or over see them."
+  - "Google matches ads to keywords. ChatGPT matches ads to the conversation and has no exact match keyword buying."
+  - "In one study of 102 websites, paid search earned $2.45 per session against $0.89 for ChatGPT ads."
+  - "From November 9, 2026, new ChatGPT campaigns use Target CPA or Target CPC, and Max Bid and Max CPC retire on January 1, 2027."
+  - "Keep Google Search for existing demand and test ChatGPT ads with a small, tracked budget on comparison and research topics."
 image: "/wp-content/uploads/2026/02/ChatGPT-Ads.jpg"
 imageAlt: "ChatGPT Ads"
-words: 1094
+words: 2623
 views: 343
-format: "html"
+kind: "guide"
+format: "md"
 ---
-<h2 data-start="918" data-end="986" id="chatgpt-ads-vs-google-search-ads-should-marketing-leaders-invest">ChatGPT Ads vs Google Search Ads: Should Marketing Leaders Invest?</h2><p data-start="988" data-end="1013">Let me ask you something.</p><p data-start="988" data-end="1013"><span style="letter-spacing: 0px;"> </span></p><p data-start="988" data-end="1013"><span style="letter-spacing: 0px;">If you are a marketing leader today, should you start paying attention to ChatGPT ads?</span></p><p data-start="1103" data-end="1156">The answer is not simple. But it is very interesting.</p><p data-start="1103" data-end="1156"> </p><p data-start="1158" data-end="1387">ChatGPT has announced that it will soon offer <a href="/category/paid-media/" target="_blank" rel="noopener">advertising </a>opportunities inside the platform. Naturally, marketers are curious. Some are excited. Some are confused. And some are wondering whether this is just another shiny object.</p><p data-start="1158" data-end="1387"> </p><p data-start="1389" data-end="1466">So let us talk like we do in a client meeting.</p>
-<h2 data-start="1473" data-end="1504" id="first-what-are-chatgpt-ads">First, What Are ChatGPT Ads?</h2><p data-start="1506" data-end="1563">ChatGPT ads will appear at the bottom of chatbot answers.</p><p data-start="1506" data-end="1563"> </p><p data-start="1565" data-end="1633">They will be clearly labeled as “Sponsored.” That part is important.</p><p data-start="1565" data-end="1633"> </p><p data-start="1635" data-end="1737">But here is something you must understand clearly: <a href="https://chatgpt.com/" target="_blank" rel="noopener">ChatGPT </a>ads will only be shown to Free and Go users.</p><p data-start="1635" data-end="1737"> </p><p data-start="1739" data-end="1831">If someone is using Plus, Pro, Business, or Enterprise plans, they will not see ChatGPT ads.</p><p data-start="1833" data-end="1870">Users under 18 will also not see ads.</p><p data-start="1833" data-end="1870"> </p><p data-start="1872" data-end="1923">That immediately reduces the available ad audience.</p><p data-start="1872" data-end="1923"> </p><p data-start="1925" data-end="1954">Now compare that with Google.</p>
-<h2 data-start="1961" data-end="1990" id="how-google-search-ads-work">How Google Search Ads Work</h2><p data-start="1992" data-end="2046">Google Search ads appear at the top of search results.</p><p data-start="1992" data-end="2046"> </p><p data-start="2048" data-end="2161">People are used to seeing ads there. They expect links. They expect options. They expect redirection to websites.</p><p data-start="2048" data-end="2161"> </p><p data-start="2163" data-end="2264">Google does not force ads where they don’t make sense. But when a keyword is commercial, ads show up.</p><p data-start="2163" data-end="2264"> </p><p data-start="2266" data-end="2292">Google also provides data.</p><p data-start="2266" data-end="2292"> </p><p data-start="2294" data-end="2426">You can see keyword volume. You can see competitiveness. You can estimate cost. You can calculate expected CTR and conversion rates.</p><p data-start="2294" data-end="2426"> </p><p data-start="2428" data-end="2478">That transparency gives marketing leaders control.</p><p data-start="2428" data-end="2478"> </p><p data-start="2480" data-end="2515">Now let’s compare the two directly.</p>
-<h2 data-start="2522" data-end="2545" id="placement-difference">Placement Difference</h2><p data-start="2547" data-end="2609">Google Search ads appear at the top of most relevant searches.</p><p data-start="2547" data-end="2609"> </p><p data-start="2611" data-end="2657">ChatGPT ads appear at the bottom of an answer.</p><p data-start="2611" data-end="2657"> </p><p data-start="2659" data-end="2709">That may sound like a small detail. But it is not.</p><p data-start="2659" data-end="2709"> </p><p data-start="2711" data-end="2780">In Google, users are searching with the intention to explore options.</p><p data-start="2711" data-end="2780"> </p><p data-start="2782" data-end="2826">In ChatGPT, users are asking for resolution.</p><p data-start="2782" data-end="2826"> </p><p data-start="2828" data-end="2894">They want answers inside the conversation. Not necessarily a link.</p><p data-start="2828" data-end="2894"> </p><p data-start="2896" data-end="2929">That changes behavior completely.</p><p data-start="2896" data-end="2929"> </p><p data-start="2931" data-end="3008">So the performance of ChatGPT ads may not follow traditional search patterns.</p>
-<h2 data-start="3015" data-end="3043" id="audience-reach-comparison">Audience Reach Comparison</h2><p data-start="3045" data-end="3064">Let’s talk numbers.</p><p data-start="3045" data-end="3064"> </p><p data-start="3066" data-end="3073">Google:</p><ul data-start="3074" data-end="3215"><li data-start="3074" data-end="3108"><p data-start="3076" data-end="3108">Around 5 billion users globally.</p></li><li data-start="3109" data-end="3147"><p data-start="3111" data-end="3147">Around 5 trillion searches per year.</p></li><li data-start="3148" data-end="3175"><p data-start="3150" data-end="3175">Average CTR: about 3.17%.</p></li><li data-start="3176" data-end="3215"><p data-start="3178" data-end="3215">Average conversion rate: around 7.5%.</p></li></ul><p data-start="3217" data-end="3245">That is a massive ecosystem.</p><p data-start="3217" data-end="3245"> </p><p data-start="3247" data-end="3259">Now ChatGPT:</p><ul data-start="3260" data-end="3347"><li data-start="3260" data-end="3301"><p data-start="3262" data-end="3301">Around 803 to 858 million unique users.</p></li><li data-start="3302" data-end="3347"><p data-start="3304" data-end="3347">Around 5.1 to 5.5 billion visits per month.</p></li></ul><p data-start="3349" data-end="3384">Impressive growth. Very impressive.</p><p data-start="3386" data-end="3439">But remember: ChatGPT ads are not shown to all users.</p><p data-start="3441" data-end="3464">Only Free and Go tiers.</p><p data-start="3441" data-end="3464"> </p><p data-start="3466" data-end="3552">So your actual reachable audience for ChatGPT ads is smaller than the total user base.</p><p data-start="3466" data-end="3552"> </p><p data-start="3554" data-end="3592">That is a key strategic consideration.</p>
-<h2 data-start="3599" data-end="3636" id="user-expectation-is-very-different">User Expectation Is Very Different</h2><p data-start="3638" data-end="3698">This is where most marketers are not thinking deeply enough.</p><p data-start="3638" data-end="3698"> </p><p data-start="3700" data-end="3726">Google is built for links. <span style="letter-spacing: 0px;">ChatGPT is built for answers.</span></p><p data-start="3728" data-end="3757"> </p><p data-start="3759" data-end="3816">When someone searches on Google, they are ready to click.</p><p data-start="3759" data-end="3816"> </p><p data-start="3818" data-end="3904">When someone asks ChatGPT, they often want the final solution inside the conversation.</p><p data-start="3818" data-end="3904"> </p><p data-start="3906" data-end="3925">So the question is:</p><p data-start="3927" data-end="3971">Will ChatGPT ads feel helpful or disruptive?</p><p data-start="3927" data-end="3971"> </p><p data-start="3973" data-end="3991">We don’t know yet. <span style="letter-spacing: 0px;">But user behavior matters more than platform hype.</span></p>
-<h2 data-start="4050" data-end="4089" id="targeting-and-data-the-big-question">Targeting and Data: The Big Question</h2><p data-start="4091" data-end="4136">Now let’s talk about the most important part.</p><p data-start="4138" data-end="4148">Targeting.</p><p data-start="4138" data-end="4148"> </p><p data-start="4150" data-end="4180">Google gives you keyword data.</p><p data-start="4182" data-end="4333">You can analyze search volume.<br />You can analyze competition.<br />You can refine audience segments.<br />You can run A/B tests.<br />You can track conversions clearly.</p><p data-start="4182" data-end="4333"> </p><p data-start="4335" data-end="4385">With ChatGPT ads, things are less clear right now.</p><p data-start="4387" data-end="4547">We know that conversations are private.<br />Advertisers cannot access personal conversation data.<br />Ad placement is described as “based on your current conversation.”</p><p data-start="4387" data-end="4547"> </p><p data-start="4549" data-end="4601">But how exactly will businesses influence targeting?</p><p data-start="4603" data-end="4697">Will there be keyword bidding?<br />Will there be intent categories?<br />Will there be audience layers?</p><p data-start="4603" data-end="4697"> </p><p data-start="4699" data-end="4742">At this moment, we don’t have full clarity.</p><p data-start="4699" data-end="4742"> </p><p data-start="4744" data-end="4797">For marketing leaders, that uncertainty is important.</p><p data-start="4744" data-end="4797"> </p><p data-start="4799" data-end="4872">Without strong targeting data, it becomes difficult to scale confidently.</p>
-<h2 data-start="4879" data-end="4915" id="is-there-a-first-mover-advantage">Is There a First-Mover Advantage?</h2><p data-start="4917" data-end="4931">Yes, possibly.</p><p data-start="4917" data-end="4931"> </p><p data-start="4933" data-end="5003">Whenever a new ad platform launches, early adopters sometimes benefit.</p><p data-start="4933" data-end="5003"> </p><p data-start="5005" data-end="5054">Lower competition.<br />Lower cost.<br />Higher visibility.</p><p data-start="5005" data-end="5054"> </p><p data-start="5056" data-end="5141">So testing ChatGPT ads early could give you insights before your competitors move in.</p><p data-start="5056" data-end="5141"> </p><p data-start="5143" data-end="5197">But testing is different from shifting budget heavily.</p><p data-start="5143" data-end="5197"> </p><p data-start="5199" data-end="5252">Smart marketing leaders test with controlled budgets.</p><p data-start="5254" data-end="5296">They measure.<br />They compare.<br />They optimize.</p><p data-start="5298" data-end="5316">They don’t gamble.</p>
-<h2 data-start="5323" data-end="5353" id="is-there-enough-icp-volume">Is There Enough ICP Volume?</h2><p data-start="5355" data-end="5380">Another serious question.</p><p data-start="5355" data-end="5380"> </p><p data-start="5382" data-end="5464">Does your Ideal Customer Profile (ICP) actually spend time on the Free or Go tier?</p><p data-start="5382" data-end="5464"> </p><p data-start="5466" data-end="5554">If you are targeting consumers, especially younger audiences, ChatGPT ads may work well.</p><p data-start="5556" data-end="5690">But if you are targeting decision-makers, CXOs, enterprise buyers many of them are already paying for Plus, Team, or Business plans.</p><p data-start="5556" data-end="5690"> </p><p data-start="5692" data-end="5729">Those users will not see ChatGPT ads.</p><p data-start="5692" data-end="5729"> </p><p data-start="5731" data-end="5806">So B2B marketers must think carefully before allocating significant budget.</p><p data-start="5731" data-end="5806"> </p><p data-start="5808" data-end="5873">ChatGPT ads might be more suitable initially for consumer brands.</p>
-<h2 data-start="5880" data-end="5927" id="will-chatgpt-ads-perform-better-than-google">Will ChatGPT Ads Perform Better Than Google?</h2><p data-start="5929" data-end="5953">Right now, nobody knows.</p><p data-start="5929" data-end="5953"> </p><p data-start="5955" data-end="6046">Google has decades of behavioral data.</p><p data-start="5955" data-end="6046"><br />Proven CTR benchmarks.</p><p data-start="5955" data-end="6046"><br />Proven conversion frameworks.</p><p data-start="5955" data-end="6046"> </p><p data-start="6048" data-end="6068">ChatGPT ads are new.</p><p data-start="6070" data-end="6088">We don’t yet know:</p><ul data-start="6089" data-end="6232"><li data-start="6089" data-end="6112"><p data-start="6091" data-end="6112">What the CTR will be.</p></li><li data-start="6113" data-end="6148"><p data-start="6115" data-end="6148">What the conversion rate will be.</p></li><li data-start="6149" data-end="6183"><p data-start="6151" data-end="6183">What the cost per click will be.</p></li><li data-start="6184" data-end="6232"><p data-start="6186" data-end="6232">What the ad format flexibility will look like.</p></li></ul><p data-start="6234" data-end="6314">Until real campaign data is available, any strong conclusion would be guesswork.</p>
-<h2 data-start="6321" data-end="6350" id="organic-vs-paid-on-chatgpt">Organic vs Paid on ChatGPT</h2><p data-start="6352" data-end="6389">Now here is something very important.</p><p data-start="6352" data-end="6389"> </p><p data-start="6391" data-end="6483">Should you pay for ChatGPT ads?</p><p data-start="6391" data-end="6483"><br />Or should you focus on showing up organically in AI answers?</p><p data-start="6391" data-end="6483"> </p><p data-start="6485" data-end="6519">This is similar to early SEO days.</p><p data-start="6485" data-end="6519"> </p><p data-start="6521" data-end="6628">If your brand appears naturally in ChatGPT responses, that may build deeper trust than a sponsored message.</p><p data-start="6521" data-end="6628"> </p><p data-start="6630" data-end="6689">Organic AI visibility might become the new SEO battlefield. <span style="letter-spacing: 0px;">So marketing leaders must think in two directions:</span></p><ol data-start="6743" data-end="6824"><li data-start="6743" data-end="6780"><p data-start="6746" data-end="6780">Testing ChatGPT ads strategically.</p></li><li data-start="6781" data-end="6824"><p data-start="6784" data-end="6824">Investing in organic AI discoverability.</p></li></ol><p data-start="6826" data-end="6873">The second one might offer long-term advantage.</p>
-<h2 data-start="6880" data-end="6923" id="our-honest-view-as-a-marketing-strategist">Our Honest View as a Marketing Strategist</h2><p data-start="6925" data-end="6977">If I were advising a client today, I would say this: <span style="letter-spacing: 0px;">Don’t ignore ChatGPT ads.</span></p><p data-start="7006" data-end="7033">But don’t overreact either.</p><p data-start="7006" data-end="7033"> </p><p data-start="7035" data-end="7157">Allocate a small experimental budget.</p><p data-start="7035" data-end="7157"><br />Track performance carefully.</p><p data-start="7035" data-end="7157"><br />Compare against Google Search ads.</p><p data-start="7035" data-end="7157"><br />Study user behavior.</p><p data-start="7035" data-end="7157"> </p><p data-start="7159" data-end="7211">And most importantly, build strong organic presence.</p><p data-start="7159" data-end="7211"> </p><p data-start="7213" data-end="7291">Because in AI-driven environments, credibility matters more than interruption.</p>
-<div class="text-base my-auto mx-auto [--thread-content-margin:--spacing(4)] @w-sm/main:[--thread-content-margin:--spacing(6)] @w-lg/main:[--thread-content-margin:--spacing(16)] px-(--thread-content-margin)"><div class="[--thread-content-max-width:40rem] @w-lg/main:[--thread-content-max-width:48rem] mx-auto max-w-(--thread-content-max-width) flex-1 group/turn-messages focus-visible:outline-hidden relative flex w-full min-w-0 flex-col agent-turn" tabindex="-1"><div class="flex max-w-full flex-col grow"><div class="min-h-8 text-message relative flex w-full flex-col items-end gap-2 text-start break-words whitespace-normal [.text-message+&amp;]:mt-1" dir="auto" data-message-author-role="assistant" data-message-id="609701e2-f197-4154-ab44-a1c926a6c84b" data-message-model-slug="gpt-5-2"><div class="flex w-full flex-col gap-1 empty:hidden first:pt-[1px]"><div class="markdown prose dark:prose-invert w-full wrap-break-word light markdown-new-styling"><h2 data-start="7317" data-end="7360" id="takeaway">Takeaway:</h2><p data-start="7317" data-end="7360">ChatGPT ads are not just another ad format.</p><p data-start="7317" data-end="7360"> </p><p data-start="7317" data-end="7360">They represent a shift in how advertising fits inside conversations.</p><p data-start="7317" data-end="7360"> </p><p data-start="7432" data-end="7514">Google ads extend search behavior. ChatGPT ads interrupt or complement AI answers.</p><p data-start="7432" data-end="7514"> </p><p data-start="7516" data-end="7543">That difference is massive.</p><p data-start="7516" data-end="7543"> </p><p data-start="7545" data-end="7617">For consumer brands, ChatGPT ads may offer exciting early opportunities.</p><p data-start="7545" data-end="7617"> </p><p data-start="7619" data-end="7694">For B2B brands, especially targeting enterprise buyers, caution is advised.</p><p data-start="7619" data-end="7694"> </p><p data-start="7696" data-end="7749">As marketing leaders, our job is not to chase trends.</p><p data-start="7696" data-end="7749"> </p><p data-start="7751" data-end="7828">Our job is to test intelligently, measure honestly, and invest strategically.</p><p data-start="7751" data-end="7828"> </p><p data-start="7830" data-end="7868">So yes — pay attention to ChatGPT ads.</p><p data-start="7830" data-end="7868"> </p><p data-start="7870" data-end="7915">But make decisions with data, not excitement.</p><p data-start="7870" data-end="7915"> </p><p data-start="7917" data-end="8026">The next 12 months will tell us whether ChatGPT ads become a major advertising channel or a niche experiment.</p><p data-start="7917" data-end="8026"> </p><p data-start="8028" data-end="8109" data-is-last-node="" data-is-only-node="">Until then, stay curious. Stay analytical. And don’t stop doing the organic work.</p></div></div></div></div><div class="z-0 flex min-h-[46px] justify-start"> </div></div></div>
+
+ChatGPT ads and Google Search ads both run on auctions, but they reach people at different moments. Google shows ads to someone typing a search, matched to their keywords. ChatGPT shows ads below an answer, matched to the conversation, and only to Free and Go users.
+
+The short answer for 2026: **keep Google Search ads as your main channel for people who already know what they want, and treat ChatGPT ads as a tracked test.** The early data shows paid search still earns more per visit, but some advertisers report cheaper clicks and many new visitors from ChatGPT.
+
+This guide compares the two platforms on placement, audience, targeting, bidding, creative, measurement and cost, using OpenAI's and Google's own help pages and the first independent studies. It updates our February 2026 article, written before ChatGPT ads launched.
+
+## ChatGPT ads vs Google Search ads: the quick comparison
+
+| | Google Search ads | ChatGPT ads |
+|---|---|---|
+| Where the ad shows | On Google Search results (and now in AI Mode) | Below a ChatGPT answer, labeled Sponsored |
+| What triggers it | Keywords plus search context | The conversation's context and intent |
+| Who sees it | People searching on Google | Free and Go users, not accounts under 18 |
+| Keyword buying | Yes | No exact match keywords; up to 2,000 context hints per ad group |
+| Ad creative | Up to 15 headlines and 4 descriptions | One unit: name, favicon, title, copy, image, landing page |
+| Bidding | Ad Rank from bid, quality, assets and context | Target CPA or Target CPC, billed per click or per impression |
+| Reporting | Mature conversion tracking | Impressions, clicks, spend, CTR, CPC, CPM, conversions |
+
+![Comparison of ChatGPT ads and Google Search ads by matching, audience, creative, bidding and targeting](/images/infographics/ig-chatgpt-ads-vs-google-search-ads-1.webp)
+
+The rest of this guide explains each row and what it means for your budget.
+
+## What are ChatGPT ads?
+
+ChatGPT ads are paid placements inside ChatGPT. According to [OpenAI's help page about ads in ChatGPT](https://help.openai.com/en/articles/20001047-about-ads-in-chatgpt), they appear below the end of a response, visually separated from it and labeled as sponsored. The test started in the US on February 9, 2026 and is expanding country by country.
+
+An ad unit can show one item or several, including products from more than one advertiser. Each ad carries an advertiser name, favicon, title, description, landing page and image.
+
+### Who sees ChatGPT ads
+
+This is the row most marketers underestimate. Ads may appear only for users on the Free and Go plans. Plus, Pro, Business, Enterprise and Edu accounts see no ads, and neither do accounts identified as under 18.
+
+There are more limits:
+
+- Temporary Chats show no ads.
+- There were no ads in the ChatGPT Atlas browser during the test.
+- Personalized ads were not initially available in the EEA or Switzerland.
+- Free users can switch to an Ads-Free option, but they get fewer messages and less tool access in return.
+
+So the audience you can buy is a slice of ChatGPT's users, not all of them.
+
+### How ChatGPT picks which ad to show
+
+OpenAI says it selects ads using the context and intent of the current conversation, the ad's landing page, title and copy, the advertiser's context hints and targeting, and, if personalization is on, signals from the user's wider ChatGPT use. Ranking considers relevance and advertiser bids.
+
+Ads are kept away from sensitive topics such as personal health, mental health and politics, and political advertising is not allowed. OpenAI also says ads do not influence ChatGPT's answers and advertisers cannot shape or rank responses.
+
+### What advertisers get, and what they don't
+
+Advertisers never receive chats, chat history, memories, names, emails, precise location, IP addresses or sensitive information. They get aggregated reporting such as views and clicks. If a user messages an advertiser through an ad, the advertiser sees only those messages.
+
+## How Google Search ads work
+
+Google Search ads show on Google's results pages for keywords you bid on. Google runs a separate auction for every search. [Google's explanation of the auction](https://support.google.com/google-ads/answer/6366577) lists six factors that decide which ads show and in what order:
+
+1. Your bid, the most you will pay per click (you often pay less).
+2. Ad and landing page quality, summarized in Quality Score.
+3. The expected impact of assets and formats such as phone numbers and extra links.
+4. Ad Rank thresholds, the minimum quality to show in a position.
+5. The context of the search: terms, location, device, time and other results on the page.
+6. Auction competitiveness between ads with similar Ad Rank.
+
+This means a lower bid can still win a higher position if the keywords, ads and assets are more relevant. It also means you control a lot: keywords, match types, [negative keywords](/google-ads-negative-keywords/), ad copy and landing pages.
+
+Google is not standing still. It now also shows ads in AI Mode, its conversational search, and is rolling them out to more countries. Our report on [Google AI Mode ads expanding to 10 countries](/google-ai-mode-ads-multiturn-expansion/) covers that change.
+
+## Difference 1: search intent vs conversation intent
+
+On Google, people search to find options. They expect a list of links, and ads in that list feel normal. When a keyword is commercial, ads show up.
+
+On ChatGPT, people ask for a resolution. They often want the answer inside the conversation, not a link. The ad sits below that answer.
+
+That changes behavior. One executive quoted by Search Engine Journal said ChatGPT ads are "priced like search, but seem to behave like paid social." Plan your test with that in mind: judge ChatGPT ads more like a discovery channel than a demand capture channel.
+
+## Difference 2: audience and reach
+
+Google Search is a huge, mature market. Alphabet reported $63.35 billion in Search and other revenue for Q3 2026, up 12%, according to [Search Engine Journal's analysis of the early ChatGPT ads data](https://www.searchenginejournal.com/chatgpt-ads-vs-google-search-ads-early-data/597125/).
+
+ChatGPT ads are growing fast from a small base. The same report says ChatGPT Ads launched in February, reached a $1 billion annualized run rate by August 31, and passed 100,000 advertisers by October 21.
+
+Reach also depends on who your buyer is:
+
+- **Consumer brands**, especially those selling to younger audiences, may find many buyers on the Free and Go tiers.
+- **B2B brands** targeting decision makers should be careful. Many of those people use paid plans like Plus, Business or Enterprise, and those users never see ads.
+
+Before you spend, ask a simple question: does your ideal customer actually use the free version of ChatGPT?
+
+## Difference 3: targeting and keywords
+
+This is the biggest practical gap. Google lets you choose the exact searches you appear for. ChatGPT does not sell keywords.
+
+[OpenAI's campaign targeting documentation](https://developers.openai.com/ads/campaign-targeting.md) lists what you can control:
+
+| Targeting option | Google Search ads | ChatGPT ads |
+|---|---|---|
+| Keywords | Yes, with match types | No. Context hints (up to 2,000 per ad group) guide matching but are not exact match keywords |
+| Location | Yes | Yes, by country or location ID, up to 2,500 IDs to include or exclude |
+| Platform or device | Yes | iOS app, Android app or web |
+| Customer lists | Yes | Custom audiences of at least 25,000 matched users to include; exclusions have no minimum |
+| Negative terms | Negative keywords | Negative Phrases, only for qualifying advertisers |
+
+Custom audiences can use email, phone or GAID identifiers. If someone is in both an inclusion and an exclusion audience, the exclusion wins.
+
+For marketers used to Google, the lesson is simple. With ChatGPT you describe the topics you fit, and the system decides which conversations match. You give up precision in exchange for reaching people earlier in their research.
+
+## Difference 4: bidding and what you pay
+
+Both platforms use auctions, but the controls differ.
+
+On Google, your bid is one of six inputs to Ad Rank, and what you actually pay per click is often less than your bid.
+
+On ChatGPT, OpenAI's [guide to bidding strategies and pricing in ChatGPT Ads](https://help.openai.com/en/articles/20001634) says the final winning auction bid sets the price you pay. Billing is by clicks or impressions, depending on the campaign's billing setting. The strategies are:
+
+- **Intelligent bidding** (formerly Maximize Results): adjusts bids toward your goal within budget, with no target needed.
+- **Target CPA**: the average you want to pay per conversion, for conversion campaigns.
+- **Target CPC**: the average you want to pay per click, for click campaigns.
+
+From November 9, 2026, Target CPA and Target CPC are available for new campaigns. The older Max Bid and Max CPC controls retire for existing campaigns on January 1, 2027. We explain the switch in detail in [ChatGPT Ads Target CPA and Target CPC](/chatgpt-ads-target-cpa-target-cpc/).
+
+OpenAI warns that a target is not a fixed price, and that setting it below your recent actual cost may restrict delivery. Its own example: if you spent $400 for 10 purchases, your actual CPA is $40, so a $20 target does not mean you can get half the cost.
+
+### How much do ChatGPT ads cost?
+
+There is no fixed price. OpenAI's suggested starting maximum CPC has been $3 to $5. Real numbers from early tests vary widely, as the next section shows.
+
+## Difference 5: creative and ad formats
+
+Google responsive search ads give you room to test. [Google's help page on responsive search ads](https://support.google.com/google-ads/answer/7684791?hl=en) allows up to 15 headlines of 30 characters and up to 4 descriptions of 90 characters. Google mixes them into combinations and learns which perform best.
+
+ChatGPT gives you one ad unit with a name, favicon, title, copy, image and landing page. That makes the landing page and the image more important, and leaves fewer variations to test.
+
+OpenAI is adding formats. Visual ads now appear for some users while images are being generated, as covered in our article on [ChatGPT visual ads during image generation](/chatgpt-visual-ads-image-generation/).
+
+## Difference 6: measurement and reporting
+
+Google has years of conversion tracking, attribution and benchmarks behind it.
+
+ChatGPT's Ads Manager reports impressions, clicks, spend, CTR, average CPC, average CPM and conversions. You can add UTM parameters to landing page URLs. Impressions, clicks and CTR refresh about every 15 minutes, while spend can lag 7 to 8 hours. OpenAI has since added reach and frequency reporting, which we covered in [ChatGPT Ads reach and frequency metrics](/chatgpt-ads-reach-frequency-metrics/).
+
+Because both platforms report in their own way, use one tracking rule for both. Tag every landing page link with UTMs so your analytics tool compares them on equal terms:
+
+```text
+Google Search ad:
+https://example.com/pricing/?utm_source=google&utm_medium=cpc&utm_campaign=crm_comparison
+
+ChatGPT ad:
+https://example.com/pricing/?utm_source=chatgpt&utm_medium=cpc&utm_campaign=crm_comparison
+```
+
+Then compare qualified leads and revenue, not clicks.
+
+## Early performance data: ChatGPT ads vs Google Search ads
+
+The first independent numbers arrived in late 2026. Search Engine Journal summarized a working paper by Kaiser and Schulze covering 102 websites over 60 weeks, with US ChatGPT ad sessions spanning up to 28 weeks.
+
+![Early data showing paid search revenue per session of $2.45 against $0.89 for ChatGPT ads](/images/infographics/ig-chatgpt-ads-vs-google-search-ads-2.webp)
+
+| Metric (Kaiser and Schulze paper) | Paid search | ChatGPT ads |
+|---|---|---|
+| Revenue per session | $2.45 | $0.89 |
+| Transactions per session | 1.17% | 0.37% |
+| Return per ad dollar | $3.40 | $0.52 |
+
+Of 87 advertisers using both channels in US traffic, 84 earned less revenue per session on ChatGPT. The per dollar figures depend on click prices: the ChatGPT CPC of $1.72 came from one agency account, while the search figure used a median CPC of $0.72 from 16 accounts. The data came from Grips Intelligence, where one author is a scientific advisor; the authors say Grips played no role in the research.
+
+Case studies, which are not peer reviewed, tell a more mixed story:
+
+| Advertiser | ChatGPT ads | Google Search ads |
+|---|---|---|
+| StubGroup (B2B, 30 days) | CPC $0.76, cost per lead $92.21, conversion rate 0.8% | CPC $10.46, cost per lead $157.57, conversion rate 6.64% |
+| Workshop Digital ($2,319 on ChatGPT) | CPC $3.14, CTR 1.1%, zero qualified leads | CPC $6.76, CTR 5.2%, two qualified leads |
+| Brafton ($1,524.11, 263 clicks) | One form submission | Not reported |
+| Jotform (OpenAI customer story) | Cost per signup about 30% lower than paid search | Benchmark |
+
+The pattern: clicks on ChatGPT can be cheaper, but each visit converts less often. Whether that works for you depends on your margins and how you value new customers.
+
+## When to use which: a decision checklist
+
+| Your situation | Best fit |
+|---|---|
+| People already search for your product by name or category | Google Search ads |
+| You sell to consumers who research before buying | Test ChatGPT ads alongside Google |
+| You sell B2B to senior buyers on paid AI plans | Google first, ChatGPT only as a small test |
+| You need predictable leads this quarter | Google Search ads |
+| You want to reach people before they search | ChatGPT ads test |
+| Your product is in health, finance or politics | Check ChatGPT's restricted topics first |
+
+### A simple 6 step plan to test ChatGPT ads
+
+1. **Check the audience.** Confirm your buyers use the Free or Go plan and that ads run in your country.
+2. **Pick comparison and research topics.** These suit conversation matching better than brand searches.
+3. **Set a fixed test budget** taken from experiments, not from your working Google campaigns.
+4. **Use the same UTMs and conversion goals** on both channels.
+5. **Start with a realistic target** based on your recent actual CPC or CPA, not a wish.
+6. **Judge on qualified leads and revenue** after enough clicks to mean something, then move budget to the winner.
+
+## Common mistakes when comparing ChatGPT ads and Google ads
+
+- **Moving budget out of working search campaigns.** Test with extra budget. Do not starve the channel that already brings sales.
+- **Judging by CPC alone.** A cheaper click that rarely converts can cost more per sale, as the early data shows.
+- **Expecting keyword control.** ChatGPT has no exact match keywords. Context hints guide matching but do not guarantee delivery.
+- **Ignoring who sees the ads.** Paid plan users and under 18 accounts never see them, which shrinks B2B reach.
+- **Setting a Target CPA far below reality.** OpenAI says this may restrict delivery.
+- **Forgetting organic AI visibility.** Being cited in AI answers can build more trust than a sponsored slot. See our guide on [how to increase AI search citations](/how-to-increase-ai-search-citations/).
+
+## Paid vs organic visibility in ChatGPT
+
+You cannot pay to appear inside ChatGPT's answers. Ads sit below the answer and OpenAI says they do not influence it.
+
+That leaves marketing leaders with two jobs: test ChatGPT ads with a controlled budget, and keep building organic presence so your brand appears in the answers themselves. The second may give the longer lasting advantage, much like SEO did in the early days of search.
+
+## FAQ about ChatGPT ads vs Google Search ads
+
+### Are ChatGPT ads better than Google ads?
+
+Not on early evidence. In the Kaiser and Schulze study, paid search earned $2.45 per session against $0.89 for ChatGPT ads, and 84 of 87 advertisers using both earned less per session on ChatGPT. Some case studies found cheaper clicks or leads on ChatGPT, so test before deciding.
+
+### How much do ChatGPT ads cost?
+
+There is no fixed price. You pay what the winning auction bid sets, billed per click or per impression. OpenAI has suggested starting at a maximum CPC of $3 to $5, and new campaigns now use Target CPA or Target CPC.
+
+### Who sees ads in ChatGPT?
+
+Only users on the Free and Go plans. Plus, Pro, Business, Enterprise and Edu users see no ads, and neither do accounts identified as under 18.
+
+### Can you target keywords with ChatGPT ads?
+
+No. ChatGPT ads match the conversation's context. You can add up to 2,000 context hints per ad group, but they are not exact match keywords. You can target location, platform and custom audiences of at least 25,000 matched users.
+
+### Do advertisers see my ChatGPT conversations?
+
+No. OpenAI says advertisers never receive chats, chat history, memories, names, emails, precise location or IP addresses. They get aggregated reporting such as views and clicks.
+
+### Will ChatGPT ads replace Google Search ads?
+
+Not yet. Google's Search revenue grew 12% to $63.35 billion in Q3 2026. A Bank of America survey found Google Search was the most mentioned source of future ChatGPT ad spend, but that measured plans, not money already moved.

@@ -1,441 +1,282 @@
 ---
-title: "Google Ads Negative Keywords: 7 Essential Tips"
+title: "Google Ads Negative Keywords: The Complete 2026 Guide"
 slug: "google-ads-negative-keywords"
 date: "2026-10-08T11:49:30"
-updated: "2026-10-08T11:50:01"
+updated: "2026-12-07T08:45:00+05:30"
 author: "santajigade"
 categories: ["google-ads"]
 primaryCategory: "google-ads"
-description: "Learn how Google Ads negative keywords actually work in 2026: match types, shared lists, campaign vs ad group placement, and real Performance Max limits."
+tags: ["Google Ads", "negative keywords", "PPC", "Performance Max"]
+description: "Google Ads negative keywords explained: match types with examples, how to add them, list limits, Performance Max rules, ready lists and costly mistakes."
 focusKeyword: "Google Ads negative keywords"
 takeaways:
-  - "Negative keywords stop your ads showing for chosen searches and can be set at account, campaign or ad group level."
-  - "Broad match negatives block queries containing all the words in any order, phrase match requires the same order, and exact match blocks only that search."
-  - "Shared negative keyword lists apply one set of exclusions across many campaigns, with common starting terms like 'free', 'jobs', 'DIY' and 'refund'."
-  - "Review the search terms report weekly or biweekly for irrelevant queries, and avoid negatives that conflict with keywords you are actively bidding on."
-  - "In Performance Max, account level negatives apply automatically, campaign negatives were raised from 100 to 10,000, and negatives only cover Search and Shopping inventory."
+  - "Negative keywords stop your ads from showing on searches you name. You can add them to an ad group, a campaign, a shared list or the whole account."
+  - "Negative match types are stricter than normal ones. They skip plurals and synonyms, so you have to add running shoe and running shoes as separate terms."
+  - "Limits: 20 shared lists per account with 5,000 terms each, 1,000 account level negatives and 10,000 negatives per campaign, Performance Max included."
+  - "Negatives added from the search terms report go in as exact match by default. Check the match type before you save."
+  - "In Performance Max, negatives only cover Search and Shopping inventory. Google now lets you preview how a negative will change conversions before you add it."
 image: "/wp-content/uploads/2026/10/Google-Ads-negative-keywords.webp"
 imageAlt: "Google Ads negative keywords"
-words: 2190
+words: 3167
 views: 12
-format: "html"
+kind: "guide"
+format: "md"
 ---
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<style>
-@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap');
-
-#bx-article, #bx-article * { box-sizing: border-box; }
-#bx-article {
-  --bx-disp: 'Open Sans', sans-serif;
-  --bx-body: 'Open Sans', sans-serif;
-  --bx-green: #5DB92E;
-  --bx-green-deep: #4a9e24;
-  --bx-charcoal: #2b2b2b;
-  --bx-charcoal-soft: #4a4a4a;
-  --bx-dark: #20272C;
-  font-family: var(--bx-body);
-  font-weight: 400;
-  font-size: 17px;
-  line-height: 1.75;
-  color: var(--bx-charcoal);
-  max-width: 860px;
-  margin: 0 auto;
-  padding: 10px 18px 40px;
-}
-#bx-article a { color: var(--bx-green-deep); text-decoration: none; font-weight: 600; }
-#bx-article a:hover { color: var(--bx-charcoal); }
-#bx-article p { font-size: 17px; margin: 0 0 16px; }
-#bx-article img, #bx-article svg { max-width: 100%; height: auto; }
-
-.bx-pills { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 20px; }
-.bx-pill {
-  font-family: var(--bx-disp); font-size: 13px; font-weight: 700;
-  color: var(--bx-green-deep); background: #eef8e6; border: 1px solid var(--bx-green);
-  padding: 5px 14px; border-radius: 30px; letter-spacing: .3px;
-}
-
-.bx-lede {
-  font-style: italic; font-size: 17px; color: var(--bx-charcoal-soft);
-  border-left: 4px solid var(--bx-green); padding: 6px 20px; margin: 0 0 28px;
-}
-
-.bx-section-head { margin: 46px 0 18px; }
-.bx-num {
-  font-family: var(--bx-disp); font-weight: 800; font-size: 15px; color: var(--bx-green-deep);
-  letter-spacing: 2px; display: block; margin-bottom: 4px;
-}
-#bx-article h2.bx-h2 {
-  font-family: var(--bx-disp); font-weight: 700; font-size: 25px; color: var(--bx-charcoal);
-  margin: 0 0 10px; line-height: 1.35;
-}
-.bx-rule { width: 64px; height: 4px; background: var(--bx-green); border-radius: 2px; }
-
-h3.bx-h3 { font-family: var(--bx-disp); font-weight: 700; font-size: 20px; color: var(--bx-charcoal); margin: 26px 0 12px; }
-
-.bx-code-wrap { margin: 18px 0 26px; border-radius: 10px; overflow: hidden; background: #1e1e2e; box-shadow: 0 2px 10px rgba(0,0,0,.15); }
-.bx-code-title {
-  background: #171724; color: #a9adc1; font-family: 'Courier New', monospace; font-size: 13px;
-  padding: 10px 16px; border-bottom: 1px solid #2f2f45; letter-spacing: .3px;
-}
-.bx-code-wrap pre { margin: 0; padding: 18px 20px; overflow-x: auto; }
-.bx-code-wrap code { font-family: 'Courier New', Consolas, monospace; font-size: 16px; line-height: 1.65; color: #e4e4f0; white-space: pre; }
-.tok-kw { color: #c792ea; }
-.tok-fn { color: #82aaff; }
-.tok-str { color: #f5d76e; }
-.tok-val { color: #f78c50; }
-.tok-cm  { color: #7c7f93; font-style: italic; }
-.tok-sel { color: #9ece6a; }
-.tok-prop{ color: #7fdbca; }
-
-.bx-shot { margin: 18px 0 28px; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 10px rgba(0,0,0,.15); }
-.bx-shot img { display: block; width: 100%; }
-.bx-shot-caption { font-size: 14px; color: var(--bx-charcoal-soft); text-align: center; margin: 8px 0 0; font-style: italic; }
-
-.bx-tip { background: #eef8e6; border-left: 4px solid var(--bx-green); border-radius: 8px; padding: 16px 20px; margin: 20px 0 26px; }
-.bx-tip-label {
-  display: flex; align-items: center; gap: 8px; font-family: var(--bx-disp); font-weight: 800;
-  font-size: 14px; letter-spacing: 1.2px; color: var(--bx-green-deep); text-transform: uppercase; margin: 0 0 6px;
-}
-.bx-tip-label::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--bx-green); display: inline-block; }
-.bx-tip p { margin: 0; font-size: 17px; color: var(--bx-charcoal); }
-
-.bx-fact { background: #eef8e6; border: 1px solid #d9edcd; border-radius: 10px; padding: 16px 20px 16px 60px; margin: 20px 0 26px; position: relative; }
-.bx-fact::before {
-  content: "?"; position: absolute; left: 16px; top: 18px; width: 28px; height: 28px; border-radius: 50%;
-  background: var(--bx-charcoal); color: var(--bx-green); font-family: var(--bx-disp); font-weight: 800; font-size: 15px;
-  display: flex; align-items: center; justify-content: center;
-}
-.bx-fact-label {
-  display: block; font-family: var(--bx-disp); font-weight: 800; font-size: 14px;
-  letter-spacing: 1.2px; color: var(--bx-charcoal-soft); text-transform: uppercase; margin: 0 0 4px;
-}
-.bx-fact p { margin: 0; font-size: 17px; color: var(--bx-charcoal); }
-
-.bx-table-wrap { overflow-x: auto; margin: 20px 0 30px; border-radius: 10px; }
-table.bx-table { width: 100%; border-collapse: collapse; font-size: 17px; min-width: 620px; }
-table.bx-table thead tr { background: #2b2b2b !important; }
-table.bx-table thead th { background: #2b2b2b !important; color: #ffffff !important; font-family: var(--bx-disp); font-weight: 700; text-align: left; padding: 13px 14px; font-size: 17px; }
-table.bx-table tbody td { padding: 12px 14px; font-size: 17px; border-bottom: 1px solid #e7f2dd; }
-table.bx-table tbody tr:nth-child(odd) { background: #f4faef; }
-table.bx-table tbody tr:nth-child(even) { background: #ffffff; }
-
-.bx-checklist { list-style: none; margin: 18px 0 28px; padding: 0; display: grid; gap: 12px; }
-.bx-checklist li {
-  background: #fff; border: 1px solid #e9e9e9; border-left: 4px solid var(--bx-green);
-  border-radius: 8px; padding: 14px 16px 14px 44px; position: relative; font-size: 17px;
-}
-.bx-checklist li::before {
-  content: "✓"; position: absolute; left: 14px; top: 13px; color: var(--bx-green-deep); font-weight: 800; font-size: 17px;
-}
-.bx-checklist b { color: var(--bx-charcoal); }
-
-.bx-faq { margin: 20px 0 30px; display: grid; gap: 12px; }
-.bx-faq-item {
-  border: 1px solid #e6efe0; border-radius: 12px; background: #fff;
-  transition: border-color .2s ease, box-shadow .2s ease;
-}
-.bx-faq-item.open { border-color: var(--bx-green); box-shadow: 0 2px 12px rgba(93,185,46,.1); }
-.bx-faq-q {
-  width: 100%; text-align: left; background: none; border: none; cursor: pointer;
-  display: flex; align-items: center; gap: 14px;
-  font-family: var(--bx-disp); font-weight: 700; font-size: 17px; color: var(--bx-charcoal);
-  padding: 16px 44px 16px 16px; position: relative;
-}
-.bx-faq-num {
-  flex-shrink: 0; width: 30px; height: 30px; border-radius: 50%; background: var(--bx-green);
-  color: #fff; font-family: var(--bx-disp); font-weight: 800; font-size: 13px;
-  display: flex; align-items: center; justify-content: center;
-}
-.bx-faq-q::after {
-  content: "+"; position: absolute; right: 16px; top: 50%; transform: translateY(-50%);
-  color: var(--bx-green-deep); font-size: 22px; font-weight: 400; transition: transform .25s ease;
-}
-.bx-faq-item.open .bx-faq-q::after { transform: translateY(-50%) rotate(45deg); }
-.bx-faq-a { max-height: 0; overflow: hidden; transition: max-height .3s ease; }
-.bx-faq-a p {
-  margin: 0 16px 16px 60px; padding: 2px 0 2px 16px; font-size: 17px; color: var(--bx-charcoal-soft);
-  border-left: 3px solid #d9edcd;
-}
-
-.bx-related { margin: 34px 0; }
-.bx-related h3 {
-  font-family: var(--bx-disp); font-size: 19px; color: var(--bx-charcoal); margin: 0 0 16px;
-  display: flex; align-items: center; gap: 10px;
-}
-.bx-related h3::before {
-  content: ""; width: 22px; height: 4px; background: var(--bx-green); border-radius: 2px; display: inline-block;
-}
-.bx-related-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-.bx-related-card {
-  display: flex; align-items: center; gap: 12px; background: #fff;
-  border: 1px solid #e6efe0; border-left: 4px solid var(--bx-green); border-radius: 10px;
-  padding: 15px 16px; transition: box-shadow .2s ease, border-color .2s ease;
-}
-.bx-related-card:hover { border-color: var(--bx-green); box-shadow: 0 2px 12px rgba(93,185,46,.12); }
-.bx-related-title { font-family: var(--bx-disp); font-weight: 700; font-size: 15px; color: var(--bx-charcoal); line-height: 1.4; }
-.bx-related-arrow { margin-left: auto; color: var(--bx-green-deep); font-size: 18px; flex-shrink: 0; }
-@media (max-width: 640px) { .bx-related-grid { grid-template-columns: 1fr; } }
-
-.bx-learn { margin: 34px 0 8px; }
-.bx-learn h2 { font-family: var(--bx-disp); font-size: 22px; color: var(--bx-charcoal); margin-bottom: 14px; }
-.bx-learn-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-.bx-learn-card {
-  border: 1px solid #e3efdc; border-radius: 10px; padding: 12px 14px 12px 18px; background: #fbfefa;
-  display: flex; gap: 10px; align-items: flex-start; position: relative; overflow: hidden;
-}
-.bx-learn-card::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 4px; background: var(--bx-green); }
-.bx-learn-num {
-  flex-shrink: 0; width: 28px; height: 28px; border-radius: 50%; background: var(--bx-green);
-  color: #fff; font-family: var(--bx-disp); font-weight: 800; font-size: 13px;
-  display: flex; align-items: center; justify-content: center;
-}
-.bx-learn-card h4 { margin: 0 0 3px; font-family: var(--bx-disp); font-size: 15px; color: var(--bx-charcoal); }
-.bx-learn-card p { margin: 0; font-size: 15px; line-height: 1.5; color: var(--bx-charcoal-soft); }
-@media (max-width: 640px) { .bx-learn-grid { grid-template-columns: 1fr; } }
-
-.bx-cta {
-  background: linear-gradient(120deg, var(--bx-green) 0%, var(--bx-green-deep) 100%);
-  border-radius: 14px; padding: 38px 32px; text-align: center; margin: 40px 0 20px; color: #fff;
-}
-.bx-cta h3 { font-family: var(--bx-disp); font-size: 24px; margin: 0 0 10px; color: #fff; }
-.bx-cta p { color: #eafbe0; margin: 0 0 22px; font-size: 17px; }
-.bx-cta-btns { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
-.bx-cta-btns a {
-  background: #fff; color: var(--bx-green-deep) !important; font-family: var(--bx-disp); font-weight: 700;
-  padding: 12px 26px; border-radius: 30px; font-size: 15px;
-}
-.bx-cta-btns a.bx-cta-outline { background: transparent; color: #fff !important; border: 2px solid #fff; }
-
-.bx-ad { text-align: center; margin: 34px 0; padding: 18px 0; border-top: 1px dashed #cfcfcf; border-bottom: 1px dashed #cfcfcf; }
-
-.bx-author {
-  margin: 40px 0 20px; background: #fff; border: 1px solid #e6efe0; border-left: 4px solid var(--bx-green);
-  border-radius: 12px; padding: 24px; display: flex; gap: 20px; align-items: flex-start;
-}
-.bx-author-photo { width: 84px; height: 84px; border-radius: 50%; object-fit: cover; flex-shrink: 0; border: 3px solid #eef8e6; }
-.bx-author-label {
-  font-family: var(--bx-disp); font-weight: 800; font-size: 12px; letter-spacing: 1.2px;
-  color: var(--bx-green-deep); text-transform: uppercase; margin: 0 0 4px;
-}
-.bx-author-name { font-family: var(--bx-disp); font-size: 19px; margin: 0 0 4px; }
-.bx-author-name a { color: var(--bx-charcoal); }
-.bx-author-role { font-size: 14px; color: var(--bx-charcoal-soft); margin: 0 0 10px; font-weight: 600; }
-.bx-author-bio { font-size: 15px; color: var(--bx-charcoal-soft); margin: 0 0 14px; line-height: 1.6; }
-.bx-author-links { display: flex; gap: 10px; flex-wrap: wrap; }
-.bx-author-links a {
-  font-size: 13px; font-weight: 700; background: #eef8e6; color: var(--bx-green-deep) !important;
-  padding: 8px 16px; border-radius: 30px;
-}
-.bx-author-links a:hover { background: var(--bx-green); color: #fff !important; }
-@media (max-width: 640px) {
-  .bx-author { flex-direction: column; align-items: center; text-align: center; }
-  .bx-author-links { justify-content: center; }
-}
-</style>
-
-<div id="bx-article">
-
-<div class="bx-pills">
-  <span class="bx-pill">Paid Media</span>
-  <span class="bx-pill">Google Ads</span>
-</div>
-
-<p>Hey! If your Google Ads account has ever burned through budget on clicks that were never going to turn into a sale, this one is for you.</p>
-
-<p class="bx-lede"><em>Picture this. Your campaign looks healthy, impressions keep climbing, clicks keep rolling in, but sales barely move. Open the search terms report and you will usually find the real story: people searching for things you do not sell, cannot afford, or were never going to buy from you anyway. Google Ads negative keywords exist to close exactly that gap, and getting them right is one of the fastest ways to make an existing budget perform better without spending anything extra.</em></p>
-
-<div class="bx-section-head">
-  <span class="bx-num">01</span>
-  <h2 class="bx-h2" id="what-are-google-ads-negative-keywords">What Are Google Ads Negative Keywords?</h2>
-  <div class="bx-rule"></div>
-</div>
-
-<p>Google Ads negative keywords are terms and phrases you add to a campaign or ad group specifically so your ad will not show when someone searches for them. Think of them as a filter sitting between the keywords you are actively bidding on and the live auction, catching searches that are close enough to trigger a match but wrong enough to waste the click.</p>
-
-<p>A plumbing company bidding on "drain cleaning" does not want to show up for "how to unclog a drain yourself." Negative keywords are how you teach the system that distinction without touching a single bid.</p>
-
-<p>They can live at three levels inside an account: the whole account, a single campaign, or one ad group, and each level solves a different problem, covered shortly.</p>
-
-<div class="bx-section-head">
-  <span class="bx-num">02</span>
-  <h2 class="bx-h2" id="negative-keyword-match-types-broad-phrase-and-exact">Negative Keyword Match Types: Broad, Phrase, and Exact</h2>
-  <div class="bx-rule"></div>
-</div>
-
-<p>Setting up Google Ads negative keywords correctly starts with match type, since broad, phrase, and exact behave differently and change how much traffic gets blocked. Broad match is the default: it blocks a search only when every word in your negative appears somewhere in the query, in any order, per <a href="https://support.google.com/google-ads/answer/12437241">Google's own Ads Help documentation</a>.</p>
-
-<p>Phrase match tightens that by requiring the words to appear in the same order, though extra words can still surround them. Exact match is the strictest of the three, blocking only that specific search with nothing added before or after it, as the table below shows.</p>
-
-<p>Getting this right partly comes down to understanding <a href="/how-google-ads-auction-works/">how the Google Ads auction actually decides which ads are even eligible to compete</a> for a given search, since a well placed negative removes you from that competition entirely rather than just lowering your rank in it.</p>
-
-<table class="bx-table">
-  <thead><tr style="background:#2b2b2b !important;"><th style="background:#2b2b2b !important; color:#ffffff !important;">Match Type</th><th style="background:#2b2b2b !important; color:#ffffff !important;">Written As</th><th style="background:#2b2b2b !important; color:#ffffff !important;">Blocks This Search</th><th style="background:#2b2b2b !important; color:#ffffff !important;">Still Shows For</th></tr></thead>
-  <tbody>
-    <tr><td>Broad match</td><td>running shoes</td><td>blue running shoes, shoes running</td><td>running shoe, blue tennis shoes</td></tr>
-    <tr><td>Phrase match</td><td>"running shoes"</td><td>blue running shoes</td><td>shoes running</td></tr>
-    <tr><td>Exact match</td><td>[running shoes]</td><td>running shoes (only)</td><td>blue running shoes</td></tr>
-  </tbody>
-</table>
-
-
-<div class="bx-section-head">
-  <span class="bx-num">03</span>
-  <h2 class="bx-h2" id="negative-keyword-lists-that-work-across-every-campaign">Negative Keyword Lists That Work Across Every Campaign</h2>
-  <div class="bx-rule"></div>
-</div>
-
-<p>Typing the same Google Ads negative keywords into ten different campaigns, one at a time, is exactly the kind of busywork negative keyword lists were built to remove. A negative keyword list is a single reusable set of exclusions you can apply to as many campaigns as you want, and updating the list once updates every campaign that uses it, per <a href="https://support.google.com/google-ads/answer/2453983">Google's documentation on negative keyword lists</a>.</p>
-
-<p>Google also offers a separate, account wide layer called account level negative keywords, set once in Account Settings, that automatically apply to all eligible Search and Shopping inventory without being attached to any single campaign. Independent consultant Nils Rooijmans documented this option rolling out, noting it supports broad, exact, or phrase match like any other negative, per <a href="https://nilsrooijmans.com/daily/performance-max-account-level-negative-keywords-are-here">his write up on account level exclusions</a>.</p>
-
-<p>A good shared list usually covers terms that have nothing to do with your business at all: "free," "jobs," "DIY," and "refund" are common starting points, saved once and reused everywhere rather than rebuilt per campaign.</p>
-
-<div class="bx-tip">
-  <p class="bx-tip-label">Tip</p>
-  <p>Start one shared negative keyword list with universal exclusions like "free," "jobs," "DIY," and "refund," then apply it to every campaign in the account before you build anything more specific. It pairs well with the broader checklist in our <a href="/25-google-ads-optimization-tips/">Google Ads optimization tips guide</a>.</p>
-</div>
-
-<div class="bx-section-head">
-  <span class="bx-num">04</span>
-  <h2 class="bx-h2" id="campaign-level-negatives-vs-ad-group-level-negatives">Campaign Level Negatives vs Ad Group Level Negatives</h2>
-  <div class="bx-rule"></div>
-</div>
-
-<p>Negative keywords also differ by where you place them. A campaign level negative blocks a search across every ad group in that campaign, while an ad group level negative only blocks it for that one ad group, leaving the rest untouched.</p>
-
-<p>This matters most when a campaign is split into tightly themed ad groups by product line. If one ad group targets "wedding photography" and another targets "newborn photography," adding "wedding" as an ad group level negative on the newborn ad group stops wedding searches from leaking in, without touching the wedding ad group at all.</p>
-
-<p>A practical way to think about Google Ads negative keywords is as layers, broadest to narrowest: a shared list first, campaign level negatives second, and ad group level negatives last, so overlapping match types never trigger the wrong ad group.</p>
-
-<p>A common proactive habit is adding the exact match version of every ad group's own keywords as negatives on every other ad group in that campaign, which keeps tightly related ad groups from quietly stealing each other's traffic.</p>
-
-<div class="bx-tip">
-  <p class="bx-tip-label">Tip</p>
-  <p>Add the exact match version of each ad group's own keywords as a negative on every sibling ad group in the same campaign, so one tightly targeted ad never steals clicks from another.</p>
-</div>
-
-
-<div class="bx-section-head">
-  <span class="bx-num">05</span>
-  <h2 class="bx-h2" id="using-the-search-terms-report-to-find-new-negatives">Using the Search Terms Report to Find New Negatives</h2>
-  <div class="bx-rule"></div>
-</div>
-
-<p>The search terms report shows the real, literal queries that triggered your ads, different from the keywords you actually bid on. It is the best place to find your next negative, because it shows exactly what Google already decided was a close enough match.</p>
-
-<p>A weekly or biweekly pass through this report, sorted by cost or by clicks with zero conversions, usually surfaces the worst offenders fast. Anything irrelevant or clearly a different intent than your offer is a candidate for exclusion.</p>
-
-<p>Go further than a one by one read, and build a pivot table instead: each search term as a row, a count of ad groups it appears in as the value. A term spread across many ad groups is usually a sign your Google Ads negative keywords need to move up a level, from an ad group into the campaign or the shared list.</p>
-
-
-<div class="bx-section-head">
-  <span class="bx-num">06</span>
-  <h2 class="bx-h2" id="the-costly-mistakes-most-advertisers-make-with-negatives">The Costly Mistakes Most Advertisers Make With Negatives</h2>
-  <div class="bx-rule"></div>
-</div>
-
-<p>Negative keywords are simple in concept and easy to get wrong in practice, and the mistakes almost always cost money quietly rather than obviously.</p>
-
-<p>The most damaging mistake is a direct conflict between a negative keyword and a keyword you are actively bidding on. PPC blog Karooya points out that adding a negative which matches one of your own bidded terms will quietly block that keyword from showing, often with no clear warning in the interface, per its <a href="https://www.karooya.com/blog/common-negative-keyword-mistakes/">rundown of common negative keyword mistakes</a>.</p>
-
-<p>Over blocking is the second most common mistake with Google Ads negative keywords. A broad match negative added casually can remove far more legitimate traffic than intended, so test a phrase or exact match version first on anything you are not completely sure about.</p>
-
-<p>A string of irrelevant clicks does not just waste spend either. It drags down the click through rate on that ad group, which can quietly pull down your <a href="/google-ads-quality-score-explained/">Quality Score</a> over time, making every future click in that ad group more expensive than it needs to be.</p>
-
-<div class="bx-checklist">
-  <li><b>Over blocking with broad match negatives.</b> A single broad negative can silently remove far more traffic than intended, so test a narrower phrase or exact match version first.</li>
-  <li><b>Conflicting positive and negative keywords.</b> Adding a negative that matches a term you are actively bidding on will quietly stop that ad from ever showing again.</li>
-  <li><b>Negatives added at the wrong level.</b> A term that belongs on one ad group ends up on the whole campaign, blocking traffic other ad groups still needed.</li>
-  <li><b>Shared lists nobody reviews again.</b> A list built once and never revisited keeps blocking the same handful of terms while new wasteful searches pile up unseen.</li>
-  <li><b>Assuming Performance Max behaves like Search.</b> Negative keyword lists and ad group level exclusions that work in Search campaigns do not automatically carry over to Performance Max.</li>
-</div>
-
-<div class="bx-section-head">
-  <span class="bx-num">07</span>
-  <h2 class="bx-h2" id="google-ads-negative-keywords-and-performance-max">Google Ads Negative Keywords and Performance Max</h2>
-  <div class="bx-rule"></div>
-</div>
-
-<p>Performance Max is where negative keyword support genuinely differs from Search, and it is worth understanding exactly where the limits sit rather than assuming it behaves identically.</p>
-
-<p>Account level negative keywords, set once in Account Settings, automatically apply to Performance Max the same way they apply to Search and Shopping, which is currently the most reliable way to block a term across every Performance Max campaign in the account at once, per <a href="https://support.google.com/google-ads/answer/15726455">Google's help page on negative keywords in Performance Max</a>.</p>
-
-<p>Campaign specific negatives in Performance Max had a real, documented limitation worth knowing about. They originally required contacting a Google representative and were capped at only 100 terms per campaign, until Google raised that cap to 10,000, matching Search campaigns, after advertisers pushed back on the original limit, as reported by <a href="https://ppc.land/google-raises-negative-keywords-limit-to-10-000-for-performance-max-campaigns/">PPC Land</a>.</p>
-
-<p>Negative keyword lists, the shared sets that work so well across Search campaigns, remain a newer and uneven part of the picture. Search Engine Land reported advertisers seeing list options appear inside Performance Max settings while Google's own help documentation had not yet confirmed full support everywhere, a feature rolling out unevenly rather than all at once, per its <a href="https://searchengineland.com/google-tests-negative-keyword-lists-pmax-459116">coverage of negative keyword lists being tested in Performance Max</a>.</p>
-
-<p>One real limitation has not changed: Performance Max negative keywords, at every level, only apply to Search and Shopping inventory inside that campaign, not to Display, video, or other automated placements, so a negative alone will never fully stop an unwanted placement outside those two inventory types.</p>
-
-<p>If you are deciding how much manual control you actually need, compare <a href="/search-campaign-vs-performance-max/">Search campaigns against Performance Max</a> before committing budget. Our <a href="/how-to-optimize-performance-max-campaign-step-by-step/">step by step guide to optimizing a Performance Max campaign</a> covers where negatives fit alongside audience signals and asset groups.</p>
-
-<div class="bx-fact">
-  <span class="bx-fact-label">Did You Know</span>
-  <p>Performance Max campaigns could hold only 100 negative keywords each, added through a Google representative, until Google raised the limit to 10,000 per campaign in March 2025 to match Search campaigns. <a href="https://www.searchenginejournal.com/google-pmax-negative-keyword-limit-increase/542336/">Search Engine Journal</a> reported the change after advertisers said the original cap felt too restrictive for real campaign management.</p>
-</div>
-
-
-<div class="bx-faq">
-  <div class="bx-faq-item open">
-    <button class="bx-faq-q"><span class="bx-faq-num">1</span>What are Google Ads negative keywords, exactly?</button>
-    <div class="bx-faq-a"><p>Google Ads negative keywords are terms you add to an account, campaign, or ad group so your ad will not show for searches containing them, which stops wasted spend on clicks that were never going to convert.</p></div>
-  </div>
-  <div class="bx-faq-item open">
-    <button class="bx-faq-q"><span class="bx-faq-num">2</span>What is the difference between broad, phrase, and exact negative match types?</button>
-    <div class="bx-faq-a"><p>Broad match blocks a search when every word in the negative appears anywhere in the query, phrase match requires the same order, and exact match only blocks that specific search with nothing added before or after it.</p></div>
-  </div>
-  <div class="bx-faq-item open">
-    <button class="bx-faq-q"><span class="bx-faq-num">3</span>Can I share the same negative keyword list across multiple campaigns?</button>
-    <div class="bx-faq-a"><p>Yes. A negative keyword list is built once and applied to as many campaigns as you want, and updating it in one place updates it everywhere, far faster than editing each campaign separately.</p></div>
-  </div>
-  <div class="bx-faq-item open">
-    <button class="bx-faq-q"><span class="bx-faq-num">4</span>Should negative keywords go at the campaign level or the ad group level?</button>
-    <div class="bx-faq-a"><p>Use the campaign level for terms that should never trigger any ad group in that campaign, and the ad group level when you only want to stop one specific ad group from showing while leaving the rest of the campaign untouched.</p></div>
-  </div>
-  <div class="bx-faq-item open">
-    <button class="bx-faq-q"><span class="bx-faq-num">5</span>Do negative keywords work the same way in Performance Max campaigns?</button>
-    <div class="bx-faq-a"><p>Not entirely. Account level negatives apply to Performance Max automatically, campaign specific negatives in Performance Max only apply to Search and Shopping inventory, and negative keyword list support inside Performance Max is still rolling out unevenly.</p></div>
-  </div>
-</div>
-
-<div class="bx-learn">
-  <h2 id="learn-today">Learn Today</h2>
-  <div class="bx-learn-grid">
-    <div class="bx-learn-card"><span class="bx-learn-num">1</span><div><h4>Negative Keyword</h4><p>A term you exclude so your ad will not show for searches containing it.</p></div></div>
-    <div class="bx-learn-card"><span class="bx-learn-num">2</span><div><h4>Match Type</h4><p>The setting, broad, phrase, or exact, that controls how closely a search must match a negative keyword.</p></div></div>
-    <div class="bx-learn-card"><span class="bx-learn-num">3</span><div><h4>Negative Keyword List</h4><p>A shared set of exclusions you can apply to several campaigns at once.</p></div></div>
-    <div class="bx-learn-card"><span class="bx-learn-num">4</span><div><h4>Search Terms Report</h4><p>The report showing the actual queries that triggered your ads.</p></div></div>
-    <div class="bx-learn-card"><span class="bx-learn-num">5</span><div><h4>Account Level Negative</h4><p>An exclusion set once that applies automatically across every eligible campaign, Performance Max included.</p></div></div>
-    <div class="bx-learn-card"><span class="bx-learn-num">6</span><div><h4>Performance Max</h4><p>A goal based campaign type that uses automation across Google's full ad inventory.</p></div></div>
-  </div>
-</div>
-
-<div class="bx-cta">
-  <h3>Stop Paying for Clicks That Were Never Going to Convert</h3>
-  <p>Explore more Brandella Journal guides on SEO and digital marketing.</p>
-  <div class="bx-cta-btns">
-    <a href="/">Browse All Guides</a>
-    <a class="bx-cta-outline" href="/google-ads-success-3-key-factors/">See What Actually Drives Google Ads Success</a>
-  </div>
-</div>
-
-
-</div>
-
-<script>
-document.querySelectorAll('.bx-faq-item').forEach(function(item){
-  var q = item.querySelector('.bx-faq-q');
-  var a = item.querySelector('.bx-faq-a');
-  a.style.maxHeight = a.scrollHeight + 'px';
-  q.addEventListener('click', function(){
-    var isOpen = item.classList.contains('open');
-    if (isOpen) {
-      item.classList.remove('open');
-      a.style.maxHeight = '0px';
-    } else {
-      item.classList.add('open');
-      a.style.maxHeight = a.scrollHeight + 'px';
-    }
-  });
-});
-</script>
+
+Google Ads negative keywords are words or phrases you add to an ad group, campaign or account so your ads do not show when someone searches for them. They take irrelevant searches out of the auction before you pay for the click, which makes them one of the cheapest ways to cut waste in a Google Ads account.
+
+A plumber bidding on "drain cleaning" does not want to pay for "how to unclog a drain yourself". Google's own example is an optometrist who sells eyeglasses and adds "wine glasses" and "drinking glasses" as negatives, as described in the [Google Ads Help page on negative keywords](https://support.google.com/google-ads/answer/2453972?hl=en).
+
+Negative match types behave differently from normal keywords, the limits changed in 2025, and Performance Max now supports negatives properly. The Google rules below come from Google's help pages, checked on 7 December 2026.
+
+## What are Google Ads negative keywords?
+
+Think of a negative keyword as a filter between your keywords and the live auction. Your normal keywords decide which searches your ad could show for, and negatives remove the ones that look close but bring the wrong buyer.
+
+Google describes them as a way to exclude search terms so you can focus on the keywords that matter, because better targeting puts your ad in front of interested users and can increase your return on investment.
+
+When a negative matches a search, your ad isn't entered for that search at all. You don't get a lower bid or a lower rank, you just sit that auction out. If you want to understand what that removal means for the rest of the auction, our guide on [how the Google Ads auction works](/how-google-ads-auction-works/) explains how ads become eligible in the first place.
+
+### Where negative keywords apply
+
+| Level | Where you set it | What it blocks | Best for |
+|---|---|---|---|
+| Ad group | Ad group negative keywords | Searches for that one ad group only | Steering traffic between ad groups |
+| Campaign | Campaign negative keywords | Searches for every ad group in the campaign | Terms wrong for that product or offer |
+| Negative keyword list | Shared library, applied to chosen campaigns | Searches in every campaign the list is applied to | Themes you exclude in many campaigns |
+| Account level | Admin, Account settings, Negative keywords | All eligible Search and Shopping inventory in the account | Terms you never want, anywhere |
+
+## How negative keyword match types work
+
+Negative keywords have broad, phrase and exact match, just like normal keywords. But Google is clear that they work differently from their positive counterparts. The big difference: **negatives do not match close variants or other expansions.**
+
+That means a negative will not block plural or singular forms, synonyms or related words. Google's example: a broad match negative "flowers" blocks "red flowers" but not "red flower". You have to add the other forms yourself. Casing and misspellings are handled for you.
+
+### Negative broad match
+
+Broad is the default. Your ad will not show if the search contains all the words of your negative, in any order. Other words can appear around them. If only some of the words appear, your ad can still show.
+
+You write it with no symbols: `running shoes`
+
+### Negative phrase match
+
+Your ad will not show if the search contains the exact words in the same order. Extra words before or after are allowed, but the order must match.
+
+You write it in quotes: `"running shoes"`
+
+### Negative exact match
+
+Your ad will not show only when the search is exactly those words, with nothing added.
+
+You write it in square brackets: `[running shoes]`
+
+### Match types side by side
+
+This is Google's own example with the negative keyword "running shoes". "Shows" means your ad can still appear for that search.
+
+| Search | Negative broad | Negative phrase | Negative exact |
+|---|---|---|---|
+| running shoes | Blocked | Blocked | Blocked |
+| blue running shoes | Blocked | Blocked | Shows |
+| shoes running | Blocked | Shows | Shows |
+| running shoe | Shows | Shows | Shows |
+| blue tennis shoes | Shows | Shows | Shows |
+
+Notice the "running shoe" row. Not one of the three match types blocks the singular form, so if you want it gone, add it as its own negative.
+
+![Comparison of negative broad, phrase and exact match for the keyword running shoes in Google Ads](/images/infographics/ig-google-ads-negative-keywords-1.webp)
+
+### Which match type should you choose?
+
+- **Use exact** when one specific search wastes money but longer versions of it convert. It is the safest choice.
+- **Use phrase** when a word order clearly signals the wrong intent, such as "how to", wherever it appears.
+- **Use broad** for single words that are wrong in any context, such as "jobs" for a shop with no vacancies. One word in broad match blocks every search that contains it.
+
+### Symbols and special characters
+
+Google's rules on characters catch many people out:
+
+- Ampersands (&), accent marks (á) and asterisks (*) are allowed, but they create separate keywords. "socks & shoes" is not the same as "socks and shoes", and "café" is not "cafe".
+- Periods are ignored. A plus sign is usually ignored, except at the end of a term such as "C++".
+- Characters such as `, ! @ % ^ ( ) = { } ; ~ < > ? \ |` are rejected with an error.
+- Search operators like "site:" and "OR" are removed. A leading minus sign makes Google ignore that keyword, so "dark -chocolate" is treated as "dark".
+- Negatives are checked within the first 16 words of a search. If your negative only appears after the 16th word, the ad can still show.
+
+## Negative keyword lists and account level negatives
+
+Typing the same exclusions into ten campaigns is slow and easy to get wrong, so use shared lists. According to [Google's page on negative keyword lists](https://support.google.com/google-ads/answer/2453983?hl=en), you build a list once, apply it to as many campaigns as need it, and any change to the list flows to every campaign that uses it.
+
+### Campaign level negative keyword lists
+
+You create these lists in the shared library and apply them to the campaigns you choose. Group terms by theme, such as "Job seekers" or "Competitors", so you can apply each theme only where it fits. A list does nothing until you attach it to a campaign. Google's troubleshooting page notes that lists need to be associated with specific campaigns to be active.
+
+### Account level negative keywords
+
+Account level negatives are one list in your account settings. Per [Google's account level negatives page](https://support.google.com/google-ads/answer/11396330?hl=en), they apply automatically to Search and Shopping inventory in Search, Performance Max, App, Shopping, Smart and Local campaigns. Use them for terms you never want to show for anywhere, such as adult terms or brand unsafe words.
+
+To add them:
+
+1. In Google Ads, click the Admin icon.
+2. Click Account settings.
+3. Expand the Negative keywords section.
+4. Click the plus button and enter one word or phrase per line.
+5. Click Save, then set the match type in the Match type column if needed.
+
+### Google Ads negative keyword limits in 2026
+
+| Limit | Number | Source |
+|---|---|---|
+| Negative keyword lists per account | 20 | Google Ads Help, negative keyword lists |
+| Negative keywords per list | 5,000 | Google Ads Help, negative keyword lists |
+| Account level negative keywords | 1,000 | Google Ads Help, account level negatives |
+| Negative keywords per campaign | 10,000 | [Google Ads account limits](https://support.google.com/google-ads/answer/6372658?hl=en) |
+| Negatives considered for Display and Video | 1,000 | Google Ads account limits |
+| Campaigns a list can be applied to at one time | 1,000 | Google Ads Help, add negative keywords |
+
+## How to add negative keywords in Google Ads
+
+You can add negatives straight into a campaign or from the search terms report. Most good negatives come from the report.
+
+### Add negatives to a campaign or ad group
+
+1. Open the campaign or ad group, or choose all campaigns.
+2. Click Edit exclusions.
+3. Enter your negative keywords, one per line. Use quotes or brackets for phrase or exact match.
+4. Optional: tick "Save to new or existing list" to keep them in a reusable list.
+5. Click Done.
+
+Google warns that your negatives must not overlap with your regular keywords, because that stops your ad from showing.
+
+### Add negatives from the search terms report
+
+The search terms report shows the real searches that triggered your ads, not the keywords you bid on. It tells you exactly what Google already judged as a close enough match. The steps from [Google's search terms report help page](https://support.google.com/google-ads/answer/7102466?hl=en) are:
+
+1. Click the Campaigns icon.
+2. Open the Insights and reports dropdown and click Search terms.
+3. Tick the search terms you want to exclude.
+4. Click Add as negative keyword.
+5. Choose Ad group, Campaign or Negative keyword list, then click Save.
+
+One detail matters a lot here: negatives added to a Search campaign from this report go in as **exact match by default**. If you want to block a whole theme, change the term to phrase or broad match with symbols before saving. Otherwise you block one search and the next variation still gets through.
+
+![Seven step routine for turning Google Ads search terms into negative keywords](/images/infographics/ig-google-ads-negative-keywords-2.webp)
+
+### How to find good negative keywords
+
+- **Sort the search terms report by cost**, then look at terms with clicks and no conversions.
+- **Search your own top keywords on Google.** Semrush suggests doing this for at least your top 10 keywords, to see what kind of results and intent show up.
+- **Think about the opposite intent.** If you sell new cars, "used cars" is a candidate. If you sell a paid tool, "free" and "tutorial" may be.
+- **Use Keyword Planner ideas.** The keyword ideas that do not fit your offer are often your next negatives.
+- **Look across ad groups.** A wasteful term that shows up in many ad groups belongs at the campaign or list level, not in one ad group.
+
+## Negative keyword examples by theme
+
+These starter themes come from the WordStream and Semrush guides on negative keywords. Treat them as ideas to check against your own search terms, not as a list to paste in blindly. "Cheap" is a great negative for a luxury brand and a terrible one for a discount store.
+
+| Theme | Example negatives | Add it when |
+|---|---|---|
+| Bargain hunters | free, cheap, discount, coupon, deals, low cost | You sell premium or paid products |
+| Job seekers | jobs, salary, interview, hiring, careers, openings | You are not recruiting through this campaign |
+| Do it yourself | how to, what is, DIY, at home, tutorial | You sell a done for you service |
+| Existing customers | login, password, support, account help | Support searches should go to organic results |
+| Wrong product | used, second hand, outlet, kids (if you only sell adult sizes) | You do not sell that version |
+| Wrong retailer | other store or marketplace names | People want to buy from someone else |
+
+A note on competitor names: if you want to stop your ads showing on other brands' searches, Google now offers brand exclusions in Search and Performance Max campaigns. Per Google Ads Help, from 27 May 2025 brand exclusions in Search campaigns began moving into the AI Max settings. They also block brand misspellings and other variants, which negatives cannot always cover.
+
+## Campaign vs ad group negatives: a worked example
+
+Imagine a photography studio with one campaign and two ad groups: "Wedding photography" and "Newborn photography". Searches for "wedding photographer near me" keep showing the newborn ad, because both ad groups share broad words like "photographer".
+
+The fix is an ad group negative, not a campaign one:
+
+| Where | Negative to add | Result |
+|---|---|---|
+| Newborn photography ad group | wedding (broad) | Wedding searches stop showing the newborn ad |
+| Wedding photography ad group | newborn, baby (broad) | Baby searches stop showing the wedding ad |
+| Campaign | jobs, course, free (broad) | Searches no ad group should ever answer |
+| Account level | adult and unsafe terms | Blocked in every campaign |
+
+Add "wedding" at the campaign level instead and you block your own wedding ad group too. It's an easy slip to make.
+
+Many advertisers also add each ad group's own exact keywords as exact match negatives in the sibling ad groups. That way the ad written for that search is the one that shows. Better matched ads tend to earn a higher click through rate, which feeds into your [Google Ads Quality Score](/google-ads-quality-score-explained/).
+
+## Google Ads negative keywords in Performance Max
+
+Performance Max used to be the hardest campaign type for negatives. Since 2025 that has changed a lot:
+
+- **Campaign level negatives:** Google says it launched campaign level negative keywords for all Performance Max campaigns in 2025. Search Engine Land reported that the cap went from 100 to 10,000 per campaign, the same as Search.
+- **Negative keyword lists:** In an August 2025 announcement, Google added the ability to apply campaign level negative keyword lists to Performance Max campaigns.
+- **Account level negatives:** these apply to Performance Max automatically.
+- **Search terms report:** the same announcement said search terms reporting is now available for all Performance Max campaigns and through the API, so you can find negatives the same way as in Search.
+- **Preview impact:** Google Ads Help now has a "Preview impact" button for Performance Max negatives. It shows the predicted change in conversions or conversion value as a percentage, for up to 10 keywords at a time.
+
+One limit has not changed. [Google's Performance Max negatives page](https://support.google.com/google-ads/answer/15726455) says Performance Max negative keywords apply to Search and Shopping inventory only. They do not stop your ads on Display, YouTube or other placements.
+
+To add them, go to Campaigns, then Keywords, open the Negative keywords tab, click the plus button, pick your Performance Max campaign, and enter terms one per line or choose an existing list.
+
+Use them carefully: a broad negative can cut reach and conversions you didn't mean to lose, which is what the preview is there to show you. For more on how Performance Max and Search differ in control, see [Search campaign vs Performance Max](/search-campaign-vs-performance-max/) and our [step by step Performance Max optimization guide](/how-to-optimize-performance-max-campaign-step-by-step/).
+
+## Negative keywords in Display and Video campaigns
+
+Negatives work differently outside Search. In Display and Video campaigns, Google treats each excluded keyword more like an "exact topic". A page is blocked if its topic is strongly related, even if the exact words are not on it.
+
+Google's example: excluding "women's pants" blocks a page about women's jeans, but not a page about skirts or men's slacks. All negatives here are treated as broad match, you cannot change the match type, and only 1,000 negatives are considered. Google also notes that some placements may still contain excluded terms. For brand safety on YouTube and Display, use the excluded content keywords setting under suitability settings instead.
+
+## Negative keyword checklist
+
+Use this when you launch or audit a campaign:
+
+- [ ] Account level list covers terms you never want anywhere
+- [ ] Shared lists are grouped by theme and attached to the right campaigns
+- [ ] Every new campaign gets its lists on day one, not after the first week of spend
+- [ ] Singular, plural and common synonyms are added as separate negatives
+- [ ] Negatives from the search terms report have the match type you intended
+- [ ] No negative blocks a keyword you are bidding on
+- [ ] Ad group negatives steer traffic between sibling ad groups
+- [ ] Performance Max negatives were previewed before saving
+- [ ] Search terms are reviewed monthly, or every two weeks in busy accounts
+- [ ] Old list entries are checked when you add new products or services
+
+## Common mistakes with negative keywords
+
+1. **Blocking your own keywords.** Google warns that a negative overlapping a regular keyword stops your ad from showing. A broad negative "cheap" in a campaign that bids on "cheap flights" kills the campaign.
+2. **Using broad match too freely.** One broad negative can remove far more traffic than you meant. When in doubt, start with phrase or exact.
+3. **Forgetting variants.** Negatives skip close variants, so "-house" blocks "red house" but not "blue houses". Add the other forms yourself.
+4. **Adding at the wrong level.** A term that belongs in one ad group ends up on the campaign and blocks good traffic in the others.
+5. **Creating a list and never attaching it.** Lists only work once they are applied to campaigns.
+6. **Reading the wrong date range.** If a "blocked" term still appears, check the search terms report dates against when you added the negative, using Change history. This tip comes from Google's help page on fixing negative keyword issues.
+7. **Setting and forgetting.** New searches appear all the time, and your business changes. A list built once and never reviewed both misses new waste and blocks searches you might now want, such as job terms when you start hiring.
+8. **Too many negatives.** Google itself notes that too many negatives can reduce how many customers your ads reach.
+
+For more ways to get the most out of the same budget, see our [25 Google Ads optimization tips](/25-google-ads-optimization-tips/). If you run AI Max, the new [search term match type ValueTrack parameter](/search-term-matchtype-valuetrack-ai-max/) helps you see which searches came from AI Max expansion, which is useful when you decide what to exclude.
+
+## FAQ about Google Ads negative keywords
+
+### What are negative keywords in Google Ads?
+
+Negative keywords are words or phrases that stop your ads from showing on searches that contain them. You can add them to an ad group, a campaign, a shared negative keyword list or the whole account. They help you avoid paying for clicks from people who want something you do not offer.
+
+### How many negative keywords can I add in Google Ads?
+
+You can add up to 10,000 negative keywords per campaign, 1,000 at account level, and 20 shared lists per account with up to 5,000 keywords each. Display and Video campaigns consider a maximum of 1,000 negatives.
+
+### What match type should I use for negative keywords?
+
+Use exact match for single wasteful searches, phrase match for word orders that signal the wrong intent, and broad match for single words that are wrong in any context. Remember that negatives do not cover plurals or synonyms, so add those as separate entries.
+
+### Do negative keywords work in Performance Max?
+
+Yes. You can add campaign level negatives and negative keyword lists to Performance Max, and account level negatives apply automatically. They only cover Search and Shopping inventory, not Display or YouTube placements.
+
+### How often should I review negative keywords?
+
+Check your search terms report at least monthly, and every two weeks if you run several campaigns. Also review your lists when you add new products, services or campaigns, so old negatives do not block searches you now want.
+
+### Why is my ad still showing for a negative keyword?
+
+The usual reasons are a plural or other variant you did not add, a search longer than 16 words, a negative keyword list that is not attached to the campaign, or a search terms report date range from before the negative was added.
+
+### Are negative keywords the same as brand exclusions?
+
+No. Negative keywords block searches that contain your chosen words. Brand exclusions block searches for whole brands, including misspellings and variants, and are set in the Brands settings of Search or Performance Max campaigns.

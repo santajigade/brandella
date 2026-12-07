@@ -1,395 +1,315 @@
 ---
-title: "Core Web Vitals for Single Page Applications: 5 Proven Fixes"
+title: "Core Web Vitals for Single Page Applications: 2026 Guide"
 slug: "core-web-vitals-for-single-page-applications"
 date: "2026-10-01T05:06:34"
-updated: "2026-10-01T05:06:59"
+updated: "2026-12-07T08:46:00+05:30"
 author: "santajigade"
 categories: ["core-web-vitals"]
 primaryCategory: "core-web-vitals"
-description: "Core Web Vitals for single page applications breaks differently than a static site. See why INP and LCP suffer after client side navigation, and how to fix it."
-focusKeyword: "core web vitals single page applications"
+tags: ["Core Web Vitals", "single page application", "soft navigations", "INP", "LCP"]
+description: "Core Web Vitals for single page applications in 2026: how Chrome 151 soft navigations change LCP, INP and CLS, how to measure each route and fix slow ones."
+focusKeyword: "core web vitals for single page applications"
 takeaways:
-  - "Single page apps built with React, Vue or Angular rewrite the DOM on each click, so INP worsens on route changes and LCP only reflects the first load."
-  - "Vercel cut Total Blocking Time on nextjs.org from 430 milliseconds to 80 milliseconds using React 18 selective hydration with Suspense, reaching an INP of 48 milliseconds."
-  - "Chrome now measures in app route changes as soft navigations, and the web-vitals library version six and above reports them with reportSoftNavs: true."
-  - "Splitting code by route and using static or server rendering for key pages fixes most LCP and INP problems without a full framework rewrite."
-  - "The passing thresholds to aim for are LCP under 2.5 seconds, INP under 200 milliseconds and CLS under 0.1, measured on every meaningful route."
+  - "Chrome 151 measures SPA route changes as soft navigations, and CrUX has published experimental soft navigation metrics since October 2026."
+  - "Google aims to make those metrics stable in May 2027, and Search Console will then switch to the new data."
+  - "On a soft navigation, LCP only counts new content, INP and CLS restart at 0, and web-vitals reports TTFB as 0."
+  - "Route based code splitting, server rendering for landing pages and breaking long tasks fix most SPA LCP and INP problems."
+  - "Google has no preference between SPAs and multi page sites, so do not switch architecture only to chase scores."
 image: "/wp-content/uploads/2026/10/Core-Web-Vitals.webp"
 imageAlt: "Core Web Vitals"
-words: 2106
+words: 2815
 views: 24
-format: "html"
+kind: "guide"
+format: "md"
 ---
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<style>
-@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap');
 
-#bx-article, #bx-article * { box-sizing: border-box; }
-#bx-article {
-  --bx-disp: 'Open Sans', sans-serif;
-  --bx-body: 'Open Sans', sans-serif;
-  --bx-green: #5DB92E;
-  --bx-green-deep: #4a9e24;
-  --bx-charcoal: #2b2b2b;
-  --bx-charcoal-soft: #4a4a4a;
-  --bx-dark: #20272C;
-  font-family: var(--bx-body);
-  font-weight: 400;
-  font-size: 17px;
-  line-height: 1.75;
-  color: var(--bx-charcoal);
-  max-width: 860px;
-  margin: 0 auto;
-  padding: 10px 18px 40px;
-}
-#bx-article a { color: var(--bx-green-deep); text-decoration: none; font-weight: 600; }
-#bx-article a:hover { color: var(--bx-charcoal); }
-#bx-article p { font-size: 17px; margin: 0 0 16px; }
-#bx-article img, #bx-article svg { max-width: 100%; height: auto; }
+Core Web Vitals for single page applications work differently from a normal website. A React, Vue or Angular app loads one document, then swaps content with JavaScript on every click, and for years Google's metrics only saw that first load. Since Chrome 151 the browser can measure each in app route change as a "soft navigation", so LCP, INP and CLS can now be scored per route.
 
-.bx-pills { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 20px; }
-.bx-pill {
-  font-family: var(--bx-disp); font-size: 13px; font-weight: 700;
-  color: var(--bx-green-deep); background: #eef8e6; border: 1px solid var(--bx-green);
-  padding: 5px 14px; border-radius: 30px; letter-spacing: .3px;
-}
+Below: what changed in 2026, how each metric behaves inside a single page app (SPA), how to measure every route, and the fixes that move the numbers.
 
-.bx-lede {
-  font-style: italic; font-size: 17px; color: var(--bx-charcoal-soft);
-  border-left: 4px solid var(--bx-green); padding: 6px 20px; margin: 0 0 28px;
-}
+## Why Core Web Vitals for single page applications are a special case
 
-.bx-section-head { margin: 46px 0 18px; }
-.bx-num {
-  font-family: var(--bx-disp); font-weight: 800; font-size: 15px; color: var(--bx-green-deep);
-  letter-spacing: 2px; display: block; margin-bottom: 4px;
-}
-#bx-article h2.bx-h2 {
-  font-family: var(--bx-disp); font-weight: 700; font-size: 25px; color: var(--bx-charcoal);
-  margin: 0 0 10px; line-height: 1.35;
-}
-.bx-rule { width: 64px; height: 4px; background: var(--bx-green); border-radius: 2px; }
+A traditional site loads a fresh HTML document for every page. An SPA boots once and then rewrites the DOM when the user clicks a link, so the browser never fires another full navigation.
 
-h3.bx-h3 { font-family: var(--bx-disp); font-weight: 700; font-size: 20px; color: var(--bx-charcoal); margin: 26px 0 12px; }
+Google's article on [how SPA architectures affect Core Web Vitals](https://web.dev/articles/vitals-spa-faq) says the metrics were originally measured per top level navigation, and URL changes made by SPA route transitions did not reset them. That caused two problems:
 
-.bx-code-wrap { margin: 18px 0 26px; border-radius: 10px; overflow: hidden; background: #1e1e2e; box-shadow: 0 2px 10px rgba(0,0,0,.15); }
-.bx-code-title {
-  background: #171724; color: #a9adc1; font-family: 'Courier New', monospace; font-size: 13px;
-  padding: 10px 16px; border-bottom: 1px solid #2f2f45; letter-spacing: .3px;
-}
-.bx-code-wrap pre { margin: 0; padding: 18px 20px; overflow-x: auto; }
-.bx-code-wrap code { font-family: 'Courier New', Consolas, monospace; font-size: 16px; line-height: 1.65; color: #e4e4f0; white-space: pre; }
-.tok-kw { color: #c792ea; }
-.tok-fn { color: #82aaff; }
-.tok-str { color: #f5d76e; }
-.tok-val { color: #f78c50; }
-.tok-cm  { color: #7c7f93; font-style: italic; }
-.tok-sel { color: #9ece6a; }
-.tok-prop{ color: #7fdbca; }
+- **LCP only described the first screen.** Every route after it was invisible.
+- **INP and CLS piled up over the whole session.** A slow click on the tenth screen counted against the landing URL, and long lived pages are harsher on SPAs because users stay on one "page".
 
-.bx-shot { margin: 18px 0 28px; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 10px rgba(0,0,0,.15); }
-.bx-shot img { display: block; width: 100%; }
-.bx-shot-caption { font-size: 14px; color: var(--bx-charcoal-soft); text-align: center; margin: 8px 0 0; font-style: italic; }
+The same article is clear that Google "does not have any preference as to what architecture or technology is used to build a site." The question is not whether SPAs are bad for Core Web Vitals. It is whether you measure and fix them the right way.
 
-.bx-tip { background: #eef8e6; border-left: 4px solid var(--bx-green); border-radius: 8px; padding: 16px 20px; margin: 20px 0 26px; }
-.bx-tip-label {
-  display: flex; align-items: center; gap: 8px; font-family: var(--bx-disp); font-weight: 800;
-  font-size: 14px; letter-spacing: 1.2px; color: var(--bx-green-deep); text-transform: uppercase; margin: 0 0 6px;
-}
-.bx-tip-label::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--bx-green); display: inline-block; }
-.bx-tip p { margin: 0; font-size: 17px; color: var(--bx-charcoal); }
+### The passing thresholds
 
-.bx-fact { background: #eef8e6; border: 1px solid #d9edcd; border-radius: 10px; padding: 16px 20px 16px 60px; margin: 20px 0 26px; position: relative; }
-.bx-fact::before {
-  content: "?"; position: absolute; left: 16px; top: 18px; width: 28px; height: 28px; border-radius: 50%;
-  background: var(--bx-charcoal); color: var(--bx-green); font-family: var(--bx-disp); font-weight: 800; font-size: 15px;
-  display: flex; align-items: center; justify-content: center;
-}
-.bx-fact-label {
-  display: block; font-family: var(--bx-disp); font-weight: 800; font-size: 14px;
-  letter-spacing: 1.2px; color: var(--bx-charcoal-soft); text-transform: uppercase; margin: 0 0 4px;
-}
-.bx-fact p { margin: 0; font-size: 17px; color: var(--bx-charcoal); }
+The targets are the same for SPAs and multi page sites. According to web.dev, each metric is judged at the 75th percentile of real visits.
 
-.bx-table-wrap { overflow-x: auto; margin: 20px 0 30px; border-radius: 10px; }
-table.bx-table { width: 100%; border-collapse: collapse; font-size: 17px; min-width: 620px; }
-table.bx-table thead tr { background: #2b2b2b !important; }
-table.bx-table thead th { background: #2b2b2b !important; color: #ffffff !important; font-family: var(--bx-disp); font-weight: 700; text-align: left; padding: 13px 14px; font-size: 17px; }
-table.bx-table tbody td { padding: 12px 14px; font-size: 17px; border-bottom: 1px solid #e7f2dd; }
-table.bx-table tbody tr:nth-child(odd) { background: #f4faef; }
-table.bx-table tbody tr:nth-child(even) { background: #ffffff; }
+| Metric | Good | Needs improvement | Poor | What it measures in an SPA |
+|---|---|---|---|---|
+| LCP | 2.5 s or less | 2.5 s to 4 s | Over 4 s | First screen, and new content after each route change |
+| INP | 200 ms or less | 200 ms to 500 ms | Over 500 ms | Delay from a tap or click to the next paint |
+| CLS | 0.1 or less | 0.1 to 0.25 | Over 0.25 | Unexpected layout shifts on each route |
 
-.bx-checklist { list-style: none; margin: 18px 0 28px; padding: 0; display: grid; gap: 12px; }
-.bx-checklist li {
-  background: #fff; border: 1px solid #e9e9e9; border-left: 4px solid var(--bx-green);
-  border-radius: 8px; padding: 14px 16px 14px 44px; position: relative; font-size: 17px;
-}
-.bx-checklist li::before {
-  content: "✓"; position: absolute; left: 14px; top: 13px; color: var(--bx-green-deep); font-weight: 800; font-size: 17px;
-}
-.bx-checklist b { color: var(--bx-charcoal); }
+If you need a refresher on any single metric, see our guides to [Interaction to Next Paint](/interaction-to-next-paint-inp-explained/), [Largest Contentful Paint](/what-is-largest-contentful-paint-lcp/) and [Cumulative Layout Shift](/cumulative-layout-shift-cls-explained/).
 
-.bx-faq { margin: 20px 0 30px; display: grid; gap: 12px; }
-.bx-faq-item {
-  border: 1px solid #e6efe0; border-radius: 12px; background: #fff;
-  transition: border-color .2s ease, box-shadow .2s ease;
-}
-.bx-faq-item.open { border-color: var(--bx-green); box-shadow: 0 2px 12px rgba(93,185,46,.1); }
-.bx-faq-q {
-  width: 100%; text-align: left; background: none; border: none; cursor: pointer;
-  display: flex; align-items: center; gap: 14px;
-  font-family: var(--bx-disp); font-weight: 700; font-size: 17px; color: var(--bx-charcoal);
-  padding: 16px 44px 16px 16px; position: relative;
-}
-.bx-faq-num {
-  flex-shrink: 0; width: 30px; height: 30px; border-radius: 50%; background: var(--bx-green);
-  color: #fff; font-family: var(--bx-disp); font-weight: 800; font-size: 13px;
-  display: flex; align-items: center; justify-content: center;
-}
-.bx-faq-q::after {
-  content: "+"; position: absolute; right: 16px; top: 50%; transform: translateY(-50%);
-  color: var(--bx-green-deep); font-size: 22px; font-weight: 400; transition: transform .25s ease;
-}
-.bx-faq-item.open .bx-faq-q::after { transform: translateY(-50%) rotate(45deg); }
-.bx-faq-a { max-height: 0; overflow: hidden; transition: max-height .3s ease; }
-.bx-faq-a p {
-  margin: 0 16px 16px 60px; padding: 2px 0 2px 16px; font-size: 17px; color: var(--bx-charcoal-soft);
-  border-left: 3px solid #d9edcd;
+## What changed in 2026: soft navigations
+
+Chrome's [Measuring soft navigations](https://developer.chrome.com/docs/web-platform/soft-navigations) documentation says soft navigation measurement is on by default from Chrome 151 and Edge 151. Firefox and Safari do not support it.
+
+Chrome counts a soft navigation only when all three of these are true:
+
+1. A user action started it.
+2. The visible URL changed.
+3. The interaction led to a visible paint.
+
+The same page warns that this definition can give false positives and false negatives on some sites. A route change your app makes on its own, with no user action, is not counted.
+
+### The new APIs
+
+Two new performance entry types do the work:
+
+- `soft-navigation`: emitted after each detected soft navigation. It carries a `navigationId`, the new URL in `name`, the `interactionId` of the click that started it, and `presentationTime`, which gives the navigation's FCP.
+- `interaction-contentful-paint`: emitted after interactions that cause a contentful paint. Its `largestContentfulPaint` property is used for soft navigation LCP.
+
+Chrome also adds `navigationId` to paint, LCP, event and layout shift entries, so every measurement can be tied to the route it happened on. Here is Chrome's feature check and observer:
+
+```js
+if (PerformanceObserver.supportedEntryTypes.includes('soft-navigation')) {
+  // Monitor Soft Navigations
 }
 
-.bx-related { margin: 34px 0; }
-.bx-related h3 {
-  font-family: var(--bx-disp); font-size: 19px; color: var(--bx-charcoal); margin: 0 0 16px;
-  display: flex; align-items: center; gap: 10px;
+const observer = new PerformanceObserver(console.log);
+observer.observe({ type: "soft-navigation", buffered: true });
+```
+
+Use an observer rather than `getEntriesByType`, because Chrome notes the latter only returns the first 50 buffered entries.
+
+### Experimental metrics in CrUX
+
+The Chrome User Experience Report (CrUX) is the field data behind the Core Web Vitals report. According to the [web.dev announcement of experimental soft navigation metrics](https://web.dev/blog/crux-experimental-soft-navs/), published on 13 October 2026, CrUX now includes:
+
+- `experimental_largest_contentful_paint_with_softnavs`
+- `experimental_interaction_to_next_paint_with_softnavs`
+- `experimental_cumulative_layout_shift_with_softnavs`
+
+They are in the CrUX BigQuery dataset, the CrUX API and the CrUX History API from the October 2026 release, and the CrUX Vis dashboard shows them too. The stable scores have not changed while the experiment runs. Google aims to make these metrics stable in May 2027, subject to feedback, and after that Search Console will switch to the new data.
+
+![Comparison of how TTFB, LCP, INP and CLS behave on a hard navigation versus a soft navigation in a single page app](/images/infographics/ig-core-web-vitals-for-single-page-applications-1.webp)
+
+## How each metric behaves after a route change
+
+When Chrome detects a soft navigation, the previous route's metrics are finalised and reported against the previous URL, and measurement starts again for the new one. Chrome's documentation describes each metric like this.
+
+| Metric | Hard navigation (full load) | Soft navigation (route change) |
+|---|---|---|
+| TTFB | Time to the server response | Reported as 0 by web-vitals, because no new document is requested |
+| FCP | From navigation start | From the soft navigation, using `presentationTime` |
+| LCP | Any large element on the page | Only new content painted after the click; an unchanged hero image does not count |
+| INP | Worst interactions over the page's life | Restarts at 0 for the new route |
+| CLS | Shifts over the page's life | Restarts at 0 and counts shifts since the last navigation |
+
+One detail trips people up: timings stay relative to the original hard navigation start. Subtract the soft navigation's `startTime` to get values for the route itself.
+
+### Will soft navigations change your scores?
+
+For most sites, very little. The CrUX announcement says around 70% of origins get fewer than 5% of their page views as soft navigations, and only 7.0% of origins on Android and 10.6% on desktop use soft navigations for more than half their page views. Among the top 1,000 sites that share is much higher: 35% on Android and 42% on desktop.
+
+For SPA heavy sites the changes are large:
+
+- **LCP:** for origins with 75% to 100% soft navigations, "good" LCP on Android rises from 26% to 87%. Google says this reflects follow up views reusing assets that are already downloaded, not SPAs being faster than multi page sites.
+- **INP:** the Android pass rate roughly doubles for these sites, but they still trail multi page sites. Heavy main thread JavaScript during route transitions still causes INP problems.
+- **CLS:** expected to improve, bringing SPA heavy sites in line with multi page sites on desktop and close to them on Android.
+
+Soft navigation data is fairer to SPAs, but it will not hide a slow app.
+
+## How to measure Core Web Vitals in a single page app
+
+Lab tools such as Lighthouse test one page load. For an SPA you need field data split by route, plus traces of the clicks that feel slow. Our guide on [how to measure Core Web Vitals](/how-to-measure-core-web-vitals-tools-guide/) covers PageSpeed Insights, CrUX and Search Console; the steps below add the SPA layer.
+
+### Step 1: report soft navigations with web-vitals
+
+Chrome's documentation says soft navigation support arrived in the `web-vitals` library in version 6.0.0. Pass `{reportSoftNavs: true}` to each metric function. Without the option, only the initial page load is reported, which matches how CrUX reports stable data.
+
+```js
+import { onLCP, onINP, onCLS } from 'web-vitals';
+
+function sendToAnalytics(metric) {
+  // metric.navigationId and metric.navigationURL tell you which route it belongs to
+  navigator.sendBeacon('/analytics', JSON.stringify(metric));
 }
-.bx-related h3::before {
-  content: ""; width: 22px; height: 4px; background: var(--bx-green); border-radius: 2px; display: inline-block;
+
+onLCP(sendToAnalytics, { reportSoftNavs: true });
+onINP(sendToAnalytics, { reportSoftNavs: true });
+onCLS(sendToAnalytics, { reportSoftNavs: true });
+```
+
+Each callback entry includes `navigationId` and `navigationURL`, so you can group results by route in your analytics tool.
+
+### Step 2: separate landing pages from in app routes
+
+Google suggests assessing cross origin and same origin visits separately. That stops fast in app navigations from hiding a slow first load. In practice, keep two views in your dashboard: hard navigations (landing traffic from search) and soft navigations (people moving around inside the app).
+
+### Step 3: trace the slow clicks in DevTools
+
+Chrome DevTools shows soft navigations in the Performance panel's Live Metrics view and in the trace view through Insights and markers.
+
+Record a trace while clicking through your busiest routes and look for long tasks right after each click. A long task is any task over 50 milliseconds, according to web.dev. These are what push INP past 200 ms.
+
+## Fix 1: split JavaScript by route
+
+The highest value fix for both LCP and INP is to stop shipping the whole app in one file. web.dev's code splitting guidance recommends loading only the code the first route needs at startup, using dynamic `import()`, and calls splitting at the route or component level the simpler approach in a client side framework.
+
+In React, route level splitting with `React.lazy` and `Suspense` looks like this:
+
+```jsx
+import { lazy, Suspense } from 'react';
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
+
+const Home = lazy(() => import('./routes/Home'));
+const Pricing = lazy(() => import('./routes/Pricing'));
+const Dashboard = lazy(() => import('./routes/Dashboard'));
+
+export default function App() {
+  return (
+    <BrowserRouter>
+      <Suspense fallback={<div className="route-skeleton" />}>
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/pricing" element={<Pricing />} />
+          <Route path="/dashboard" element={<Dashboard />} />
+        </Routes>
+      </Suspense>
+    </BrowserRouter>
+  );
 }
-.bx-related-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-.bx-related-card {
-  display: flex; align-items: center; gap: 12px; background: #fff;
-  border: 1px solid #e6efe0; border-left: 4px solid var(--bx-green); border-radius: 10px;
-  padding: 15px 16px; transition: box-shadow .2s ease, border-color .2s ease;
+```
+
+The same guidance suggests putting third party dependencies in a separate vendor bundle. It changes less often, so the browser can keep it cached between deploys.
+
+## Fix 2: server render or pre-render the pages people land on
+
+A fully client rendered app sends a near empty HTML shell. The browser has to download and run the bundle before any real content exists, so the LCP element waits for JavaScript. web.dev's code splitting guidance says that if your site relies entirely on client side rendering, you should use server side rendering so the browser gets meaningful markup early.
+
+This matters for crawling too. Google's [JavaScript SEO basics](https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics) explains that Googlebot crawls, then queues pages for rendering in a headless Chromium, and that rendering can take seconds or longer. Google calls server side rendering or pre-rendering "still a very good option", because it makes the site faster for users and crawlers.
+
+A hybrid setup usually works best. Render marketing, blog and product pages on the server or at build time, and keep the logged in dashboard client rendered.
+
+The same Google page has two SPA rules that are easy to miss:
+
+- Use the History API (`pushState`) with real `<a href="/path">` links. Googlebot cannot reliably resolve hash fragment URLs like `#/products`.
+- SPAs often cannot return a real 404 status. Either redirect with JavaScript to a server URL that returns 404, or add a `noindex` robots meta tag to error views.
+
+## Fix 3: hydrate in pieces with Suspense
+
+Hydration attaches event handlers to HTML the server already sent. If the whole page must hydrate before anything responds, early clicks wait.
+
+Vercel documented this on its own site in [Improving INP with React 18 and Suspense](https://vercel.com/blog/improving-interaction-to-next-paint-with-react-18-and-suspense). By wrapping major sections of the nextjs.org home page in `Suspense` boundaries so they hydrate independently, Total Blocking Time in Lighthouse dropped from 430 ms to 80 ms. Field INP after the rollout was 48 ms, well inside the 200 ms "good" limit.
+
+Chrome's article on INP in frameworks recommends `startTransition` and `Suspense` for React and Next.js, and notes that Next.js routing uses `startTransition` by default.
+
+## Fix 4: break up long tasks in route transitions
+
+One click on a nav link can trigger route matching, data fetching, component teardown and a fresh render, all on the main thread. Datadog points out that SPAs with heavy animations and complex layouts also tend to produce many long animation frames, which Google defines as frames over 50 ms.
+
+web.dev's guide to [optimizing long tasks](https://web.dev/articles/optimize-long-tasks) recommends doing the user visible work first, then yielding with `scheduler.yield()` so the browser can paint:
+
+```js
+async function saveSettings () {
+  // Do critical work that is user-visible:
+  validateForm();
+  showSpinner();
+  updateUI();
+
+  // Yield to the main thread:
+  await scheduler.yield()
+
+  // Work that isn't user-visible, continued in a separate task:
+  saveToDatabase();
+  sendAnalytics();
 }
-.bx-related-card:hover { border-color: var(--bx-green); box-shadow: 0 2px 12px rgba(93,185,46,.12); }
-.bx-related-title { font-family: var(--bx-disp); font-weight: 700; font-size: 15px; color: var(--bx-charcoal); line-height: 1.4; }
-.bx-related-arrow { margin-left: auto; color: var(--bx-green-deep); font-size: 18px; flex-shrink: 0; }
-@media (max-width: 640px) { .bx-related-grid { grid-template-columns: 1fr; } }
+```
 
-.bx-learn { margin: 34px 0 8px; }
-.bx-learn h2 { font-family: var(--bx-disp); font-size: 22px; color: var(--bx-charcoal); margin-bottom: 14px; }
-.bx-learn-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-.bx-learn-card {
-  border: 1px solid #e3efdc; border-radius: 10px; padding: 12px 14px 12px 18px; background: #fbfefa;
-  display: flex; gap: 10px; align-items: flex-start; position: relative; overflow: hidden;
-}
-.bx-learn-card::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 4px; background: var(--bx-green); }
-.bx-learn-num {
-  flex-shrink: 0; width: 28px; height: 28px; border-radius: 50%; background: var(--bx-green);
-  color: #fff; font-family: var(--bx-disp); font-weight: 800; font-size: 13px;
-  display: flex; align-items: center; justify-content: center;
-}
-.bx-learn-card h4 { margin: 0 0 3px; font-family: var(--bx-disp); font-size: 15px; color: var(--bx-charcoal); }
-.bx-learn-card p { margin: 0; font-size: 15px; line-height: 1.5; color: var(--bx-charcoal-soft); }
-@media (max-width: 640px) { .bx-learn-grid { grid-template-columns: 1fr; } }
+`scheduler.yield()` works in Chrome 129, Edge 129 and Firefox 142, but not Safari, so web.dev suggests a fallback that wraps `setTimeout` in a Promise. In loops, yield about every 50 ms rather than on every pass, because each yield has a cost. Our explainer on the [JavaScript event loop](/javascript-event-loop/) covers why this frees the browser to paint.
 
-.bx-cta {
-  background: linear-gradient(120deg, var(--bx-green) 0%, var(--bx-green-deep) 100%);
-  border-radius: 14px; padding: 38px 32px; text-align: center; margin: 40px 0 20px; color: #fff;
-}
-.bx-cta h3 { font-family: var(--bx-disp); font-size: 24px; margin: 0 0 10px; color: #fff; }
-.bx-cta p { color: #eafbe0; margin: 0 0 22px; font-size: 17px; }
-.bx-cta-btns { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
-.bx-cta-btns a {
-  background: #fff; color: var(--bx-green-deep) !important; font-family: var(--bx-disp); font-weight: 700;
-  padding: 12px 26px; border-radius: 30px; font-size: 15px;
-}
-.bx-cta-btns a.bx-cta-outline { background: transparent; color: #fff !important; border: 2px solid #fff; }
+## Fix 5: keep layout stable after each route change
 
-.bx-ad { text-align: center; margin: 34px 0; padding: 18px 0; border-top: 1px dashed #cfcfcf; border-bottom: 1px dashed #cfcfcf; }
-</style>
+With soft navigations, CLS restarts on every route, so each screen must be stable on its own. Reserve space for anything that arrives after the route renders: images and video with width and height, data lists with skeletons the same size as the loaded content, and ad or widget slots with a fixed height. Our [CLS guide](/cumulative-layout-shift-cls-explained/) has the full list of causes.
 
-<div id="bx-article">
+![Six step plan to fix Core Web Vitals in a single page app, from soft navigation reporting to stable layouts](/images/infographics/ig-core-web-vitals-for-single-page-applications-2.webp)
 
-<div class="bx-pills">
-  <span class="bx-pill">SEO</span>
-  <span class="bx-pill">Core Web Vitals</span>
-</div>
+## How popular frameworks perform
 
-<p>Hey! If your React or Vue app looks fast in a lab test but real visitors keep complaining that tapping around feels sluggish, you are not imagining things, and this one is for you.</p>
+Framework data is old but useful as a baseline. Chrome's INP in frameworks article lists the share of origins passing INP in June 2023 CrUX data:
 
-<p class="bx-lede"><em>Picture this: you ship a shiny new app, Lighthouse hands you a green score on the homepage, and then real users start clicking through routes and everything suddenly feels heavy. That gap between a lab score and real user frustration is exactly where Core Web Vitals for single page applications gets complicated, and it is worth understanding before your team spends another sprint chasing the wrong number.</em></p>
+| Framework | Mobile INP pass rate | Desktop INP pass rate |
+|---|---|---|
+| Angular (v2+) | 28.6% | 83.6% |
+| Next.js | 28.5% | 87.3% |
+| Nuxt.js | 32.0% | 91.2% |
+| Preact | 48.6% | 92.8% |
+| Vue (v2+) | 50.3% | 94.1% |
+| Lit | 50.0% | 88.3% |
 
-<div class="bx-section-head">
-  <span class="bx-num">01</span>
-  <h2 class="bx-h2" id="why-core-web-vitals-for-single-page-applications-is-a-different-proble">Why Core Web Vitals for single page applications is a different problem</h2>
-  <div class="bx-rule"></div>
-</div>
+Astro's 2023 Web Framework Performance Report, built on CrUX and HTTP Archive data, found that roughly one in four Next.js sites and one in five Nuxt sites passed all Core Web Vitals, against a 40.5% average across tested sites. The average INP pass rate was 60.9%.
 
-<p>Most Core Web Vitals advice assumes a traditional page load: the browser requests a document, the server streams HTML, and the page settles. A single page app built with React, Vue, or Angular works differently. One bundle boots up once, then quietly rewrites the DOM every time someone clicks a link, and the browser never fires another full navigation.</p>
+Both reports predate soft navigation data and warn against picking a framework from these numbers alone. Treat them as a sign that mobile INP is where SPA frameworks struggle most.
 
-<p>That architecture is useful for app like interfaces, but it breaks an assumption baked into the original metrics: that a page load and a page view are the same event. Google's own engineering team has said plainly that single page apps have "never been fully supported" by these metrics, since the browser has no clean signal for where one screen ends and the next begins.</p>
+## SPA Core Web Vitals checklist
 
-<p>In practice this shows up as two pain points: Interaction to Next Paint getting worse the deeper someone navigates, and Largest Contentful Paint looking fine on the first load but meaningless on every route after that. This guide on Core Web Vitals for single page applications walks through why both happen and which fixes actually move the needle.</p>
+Use this list before each release:
 
+- [ ] `web-vitals` v6 or later is installed and `reportSoftNavs: true` is set for LCP, INP and CLS.
+- [ ] Your dashboard splits hard navigations (landing traffic) from soft navigations (in app routes).
+- [ ] Every important route, not just the homepage, has p75 LCP of 2.5 s or less, INP of 200 ms or less and CLS of 0.1 or less.
+- [ ] Each route loads its own JavaScript chunk through dynamic `import()`.
+- [ ] Landing pages from search are server rendered or pre-rendered.
+- [ ] Large sections hydrate inside `Suspense` boundaries.
+- [ ] No task over 50 ms runs right after a nav click; non visible work comes after `scheduler.yield()`.
+- [ ] Links use real `href` paths and the History API, not hash fragments.
+- [ ] Error views return a real 404 or carry a `noindex` tag.
+- [ ] Content that loads after a route change has reserved space.
+- [ ] You check the experimental CrUX soft navigation metrics each month.
 
-<div class="bx-section-head">
-  <span class="bx-num">02</span>
-  <h2 class="bx-h2" id="the-inp-problem-heavy-javascript-on-every-route-change">The INP problem: heavy JavaScript on every route change</h2>
-  <div class="bx-rule"></div>
-</div>
+## Common mistakes with SPA Core Web Vitals
 
-<p>Interaction to Next Paint measures how long the browser stays frozen after someone taps, clicks, or types, until the next frame paints. On a server rendered site that mostly means keeping handlers light. In a single page app it is bigger, since one click on a nav link can trigger route matching, data fetching, component teardown, a fresh render pass, and rehydration, all on the same main thread.</p>
+**Only measuring the homepage.** Lighthouse and stable CrUX mostly see the first load. Soft navigation problems live on the routes after it.
 
-<p><a href="https://vercel.com/blog/improving-interaction-to-next-paint-with-react-18-and-suspense">Vercel's own engineering team documented</a> this clearly while working on <code>nextjs.org</code> itself: before they adopted React 18's selective hydration with Suspense, loading a full page of JavaScript before any component could respond to input was pushing Total Blocking Time to 430 milliseconds. After moving to Suspense boundaries that let the browser do other work while hydration finished in the background, that figure dropped to 80 milliseconds, and the resulting INP came in at a comfortably good 48 milliseconds.</p>
+**Reading one blended session score.** Without `reportSoftNavs`, a slow click on the tenth screen counts against the landing URL. Turn it on so results are tied to the route where they happened.
 
-<p>That is the lesson for anyone chasing <a href="/interaction-to-next-paint-inp-explained/">a better INP score</a> inside a framework heavy app: the problem is rarely one slow function, it is the sheer amount of synchronous work a route change asks of the main thread in one burst.</p>
+**Shipping one giant bundle.** Every route pays for code it never uses, and the first LCP waits for all of it.
 
-<div class="bx-tip">
-  <p class="bx-tip-label">Tip</p>
-  <p>Record a DevTools trace while clicking through your busiest in app routes, and look for long tasks over 50 milliseconds right after the click. That trace tells you more about real INP than any lab score.</p>
-</div>
+**Doing all the work inside the click handler.** Analytics, logging and non visible updates can wait until after the next paint.
 
-<div class="bx-section-head">
-  <span class="bx-num">03</span>
-  <h2 class="bx-h2" id="the-lcp-problem-content-that-only-appears-after-the-bundle-loads">The LCP problem: content that only appears after the bundle loads</h2>
-  <div class="bx-rule"></div>
-</div>
+**Using hash URLs.** Googlebot cannot reliably resolve `#/route` links, and soft navigation detection needs a visible URL change.
 
-<p>Largest Contentful Paint measures how soon the biggest visible element shows up on screen, and a passing score needs under 2.5 seconds. Client rendered apps tend to fail this quietly: the server sends back a near empty HTML shell, the browser has to download, parse, and execute the JavaScript bundle before a single word of real content exists, and only then does the framework build the DOM and paint something meaningful.</p>
+**Rewriting the app to chase a score.** Google's SPA FAQ says not to switch from an SPA to a multi page site only to improve Core Web Vitals. Switch only if the new architecture will improve user experience. Hybrid rendering plus code splitting usually solves most of the pain.
 
-<p>Google's own documentation on client rendering spells out why this hurts: unlike HTML streamed from a server, which the browser's preload scanner can act on immediately, resources referenced inside JavaScript generated markup stay invisible to that scanner until the script runs. Images, fonts, and hero content effectively queue up behind the entire bundle instead of loading in parallel with it.</p>
+**Panicking over the new data.** The CrUX soft navigation metrics are experimental and may move month to month. Watch the trend, and read our [Core Web Vitals 2026 guide](/core-web-vitals-2026/) for the wider changes this year.
 
-<p>This is why <a href="/what-is-largest-contentful-paint-lcp/">LCP guidance written for ordinary pages</a> can feel incomplete for a single page app. A static site worries about image compression and font loading; a client rendered app solves those problems while also racing a JavaScript bundle just to get content on the canvas.</p>
+## FAQ about Core Web Vitals for single page applications
 
-<div class="bx-fact">
-  <span class="bx-fact-label">Did You Know</span>
-  <p>Astro's 2023 Web Framework Performance Report, built on real Chrome User Experience Report data, found that only roughly one in four Next.js sites and one in five Nuxt sites passed the overall Core Web Vitals assessment, while the industry wide INP pass rate sat at 60.9 percent. <a href="https://astro.build/blog/2023-web-framework-performance-report/">Astro</a> credited the gap to how much client side JavaScript these architectures ship by default.</p>
-</div>
+### Are single page applications bad for Core Web Vitals?
 
+No. Google says it has no preference about architecture or technology. SPAs often struggle with mobile INP and first load LCP because of heavy JavaScript, but route splitting, server rendering and smaller tasks fix most of that.
 
-<div class="bx-section-head">
-  <span class="bx-num">04</span>
-  <h2 class="bx-h2" id="soft-navigations-why-your-field-data-never-showed-the-real-picture">Soft navigations: why your field data never showed the real picture</h2>
-  <div class="bx-rule"></div>
-</div>
+### Does Google measure Core Web Vitals on SPA route changes?
 
-<p>Here is the part most teams never realize: the Chrome User Experience Report, the real world dataset behind the ranking signal, historically only measured the first hard page load of a session. Every route change afterward, no matter how slow, was invisible to that field data, because the browser never recorded a traditional navigation event for it.</p>
+Chrome 151 measures route changes as soft navigations, and CrUX has published experimental soft navigation metrics since October 2026. Stable scores are unchanged for now. Google aims to make the new metrics stable in May 2027, after which Search Console will use them.
 
-<p><a href="https://developer.chrome.com/docs/web-platform/soft-navigations-experiment">Chrome engineers call these in app transitions soft navigations</a>, and they built a dedicated detection system to finally close the gap. A soft navigation now has to meet three conditions: a real user interaction kicked it off, the visible URL changed, and the browser actually painted something new as a result. Chrome 151 shipped standardized APIs for this, including <code>PerformanceSoftNavigation</code> and a new <code>InteractionContentfulPaint</code> entry that lets LCP be measured per route instead of only once per session.</p>
+### What is a soft navigation?
 
-<p>For anyone building a RUM dashboard, this matters enormously. As <a href="https://www.debugbear.com/blog/soft-navigations">DebugBear's breakdown of the feature</a> puts it, every metric effectively resets at each soft navigation: LCP and CLS start fresh, INP measures delay from that point forward, and Time to First Byte reports as zero. Tools opt into this with <code>reportSoftNavs: true</code> inside Google's <code>web-vitals</code> library, version six and above, rather than aggregating an entire session into one misleading number.</p>
+It is a route change inside an SPA that a user action starts, that changes the visible URL and that leads to a visible paint, without loading a new HTML document. Chrome resets LCP, INP and CLS for each one.
 
-<p>Google's performance team is careful to say neither architecture is inherently superior. <a href="https://web.dev/articles/vitals-spa-faq">Web.dev's own FAQ on SPA architecture</a> states that single page apps and traditional multi page sites "are both capable of delivering high quality experiences to users," and that switching frameworks purely to chase a score is the wrong motivation.</p>
+### Why does INP get worse in my React or Vue app?
 
-<div class="bx-section-head">
-  <span class="bx-num">05</span>
-  <h2 class="bx-h2" id="fix-one-and-two-code-splitting-and-route-based-lazy-loading">Fix one and two: code splitting and route based lazy loading</h2>
-  <div class="bx-rule"></div>
-</div>
+A single click can trigger route matching, data fetching, teardown and a new render on the main thread. Any task over 50 ms delays the next paint. Split code by route, hydrate in `Suspense` boundaries and yield with `scheduler.yield()`.
 
-<p>The single highest leverage fix for both INP and LCP is also the simplest: stop shipping the entire app in one JavaScript file. <a href="https://web.dev/articles/reduce-javascript-payloads-with-code-splitting">Web.dev's guidance on reducing JavaScript payloads</a> recommends splitting a bundle along route boundaries, so a visitor landing on the homepage only downloads code the homepage actually needs, not the checkout flow or every modal in the product.</p>
+### How do I measure LCP for each route in an SPA?
 
-<p>In React this usually means pairing <code>React.lazy</code> with <code>Suspense</code> around each route component. Angular ships route level code splitting as a framework default, and Vue Router supports the same pattern with dynamic imports. A smaller initial bundle means a faster first LCP, and smaller per route chunks mean less code competing for the main thread when INP is measured.</p>
+Use `web-vitals` version 6 or later with `{reportSoftNavs: true}` on `onLCP`. Each report includes `navigationId` and `navigationURL`, so you can group LCP by route. Note that soft navigation LCP only counts new content painted after the click.
 
-<div class="bx-tip">
-  <p class="bx-tip-label">Tip</p>
-  <p>Run your production bundle through your framework's bundle analyzer first. Teams are often surprised to find one unused charting library accounting for a third of the JavaScript shipped on every route.</p>
-</div>
+### Is TTFB zero for soft navigations?
 
-<div class="bx-section-head">
-  <span class="bx-num">06</span>
-  <h2 class="bx-h2" id="fix-three-and-four-hybrid-rendering-and-lighter-route-transitions">Fix three and four: hybrid rendering and lighter route transitions</h2>
-  <div class="bx-rule"></div>
-</div>
+Yes, in the `web-vitals` library. No new document is requested from the server, so TTFB is reported as 0 for every soft navigation.
 
-<p>The second major fix tackles LCP directly by removing the wait for JavaScript on first load. <a href="https://nextjs.org/learn/seo/rendering-strategies">Next.js documentation on rendering strategies</a> lays out the tradeoffs: static generation builds HTML at build time, server rendering builds it fresh per request, and both ship real content in the first response instead of an empty shell. A hybrid setup, where marketing pages use static rendering while a logged in dashboard stays client rendered, gets speed benefits where they matter most.</p>
+### Does server side rendering fix Core Web Vitals on its own?
 
-<p><a href="https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics">Google's documentation on JavaScript heavy sites</a> backs this up from the crawling side too: Googlebot queues a page, runs it through a headless browser, and only then discovers links added by client rendered content, a two wave indexing cycle that can lag the initial crawl noticeably. Server or static rendering sidesteps that delay.</p>
-
-<p>The fourth fix lives inside the route transition itself: reduce how much synchronous work a single click triggers. Defer analytics and non critical widgets until after the next paint, break large render functions into smaller chunks the browser can interrupt, and use CSS transitions instead of JavaScript animation. Every millisecond trimmed there is a millisecond INP improves.</p>
-
-
-<div class="bx-section-head">
-  <span class="bx-num">07</span>
-  <h2 class="bx-h2" id="fix-five-measure-it-properly-then-avoid-these-common-mistakes">Fix five: measure it properly, then avoid these common mistakes</h2>
-  <div class="bx-rule"></div>
-</div>
-
-<p>None of the previous four fixes mean much if the measurement itself is broken, which brings us to the fifth and final fix: instrument your app with a library that actually understands soft navigations. Using a current release of Google's <code>web-vitals</code> library with soft navigation reporting on, pointed at <a href="/how-to-measure-core-web-vitals-tools-guide/">a proper measurement setup</a>, is the only reliable way to see how individual routes perform rather than one blended session average.</p>
-
-<p><a href="https://www.smashingmagazine.com/2024/04/monitor-optimize-google-core-web-vitals/">Smashing Magazine's field guide to monitoring Core Web Vitals</a> is a useful reminder of the thresholds above: LCP under 2.5 seconds, INP under 200 milliseconds, and CLS under 0.1. Chasing Core Web Vitals for single page applications without those numbers in front of you is just guessing.</p>
-
-<div class="bx-checklist">
-  <li><b>Measuring only the homepage.</b> Instrument every meaningful route, not just the landing page, since that is where soft navigation problems actually live.</li>
-  <li><b>Shipping one giant bundle.</b> Split code by route so a visitor never downloads screens they have not opened yet.</li>
-  <li><b>Blocking the main thread on every click.</b> Defer non essential work until after the next paint instead of running it synchronously inside the click handler.</li>
-  <li><b>Ignoring soft navigations in RUM tools.</b> Turn on soft navigation reporting so route level data does not get averaged into one misleading session score.</li>
-  <li><b>Assuming a rewrite is the only option.</b> A hybrid rendering setup, not a full framework migration, usually solves most of the pain.</li>
-</div>
-
-
-<div class="bx-faq">
-  <div class="bx-faq-item open">
-    <button class="bx-faq-q"><span class="bx-faq-num">1</span>What is Core Web Vitals for single page applications, exactly?</button>
-    <div class="bx-faq-a"><p>It refers to the specific challenges of measuring and improving LCP, INP, and CLS inside apps built with React, Vue, or Angular, where one JavaScript bundle handles most page changes instead of the browser loading a fresh document each time.</p></div>
-  </div>
-  <div class="bx-faq-item open">
-    <button class="bx-faq-q"><span class="bx-faq-num">2</span>Why does INP get worse specifically after someone navigates inside the app?</button>
-    <div class="bx-faq-a"><p>Each route change can trigger data fetching, component teardown, and a fresh render pass on the main thread in response to a single click, so the browser stays busy longer before it can paint the next frame, which is exactly what INP measures.</p></div>
-  </div>
-  <div class="bx-faq-item open">
-    <button class="bx-faq-q"><span class="bx-faq-num">3</span>Does client rendering always hurt Largest Contentful Paint?</button>
-    <div class="bx-faq-a"><p>Not always, but it usually adds a delay, since the preload scanner cannot discover images or text buried inside JavaScript generated markup the way it can with HTML streamed from a server.</p></div>
-  </div>
-  <div class="bx-faq-item open">
-    <button class="bx-faq-q"><span class="bx-faq-num">4</span>What is a soft navigation and why does it matter here?</button>
-    <div class="bx-faq-a"><p>A soft navigation is an in app route change, triggered by a user interaction, that updates the URL and visible content without a full page reload. Field data historically ignored these, so Chrome built dedicated APIs so tools can measure each one.</p></div>
-  </div>
-  <div class="bx-faq-item open">
-    <button class="bx-faq-q"><span class="bx-faq-num">5</span>Can server side rendering or static generation fix this on its own?</button>
-    <div class="bx-faq-a"><p>It solves most of the first load LCP problem by shipping real content immediately, but it will not fix a heavy route transition by itself, which is why pairing it with code splitting matters for the full picture.</p></div>
-  </div>
-</div>
-
-<div class="bx-learn">
-  <h2 id="learn-today">Learn Today</h2>
-  <div class="bx-learn-grid">
-    <div class="bx-learn-card"><span class="bx-learn-num">1</span><div><h4>INP</h4><p>Interaction to Next Paint, the Core Web Vitals metric that measures how long a page stays unresponsive after a user interaction.</p></div></div>
-    <div class="bx-learn-card"><span class="bx-learn-num">2</span><div><h4>LCP</h4><p>Largest Contentful Paint, the time it takes for the biggest visible element on a screen to actually render.</p></div></div>
-    <div class="bx-learn-card"><span class="bx-learn-num">3</span><div><h4>Soft Navigation</h4><p>A route change inside a single page app that updates the URL and content without a full browser page reload.</p></div></div>
-    <div class="bx-learn-card"><span class="bx-learn-num">4</span><div><h4>Code Splitting</h4><p>Breaking one large JavaScript bundle into smaller pieces that load only when a specific route or feature is needed.</p></div></div>
-    <div class="bx-learn-card"><span class="bx-learn-num">5</span><div><h4>Hydration</h4><p>The process where a framework attaches event handlers and interactivity to HTML that already exists on the page.</p></div></div>
-    <div class="bx-learn-card"><span class="bx-learn-num">6</span><div><h4>Hybrid Rendering</h4><p>Using server rendering or static generation for some pages and client rendering for others within the same app.</p></div></div>
-  </div>
-</div>
-
-<div class="bx-cta">
-  <h3>Get Core Web Vitals for single page applications right</h3>
-  <p>Explore more Brandella Journal guides on SEO and digital marketing.</p>
-  <div class="bx-cta-btns">
-    <a href="/">Browse All Guides</a>
-    <a class="bx-cta-outline" href="/how-to-measure-core-web-vitals-tools-guide/">See the Measurement Guide</a>
-  </div>
-</div>
-
-</div>
-
-<script>
-document.querySelectorAll('.bx-faq-item').forEach(function(item){
-  var q = item.querySelector('.bx-faq-q');
-  var a = item.querySelector('.bx-faq-a');
-  a.style.maxHeight = a.scrollHeight + 'px';
-  q.addEventListener('click', function(){
-    var isOpen = item.classList.contains('open');
-    if (isOpen) {
-      item.classList.remove('open');
-      a.style.maxHeight = '0px';
-    } else {
-      item.classList.add('open');
-      a.style.maxHeight = a.scrollHeight + 'px';
-    }
-  });
-});
-</script>
+It fixes most of the first load LCP problem, because real content arrives in the HTML. It does not fix a heavy route transition, so pair it with code splitting and shorter tasks for INP.
