@@ -1,467 +1,532 @@
 ---
-title: "PHP Rate Limiting: Protect Your API in 5 Steps"
+title: "PHP Rate Limiting: Redis, APCu and Login Code Examples"
 slug: "php-rate-limiting"
 date: "2026-08-26T09:36:08"
-updated: "2026-08-26T09:36:44"
+updated: "2026-12-07T08:55:00+05:30"
 author: "santajigade"
 categories: ["development", "php"]
 primaryCategory: "development"
-description: "PHP rate limiting protects your API from abuse. Learn token bucket and sliding window algorithms using Redis to block traffic spikes before they cause damage."
+tags: ["PHP", "rate limiting", "Redis", "API security"]
+description: "PHP rate limiting with tested code: APCu, Redis fixed window, token bucket and sliding window, 429 headers, login limits, Laravel, Symfony and Nginx."
 focusKeyword: "php rate limiting"
 takeaways:
-  - "A single unbounded caller can exhaust database connections and memory, slowing an API down for every other user."
-  - "Redis gives every server in a cluster the same shared view of request counts, which flat file counters cannot do."
-  - "A token bucket allows short bursts while enforcing a steady average rate, avoiding the fixed window's boundary burst problem."
-  - "Rejected requests should return status 429 with a Retry-After header so well behaved clients know when to try again."
-  - "Key limits by API key or user ID rather than IP address, and give login and password reset routes stricter limits."
+  - "Keep counters in Redis and run the check and update in one Lua script, so every PHP server shares the same count and no race slips through."
+  - "On a single server without Redis, APCu's apcu_inc() gives an atomic counter, but each extra server counts on its own."
+  - "Token buckets allow short bursts then a steady rate; fixed windows suit logins and forms but allow up to 2x bursts at window edges."
+  - "Refused requests should get status 429 with a Retry-After header, and RFC 6585 says 429 responses must not be cached."
+  - "Limit by API key or user ID first, protect logins per account and per IP, and add an Nginx limit in front of PHP for floods."
 image: "/wp-content/uploads/2026/08/php-rate-limiting.webp"
 imageAlt: "php rate limiting"
-words: 1594
+words: 3394
 views: 61
-format: "html"
+kind: "guide"
+format: "md"
 ---
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<style>
-@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap');
 
-#bx-article, #bx-article * { box-sizing: border-box; }
-#bx-article {
-  --bx-disp: 'Open Sans', sans-serif;
-  --bx-body: 'Open Sans', sans-serif;
-  --bx-green: #5DB92E;
-  --bx-green-deep: #4a9e24;
-  --bx-charcoal: #2b2b2b;
-  --bx-charcoal-soft: #4a4a4a;
-  --bx-dark: #20272C;
-  font-family: var(--bx-body);
-  font-weight: 400;
-  font-size: 17px;
-  line-height: 1.75;
-  color: var(--bx-charcoal);
-  max-width: 860px;
-  margin: 0 auto;
-  padding: 10px 18px 40px;
+PHP rate limiting caps how many requests one client can make in a set time, for example 60 requests a minute per API key, and answers anything above that with HTTP status 429. The reliable way to do it in 2026 is to keep the counters in Redis and run the check and the update in one atomic Lua script, so every PHP server sees the same numbers and no two requests can sneak past the limit together.
+
+Below you'll find working code for APCu, a Redis fixed window, a token bucket and a sliding window, plus headers, login protection and the Laravel and Symfony options. We checked every PHP example with `php -l` and ran it against a real Redis server on PHP 8.3.
+
+## What is PHP rate limiting?
+
+Rate limiting means counting requests per caller and refusing the extra ones until time has passed. The caller can be an IP address, a logged in user, an API key or a whole endpoint. The [RFC 6585](https://datatracker.ietf.org/doc/html/rfc6585) standard defines status 429 as the reply when "the user has sent too many requests in a given amount of time".
+
+The same RFC says the specification "does not define how the origin server identifies the user, nor how it counts requests". That part is your job, and it is what the rest of this guide covers.
+
+People also call it throttling. In practice the two words mean the same thing in PHP projects: a limit, a time window and a response when the limit is hit.
+
+## Why PHP rate limiting matters for every public endpoint
+
+One script running in a loop can send more requests in a minute than a hundred real visitors send in a day. Without a limit, that one caller can use up database connections and memory, or simply push everyone else to the back of the queue.
+
+The OWASP API Security Top 10 for 2023 lists Unrestricted Resource Consumption as API4, and [Akamai's summary of that edition](https://akamai.com/blog/security/owasp-top-10-api-security-risks-2023-edition) calls rate limiting controls "a step in the right direction" against it. Rate limits also slow down password guessing on login forms and spam on contact forms.
+
+Cost matters too. If your API sits in front of paid services such as an email sender, an SMS gateway or an AI model, every extra request costs money. A limit turns an unexpected bill into a polite 429.
+
+## Rate limiting algorithms compared
+
+The [Redis rate limiting tutorial](https://redis.io/tutorials/howtos/ratelimiting.md) compares the five common algorithms in detail:
+
+| Algorithm | Redis data type | Memory per client | Bursts | Good for |
+|---|---|---|---|---|
+| Fixed window | String counter | 1 key | Up to 2x at window edges | Simple API limits, login throttling |
+| Sliding window log | Sorted set | One entry per request | None | Payments, auth, audit trails |
+| Sliding window counter | 2 string counters | 2 keys | Smoothed | General purpose API limits |
+| Token bucket | Hash (2 fields) | 1 key | Controlled bursts | APIs with bursty but fair traffic |
+| Leaky bucket | Hash | 1 key | None (steady drain) | Protecting fragile downstream services |
+
+The fixed window problem is easy to see with numbers. With a limit of 10 requests per 10 seconds, a client can send 10 requests at second 9 and 10 more at second 11. That is 20 requests in 2 seconds while staying inside the rule, which is the boundary burst the Redis tutorial warns about.
+
+The Redis tutorial suggests the sliding window counter as the safest default for most APIs, the token bucket when short bursts are fine, and the leaky bucket when bursts must never happen. For a typical PHP API, the token bucket is the easiest to explain to users: "you can send 10 quickly, then 1 every 2 seconds".
+
+![PHP rate limiting algorithms compared: fixed window, sliding window log, sliding window counter, token bucket and leaky bucket](/images/infographics/ig-php-rate-limiting-1.webp)
+
+## Where to store the counters
+
+Every request has to reach the counter, so where you store it depends on how many servers you run.
+
+| Storage | Shared across servers | Atomic updates | When to use it |
+|---|---|---|---|
+| APCu | No, one server only | Yes, with `apcu_inc` | Small site on a single server, no Redis |
+| Files | Only on shared disks | No, race conditions | Avoid for real traffic |
+| SQL database | Yes | Only with careful locking | Low traffic, when you already have nothing else |
+| Redis | Yes | Yes, with Lua scripts | Any API, any number of servers |
+| Framework cache (Laravel, Symfony) | Depends on the cache driver | Handled by the framework | Projects already built on that framework |
+
+Files look tempting because they need nothing extra, but two requests can read the same number and both write back, so the limit leaks under load. The phpcaptcha.org guide to PHP rate limiting lists file based race conditions as a common mistake for exactly this reason.
+
+For most projects that means Redis. It keeps data in memory, it can expire keys on its own, and every PHP server talks to the same instance. If you already use it for caching, see our guide to [caching database queries in PHP with Redis](/caching-database-queries-in-php-with-redis/) for the connection basics.
+
+## Simple PHP rate limit without Redis (APCu)
+
+If you run one server and cannot install Redis, APCu is the next best thing. It keeps values in shared memory, so every PHP worker on that machine sees the same counter.
+
+The key function is `apcu_inc`. According to the [PHP manual](https://php.net/manual/en/function.apcu-inc), its signature is `apcu_inc(string $key, int $step = 1, bool &$success = ?, int $ttl = 0)`, and the TTL is used "if the operation inserts a new value". So one call both creates the counter and counts up.
+
+```php
+<?php
+// Fixed window limiter for one server, using APCu shared memory
+function apcu_allow(string $key, int $limit, int $windowSeconds): bool
+{
+    $window = intdiv(time(), $windowSeconds);
+    $cacheKey = "rl:$key:$window";
+
+    // Creates the key at 1 if missing, then counts up atomically
+    $count = apcu_inc($cacheKey, 1, $success, $windowSeconds);
+
+    return $count !== false && $count <= $limit;
 }
-#bx-article a { color: var(--bx-green-deep); text-decoration: none; font-weight: 600; }
-#bx-article a:hover { color: var(--bx-charcoal); }
-#bx-article p { font-size: 17px; margin: 0 0 16px; }
-#bx-article img, #bx-article svg { max-width: 100%; height: auto; }
 
-.bx-pills { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 20px; }
-.bx-pill {
-  font-family: var(--bx-disp); font-size: 13px; font-weight: 700;
-  color: var(--bx-green-deep); background: #eef8e6; border: 1px solid var(--bx-green);
-  padding: 5px 14px; border-radius: 30px; letter-spacing: .3px;
+if (!apcu_allow($_SERVER['REMOTE_ADDR'], 60, 60)) {
+    http_response_code(429);
+    header('Retry-After: 60');
+    exit('Too many requests');
 }
+```
 
-.bx-lede {
-  font-style: italic; font-size: 17px; color: var(--bx-charcoal-soft);
-  border-left: 4px solid var(--bx-green); padding: 6px 20px; margin: 0 0 28px;
+This is a fixed window: the window number is part of the key, so a new minute starts a fresh count. The catch, as the phpcaptcha.org guide points out, is that APCu does not share state across servers. The moment you add a second web server, each one allows its own 60 requests.
+
+## Fixed window rate limiting in PHP with Redis
+
+A fixed window in Redis is the classic `INCR` plus `EXPIRE` pattern. The trap is running them as two separate commands. The Redis tutorial explains that if the process dies between them, the key can be left with no expiry and the client stays blocked forever.
+
+The fix is a tiny Lua script. Redis runs Lua scripts atomically, so nothing can slip in between the increment and the expiry. In the phpredis extension, `eval()` takes the script, an array of arguments and the number of those arguments that are key names.
+
+```php
+<?php
+final class RedisLimiter
+{
+    private const FIXED_WINDOW = <<<'LUA'
+local count = redis.call('INCR', KEYS[1])
+if count == 1 then
+  redis.call('EXPIRE', KEYS[1], ARGV[1])
+end
+return {count, redis.call('TTL', KEYS[1])}
+LUA;
+
+    public function __construct(private Redis $redis) {}
+
+    /** @return array{allowed: bool, remaining: int, retryAfter: int} */
+    public function fixedWindow(string $key, int $limit, int $windowSeconds): array
+    {
+        [$count, $ttl] = $this->redis->eval(
+            self::FIXED_WINDOW,
+            ["rl:fw:$key", $windowSeconds],
+            1 // number of KEYS in the args array
+        );
+
+        return [
+            'allowed'    => $count <= $limit,
+            'remaining'  => max(0, $limit - $count),
+            'retryAfter' => $count <= $limit ? 0 : max(1, $ttl),
+        ];
+    }
 }
+```
 
-.bx-section-head { margin: 46px 0 18px; }
-.bx-num {
-  font-family: var(--bx-disp); font-weight: 800; font-size: 15px; color: var(--bx-green-deep);
-  letter-spacing: 2px; display: block; margin-bottom: 4px;
-}
-#bx-article h2.bx-h2 {
-  font-family: var(--bx-disp); font-weight: 700; font-size: 25px; color: var(--bx-charcoal);
-  margin: 0 0 10px; line-height: 1.35;
-}
-.bx-rule { width: 64px; height: 4px; background: var(--bx-green); border-radius: 2px; }
+The script returns both the count and the time left in the window, so the caller can send an exact `Retry-After` value. The Redis EVAL reference explains that key names go in `KEYS` and everything else in `ARGV`, which is why the `1` at the end of the call matters.
 
-h3.bx-h3 { font-family: var(--bx-disp); font-weight: 700; font-size: 20px; color: var(--bx-charcoal); margin: 26px 0 12px; }
+It suits login forms, contact forms and simple "100 per hour" API rules, where a short burst at the window edge does no real harm.
 
-.bx-code-wrap { margin: 18px 0 26px; border-radius: 10px; overflow: hidden; background: #1e1e2e; box-shadow: 0 2px 10px rgba(0,0,0,.15); }
-.bx-code-title {
-  background: #171724; color: #a9adc1; font-family: 'Courier New', monospace; font-size: 13px;
-  padding: 10px 16px; border-bottom: 1px solid #2f2f45; letter-spacing: .3px;
-}
-.bx-code-wrap pre { margin: 0; padding: 18px 20px; overflow-x: auto; }
-.bx-code-wrap code { font-family: 'Courier New', Consolas, monospace; font-size: 16px; line-height: 1.65; color: #e4e4f0; white-space: pre; }
-.tok-kw { color: #c792ea; }
-.tok-fn { color: #82aaff; }
-.tok-str { color: #f5d76e; }
-.tok-val { color: #f78c50; }
-.tok-cm  { color: #7c7f93; font-style: italic; }
-.tok-sel { color: #9ece6a; }
-.tok-prop{ color: #7fdbca; }
+## Token bucket rate limiter in PHP (Redis and Lua)
 
-.bx-table-wrap { overflow-x: auto; margin: 20px 0 30px; border-radius: 10px; }
-table.bx-table { width: 100%; border-collapse: collapse; font-size: 17px; min-width: 620px; }
-table.bx-table thead tr { background: var(--bx-charcoal) !important; }
-table.bx-table thead th { color: #fff !important; font-family: var(--bx-disp); font-weight: 700; text-align: left; padding: 13px 14px; font-size: 17px; }
-table.bx-table tbody td { padding: 12px 14px; font-size: 17px; border-bottom: 1px solid #e7f2dd; }
-table.bx-table tbody tr:nth-child(odd) { background: #f4faef; }
-table.bx-table tbody tr:nth-child(even) { background: #ffffff; }
+A token bucket gives each caller a bucket of tokens. Each request spends one token, and tokens drip back in at a steady rate up to the bucket size. A bucket of 10 with a refill of 0.5 per second lets a client send 10 requests at once, then one every 2 seconds.
 
-.bx-checklist { list-style: none; margin: 18px 0 28px; padding: 0; display: grid; gap: 12px; }
-.bx-checklist li {
-  background: #fff; border: 1px solid #e9e9e9; border-left: 4px solid var(--bx-green);
-  border-radius: 8px; padding: 14px 16px 14px 44px; position: relative; font-size: 17px;
-}
-.bx-checklist li::before {
-  content: "✓"; position: absolute; left: 14px; top: 13px; color: var(--bx-green-deep); font-weight: 800; font-size: 17px;
-}
-.bx-checklist b { color: var(--bx-charcoal); }
+The official [Redis token bucket guide for PHP](https://redis.io/docs/latest/develop/use-cases/rate-limiter/php/) also uses a Lua script, and says plainly why: "Lua scripts execute atomically, preventing race conditions." Without that, two requests can read the same token count and both spend the last token.
 
-.bx-faq { margin: 20px 0 30px; }
-.bx-faq-item { border-bottom: 1px solid #e3e3e3; }
-.bx-faq-q {
-  width: 100%; text-align: left; background: none; border: none; cursor: pointer;
-  font-family: var(--bx-disp); font-weight: 700; font-size: 17px; color: var(--bx-charcoal);
-  padding: 18px 34px 18px 4px; position: relative;
-}
-.bx-faq-q::after {
-  content: "+"; position: absolute; right: 4px; top: 50%; transform: translateY(-50%);
-  color: var(--bx-green-deep); font-size: 22px; font-weight: 400; transition: transform .25s ease;
-}
-.bx-faq-item.open .bx-faq-q::after { transform: translateY(-50%) rotate(45deg); }
-.bx-faq-a { max-height: 0; overflow: hidden; transition: max-height .3s ease; }
-.bx-faq-a p { padding: 0 4px 18px; margin: 0; font-size: 17px; color: var(--bx-charcoal-soft); }
+```php
+<?php
+final class TokenBucket
+{
+    private const SCRIPT = <<<'LUA'
+local capacity = tonumber(ARGV[1])
+local rate     = tonumber(ARGV[2])          -- tokens per second
+local t        = redis.call('TIME')         -- Redis clock, same for every PHP server
+local now      = tonumber(t[1]) + tonumber(t[2]) / 1000000
 
-.bx-related { background: #eef8e6; border-radius: 12px; padding: 26px 26px 10px; margin: 34px 0; }
-.bx-related h3 { font-family: var(--bx-disp); font-size: 19px; color: var(--bx-charcoal); margin: 0 0 16px; }
-.bx-related ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px 20px; }
-.bx-related li { font-size: 17px; padding-bottom: 16px; border-bottom: 1px dashed #cfe8bd; }
-@media (max-width: 640px) { .bx-related ul { grid-template-columns: 1fr; } }
+local state  = redis.call('HMGET', KEYS[1], 'tokens', 'ts')
+local tokens = tonumber(state[1]) or capacity
+local ts     = tonumber(state[2]) or now
 
-.bx-learn { margin: 40px 0 10px; }
-.bx-learn h2 { font-family: var(--bx-disp); font-size: 24px; color: var(--bx-charcoal); margin-bottom: 20px; }
-.bx-learn-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-.bx-learn-card {
-  border: 1px solid #e3efdc; border-radius: 12px; padding: 20px; background: #fff;
-  display: flex; gap: 14px; align-items: flex-start;
-}
-.bx-learn-num {
-  flex-shrink: 0; width: 34px; height: 34px; border-radius: 50%; background: var(--bx-charcoal);
-  color: var(--bx-green); font-family: var(--bx-disp); font-weight: 800; font-size: 15px;
-  display: flex; align-items: center; justify-content: center;
-}
-.bx-learn-card h4 { margin: 0 0 6px; font-family: var(--bx-disp); font-size: 16px; color: var(--bx-charcoal); }
-.bx-learn-card p { margin: 0; font-size: 17px; color: var(--bx-charcoal-soft); }
-@media (max-width: 640px) { .bx-learn-grid { grid-template-columns: 1fr; } }
+tokens = math.min(capacity, tokens + (now - ts) * rate)
 
-.bx-cta {
-  background: linear-gradient(120deg, var(--bx-green) 0%, var(--bx-green-deep) 100%);
-  border-radius: 14px; padding: 38px 32px; text-align: center; margin: 40px 0 20px; color: #fff;
-}
-.bx-cta h3 { font-family: var(--bx-disp); font-size: 24px; margin: 0 0 10px; color: #fff; }
-.bx-cta p { color: #eafbe0; margin: 0 0 22px; font-size: 17px; }
-.bx-cta-btns { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
-.bx-cta-btns a {
-  background: #fff; color: var(--bx-green-deep) !important; font-family: var(--bx-disp); font-weight: 700;
-  padding: 12px 26px; border-radius: 30px; font-size: 15px;
-}
-.bx-cta-btns a.bx-cta-outline { background: transparent; color: #fff !important; border: 2px solid #fff; }
+local allowed = 0
+if tokens >= 1 then
+  tokens = tokens - 1
+  allowed = 1
+end
 
-.bx-ad { text-align: center; margin: 34px 0; padding: 18px 0; border-top: 1px dashed #cfcfcf; border-bottom: 1px dashed #cfcfcf; }
-</style>
+redis.call('HSET', KEYS[1], 'tokens', tostring(tokens), 'ts', tostring(now))
+redis.call('EXPIRE', KEYS[1], math.ceil(capacity / rate) + 1)
 
-<div id="bx-article">
+local wait = 0
+if allowed == 0 then
+  wait = math.ceil((1 - tokens) / rate)
+end
+return {allowed, math.floor(tokens), wait}
+LUA;
 
-  <div class="bx-pills">
-    <span class="bx-pill">Development</span>
-    <span class="bx-pill">PHP</span>
-    <span class="bx-pill">Rate Limiting</span>
-    <span class="bx-pill">Redis</span>
-  </div>
-
-  <p class="bx-lede">One script running in a loop can generate more traffic in a minute than a hundred real visitors send in a day. PHP rate limiting is what keeps that one script from taking down an endpoint everyone else still needs to use.</p>
-
-  <div class="bx-section-head">
-    <span class="bx-num">01</span>
-    <h2 class="bx-h2" id="why-php-rate-limiting-matters-for-every-public-endpoint">Why PHP Rate Limiting Matters for Every Public Endpoint</h2>
-    <div class="bx-rule"></div>
-  </div>
-
-  <p>An API with no limit at all treats every caller the same, whether it is a real user or a script hammering the same route in a tight loop.</p>
-
-  <p>That single unbounded caller can exhaust database connections, fill up server memory, or simply push everyone else's requests to the back of the queue.</p>
-
-  <p>A flat file counter per IP address, the kind used earlier in this series for a contact form, works fine at small scale but does not survive across multiple servers.</p>
-
-  <p>Redis solves that gap. It gives every server in a cluster the same shared view of how many requests a caller has already made.</p>
-
-  <p>Cloudflare's own <a href="https://www.cloudflare.com/learning/bots/what-is-rate-limiting/" target="_blank" rel="noopener">rate limiting documentation</a> makes a similar point about shared state: a centralized store is what makes php rate limiting meaningful once traffic crosses more than one server.</p>
-
-
-  <div class="bx-section-head">
-    <span class="bx-num">02</span>
-    <h2 class="bx-h2" id="choosing-between-fixed-window-sliding-window-and-token-bucket">Choosing Between Fixed Window, Sliding Window, and Token Bucket</h2>
-    <div class="bx-rule"></div>
-  </div>
-
-  <p>Three algorithms cover almost every real world rate limiting need, and each makes a different tradeoff between simplicity and smoothness.</p>
-
-  <div class="bx-table-wrap">
-    <table class="bx-table">
-      <thead><tr><th>Algorithm</th><th>Behavior</th><th>Weakness</th></tr></thead>
-      <tbody>
-        <tr><td>Fixed window</td><td>Counts requests in fixed time blocks</td><td>Allows a burst right at the window boundary</td></tr>
-        <tr><td>Sliding window</td><td>Counts requests in a rolling time frame</td><td>Slightly more storage and computation</td></tr>
-        <tr><td>Token bucket</td><td>Refills tokens at a steady rate over time</td><td>More setup, but smooths bursts naturally</td></tr>
-      </tbody>
-    </table>
-  </div>
-
-  <p>Token bucket is the closest match to how most APIs actually want to behave, allowing a short burst while still enforcing a steady average rate.</p>
-
-  <p><a href="https://owasp.org/API-Security/editions/2023/en/0xa4-unrestricted-resource-consumption/" target="_blank" rel="noopener">OWASP's API Security Top 10</a> lists unrestricted resource consumption as a leading risk, and picking the right algorithm here is a direct mitigation for that exact threat category, which is why php rate limiting counts as a core defensive control rather than an optional nice to have.</p>
-
-  <div class="bx-section-head">
-    <span class="bx-num">03</span>
-    <h2 class="bx-h2" id="setting-up-redis-for-rate-limit-storage">Setting Up Redis for Rate Limit Storage</h2>
-    <div class="bx-rule"></div>
-  </div>
-
-  <p>PHP talks to Redis through the <a href="https://github.com/phpredis/phpredis" target="_blank" rel="noopener"><code>phpredis</code></a> extension, which wraps the Redis commands used below in plain PHP method calls.</p>
-
-  <div class="bx-code-wrap">
-    <div class="bx-code-title">redis_connect.php</div>
-    <pre><code><span class="tok-val">$redis</span> = <span class="tok-kw">new</span> Redis();
-<span class="tok-val">$redis</span>->connect(<span class="tok-str">'127.0.0.1'</span>, <span class="tok-val">6379</span>);
-<span class="tok-val">$redis</span>->setOption(Redis::OPT_PREFIX, <span class="tok-str">'ratelimit:'</span>);</code></pre>
-  </div>
-
-  <p>Setting a key prefix keeps rate limit keys clearly separated from anything else the same Redis instance might store for other parts of the application.</p>
-
-  <p><a href="https://redis.io/docs/latest/commands/" target="_blank" rel="noopener">Redis's own command reference</a> covers every method used below in full detail, and the <a href="https://pecl.php.net/package/redis" target="_blank" rel="noopener">PECL extension page</a> lists the installation steps for whichever operating system is running the server.</p>
-
-  <div class="bx-section-head">
-    <span class="bx-num">04</span>
-    <h2 class="bx-h2" id="implementing-a-token-bucket-limiter">Implementing a Token Bucket Limiter</h2>
-    <div class="bx-rule"></div>
-  </div>
-
-  <p>Each caller gets a bucket that refills at a fixed rate, and a request only succeeds if a token is available to spend.</p>
-
-  <div class="bx-code-wrap">
-    <div class="bx-code-title">TokenBucket.php</div>
-    <pre><code><span class="tok-kw">final class</span> TokenBucket {
-    <span class="tok-kw">public function</span> <span class="tok-fn">__construct</span>(
-        <span class="tok-kw">private</span> Redis <span class="tok-val">$redis</span>,
-        <span class="tok-kw">private int</span> <span class="tok-val">$capacity</span> = <span class="tok-val">10</span>,
-        <span class="tok-kw">private float</span> <span class="tok-val">$refillPerSecond</span> = <span class="tok-val">0.5</span>
+    public function __construct(
+        private Redis $redis,
+        private int $capacity = 10,
+        private float $refillPerSecond = 0.5,
     ) {}
 
-    <span class="tok-kw">public function</span> <span class="tok-fn">allow</span>(<span class="tok-kw">string</span> <span class="tok-val">$key</span>): <span class="tok-kw">bool</span> {
-        <span class="tok-val">$now</span> = microtime(<span class="tok-val">true</span>);
-        <span class="tok-val">$state</span> = <span class="tok-val">$this</span>->redis->get(<span class="tok-val">$key</span>);
-        [<span class="tok-val">$tokens</span>, <span class="tok-val">$lastRefill</span>] = <span class="tok-val">$state</span> ? explode(<span class="tok-str">'|'</span>, <span class="tok-val">$state</span>) : [<span class="tok-val">$this</span>->capacity, <span class="tok-val">$now</span>];
+    /** @return array{allowed: bool, remaining: int, retryAfter: int} */
+    public function consume(string $key): array
+    {
+        [$allowed, $remaining, $wait] = $this->redis->eval(
+            self::SCRIPT,
+            ["rl:tb:$key", $this->capacity, $this->refillPerSecond],
+            1
+        );
 
-        <span class="tok-val">$elapsed</span> = <span class="tok-val">$now</span> - (<span class="tok-kw">float</span>) <span class="tok-val">$lastRefill</span>;
-        <span class="tok-val">$tokens</span> = <span class="tok-fn">min</span>(<span class="tok-val">$this</span>->capacity, (<span class="tok-kw">float</span>) <span class="tok-val">$tokens</span> + <span class="tok-val">$elapsed</span> * <span class="tok-val">$this</span>->refillPerSecond);
-
-        <span class="tok-kw">if</span> (<span class="tok-val">$tokens</span> < <span class="tok-val">1</span>) {
-            <span class="tok-val">$this</span>->redis->setex(<span class="tok-val">$key</span>, <span class="tok-val">3600</span>, <span class="tok-fn">sprintf</span>(<span class="tok-str">'%f|%f'</span>, <span class="tok-val">$tokens</span>, <span class="tok-val">$now</span>));
-            <span class="tok-kw">return</span> <span class="tok-val">false</span>;
-        }
-
-        <span class="tok-val">$this</span>->redis->setex(<span class="tok-val">$key</span>, <span class="tok-val">3600</span>, <span class="tok-fn">sprintf</span>(<span class="tok-str">'%f|%f'</span>, <span class="tok-val">$tokens</span> - <span class="tok-val">1</span>, <span class="tok-val">$now</span>));
-        <span class="tok-kw">return</span> <span class="tok-val">true</span>;
-    }
-}</code></pre>
-  </div>
-
-  <p>Storing the token count and the last refill time together in one string keeps the read and write a single round trip to Redis instead of two separate calls that could race against each other.</p>
-
-  <p>The <a href="https://www.php.net/manual/en/function.microtime.php" target="_blank" rel="noopener">php.net manual for microtime()</a> explains the float mode used here, which keeps the elapsed time calculation precise enough for sub second refill rates.</p>
-
-  <div class="bx-section-head">
-    <span class="bx-num">05</span>
-    <h2 class="bx-h2" id="implementing-a-sliding-window-limiter">Implementing a Sliding Window Limiter</h2>
-    <div class="bx-rule"></div>
-  </div>
-
-  <p>A sliding window counts requests inside a rolling time frame rather than resetting sharply at a fixed boundary, which avoids the fixed window's burst problem.</p>
-
-  <div class="bx-code-wrap">
-    <div class="bx-code-title">sliding_window.php</div>
-    <pre><code><span class="tok-kw">function</span> <span class="tok-fn">allow_sliding</span>(Redis <span class="tok-val">$redis</span>, <span class="tok-kw">string</span> <span class="tok-val">$key</span>, <span class="tok-kw">int</span> <span class="tok-val">$limit</span>, <span class="tok-kw">int</span> <span class="tok-val">$windowSeconds</span>): <span class="tok-kw">bool</span> {
-    <span class="tok-val">$now</span> = microtime(<span class="tok-val">true</span>);
-    <span class="tok-val">$redis</span>->zRemRangeByScore(<span class="tok-val">$key</span>, <span class="tok-val">0</span>, <span class="tok-val">$now</span> - <span class="tok-val">$windowSeconds</span>);
-
-    <span class="tok-kw">if</span> (<span class="tok-val">$redis</span>->zCard(<span class="tok-val">$key</span>) >= <span class="tok-val">$limit</span>) {
-        <span class="tok-kw">return</span> <span class="tok-val">false</span>;
+        return [
+            'allowed'    => $allowed === 1,
+            'remaining'  => (int) $remaining,
+            'retryAfter' => (int) $wait,
+        ];
     }
 
-    <span class="tok-val">$redis</span>->zAdd(<span class="tok-val">$key</span>, <span class="tok-val">$now</span>, uniqid(<span class="tok-str">''</span>, <span class="tok-val">true</span>));
-    <span class="tok-val">$redis</span>->expire(<span class="tok-val">$key</span>, <span class="tok-val">$windowSeconds</span>);
-    <span class="tok-kw">return</span> <span class="tok-val">true</span>;
-}</code></pre>
-  </div>
+    public function capacity(): int
+    {
+        return $this->capacity;
+    }
+}
+```
 
-  <p>A Redis sorted set stores one entry per request, scored by timestamp, so trimming entries older than the window is a single command instead of scanning a whole list.</p>
+Four details make this version safer than most copy and paste examples:
 
-  <div class="bx-section-head">
-    <span class="bx-num">06</span>
-    <h2 class="bx-h2" id="returning-proper-rate-limit-headers-and-status-codes">Returning Proper Rate Limit Headers and Status Codes</h2>
-    <div class="bx-rule"></div>
-  </div>
+- **It uses the Redis clock.** `redis.call('TIME')` gives every PHP server the same time, so a server with a drifting clock cannot refill tokens early. The Redis PHP guide notes that its other algorithms use `TIME` to avoid clock drift.
+- **Keys expire on their own.** The TTL is the time a bucket needs to refill fully, plus one second. The Redis tutorial uses the same formula, so idle buckets do not pile up in memory.
+- **It returns a real wait time.** When a request is refused, the script works out how long until one token is back, which goes straight into `Retry-After`.
+- **State is one hash.** Tokens and timestamp live together in a single key, read and written inside the same script.
 
-  <p>A rejected request should tell the caller exactly what happened and when it is safe to try again, not just fail with a plain error.</p>
+The older version of this article read the bucket with `GET` and wrote it back with `SETEX` from PHP. That works in a quiet test but can let extra requests through under real concurrency, which is why the logic now lives inside Lua.
 
-  <div class="bx-code-wrap">
-    <div class="bx-code-title">respond_limited.php</div>
-    <pre><code><span class="tok-kw">if</span> (!<span class="tok-val">$bucket</span>->allow(<span class="tok-val">$apiKey</span>)) {
-    header(<span class="tok-str">'Retry-After: 2'</span>);
-    header(<span class="tok-str">'X-RateLimit-Limit: 10'</span>);
-    http_response_code(<span class="tok-val">429</span>);
-    <span class="tok-fn">echo</span> json_encode([<span class="tok-str">'error'</span> => <span class="tok-str">'Too many requests'</span>]);
-    <span class="tok-kw">exit</span>;
-}</code></pre>
-  </div>
+## Sliding window rate limiting with a sorted set
 
-  <p>Status <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429" target="_blank" rel="noopener">429</a> is the standard code for this situation, and a well behaved client library already knows to back off and retry after seeing it.</p>
+A sliding window log stores one entry per request in a Redis sorted set, scored by its timestamp. Each new request first removes entries older than the window, then counts what is left. There is no fixed boundary, so there is no edge burst.
 
-  <p><a href="https://www.rfc-editor.org/rfc/rfc6585" target="_blank" rel="noopener">RFC 6585</a> is the document that formally defines status 429, and it specifically recommends sending a Retry-After header so automated clients know exactly when it is safe to try again.</p>
+```php
+<?php
+const SLIDING_LOG = <<<'LUA'
+local window = tonumber(ARGV[1]) * 1000      -- window in milliseconds
+local limit  = tonumber(ARGV[2])
+local t      = redis.call('TIME')
+local now    = tonumber(t[1]) * 1000 + math.floor(tonumber(t[2]) / 1000)
 
-  <div class="bx-section-head">
-    <span class="bx-num">07</span>
-    <h2 class="bx-h2" id="applying-different-limits-per-endpoint-or-user-tier">Applying Different Limits Per Endpoint or User Tier</h2>
-    <div class="bx-rule"></div>
-  </div>
+redis.call('ZREMRANGEBYSCORE', KEYS[1], 0, now - window)
+if redis.call('ZCARD', KEYS[1]) >= limit then
+  local oldest = redis.call('ZRANGE', KEYS[1], 0, 0, 'WITHSCORES')
+  return {0, math.ceil((oldest[2] + window - now) / 1000)}
+end
+redis.call('ZADD', KEYS[1], now, ARGV[3])
+redis.call('PEXPIRE', KEYS[1], window)
+return {1, 0}
+LUA;
 
-  <p>Not every route deserves the same limit. A search endpoint might tolerate heavy use, while a password reset endpoint should stay tight regardless of who is calling it.</p>
+function allow_sliding(Redis $redis, string $key, int $limit, int $windowSeconds): array
+{
+    [$allowed, $retryAfter] = $redis->eval(
+        SLIDING_LOG,
+        ["rl:sw:$key", $windowSeconds, $limit, bin2hex(random_bytes(8))],
+        1
+    );
 
-  <div class="bx-code-wrap">
-    <div class="bx-code-title">tier_limits.php</div>
-    <pre><code><span class="tok-val">$limits</span> = [
-    <span class="tok-str">'free'</span> => <span class="tok-kw">new</span> TokenBucket(<span class="tok-val">$redis</span>, capacity: <span class="tok-val">10</span>, refillPerSecond: <span class="tok-val">0.2</span>),
-    <span class="tok-str">'pro'</span> => <span class="tok-kw">new</span> TokenBucket(<span class="tok-val">$redis</span>, capacity: <span class="tok-val">100</span>, refillPerSecond: <span class="tok-val">2.0</span>),
+    return ['allowed' => $allowed === 1, 'retryAfter' => (int) $retryAfter];
+}
+```
+
+The member value is random so two requests in the same millisecond do not overwrite each other, a point the Redis tutorial also makes. When a request is refused, the script reads the oldest entry and works out exactly when it will leave the window.
+
+The cost is memory. The Redis tutorial notes that a limit of 10,000 requests per hour means up to 10,000 entries per client. Use the sliding log for low volume, high value routes such as payments or password resets, and the token bucket or a sliding counter everywhere else.
+
+## Return 429 Too Many Requests with the right headers
+
+A refused request should tell the client what happened and when to come back. RFC 6585 says a 429 response "MAY include a Retry-After header" and that responses with this status "MUST NOT be stored by a cache".
+
+```php
+<?php
+require __DIR__ . '/TokenBucket.php';
+
+$redis = new Redis();
+$redis->connect('127.0.0.1', 6379, 0.5); // short timeout: a slow limiter slows every request
+
+$apiKey = $_SERVER['HTTP_X_API_KEY'] ?? 'anon:' . $_SERVER['REMOTE_ADDR'];
+$bucket = new TokenBucket($redis, capacity: 10, refillPerSecond: 0.5);
+$result = $bucket->consume($apiKey);
+
+header('X-RateLimit-Limit: ' . $bucket->capacity());
+header('X-RateLimit-Remaining: ' . $result['remaining']);
+
+if (!$result['allowed']) {
+    http_response_code(429);
+    header('Retry-After: ' . $result['retryAfter']);
+    header('Content-Type: application/json');
+    echo json_encode([
+        'error'       => 'Too many requests',
+        'retry_after' => $result['retryAfter'],
+    ]);
+    exit;
+}
+
+// ...normal API work continues here
+```
+
+| Header | Meaning | Standard? |
+|---|---|---|
+| `Retry-After` | Seconds to wait before trying again | Yes, mentioned in RFC 6585 |
+| `X-RateLimit-Limit` | Maximum requests (or bucket size) | Common convention |
+| `X-RateLimit-Remaining` | Requests left right now | Common convention |
+| `X-RateLimit-Reset` | When the limit resets | Common convention |
+
+The Redis tutorial is honest about the `X-RateLimit` headers: "There is no single standard." They are still worth sending because many client libraries read them. Symfony's limiter can add `X-RateLimit-Limit`, `X-RateLimit-Remaining` and `X-RateLimit-Reset` for you, as its documentation shows.
+
+Notice the short connection timeout in the example. The limiter runs on every request, so a slow Redis slows down your whole API. The Redis PHP guide also reminds you to decide whether to fail open (allow traffic) or fail closed (block it) if Redis is down. A sensible choice for most public APIs is to fail open and log the error, while login routes fail closed.
+
+If you are building the API itself from scratch, our guide to a [REST API in PHP without a framework](/rest-api-in-php-without-a-framework/) shows where this check fits in the request flow.
+
+## Choose the right key: user, API key or IP
+
+The key decides who shares a limit. Get it wrong and you either block innocent people or let attackers walk around the rule.
+
+- **API key or user ID first.** This is the most precise key. A shared office or mobile network cannot use up one customer's limit on behalf of another.
+- **IP address as a fallback.** Use it for anonymous traffic only. Everyone behind one router, school or carrier shares a single address.
+- **Endpoint plus user for costly routes.** A key such as `export:user:42` lets one slow route have its own budget, a pattern the Redis PHP guide shows as `api:{endpoint}:{userId}`.
+
+IP addresses need care when your site sits behind a load balancer or CDN. The phpcaptcha.org guide lists trusting a spoofable `X-Forwarded-For` header as a common mistake, and recommends grouping IPv6 addresses by their /64 network because an attacker can rotate through a whole /64.
+
+```php
+<?php
+// Only trust X-Forwarded-For when the request really came from your own proxy
+const TRUSTED_PROXIES = ['10.0.0.5', '10.0.0.6'];
+
+function client_ip(): string
+{
+    $ip = $_SERVER['REMOTE_ADDR'];
+
+    if (in_array($ip, TRUSTED_PROXIES, true) && !empty($_SERVER['HTTP_X_FORWARDED_FOR'])) {
+        $hops = array_map('trim', explode(',', $_SERVER['HTTP_X_FORWARDED_FOR']));
+        $ip = end($hops); // the address your proxy saw, not one the client typed
+    }
+
+    // Group IPv6 users by their /64 network, since one device can rotate through it
+    if (filter_var($ip, FILTER_VALIDATE_IP, FILTER_FLAG_IPV6)) {
+        $packed = inet_pton($ip);
+        return inet_ntop(substr($packed, 0, 8) . str_repeat("\0", 8)) . '/64';
+    }
+
+    return $ip;
+}
+```
+
+The function reads `X-Forwarded-For` only when the request came from one of your own proxies, and then takes the last address, which is the one your proxy added. Anything earlier in that header was written by the client and can be faked.
+
+## Set different limits per endpoint and user tier
+
+Not every route deserves the same limit. A search endpoint can take heavy use, while a password reset endpoint should stay tight no matter who calls it.
+
+```php
+<?php
+require __DIR__ . '/TokenBucket.php';
+
+$limits = [
+    'free' => new TokenBucket($redis, capacity: 10, refillPerSecond: 0.2),
+    'pro'  => new TokenBucket($redis, capacity: 100, refillPerSecond: 2.0),
 ];
 
-<span class="tok-val">$bucket</span> = <span class="tok-val">$limits</span>[<span class="tok-val">$user</span>[<span class="tok-str">'tier'</span>]] ?? <span class="tok-val">$limits</span>[<span class="tok-str">'free'</span>];</code></pre>
-  </div>
+$bucket = $limits[$user['tier']] ?? $limits['free'];
+$result = $bucket->consume('user:' . $user['id']);
+```
 
-  <p>Keying the bucket lookup by API key rather than IP address also means a shared office network never accidentally hits one caller's limit on another caller's behalf.</p>
+Here are sensible starting points drawn from the sources used in this guide. Tune them with your own logs.
 
-  <ul class="bx-checklist">
-    <li><b>Key limits by API key or user ID:</b> IP based limiting punishes everyone behind the same router or proxy for one caller's traffic, a mistake basic php rate limiting setups make constantly.</li>
-    <li><b>Always return Retry-After:</b> a well built client can back off automatically instead of hammering the endpoint again immediately.</li>
-    <li><b>Set an expiry on every Redis key:</b> a limiter that never expires its own state slowly fills memory with stale entries.</li>
-    <li><b>Log rejected requests separately:</b> a spike in 429 responses is often the first sign of abuse worth investigating further.</li>
-    <li><b>Tighten limits on sensitive endpoints:</b> login and password reset routes deserve a stricter limit than a general read endpoint.</li>
-  </ul>
+| Route type | Starting limit | Algorithm | Source of the idea |
+|---|---|---|---|
+| Login | 5 attempts per 15 minutes per account | Fixed window | phpcaptcha.org guide |
+| Password attempts | 5 tries, then 1 every 15 minutes | Token bucket | Symfony RateLimiter docs |
+| Contact form | 10 per 5 minutes per IP | Fixed window | phpcaptcha.org guide |
+| Anonymous API | 100 per 60 minutes | Fixed or sliding window | Symfony config example |
+| Authenticated API | 5,000 bucket, 500 refilled every 15 minutes | Token bucket | Symfony config example |
+| Search on an Nginx edge | 1 per second, burst of 5 | Leaky bucket | Nginx docs example |
 
+## Rate limit login attempts in PHP
 
-  <div class="bx-section-head">
-    <span class="bx-num">08</span>
-    <h2 class="bx-h2" id="testing-the-limiter-under-load">Testing the Limiter Under Load</h2>
-    <div class="bx-rule"></div>
-  </div>
+Login forms need two limits at once. A per account limit stops a botnet from trying one password per IP across thousands of addresses. A per IP limit stops one machine from trying many accounts.
 
-  <p>A limiter that has never actually been pushed past its limit in a test is a limiter nobody can be fully sure works correctly.</p>
+```php
+<?php
+require __DIR__ . '/RedisLimiter.php';
+require __DIR__ . '/client_ip.php';
 
-  <div class="bx-code-wrap">
-    <div class="bx-code-title">terminal</div>
-    <pre><code><span class="tok-cm"># fire 20 rapid requests and count how many get rejected</span>
-<span class="tok-kw">for</span> i <span class="tok-kw">in</span> {1..20}; <span class="tok-kw">do</span>
-  curl -s -o /dev/null -w <span class="tok-str">"%{http_code}\n"</span> https://api.example.com/search
-<span class="tok-kw">done</span> | sort | uniq -c</code></pre>
-  </div>
+$limiter = new RedisLimiter($redis);
+$email   = strtolower(trim($_POST['email'] ?? ''));
 
-  <p>Seeing a mix of <code>200</code> and <code>429</code> responses in that output confirms the bucket is enforcing its limit rather than silently allowing everything through.</p>
+// Two limits: one per account (stops slow attacks from many IPs)
+// and one per IP (stops one machine trying many accounts)
+$perAccount = $limiter->fixedWindow('login:acct:' . hash('sha256', $email), 5, 900);
+$perIp      = $limiter->fixedWindow('login:ip:' . client_ip(), 20, 900);
 
-  <svg width="100%" height="220" viewBox="0 0 800 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram of php rate limiting moving an incoming request through a Redis backed token bucket check before either a 429 rejection or a normal response" style="margin:26px 0;">
-    <rect width="800" height="220" fill="#f4faef" rx="12"/>
-    <g font-family="Open Sans, sans-serif" font-size="13" fill="#2b2b2b">
-      <rect x="15" y="85" width="115" height="55" rx="8" fill="#ffffff" stroke="#5DB92E" stroke-width="2"/>
-      <text x="72" y="117" text-anchor="middle" font-weight="700">API Request</text>
+if (!$perAccount['allowed'] || !$perIp['allowed']) {
+    http_response_code(429);
+    header('Retry-After: ' . max($perAccount['retryAfter'], $perIp['retryAfter']));
+    exit('Too many login attempts. Please try again later.');
+}
 
-      <line x1="130" y1="112" x2="170" y2="112" stroke="#4a9e24" stroke-width="2" marker-end="url(#arrow)"/>
+// ...check the password with password_verify() here
+```
 
-      <rect x="170" y="85" width="140" height="55" rx="8" fill="#ffffff" stroke="#5DB92E" stroke-width="2"/>
-      <text x="240" y="117" text-anchor="middle" font-weight="700">Redis Token Check</text>
+The email is hashed before it goes into the key, so Redis never stores plain addresses. Use the same message for "wrong password" and "too many attempts" where you can, so attackers learn as little as possible.
 
-      <line x1="310" y1="112" x2="350" y2="112" stroke="#4a9e24" stroke-width="2" marker-end="url(#arrow)"/>
+For the rest of a safe login flow, including `password_hash()` and session handling, read our [PHP authentication system](/php-authentication-system/) guide. For forms, pair the limit with the checks in our [PHP contact form spam protection](/php-contact-form-spam-protection/) guide.
 
-      <rect x="350" y="85" width="115" height="55" rx="8" fill="#2b2b2b" stroke="#5DB92E" stroke-width="2"/>
-      <text x="407" y="117" text-anchor="middle" font-weight="700" fill="#5DB92E">200 Response</text>
+## Rate limiting in Laravel and Symfony
 
-      <line x1="240" y1="140" x2="240" y2="170" stroke="#4a9e24" stroke-width="2" marker-end="url(#arrow)"/>
-      <rect x="165" y="170" width="150" height="45" rx="8" fill="#ffffff" stroke="#5DB92E" stroke-width="2"/>
-      <text x="240" y="197" text-anchor="middle" font-weight="700">429 Too Many</text>
-    </g>
-    <defs>
-      <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
-        <path d="M0,0 L0,6 L9,3 z" fill="#4a9e24"/>
-      </marker>
-    </defs>
-  </svg>
+If your project already runs on Laravel or Symfony, use the framework's limiter instead of writing your own. Both handle storage and race conditions for you.
 
-    <div class="bx-faq">
-    <h3 class="bx-h3">Frequently Asked Questions</h3>
+**Laravel.** The [Laravel rate limiting docs](https://laravel.com/docs/12.x/rate-limiting) show the `RateLimiter` facade. `RateLimiter::attempt()` runs a callback only if the key still has attempts left and returns `false` otherwise.
 
-    <div class="bx-faq-item">
-      <button type="button" class="bx-faq-q">Is Redis required for PHP rate limiting, or can a database work instead?</button>
-      <div class="bx-faq-a"><p>A database can work but is slower for this purpose. Redis keeps everything in memory and supports the atomic operations a limiter needs, which is why it is the common choice.</p></div>
-    </div>
-    <div class="bx-faq-item">
-      <button type="button" class="bx-faq-q">Why is php rate limiting better with a token bucket than a simple counter?</button>
-      <div class="bx-faq-a"><p>A simple counter resets sharply at a fixed boundary, allowing a burst right at that edge. A token bucket refills gradually, which smooths traffic more naturally.</p></div>
-    </div>
-    <div class="bx-faq-item">
-      <button type="button" class="bx-faq-q">Should rate limiting happen in PHP or at the web server level?</button>
-      <div class="bx-faq-a"><p>Both have a place. A web server or reverse proxy can block obvious floods early, while PHP level limiting allows finer control per user, per endpoint, or per API key.</p></div>
-    </div>
-    <div class="bx-faq-item">
-      <button type="button" class="bx-faq-q">What happens to a legitimate user who hits the limit by accident?</button>
-      <div class="bx-faq-a"><p>They receive a 429 response with a Retry-After header telling them exactly how long to wait, so a well built client can recover automatically without any manual intervention.</p></div>
-    </div>
-    <div class="bx-faq-item">
-      <button type="button" class="bx-faq-q">Does rate limiting protect against every kind of API abuse?</button>
-      <div class="bx-faq-a"><p>No. It protects against volume based abuse specifically. Authentication, input validation, and authorization checks still need to run independently to cover other kinds of misuse.</p></div>
-    </div>
-  </div>
+```php
+use Illuminate\Support\Facades\RateLimiter;
 
-  <div class="bx-learn">
-    <h2 id="what-we-learn-today">What We Learn Today</h2>
-    <div class="bx-learn-grid">
-      <div class="bx-learn-card"><span class="bx-learn-num">1</span><div><h4>One caller can affect everyone</h4><p>Unbounded traffic from a single source degrades an API for all users.</p></div></div>
-      <div class="bx-learn-card"><span class="bx-learn-num">2</span><div><h4>Redis enables shared state</h4><p>Multiple servers can enforce the same limit without stepping on each other.</p></div></div>
-      <div class="bx-learn-card"><span class="bx-learn-num">3</span><div><h4>Token bucket smooths bursts</h4><p>A gradual refill avoids the sharp edge a fixed window creates.</p></div></div>
-      <div class="bx-learn-card"><span class="bx-learn-num">4</span><div><h4>429 has a specific meaning</h4><p>Clients already know to back off and retry after seeing this code.</p></div></div>
-      <div class="bx-learn-card"><span class="bx-learn-num">5</span><div><h4>Limits should vary by endpoint</h4><p>A login route deserves a tighter limit than a general search route.</p></div></div>
-      <div class="bx-learn-card"><span class="bx-learn-num">6</span><div><h4>Testing under load confirms it works</h4><p>A limiter never pushed past its limit is one nobody has verified.</p></div></div>
-    </div>
-  </div>
+$executed = RateLimiter::attempt(
+    'send-message:' . $user->id,
+    $perMinute = 5,
+    function () {
+        // Send message...
+    }
+);
 
+if (! $executed) {
+    return 'Too many messages sent!';
+}
+```
 
-  <div class="bx-cta">
-    <h3>Ready to Protect Your API From Abuse?</h3>
-    <p>Pair php rate limiting with a wider security minded workflow to keep every endpoint fast and available for real users.</p>
-    <div class="bx-cta-btns">
-      <a href="/10-best-free-seo-tools-every-marketer-should-use/" target="_blank" rel="noopener">Explore Free SEO Tools</a>
-      <a href="/best-keyword-research-tools-compared/" target="_blank" rel="noopener" class="bx-cta-outline">Compare Keyword Tools</a>
-    </div>
-  </div>
+Laravel also offers `tooManyAttempts()`, `availableIn()` to get the seconds left, `remaining()`, `increment()` and `clear()`. It uses your default cache unless you set a `limiter` key in the cache config, for example `'limiter' => 'redis'`.
 
-</div>
+**Symfony.** Install it with `composer require symfony/rate-limiter`. The [Symfony RateLimiter docs](https://symfony.com/doc/current/rate_limiter.html) describe fixed window, sliding window and token bucket policies, plus a compound limiter that combines several.
 
-<script>
-(function() {
-  var items = document.querySelectorAll('.bx-faq-item');
+```php
+$limiter = $anonymousApiLimiter->create($request->getClientIp());
+$limit = $limiter->consume(1);
 
-  items.forEach(function(item) {
-    var q = item.querySelector('.bx-faq-q');
-    var a = item.querySelector('.bx-faq-a');
+if (false === $limit->isAccepted()) {
+    throw new TooManyRequestsHttpException(
+        $limit->getRetryAfter()->getTimestamp() - time()
+    );
+}
+```
 
-    item.classList.add('open');
-    a.style.maxHeight = a.scrollHeight + 'px';
+Two notes from the Symfony docs are worth knowing. By default limiters use the `cache.rate_limiter` pool, so clearing the cache resets every limit. And when several servers hit the same limiter at once, Symfony's "rate limiters use locks to protect their operations against these race conditions".
 
-    q.addEventListener('click', function() {
-      var isOpen = item.classList.contains('open');
-      if (isOpen) {
-        item.classList.remove('open');
-        a.style.maxHeight = null;
-      } else {
-        item.classList.add('open');
-        a.style.maxHeight = a.scrollHeight + 'px';
-      }
-    });
-  });
-})();
-</script>
+## Rate limiting at the web server: Nginx limit_req
+
+PHP level limits are precise, but they only run once PHP has started. Symfony's own docs warn that its limiters are "not useful to protect against DoS attacks" for that reason. A web server limit in front of PHP stops floods before they cost you a PHP worker.
+
+```nginx
+limit_req_zone $binary_remote_addr zone=one:10m rate=1r/s;
+
+server {
+    location /search/ {
+        limit_req zone=one burst=5;
+    }
+}
+```
+
+According to the [Nginx limit_req documentation](https://nginx.org/r/limit_req), this allows "not more than 1 request per second at an average, with bursts not exceeding 5 requests", using the leaky bucket method. One megabyte of zone holds about 16 thousand states, and the default reply is 503, so set `limit_req_status 429;` if you want clients to see the correct code.
+
+The best setup uses both layers. Nginx or your CDN blocks obvious floods by IP, and PHP applies fair limits per user, per API key and per endpoint.
+
+## Test your rate limiter under load
+
+The quickest test fires 20 rapid requests and counts how many get each status code.
+
+```bash
+for i in {1..20}; do
+  curl -s -o /dev/null -w "%{http_code}\n" -H "X-API-Key: test" https://api.example.com/search
+done | sort | uniq -c
+```
+
+With the token bucket above (capacity 10), you should see about 10 responses with 200 and the rest with 429. When we ran the `respond.php` example against a local Redis with 12 rapid requests, we got exactly 10 successes and 2 refusals, with `Retry-After: 2` on the refused ones.
+
+Also test the edges. Send parallel requests, not only a loop, to prove the Lua script holds under concurrency. Stop Redis during a test to check your fail open or fail closed choice. Then wait for the window or refill time and confirm the client gets through again.
+
+Log every 429 response with the key, route and time. A sudden spike is often the first sign of abuse, and our guide to [PHP error logging and monitoring](/php-error-logging-and-monitoring/) shows how to collect those logs in production.
+
+## PHP rate limiting checklist
+
+1. Pick the key: API key or user ID first, client IP only for anonymous traffic.
+2. Choose the algorithm: token bucket for APIs, fixed window for logins and forms, sliding log for a few high value routes.
+3. Store counters in Redis, or APCu if you truly have one server.
+4. Put the read, decision and write inside one Lua script.
+5. Give every key a TTL so idle clients disappear from memory.
+6. Return 429 with `Retry-After`, plus `X-RateLimit-Limit` and `X-RateLimit-Remaining`.
+7. Set stricter limits on login, password reset, sign up and export routes.
+8. Decide what happens when Redis is down, and set a short connection timeout.
+9. Add an Nginx or CDN limit in front of PHP for floods.
+10. Load test it, and log and watch every 429.
+
+![Seven steps to add rate limiting to a PHP API, from picking the key to load testing](/images/infographics/ig-php-rate-limiting-2.webp)
+
+## Common mistakes
+
+- **Separate GET and SET calls.** Reading the counter in PHP and writing it back later lets concurrent requests pass together. Keep the logic in one Lua script.
+- **`INCR` without a guaranteed expiry.** If the expiry is set in a second command that never runs, the client is blocked forever.
+- **Limiting only by IP.** Offices, schools and mobile carriers share addresses, and attackers rotate theirs. Prefer user or API key.
+- **Trusting `X-Forwarded-For` blindly.** Any client can send that header. Read it only from your own proxies.
+- **File based counters on a busy site.** Two requests can read the same value at once, so the limit leaks.
+- **APCu on more than one server.** Each server counts on its own, so the real limit multiplies by the number of servers.
+- **No Retry-After.** Clients then retry at once, which makes the overload worse.
+- **Caching 429 responses.** RFC 6585 says they must not be stored by a cache, so check your CDN rules.
+- **One limit for every route.** A cheap read route and a costly export route need different budgets.
+
+## FAQ about PHP rate limiting
+
+### How do I implement rate limiting in PHP?
+
+Count requests per key (user, API key or IP) in shared storage, refuse requests above the limit with status 429, and send a `Retry-After` header. On more than one server, keep the counters in Redis and do the check and update in one Lua script, as in the token bucket example above.
+
+### Can I do PHP rate limiting without Redis?
+
+Yes. On a single server, APCu's `apcu_inc()` gives you an atomic counter in shared memory. A SQL table also works at low traffic with proper locking. Avoid plain files, because two requests can read and write the same counter at once.
+
+### Which rate limiting algorithm is best for a PHP API?
+
+There is no single best one. The Redis tutorial suggests the sliding window counter as a safe default, the token bucket when short bursts are fine, and the leaky bucket when bursts must never happen. Fixed windows are fine for logins and forms.
+
+### What HTTP status code should a rate limited request return?
+
+Return 429 Too Many Requests, defined in RFC 6585. Add a `Retry-After` header with the seconds to wait. Nginx returns 503 by default, so set `limit_req_status 429;` if you limit there.
+
+### How do I limit login attempts in PHP?
+
+Use two limits together: one per account (for example 5 attempts per 15 minutes) and one per IP. Store both in Redis with an expiry, hash the email in the key, and return 429 with `Retry-After` when either limit is hit.
+
+### Should rate limiting happen in PHP or on the web server?
+
+Both. A web server or CDN limit such as Nginx `limit_req` stops floods before PHP starts. PHP level limits give fine control per user, per API key and per endpoint, which the web server cannot see.
+
+### Does rate limiting stop every kind of API abuse?
+
+No. It controls volume. You still need authentication, authorization checks and input validation, such as the steps in our guide to [validating and sanitizing user input in PHP](/validating-and-sanitizing-user-input-in-php-forms/).

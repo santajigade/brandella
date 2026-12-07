@@ -1,419 +1,310 @@
 ---
-title: "Title Tag Optimization: 7 Proven Rules for Better Rankings"
+title: "Title Tag Optimization: 7 Rules, Examples and HTML Code"
 slug: "title-tag-optimization"
 date: "2026-10-01T04:47:05"
-updated: "2026-10-01T04:47:44"
+updated: "2026-12-07T08:49:25+05:30"
 author: "santajigade"
 categories: ["on-page-seo"]
 primaryCategory: "on-page-seo"
-description: "Title tag optimization is not one magic sentence, it is working with the rules Google uses to decide whether to keep or rewrite your title."
+tags: ["title tags", "on-page SEO", "SERP"]
+description: "Title tag optimization guide: the HTML code, the right length in pixels, 7 rules, before and after examples and how to stop Google rewriting your titles."
 focusKeyword: "title tag optimization"
 takeaways:
-  - "Google builds the title link from several signals, including the title element, the main heading, og:title and anchor text, so it often rewrites titles."
-  - "Zyppy found Google rewrote at least part of titles 61.6 percent of the time, while matching the h1 to the title cut that to around 20.6 percent."
-  - "Google truncates titles by pixel width, so aim for about 50 to 60 characters and check the result in a pixel preview rather than a character counter."
-  - "Place the main keyword near the start of the title, use it once or twice at most, and add the brand only when space allows."
-  - "Square brackets, duplicate titles across pages and keyword stuffing are common triggers that push Google to replace your title with its own version."
+  - "Google builds the title link from several sources, including the title element, the main heading, og:title and anchor text, so a clear, matching H1 helps your title survive."
+  - "Studies show Google rewrites a large share of titles: Zyppy measured 61.6 percent, Portent 63 percent and a Q1 2025 study 76 percent."
+  - "Google truncates by pixel width, so aim for about 50 to 60 characters and check the result in a pixel preview."
+  - "Put the main keyword once near the start, keep every title unique, and add the brand at the end only when there is room."
+  - "Find pages to fix in Search Console: high impressions with low CTR, or a displayed title that differs from your HTML title."
 image: "/wp-content/uploads/2026/10/title-tag-optimization.webp"
 imageAlt: "title tag optimization"
-words: 2111
+words: 3278
 views: 21
-format: "html"
+kind: "guide"
+format: "md"
 ---
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<style>
-@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap');
 
-#bx-article, #bx-article * { box-sizing: border-box; }
-#bx-article {
-  --bx-disp: 'Open Sans', sans-serif;
-  --bx-body: 'Open Sans', sans-serif;
-  --bx-green: #5DB92E;
-  --bx-green-deep: #4a9e24;
-  --bx-charcoal: #2b2b2b;
-  --bx-charcoal-soft: #4a4a4a;
-  --bx-dark: #20272C;
-  font-family: var(--bx-body);
-  font-weight: 400;
-  font-size: 17px;
-  line-height: 1.75;
-  color: var(--bx-charcoal);
-  max-width: 860px;
-  margin: 0 auto;
-  padding: 10px 18px 40px;
+Title tag optimization means writing the HTML `<title>` element of each page so it describes the page accurately, puts the main keyword near the start and fits the space Google shows in search results. Done well, it helps Google understand the page and gives searchers a reason to click your result instead of the one above it.
+
+The catch is that Google does not always show the title you wrote, so the rules below focus on titles Google is likely to keep.
+
+## What is a title tag?
+
+A title tag is the `<title>` element inside the `<head>` of an HTML page. It names the document. Browsers show it in the tab, search engines use it as the main source for the clickable headline in results, and screen readers read it to tell users which page they are on.
+
+[MDN's reference for the title element](https://developer.mozilla.org/en-US/docs/HTML/Element/title) says a document can have only one `<title>`, it can contain only text, and both the opening and closing tags are required. Any HTML tags you put inside it are shown as plain text.
+
+### Title tag HTML code example
+
+This is all the code a title tag needs. It goes inside `<head>`, usually near the top:
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Title Tag Optimization: 7 Rules, Examples and HTML Code | Brandella Journal</title>
+  <meta name="description" content="How to write title tags that Google keeps and people click.">
+  <meta property="og:title" content="Title Tag Optimization: 7 Rules and Examples">
+</head>
+<body>
+  <h1>Title Tag Optimization: 7 Rules, Examples and HTML Code</h1>
+</body>
+</html>
+```
+
+Notice three things. The title and the `<h1>` say the same thing. The brand sits at the end after a pipe. And the `og:title` used by social networks is a shorter version of the same idea, not a different topic.
+
+### Is a title tag the same as a meta title?
+
+People often say "meta title" or "SEO title", and most SEO plugins label the field that way. Technically it is not a meta tag. [Semrush's title tag guide](https://www.semrush.com/blog/title-tag/) points out that calling it a meta title is incorrect because the title tag isn't a meta tag. In practice all three names mean the same field.
+
+## Title tag vs H1 vs og:title
+
+These three are easy to mix up because they often contain the same words. Each one has a different job.
+
+| Element | Where it lives | Where people see it | Main job |
+|---|---|---|---|
+| `<title>` | Inside `<head>` | Browser tab, search result headline, bookmarks | Tell search engines and users what the page is |
+| `<h1>` | Inside `<body>` | Top of the page itself | Tell the reader they landed in the right place |
+| `og:title` | Meta tag in `<head>` | Link previews on Facebook, LinkedIn and chat apps | Control the shared link headline |
+| Site name | `WebSite` structured data on the home page | Next to the favicon in results | Name the whole site, not the page |
+
+[Ahrefs' title tag guide](https://ahrefs.com/blog/title-tag-seo) says the title and H1 can differ for keyword, click through or branding reasons, but they should match in topic and intent. Semrush goes further and recommends keeping them the same or very similar so users are not confused. If you want a deeper look at heading order on the page itself, see our guide to [HTML heading structure best practices](/html-heading-structure-best-practices/).
+
+## How Google builds the title link you see in search
+
+Google calls the blue headline in results the "title link". According to [Google's title link documentation](https://developers.google.com/search/docs/appearance/title-link), it builds that link automatically from several sources:
+
+- the content of the `<title>` element
+- the main visual title shown on the page
+- heading elements such as `<h1>`
+- `og:title` meta tags
+- other large and prominent text on the page
+- anchor text of links pointing to the page
+- `WebSite` structured data
+
+Google said in 2021 that title elements are now used around 87 percent of the time, rather than around 80 percent before, as [Search Engine Roundtable reported](https://www.seroundtable.com/google-titles-percentage-32107.html). Independent studies that count partial changes find much higher rewrite rates, as the table further down shows.
+
+### Why Google rewrites title tags
+
+Google's documentation lists the situations in which it is most likely to replace your title, each with an example.
+
+| Problem | Example from Google | What Google may show instead |
+|---|---|---|
+| Half empty title | `<title>\| Site Name</title>` | Product Name \| Site Name |
+| Obsolete title | "2020 admissions criteria" while the page shows 2021 | 2021 admissions criteria |
+| Inaccurate title | "Giant stuffed animals, teddy bears, polar bears" | Stuffed animals |
+| Micro boilerplate | Many pages titled "My so-called amazing TV show" | Season 1, Season 2 and so on added |
+| No clear main title | Several headings with equal weight | The first heading |
+| Language mismatch | Hindi page with an English or transliterated title | Text in the page's main language |
+| Repeated site name | Site name already shown in the result | Title without the site name |
+
+The fix for most of these is the same: make the title accurate, unique and consistent with the visible main heading. Changes can take a few days to a few weeks to show, and Google notes you can request a recrawl.
+
+### How often Google changes titles
+
+| Study | Sample | Share of titles changed |
+|---|---|---|
+| [Zyppy](https://zyppy.com/seo/google-title-rewrites/), early 2022 | 80,959 titles from 2,370 sites | 61.6% |
+| [Portent](https://portent.com/blog/seo/how-often-google-rewrites-our-title-tags.htm) | 1,469,373 URLs from 32,000+ keywords | 63% (67% desktop, 59% mobile) |
+| [Search Engine Land contributor study](https://searchengineland.com/google-changed-76-of-title-tags-in-q1-2025-heres-what-that-means-454847), Q1 2025 | Top 20 results for a keyword set of about 30,000 | 76% |
+
+The Q1 2025 study found that removing the brand name accounted for 63 percent of the changes, clarity rewrites about 30 percent and length adjustments about 8 percent. So the most common change was simply dropping the brand name.
+
+![Google title rewrite rates from Zyppy, Portent and a Q1 2025 study, plus the 99.9 percent rewrite rate for titles over 70 characters](/images/infographics/ig-title-tag-optimization-1.webp)
+
+## How long should a title tag be?
+
+There is no hard limit on the element itself. Google's documentation says there is no limit on how long a `<title>` element can be, but title links are truncated to fit the device width. Gary Illyes of Google has called title length "an externally made-up metric", as quoted by [Search Engine Land](https://searchengineland.com/title-tag-length-388468).
+
+Truncation is the real limit, and it works by pixel width, not character count. A title full of narrow letters like "i" and "l" fits more characters than one full of "m" and "w". Here is what the main sources recommend:
+
+| Source | Recommended length | Based on |
+|---|---|---|
+| Google Search Central | No fixed limit | Be descriptive and concise |
+| Ahrefs | 50 to 60 characters | About 600 pixels of display width |
+| Semrush | 50 to 60 characters | 550 pixels or fewer |
+| Zyppy study | 51 to 60 characters | Lowest rewrite rate, 39% to 42% |
+| Portent study | 40 to 60 characters | Titles of 40 to 65 characters most often shown as is |
+| Backlinko CTR study | 40 to 60 characters | Best organic click through rate |
+
+The extremes are where trouble starts. Zyppy found titles of 1 to 5 characters (like "Home") were rewritten 96.6 percent of the time, and titles over 70 characters 99.9 percent of the time. So the working rule is simple: write a natural title of roughly 50 to 60 characters, then check it in a pixel based SERP preview rather than trusting a counter alone.
+
+If a title runs long, Semrush suggests a few quick trims: capitalise only where needed, drop the brand if it is not essential, use "&" instead of "and", and use a colon or pipe instead of longer separators.
+
+## 7 title tag optimization rules that work in 2026
+
+These rules combine Google's own best practices with what the rewrite studies show. Apply them in order on any page, new or old.
+
+### 1. Start from the search query, not from your headline
+
+Find the phrase people actually type before you write anything. A [keyword research tool](/best-keyword-research-tools-compared/) shows which wording has demand: Ahrefs' example compares "best video doorbell" at 19K monthly searches with "best smart doorbell" at 1.5K. Then look at the top results to see the format searchers expect (a list, a guide, a comparison). Our guide to [search intent](/what-is-search-intent-practical-guide/) explains how to read that.
+
+### 2. Put the main keyword near the start, once
+
+Ahrefs recommends front loading keywords, and Semrush recommends using the primary keyword once. Google warns against keyword stuffing with a clear example: "Foobar, foo bar, foobars, foo bars" doesn't help users and can look spammy.
+
+### 3. Write one unique title for every page
+
+Google's guidance says each page needs distinct title text, and titles that differ by only one detail are weak. Ahrefs says blogs should write a unique title for every post, and Google itself shows how a shared title gets a detail such as "Season 1" added from the page. Large sites can use templates such as "Product Name | Category" or "Service | Location", as long as the variable part is truly specific.
+
+### 4. Match the title to the visible H1
+
+Google uses the main visual title and headings as sources, and it lists "no clear main title" as a rewrite trigger. Zyppy found that when the title and H1 both contained a number, Google kept a number in the title 97.3 percent of the time.
+
+### 5. Brand concisely at the end, only when it fits
+
+Google recommends putting the site name at the start or end of the title, separated by a hyphen, colon or pipe. On inner pages the topic matters more, so the end is usually the better place. Remember the Q1 2025 study: brand removal was the most common rewrite, which means a long brand suffix is often the first thing Google drops.
+
+### 6. Keep it accurate and current
+
+Do not promise what the page does not deliver, and update years and numbers when the page changes. Google's "obsolete title" example shows a 2020 title being replaced by the 2021 wording found on the page. Google also advises against putting fast changing details such as flight prices in titles.
+
+### 7. Make it worth clicking
+
+A title has to win a click against nine other results. [Backlinko's analysis of about 4 million results](https://backlinko.com/google-ctr-stats) found positive titles had a 4.1 percent higher absolute CTR than negative ones, while question titles showed no significant difference (15.5% vs 16.3%). Specific benefits, numbers and the right format usually beat clever wording.
+
+![Seven title tag optimization rules from keyword choice to click appeal](/images/infographics/ig-title-tag-optimization-2.webp)
+
+## Title tag examples: before and after
+
+Here are realistic rewrites that apply the rules above. Lengths are character counts including spaces.
+
+| Page type | Weak title | Better title | Why it is better |
+|---|---|---|---|
+| Blog guide | Home \| Our Blog | What Is Link Building? A Clear Definition + Examples | Specific, matches a real query, under 60 characters |
+| Beginner guide | The Ultimate Complete Guide to Fitness Tips, Workouts, Nutrition and More for Beginners | Fitness Tips for Beginners: Easy Workouts & Nutrition Advice | Shorter, keyword first, uses "&" to save space |
+| SaaS page | Solutions That Work for the Modern Business | CRM Software for Small Businesses \| Free Trial Available | Says what the product is and who it is for |
+| Email guide | Email, Email Marketing, Email Campaigns, Email Tips | Email Marketing Guide for Beginners (2026 Edition) | No stuffing, clear audience and freshness |
+| Product page | [SALE] Shoes \| Shop \| Brand | Men's Trail Running Shoes, Waterproof \| Brand | Removes brackets, names the product clearly |
+
+The first two "better" examples come from Semrush's guide and the SaaS and email pairs from [Search Engine Land's title tag guide](https://searchengineland.com/guide/title-tags). Zyppy's data explains the last row: titles with square brackets were rewritten 77.6 percent of the time, and the bracketed text was removed 32.9 percent of the time.
+
+### Title tag formulas by page type
+
+| Page type | Formula | Example |
+|---|---|---|
+| How to guide | How to [Task]: [Number] Steps for [Result] | How to Fix Broken Links: 5 Steps for Cleaner SEO |
+| Definition | What Is [Term]? [Benefit or Format] | What Is Schema Markup? Guide With JSON-LD Examples |
+| List post | [Number] Best [Thing] for [Audience] in [Year] | 9 Best SEO Tools for Small Businesses in 2026 |
+| Product | [Product] [Key attribute] \| [Brand] | Men's Trail Running Shoes, Waterproof \| Brand |
+| Category | [Category] for [Audience] \| [Brand] | Office Chairs for Back Pain \| Brand |
+| Local service | [Service] in [City] \| [Brand] | AC Repair in Pune \| Brand |
+
+Use a formula as a starting point, then check that the final title reads like something a person would say.
+
+## How to change a title tag in WordPress, Shopify and HTML
+
+Where you edit the title depends on your platform. Semrush's guide gives these steps:
+
+- **WordPress:** with a plugin such as Yoast SEO, open the post, type the new title into the "SEO title" field and click Update or Publish.
+- **Shopify:** open the page or product, edit the "Page title" field in the "Search engine listing" section and click Save.
+- **Static HTML:** replace the text inside `<title>` in the `<head>` section and upload the file.
+
+On custom sites, titles are often built by a template. If you run a PHP site, our guide to [dynamic meta tags in PHP](/dynamic-meta-tags-php/) shows how to generate a unique title for every page from your data instead of hard coding one.
+
+To control the site name Google shows next to your favicon, add `WebSite` structured data to your home page. [Google's site name documentation](https://developers.google.com/search/docs/appearance/site-names?authuser=9) requires `name` and `url`, and accepts an `alternateName`:
+
+```html
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Example Company",
+  "alternateName": "EC",
+  "url": "https://example.com/"
 }
-#bx-article a { color: var(--bx-green-deep); text-decoration: none; font-weight: 600; }
-#bx-article a:hover { color: var(--bx-charcoal); }
-#bx-article p { font-size: 17px; margin: 0 0 16px; }
-#bx-article img, #bx-article svg { max-width: 100%; height: auto; }
-
-.bx-pills { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 20px; }
-.bx-pill {
-  font-family: var(--bx-disp); font-size: 13px; font-weight: 700;
-  color: var(--bx-green-deep); background: #eef8e6; border: 1px solid var(--bx-green);
-  padding: 5px 14px; border-radius: 30px; letter-spacing: .3px;
-}
-
-.bx-lede {
-  font-style: italic; font-size: 17px; color: var(--bx-charcoal-soft);
-  border-left: 4px solid var(--bx-green); padding: 6px 20px; margin: 0 0 28px;
-}
-
-.bx-section-head { margin: 46px 0 18px; }
-.bx-num {
-  font-family: var(--bx-disp); font-weight: 800; font-size: 15px; color: var(--bx-green-deep);
-  letter-spacing: 2px; display: block; margin-bottom: 4px;
-}
-#bx-article h2.bx-h2 {
-  font-family: var(--bx-disp); font-weight: 700; font-size: 25px; color: var(--bx-charcoal);
-  margin: 0 0 10px; line-height: 1.35;
-}
-.bx-rule { width: 64px; height: 4px; background: var(--bx-green); border-radius: 2px; }
-
-h3.bx-h3 { font-family: var(--bx-disp); font-weight: 700; font-size: 20px; color: var(--bx-charcoal); margin: 26px 0 12px; }
-
-.bx-code-wrap { margin: 18px 0 26px; border-radius: 10px; overflow: hidden; background: #1e1e2e; box-shadow: 0 2px 10px rgba(0,0,0,.15); }
-.bx-code-title {
-  background: #171724; color: #a9adc1; font-family: 'Courier New', monospace; font-size: 13px;
-  padding: 10px 16px; border-bottom: 1px solid #2f2f45; letter-spacing: .3px;
-}
-.bx-code-wrap pre { margin: 0; padding: 18px 20px; overflow-x: auto; }
-.bx-code-wrap code { font-family: 'Courier New', Consolas, monospace; font-size: 16px; line-height: 1.65; color: #e4e4f0; white-space: pre; }
-.tok-kw { color: #c792ea; }
-.tok-fn { color: #82aaff; }
-.tok-str { color: #f5d76e; }
-.tok-val { color: #f78c50; }
-.tok-cm  { color: #7c7f93; font-style: italic; }
-.tok-sel { color: #9ece6a; }
-.tok-prop{ color: #7fdbca; }
-
-.bx-shot { margin: 18px 0 28px; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 10px rgba(0,0,0,.15); }
-.bx-shot img { display: block; width: 100%; }
-.bx-shot-caption { font-size: 14px; color: var(--bx-charcoal-soft); text-align: center; margin: 8px 0 0; font-style: italic; }
-
-.bx-tip { background: #eef8e6; border-left: 4px solid var(--bx-green); border-radius: 8px; padding: 16px 20px; margin: 20px 0 26px; }
-.bx-tip-label {
-  display: flex; align-items: center; gap: 8px; font-family: var(--bx-disp); font-weight: 800;
-  font-size: 14px; letter-spacing: 1.2px; color: var(--bx-green-deep); text-transform: uppercase; margin: 0 0 6px;
-}
-.bx-tip-label::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--bx-green); display: inline-block; }
-.bx-tip p { margin: 0; font-size: 17px; color: var(--bx-charcoal); }
-
-.bx-fact { background: #eef8e6; border: 1px solid #d9edcd; border-radius: 10px; padding: 16px 20px 16px 60px; margin: 20px 0 26px; position: relative; }
-.bx-fact::before {
-  content: "?"; position: absolute; left: 16px; top: 18px; width: 28px; height: 28px; border-radius: 50%;
-  background: var(--bx-charcoal); color: var(--bx-green); font-family: var(--bx-disp); font-weight: 800; font-size: 15px;
-  display: flex; align-items: center; justify-content: center;
-}
-.bx-fact-label {
-  display: block; font-family: var(--bx-disp); font-weight: 800; font-size: 14px;
-  letter-spacing: 1.2px; color: var(--bx-charcoal-soft); text-transform: uppercase; margin: 0 0 4px;
-}
-.bx-fact p { margin: 0; font-size: 17px; color: var(--bx-charcoal); }
-
-.bx-table-wrap { overflow-x: auto; margin: 20px 0 30px; border-radius: 10px; }
-table.bx-table { width: 100%; border-collapse: collapse; font-size: 17px; min-width: 620px; }
-table.bx-table thead tr { background: #2b2b2b !important; }
-table.bx-table thead th { background: #2b2b2b !important; color: #ffffff !important; font-family: var(--bx-disp); font-weight: 700; text-align: left; padding: 13px 14px; font-size: 17px; }
-table.bx-table tbody td { padding: 12px 14px; font-size: 17px; border-bottom: 1px solid #e7f2dd; }
-table.bx-table tbody tr:nth-child(odd) { background: #f4faef; }
-table.bx-table tbody tr:nth-child(even) { background: #ffffff; }
-
-.bx-checklist { list-style: none; margin: 18px 0 28px; padding: 0; display: grid; gap: 12px; }
-.bx-checklist li {
-  background: #fff; border: 1px solid #e9e9e9; border-left: 4px solid var(--bx-green);
-  border-radius: 8px; padding: 14px 16px 14px 44px; position: relative; font-size: 17px;
-}
-.bx-checklist li::before {
-  content: "✓"; position: absolute; left: 14px; top: 13px; color: var(--bx-green-deep); font-weight: 800; font-size: 17px;
-}
-.bx-checklist b { color: var(--bx-charcoal); }
-
-.bx-faq { margin: 20px 0 30px; display: grid; gap: 12px; }
-.bx-faq-item {
-  border: 1px solid #e6efe0; border-radius: 12px; background: #fff;
-  transition: border-color .2s ease, box-shadow .2s ease;
-}
-.bx-faq-item.open { border-color: var(--bx-green); box-shadow: 0 2px 12px rgba(93,185,46,.1); }
-.bx-faq-q {
-  width: 100%; text-align: left; background: none; border: none; cursor: pointer;
-  display: flex; align-items: center; gap: 14px;
-  font-family: var(--bx-disp); font-weight: 700; font-size: 17px; color: var(--bx-charcoal);
-  padding: 16px 44px 16px 16px; position: relative;
-}
-.bx-faq-num {
-  flex-shrink: 0; width: 30px; height: 30px; border-radius: 50%; background: var(--bx-green);
-  color: #fff; font-family: var(--bx-disp); font-weight: 800; font-size: 13px;
-  display: flex; align-items: center; justify-content: center;
-}
-.bx-faq-q::after {
-  content: "+"; position: absolute; right: 16px; top: 50%; transform: translateY(-50%);
-  color: var(--bx-green-deep); font-size: 22px; font-weight: 400; transition: transform .25s ease;
-}
-.bx-faq-item.open .bx-faq-q::after { transform: translateY(-50%) rotate(45deg); }
-.bx-faq-a { max-height: 0; overflow: hidden; transition: max-height .3s ease; }
-.bx-faq-a p {
-  margin: 0 16px 16px 60px; padding: 2px 0 2px 16px; font-size: 17px; color: var(--bx-charcoal-soft);
-  border-left: 3px solid #d9edcd;
-}
-
-.bx-related { margin: 34px 0; }
-.bx-related h3 {
-  font-family: var(--bx-disp); font-size: 19px; color: var(--bx-charcoal); margin: 0 0 16px;
-  display: flex; align-items: center; gap: 10px;
-}
-.bx-related h3::before {
-  content: ""; width: 22px; height: 4px; background: var(--bx-green); border-radius: 2px; display: inline-block;
-}
-.bx-related-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-.bx-related-card {
-  display: flex; align-items: center; gap: 12px; background: #fff;
-  border: 1px solid #e6efe0; border-left: 4px solid var(--bx-green); border-radius: 10px;
-  padding: 15px 16px; transition: box-shadow .2s ease, border-color .2s ease;
-}
-.bx-related-card:hover { border-color: var(--bx-green); box-shadow: 0 2px 12px rgba(93,185,46,.12); }
-.bx-related-title { font-family: var(--bx-disp); font-weight: 700; font-size: 15px; color: var(--bx-charcoal); line-height: 1.4; }
-.bx-related-arrow { margin-left: auto; color: var(--bx-green-deep); font-size: 18px; flex-shrink: 0; }
-@media (max-width: 640px) { .bx-related-grid { grid-template-columns: 1fr; } }
-
-.bx-learn { margin: 34px 0 8px; }
-.bx-learn h2 { font-family: var(--bx-disp); font-size: 22px; color: var(--bx-charcoal); margin-bottom: 14px; }
-.bx-learn-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-.bx-learn-card {
-  border: 1px solid #e3efdc; border-radius: 10px; padding: 12px 14px 12px 18px; background: #fbfefa;
-  display: flex; gap: 10px; align-items: flex-start; position: relative; overflow: hidden;
-}
-.bx-learn-card::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 4px; background: var(--bx-green); }
-.bx-learn-num {
-  flex-shrink: 0; width: 28px; height: 28px; border-radius: 50%; background: var(--bx-green);
-  color: #fff; font-family: var(--bx-disp); font-weight: 800; font-size: 13px;
-  display: flex; align-items: center; justify-content: center;
-}
-.bx-learn-card h4 { margin: 0 0 3px; font-family: var(--bx-disp); font-size: 15px; color: var(--bx-charcoal); }
-.bx-learn-card p { margin: 0; font-size: 15px; line-height: 1.5; color: var(--bx-charcoal-soft); }
-@media (max-width: 640px) { .bx-learn-grid { grid-template-columns: 1fr; } }
-
-.bx-cta {
-  background: linear-gradient(120deg, var(--bx-green) 0%, var(--bx-green-deep) 100%);
-  border-radius: 14px; padding: 38px 32px; text-align: center; margin: 40px 0 20px; color: #fff;
-}
-.bx-cta h3 { font-family: var(--bx-disp); font-size: 24px; margin: 0 0 10px; color: #fff; }
-.bx-cta p { color: #eafbe0; margin: 0 0 22px; font-size: 17px; }
-.bx-cta-btns { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
-.bx-cta-btns a {
-  background: #fff; color: var(--bx-green-deep) !important; font-family: var(--bx-disp); font-weight: 700;
-  padding: 12px 26px; border-radius: 30px; font-size: 15px;
-}
-.bx-cta-btns a.bx-cta-outline { background: transparent; color: #fff !important; border: 2px solid #fff; }
-
-.bx-ad { text-align: center; margin: 34px 0; padding: 18px 0; border-top: 1px dashed #cfcfcf; border-bottom: 1px dashed #cfcfcf; }
-</style>
-
-<div id="bx-article">
-
-<div class="bx-pills">
-  <span class="bx-pill">SEO</span>
-  <span class="bx-pill">On-Page SEO</span>
-</div>
-
-<p>Hey! If you have ever changed a page title, refreshed the search results a week later, and found Google showing a completely different sentence than the one you wrote, this one is for you.</p>
-
-<p class="bx-lede"><em>You spend twenty minutes crafting the perfect headline, publish it, and Google quietly swaps it for its own version. Why does that happen, and what can you actually control? Title tag optimization is less about one magic sentence and more about understanding the rules Google is working from.</em></p>
-
-<div class="bx-section-head">
-  <span class="bx-num">01</span>
-  <h2 class="bx-h2" id="title-tag-optimization-what-it-actually-means-for-your-rankings">Title Tag Optimization: What It Actually Means for Your Rankings</h2>
-  <div class="bx-rule"></div>
-</div>
-
-<p>Title tag optimization is the practice of writing the HTML <code>&lt;title&gt;</code> element so it is accurate, readable, and likely to survive as the blue link in search results. It is also the single biggest influence on whether someone clicks your result instead of a competitor's.</p>
-
-<p>Backlinko's analysis of click data found titles with a positive emotional tone earned a 4.1 percent higher click through rate than negatively toned titles. <a href="https://backlinko.com/on-page-seo">Backlinko</a> also found that keywords placed closer to the start of a title correlated with better rankings for that term.</p>
-
-<p>So title tag optimization has two jobs at once: tell Google what the page is about, and give a human scanning ten results a reason to click yours.</p>
-
-<div class="bx-section-head">
-  <span class="bx-num">02</span>
-  <h2 class="bx-h2" id="how-google-actually-generates-the-title-link-you-see-in-search">How Google Actually Generates the Title Link You See in Search</h2>
-  <div class="bx-rule"></div>
-</div>
-
-<p>Google does not simply copy your <code>&lt;title&gt;</code> tag into the results page. According to <a href="https://developers.google.com/search/docs/appearance/title-link">Google's own documentation</a>, the system weighs several signals together, including the title element, the main visual heading, any <code>og:title</code> meta tag, prominent styled text, anchor text pointing to the page, and even <code>WebSite</code> structured data, then assembles whichever version it judges will best represent the result.</p>
-
-<p>Google is more likely to rewrite a title when the title element is missing or half empty, when it repeats boilerplate text across many pages, when it does not match the page's main language, or when several headings compete for prominence.</p>
-
-<p>That last point matters for title tag optimization in practice. If your <code>h1</code> disagrees with your title tag, you hand Google a reason to choose for you. Keeping the two aligned, and making sure your <a href="/what-is-schema-markup/">structured data</a> tells the same story, removes one easy excuse for a rewrite.</p>
-
-<div class="bx-tip">
-  <p class="bx-tip-label">Tip</p>
-  <p>Before you spend an afternoon on title tag optimization for an old page, check what Google is currently showing for it in a live search. If the displayed title already differs from your HTML title, fix the underlying mismatch first, because a new title will not stick until that root cause is gone.</p>
-</div>
-
-
-<div class="bx-fact">
-  <span class="bx-fact-label">Did You Know</span>
-  <p>A study of 80,959 title tags across 2,370 sites found that Google rewrote at least part of the title 61.6 percent of the time, and titles longer than 70 characters were rewritten 99.9 percent of the time. <a href="https://zyppy.com/seo/google-title-rewrite-study/">Zyppy</a> also found that matching the page's h1 to its title tag cut the rewrite rate down to around 20.6 percent.</p>
-</div>
-
-<div class="bx-section-head">
-  <span class="bx-num">03</span>
-  <h2 class="bx-h2" id="the-real-character-and-pixel-width-limits-you-should-design-for">The Real Character and Pixel Width Limits You Should Design For</h2>
-  <div class="bx-rule"></div>
-</div>
-
-<p>Google does not truncate titles by a fixed character count, it truncates by pixel width, which is why two titles with the same number of letters can display very differently depending on which letters they use. A title full of narrow letters like "i" and "l" fits more characters into the same visible space than one full of wide letters like "m" and "w".</p>
-
-<p>That said, character counts still give a useful working range. <a href="https://ahrefs.com/blog/title-tag-seo">Ahrefs</a> recommends staying under roughly 600 pixels, usually around 50 to 60 characters, while <a href="https://www.semrush.com/blog/title-tag/">Semrush</a> suggests a tighter 550 pixel target, also near 50 to 60 characters.</p>
-
-<p>An analysis covered by <a href="https://searchengineland.com/title-tag-length-388468">Search Engine Land</a> looked at 10,000 title tags from live Google results and found titles ranking in top positions averaged 42.2 characters, shorter than the 45.8 character average for lower ranked pages. Google's Gary Illyes has said there is no fixed cutoff, and recommends keeping a title precise to the page rather than obsessing over length.</p>
-
-<p>The practical takeaway for title tag optimization: aim for a title that reads naturally somewhere between 50 and 60 characters, then check it with a pixel preview tool rather than trusting a counter alone.</p>
-
-<table class="bx-table">
-  <thead><tr style="background:#2b2b2b !important;"><th style="background:#2b2b2b !important; color:#ffffff !important;">Source</th><th style="background:#2b2b2b !important; color:#ffffff !important;">Suggested Length</th><th style="background:#2b2b2b !important; color:#ffffff !important;">What It Is Based On</th></tr></thead>
-  <tbody>
-    <tr><td>Google Search Central</td><td>No fixed limit</td><td>Clarity and accuracy, not character count</td></tr>
-    <tr><td>Ahrefs</td><td>Around 50 to 60 characters</td><td>A roughly 600 pixel display width</td></tr>
-    <tr><td>Semrush</td><td>Around 50 to 60 characters</td><td>A roughly 550 pixel display width</td></tr>
-    <tr><td>Search Engine Land analysis</td><td>42 to 46 characters</td><td>Average length of titles ranking for 10,000 queries</td></tr>
-    <tr><td>Portent</td><td>40 to 65 characters</td><td>Rewrite rate across 1.4 million URLs</td></tr>
-  </tbody>
-</table>
-
-<div class="bx-section-head">
-  <span class="bx-num">04</span>
-  <h2 class="bx-h2" id="front-loading-your-keyword-without-sounding-robotic">Front Loading Your Keyword Without Sounding Robotic</h2>
-  <div class="bx-rule"></div>
-</div>
-
-<p>Front loading means placing your main keyword phrase near the beginning of the title rather than burying it after a string of adjectives or the brand name. Scanning readers and search engines both give extra weight to the first few words of a line, so a well placed phrase does double duty.</p>
-
-<p>Good title tag optimization still means picking the right phrase before worrying about position. Running the topic through a proper <a href="/best-keyword-research-tools-compared/">keyword research tool</a> first tells you which version of a phrase people actually type, so the word you front load matches real search demand.</p>
-
-<p>Front loading becomes a problem the moment it turns into keyword stuffing. <a href="https://ahrefs.com/blog/title-tag-seo">Ahrefs</a> flags repeated keywords in a title as a tactic covered under Google's own spam policies, and it rarely earns extra credit since Google already understands close variations of a phrase.</p>
-
-<p>A simple test: read the title out loud. If it sounds like something a person would say, the keyword is probably placed naturally. If it reads like search terms stitched together, move the keyword forward and trim the rest.</p>
-
-<div class="bx-tip">
-  <p class="bx-tip-label">Tip</p>
-  <p>Write the title after you finish the page, not before. Once you know what the content actually delivers, matching the title to real <a href="/what-is-search-intent-practical-guide/">search intent</a> is far easier than trying to guess it from an outline.</p>
-</div>
-
-
-<div class="bx-section-head">
-  <span class="bx-num">05</span>
-  <h2 class="bx-h2" id="where-your-brand-name-belongs-in-the-title">Where Your Brand Name Belongs in the Title</h2>
-  <div class="bx-rule"></div>
-</div>
-
-<p>Brand placement is one of the most argued over details in title tag optimization, and the honest answer depends on how well known your brand already is. Google's own guidance suggests including the site name concisely at the start or end of the title, separated by a simple delimiter such as a colon or a vertical bar, and saving a fuller branded description for the homepage alone.</p>
-
-<p>Semrush takes a more minimal stance, suggesting you include the brand name only if it adds something useful for the reader rather than out of habit. For a brand nobody searches for by name yet, those extra characters are often better spent describing the content.</p>
-
-<p>A reasonable middle ground: put the keyword first on most inner pages, add the brand at the end only when there is room left, and reserve a fuller brand statement for the homepage.</p>
-
-<div class="bx-fact">
-  <span class="bx-fact-label">Did You Know</span>
-  <p>Portent analyzed more than 1.4 million URLs across over 32,000 keywords and found Google rewrote titles 63 percent of the time overall, with a 67 percent rewrite rate on desktop versus 59 percent on mobile. <a href="https://portent.com/blog/seo/how-often-google-rewrites-our-title-tags.htm">Portent's research</a> found titles between roughly 40 and 65 characters had the best odds of surviving untouched.</p>
-</div>
-
-<div class="bx-section-head">
-  <span class="bx-num">06</span>
-  <h2 class="bx-h2" id="title-tag-mistakes-that-make-google-rewrite-your-page">Title Tag Mistakes That Make Google Rewrite Your Page</h2>
-  <div class="bx-rule"></div>
-</div>
-
-<p>Most failed title tag optimization comes down to a short list of repeatable mistakes rather than anything mysterious. The research on rewrite behavior keeps pointing at the same handful of triggers.</p>
-
-<p>Zyppy's data showed titles wrapped in square brackets were rewritten 77.6 percent of the time, with the bracketed text removed outright nearly a third of those times, while titles separated with a vertical bar were replaced or dropped around 41 percent of the time. Duplicate titles, outdated details, and titles that no longer match the page content round out the common offenders described in <a href="https://www.searchenginejournal.com/google-changes-more-than-61-percent-of-title-tags/435618/">Search Engine Journal's</a> coverage of the same research.</p>
-
-<div class="bx-checklist">
-  <li><b>Keyword Stuffing.</b> Repeating the same phrase three or four times signals manipulation rather than relevance, so mention your target phrase once, maybe twice, and let supporting words carry the rest of the sentence.</li>
-  <li><b>Burying the Keyword at the End.</b> Words near the front of a title carry more weight with both readers and search engines, so move the important phrase forward instead of tacking it on after the brand name.</li>
-  <li><b>Publishing the Same Title Twice.</b> Duplicate or near duplicate titles across category and tag pages push Google toward picking its own version because nothing distinguishes one page from another.</li>
-  <li><b>Trusting Character Count Alone.</b> A title that fits a 60 character limit can still overflow its pixel budget if it is full of wide letters, so check a live preview rather than a counter.</li>
-  <li><b>Letting the Brand Crowd Out the Topic.</b> A long company name placed first can push your actual keyword past the point where it gets read or counted.</li>
-</div>
-
-<p>Fixing even two or three of these on an existing page is often enough to noticeably improve how often your intended title survives in the results.</p>
-
-
-<div class="bx-section-head">
-  <span class="bx-num">07</span>
-  <h2 class="bx-h2" id="a-seven-step-title-tag-optimization-process-you-can-reuse">A Seven Step Title Tag Optimization Process You Can Reuse</h2>
-  <div class="bx-rule"></div>
-</div>
-
-<p>Here is a repeatable process you can run on any page, new or old.</p>
-
-<p>First, confirm the primary keyword with real search data, and check it against the page's actual <a href="/what-is-search-intent-practical-guide/">search intent</a>. Second, write the keyword as close to the start of the title as a natural sentence allows. Third, keep the full title under roughly 60 characters and confirm it in a pixel preview rather than a plain counter.</p>
-
-<p>Fourth, match your <code>h1</code> heading to the spirit of the title tag. Fifth, add the brand name only at the end and only if space allows. Sixth, make sure the title is unique across your entire site. Seventh, revisit the title after the page has been live a few months and adjust it based on what Google actually displays and how the click through rate compares to similar pages.</p>
-
-<p>Applying the same checklist consistently, alongside solid work on how you <a href="/how-to-write-seo-friendly-blog/">write an SEO friendly blog post</a>, is what separates occasional title tag optimization from a habit that compounds across a whole site.</p>
-
-
-<div class="bx-faq">
-  <div class="bx-faq-item open">
-    <button class="bx-faq-q"><span class="bx-faq-num">1</span>What is title tag optimization in simple terms?</button>
-    <div class="bx-faq-a"><p>Title tag optimization is writing the HTML title element of a page so it accurately describes the content, includes the right keyword near the start, and stays within a length that Google is unlikely to rewrite.</p></div>
-  </div>
-  <div class="bx-faq-item open">
-    <button class="bx-faq-q"><span class="bx-faq-num">2</span>Why does Google rewrite my title tag even when it looks fine to me?</button>
-    <div class="bx-faq-a"><p>Google rewrites titles when it believes another source on the page, such as the main heading or structured data, better represents the content, or when the title is too long, repeats boilerplate text, or duplicates another page's title.</p></div>
-  </div>
-  <div class="bx-faq-item open">
-    <button class="bx-faq-q"><span class="bx-faq-num">3</span>How long should a title tag be for search results?</button>
-    <div class="bx-faq-a"><p>Most guidance lands between roughly 50 and 60 characters, which tends to fit the pixel width Google allows before truncating, though the true limit is measured in pixels rather than a fixed number of characters.</p></div>
-  </div>
-  <div class="bx-faq-item open">
-    <button class="bx-faq-q"><span class="bx-faq-num">4</span>Should the brand name always appear in a title tag?</button>
-    <div class="bx-faq-a"><p>Not necessarily. Including the brand name concisely at the end can help with recognition, but on pages where the keyword barely fits, dropping the brand and keeping the topic clear is usually the better trade.</p></div>
-  </div>
-  <div class="bx-faq-item open">
-    <button class="bx-faq-q"><span class="bx-faq-num">5</span>Does changing a title tag actually affect rankings?</button>
-    <div class="bx-faq-a"><p>It can affect both rankings and click through rate, since a clearer and better matched title helps search engines confirm relevance while also giving searchers a stronger reason to click your result over a competitor's.</p></div>
-  </div>
-</div>
-
-<div class="bx-learn">
-  <h2 id="learn-today">Learn Today</h2>
-  <div class="bx-learn-grid">
-    <div class="bx-learn-card"><span class="bx-learn-num">1</span><div><h4>Title Link</h4><p>The clickable blue headline Google shows for a result, which may or may not match your exact title tag.</p></div></div>
-    <div class="bx-learn-card"><span class="bx-learn-num">2</span><div><h4>Pixel Width</h4><p>The actual on screen space a title occupies, which determines truncation more precisely than a character count.</p></div></div>
-    <div class="bx-learn-card"><span class="bx-learn-num">3</span><div><h4>Front Loading</h4><p>Placing the most important keyword near the start of a title instead of after other words.</p></div></div>
-    <div class="bx-learn-card"><span class="bx-learn-num">4</span><div><h4>Boilerplate Title</h4><p>A repeated, generic title used across many pages that gives Google little reason to keep it as written.</p></div></div>
-    <div class="bx-learn-card"><span class="bx-learn-num">5</span><div><h4>Click Through Rate</h4><p>The share of people who see a result in search and actually click it, heavily influenced by the title.</p></div></div>
-    <div class="bx-learn-card"><span class="bx-learn-num">6</span><div><h4>Keyword Stuffing</h4><p>Repeating a phrase unnaturally in a title in an attempt to manipulate rankings rather than inform readers.</p></div></div>
-  </div>
-</div>
-
-<div class="bx-cta">
-  <h3>Ready to put title tag optimization into practice on every page?</h3>
-  <p>Explore more Brandella Journal guides on SEO and digital marketing.</p>
-  <div class="bx-cta-btns">
-    <a href="/">Browse All Guides</a>
-    <a class="bx-cta-outline" href="/how-to-write-seo-friendly-blog/">Read the SEO Friendly Blog Guide</a>
-  </div>
-</div>
-
-</div>
-
-<script>
-document.querySelectorAll('.bx-faq-item').forEach(function(item){
-  var q = item.querySelector('.bx-faq-q');
-  var a = item.querySelector('.bx-faq-a');
-  a.style.maxHeight = a.scrollHeight + 'px';
-  q.addEventListener('click', function(){
-    var isOpen = item.classList.contains('open');
-    if (isOpen) {
-      item.classList.remove('open');
-      a.style.maxHeight = '0px';
-    } else {
-      item.classList.add('open');
-      a.style.maxHeight = a.scrollHeight + 'px';
-    }
-  });
-});
 </script>
+```
+
+Site names work for domains and subdomains, not for subfolders. For more on this kind of markup, read [what schema markup is and how it works](/what-is-schema-markup/).
+
+## How to find pages that need title tag optimization
+
+Do not rewrite every title at once. Start with pages where a better title can change the result.
+
+1. **Open the Search Console Performance report.** [Google's help page](https://support.google.com/webmasters/answer/7576553) defines CTR as the click count divided by the impression count. Switch the table to Pages and sort by impressions.
+2. **Pick pages with many impressions and a low CTR.** Search Engine Land recommends exactly this audit. Our [Search Console Performance report guide](/search-console-performance-report/) shows how to filter it.
+3. **Prioritise positions 4 to 10.** Ahrefs suggests targeting pages that already rank in this range, because a better title can lift clicks without a big ranking jump.
+4. **Search the query yourself.** Compare the displayed title link with your HTML title. If they differ, fix the cause (mismatched H1, brand suffix, brackets, stale year) before you write a new title.
+5. **Run a crawler for technical issues.** Site audit tools flag missing, duplicate, too long and multiple titles.
+6. **Change one thing and wait.** Note the date, then compare CTR over the next 4 to 8 weeks against the same period before.
+
+Ahrefs' Site Audit data across more than a million sites shows how common the basic problems are:
+
+| Issue | Share of sites affected |
+|---|---|
+| Page and SERP titles do not match | 68.54% |
+| Title too long | 63.19% |
+| Title too short | 32.76% |
+| Title tag missing or empty | 5.55% |
+| Multiple title tags | 3.04% |
+
+## Title tags in 2026: AI headlines and AI search
+
+In March 2026, Google confirmed a small test that replaced some article headlines and website titles in search results, [as 9to5Google reported](https://9to5google.com/2026/03/21/google-search-test-replaces-headlines-and-website-titles-with-ai/). Google said the goal was to "identify content on a page that would be a useful and relevant title to a users' query", and that if it launched something based on the test, "it would not be using a generative model".
+
+Google picks title text from your own page, so a clear title, H1 and prominent text give it better text to choose from. Ahrefs also recommends keeping your brand in titles where it fits, to help brand control in AI search.
+
+AI Overviews raise the stakes for the title too. Search Engine Land cites Pew Research Center data showing users are roughly half as likely to click a traditional result when an AI Overview appears. With fewer clicks available, a title that matches the query exactly matters more.
+
+## Common title tag mistakes
+
+- **Keyword stuffing.** Repeating the same phrase three or four times looks spammy to Google and to readers. Use it once and let the rest of the title add meaning.
+- **Burying the keyword.** A long brand name or filler words at the start push the topic out of view.
+- **Duplicate titles.** Category, tag and paginated pages with the same title give Google no way to tell them apart.
+- **Very short titles.** "Home" or a lone brand name is almost always rewritten.
+- **Very long titles.** Over 70 characters, Zyppy saw nearly every title rewritten.
+- **Square brackets and clutter.** Bracketed tags like [SALE] are often removed, and Zyppy found pipes were removed or replaced 41 percent of the time.
+- **Stale details.** An old year or price in the title gives Google a reason to pull fresher text from the page.
+- **A title that disagrees with the H1.** If the two describe different things, Google has to choose, and it may not choose yours.
+- **Trusting character count alone.** A 60 character title full of wide letters can still be cut off. Check a pixel preview.
+
+## Title tag optimization checklist
+
+Run through this list before you publish or update a page:
+
+- [ ] The page has exactly one `<title>` element inside `<head>`
+- [ ] The main keyword appears once, near the start
+- [ ] The title matches the search intent of the top results
+- [ ] Length is about 50 to 60 characters and fits a pixel preview
+- [ ] The title is unique across the whole site
+- [ ] The title and the visible H1 describe the same topic
+- [ ] The brand, if used, is short and at the end
+- [ ] No square brackets, stuffing or all caps words
+- [ ] Years, numbers and prices match the page today
+- [ ] The title is written in the page's main language
+- [ ] `og:title` tells the same story for social shares
+- [ ] You noted the change date to compare CTR in Search Console later
+
+For the rest of the page, pair this checklist with our guide to [writing SEO friendly blog posts](/how-to-write-seo-friendly-blog/).
+
+## FAQ about title tag optimization
+
+### What is title tag optimization in SEO?
+
+It is the work of writing a page's HTML `<title>` element so it accurately describes the content, includes the main keyword near the start, stays unique on the site and fits the width Google shows. The aim is to help search engines understand the page and to win the click.
+
+### What is the ideal title tag length?
+
+Aim for about 50 to 60 characters. Google truncates by pixel width, around 550 to 600 pixels according to Semrush and Ahrefs, so check the result in a pixel preview. Studies show titles over 70 characters are almost always rewritten.
+
+### Why does Google rewrite my title tag?
+
+Google rewrites titles that are half empty, outdated, inaccurate, repeated across pages, in a different language from the page, or competing with several equally prominent headings. Long brand suffixes are also often removed. A title that matches the H1 and the page content is far more likely to be kept.
+
+### Should the title tag and H1 be the same?
+
+They do not have to be identical, but they should describe the same topic and intent. Many sites use the same text for both, which removes a common reason for Google to rewrite the title. You can make the H1 slightly longer or the title slightly more keyword focused.
+
+### Does the title tag still affect rankings?
+
+Yes. Ahrefs notes that Google's John Mueller confirmed in 2021 that title tags are a ranking factor. The title also shapes click through rate, so even when Google rewrites it, a clear title helps Google pick better text from your page.
+
+### What is an example of a good title tag?
+
+"What Is Link Building? A Clear Definition + Examples" is a good title for a definition page: it matches the query, promises a specific format and stays under 60 characters. In HTML it looks like `<title>What Is Link Building? A Clear Definition + Examples</title>`.
+
+### How long does it take for a new title tag to show in Google?
+
+Google says changes to title links can take a few days to a few weeks to appear after it recrawls the page. You can request indexing of the URL in Search Console to speed this up.

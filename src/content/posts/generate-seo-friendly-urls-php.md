@@ -1,363 +1,559 @@
 ---
-title: "How to Automatically Generate SEO-Friendly URLs in PHP"
+title: "SEO-Friendly URLs in PHP: Generate Clean Slugs Automatically"
 slug: "generate-seo-friendly-urls-php"
 date: "2026-08-02T09:06:33"
-updated: "2026-08-09T08:39:47"
+updated: "2026-12-07T08:52:26+05:30"
 author: "santajigade"
 categories: ["on-page-seo", "seo"]
 primaryCategory: "seo"
-description: "Generate SEO-friendly URLs in PHP automatically — a complete slugify function, database uniqueness checks, and Apache/NGINX rewrite rules."
+tags: ["SEO-friendly URLs", "PHP", "URL slug", "htaccess", "301 redirect"]
+description: "Generate SEO-friendly URLs in PHP with tested code: a slugify function, unique slugs in MySQL, Apache and Nginx rewrites, and 301s when slugs change."
 focusKeyword: "SEO-friendly URLs"
 takeaways:
-  - "A PHP slugify function using iconv and preg_replace turns a title into a lowercase, hyphen separated slug with no external library."
-  - "Checking the database for an existing slug and appending -2, -3 and so on keeps every generated URL unique."
-  - "Generating the slug is only half the job, since Apache or Nginx rewrite rules must route the clean URL to the right script."
-  - "Slugs of 3-5 words work best, while auto-increment IDs, all-numeric slugs and skipped transliteration should be avoided."
-  - "Changing an already indexed slug requires a 301 redirect, otherwise existing backlinks and search results break."
+  - "A PHP slugify function transliterates the title, lowercases it, swaps other characters for hyphens and trims the ends, with no library needed."
+  - "Use the intl Transliterator where you can: in our test, glibc iconv turned Russian words into question marks that then vanished."
+  - "Check the database for an existing slug, add -2 or -3, and back it with a UNIQUE index so two requests can't save the same one."
+  - "An Apache or Nginx rewrite rule has to route /blog/slug/ to PHP, and unknown slugs should return a real 404."
+  - "When a slug changes, store the old one and send a 301, which Google treats as a sign the new URL should be canonical."
 image: "/wp-content/uploads/2026/08/SEO-friendly-URLs.webp"
 imageAlt: "SEO-friendly URLs"
-words: 1434
+words: 2564
 views: 13103
-format: "html"
+kind: "guide"
+format: "md"
 ---
-<div class="bsl-wrap">
-<style>
-.bsl-wrap{font-family:'Segoe UI', Arial, sans-serif;font-size:17px;line-height:1.75;color:#2e2e2e;max-width:100%;}
-.bsl-wrap h2{font-size:25px;color:#2b2b2b;margin:36px 0 16px;font-weight:800;border-left:5px solid #5DB92E;padding-left:14px;}
-.bsl-wrap h3{font-size:19px;color:#2b2b2b;margin:18px 0 10px;font-weight:700;}
-.bsl-wrap p{margin:0 0 14px;font-size:17px;}
-.bsl-wrap a{color:#3f9421;font-weight:600;text-decoration:none;}
-.bsl-wrap a:hover{color:#2f7418;text-decoration:none;}
-.bsl-wrap ul,.bsl-wrap ol{margin:0 0 16px;padding-left:22px;}
-.bsl-wrap li{margin-bottom:8px;font-size:17px;}
 
-.bsl-lede{font-size:20px;color:#333;font-style:italic;margin:0 0 18px;line-height:1.6;border-left:3px solid #5DB92E;padding-left:16px;}
+To generate SEO-friendly URLs in PHP, turn each title into a slug: transliterate it to plain ASCII, lowercase it, replace everything that isn't a letter or digit with a hyphen, and trim the ends. Then make the slug unique in your database and add a rewrite rule so `/blog/your-slug/` reaches your PHP script.
 
-.bsl-meta-row{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 24px;}
-.bsl-meta-pill{background:#eef8e8;color:#3f9421;border:1px solid #cdeabb;border-radius:20px;padding:6px 16px;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;}
+This guide gives you working code for each of those steps. We ran every PHP example on PHP 8.3 before publishing, and the outputs shown are from that test run.
 
-/* Stat cards */
-.bsl-stat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:20px 0 30px;}
-.bsl-stat-card{background:#f7faf5;border:1px solid #e3ede0;border-radius:12px;padding:22px 16px;text-align:center;}
-.bsl-stat-num{font-size:32px;font-weight:800;color:#5DB92E;margin-bottom:6px;}
-.bsl-stat-card p{margin:0;font-size:17px;color:#4a4a4a;}
-@media(max-width:820px){.bsl-stat-grid{grid-template-columns:1fr;}}
+If you want the writing side of URLs and titles, read our guide to [SEO-friendly blog posts](/how-to-write-seo-friendly-blog/). This page covers the code.
 
-/* Before/after transform card */
-.bsl-transform{margin:20px 0 30px;background:#fff;border:1px solid #e3ede0;border-radius:14px;padding:24px 22px;}
-.bsl-transform-row{display:flex;align-items:center;gap:14px;flex-wrap:wrap;}
-.bsl-transform-box{flex:1;min-width:220px;border-radius:10px;padding:16px;font-family:'Consolas','Monaco',monospace;font-size:13px;word-break:break-all;}
-.bsl-transform-box.bad{background:#fdecec;color:#a33;border:1px solid #f3caca;}
-.bsl-transform-box.good{background:#eef8e8;color:#2b6b1f;border:1px solid #cdeabb;}
-.bsl-transform-arrow{color:#5DB92E;font-size:22px;font-weight:800;flex-shrink:0;}
-@media(max-width:600px){.bsl-transform-arrow{transform:rotate(90deg);margin:0 auto;}}
+## What makes a URL SEO-friendly?
 
-/* Code block */
-.bsl-code-box{background:#1e1e1e;border-radius:12px;padding:20px 22px;margin:20px 0 10px;overflow-x:auto;}
-.bsl-code-box pre{margin:0;font-family:'Consolas','Monaco',monospace;font-size:13px;line-height:1.6;color:#d4d4d4;white-space:pre;}
-.bsl-code-box .k{color:#c586c0;}
-.bsl-code-box .s{color:#ce9178;}
-.bsl-code-box .c{color:#6a9955;}
-.bsl-code-box .v{color:#9cdcfe;}
-.bsl-code-box .f{color:#dcdcaa;}
-.bsl-code-caption{font-size:14px;color:#7a7a7a;margin:8px 0 26px;text-align:center;}
+Google's [URL structure best practices](https://developers.google.com/search/docs/crawling-indexing/url-structure) spell out what a crawlable, readable URL looks like. The points that matter for a slug generator are these:
 
-/* Tabs */
-.bsl-tabs{margin:20px 0 30px;}
-.bsl-tab-buttons{display:flex;flex-wrap:wrap;gap:8px;border-bottom:2px solid #e3ede0;}
-.bsl-tab-btn{background:#f2f5f0;border:none;border-radius:8px 8px 0 0;padding:12px 20px;font-size:16px;font-weight:700;color:#4a4a4a;cursor:pointer;font-family:'Segoe UI',Arial,sans-serif;}
-.bsl-tab-btn.active{background:#5DB92E;color:#fff;}
-.bsl-tab-panel{display:none;border:1px solid #e3ede0;border-top:none;border-radius:0 0 10px 10px;padding:20px;background:#fff;}
-.bsl-tab-panel.active{display:block;}
-.bsl-tab-panel p{margin:0 0 10px;}
-.bsl-tab-panel p:last-child{margin-bottom:0;}
+- Use readable words, not long ID numbers. Google prefers `example.com/wiki/Aviation` to a URL made of IDs.
+- Separate words with hyphens, not underscores. Google says underscores are commonly used by programming languages to join names, such as `format_date`.
+- Pick one case. Google treats URLs as case sensitive, so `/APPLE` and `/apple` are different URLs to it.
+- Use your audience's language. Non-ASCII characters should be percent encoded in links, so `gemüse` becomes `gem%C3%BCse`.
+- Drop parameters that don't change the content, and avoid session IDs in URLs where you can.
 
-/* Table */
-.bsl-table-wrap{overflow-x:auto;margin:20px 0 30px;}
-.bsl-table{width:100%;border-collapse:collapse;font-size:16px;}
-.bsl-table th{background:#2b2b2b;color:#fff;padding:12px 14px;text-align:left;font-weight:700;}
-.bsl-table td{padding:12px 14px;border-bottom:1px solid #e3ede0;}
-.bsl-table tr:nth-child(even) td{background:#f7faf5;}
-.bsl-table code{font-family:'Consolas','Monaco',monospace;font-size:13px;background:#f2f5f0;padding:2px 6px;border-radius:4px;}
+Google edited the hyphens section of that page in October 2026. [Search Engine Roundtable reported](https://seroundtable.com/google-hyphens-in-urls-doc-42346.html) on 21 October 2026 that the new wording says "hyphens clearly signal a word boundary", and that the overall advice did not change.
 
-/* Interactive live generator */
-.bsl-calc{border-radius:16px;overflow:hidden;border:1px solid #e3ede0;margin:20px 0 32px;}
-.bsl-calc-header{background:#2b2b2b;color:#fff;padding:18px 22px;}
-.bsl-calc-header h3{margin:0 0 4px;font-size:19px;color:#fff;}
-.bsl-calc-header p{margin:0;font-size:14px;color:#c7d9c0;}
-.bsl-calc-body{padding:22px;background:#fff;}
-.bsl-calc-row label{font-size:15px;font-weight:700;color:#2b2b2b;display:block;margin-bottom:6px;}
-.bsl-calc-row input{width:100%;padding:10px;border-radius:8px;border:1px solid #e3ede0;font-size:15px;color:#3a3a3a;font-family:'Segoe UI',Arial,sans-serif;background:#f7faf5;box-sizing:border-box;}
-.bsl-calc-output{margin-top:16px;background:#1e1e1e;border-radius:10px;padding:16px;font-family:'Consolas','Monaco',monospace;font-size:15px;color:#5DB92E;word-break:break-all;}
-.bsl-calc-meta{margin-top:8px;font-size:13px;color:#7a7a7a;}
+Here is what that looks like in practice:
 
-/* FAQ */
-.bsl-faq-item{margin-bottom:14px;}
-.bsl-faq-q{background:#f2f5f0;border-radius:8px 8px 0 0;padding:14px 18px;font-weight:700;color:#2b2b2b;font-size:17px;}
-.bsl-faq-a{background:#fff;border:1px solid #eef1ec;border-top:none;border-radius:0 0 8px 8px;padding:16px 18px;font-size:17px;color:#4a4a4a;}
+| URL | Problem | Better version |
+|---|---|---|
+| `/post.php?id=4821` | An ID says nothing to users or search engines | `/blog/seo-friendly-urls-php/` |
+| `/blog/SEO_Friendly_URLs` | Underscores and mixed case | `/blog/seo-friendly-urls/` |
+| `/blog/10%20Content%20Writing%20Mistakes!` | Spaces and punctuation get encoded | `/blog/10-content-writing-mistakes/` |
+| `/blog/seo-tips?sessionid=8f3a` | Session ID creates duplicate URLs | `/blog/seo-tips/` |
+| `/blog/#seo-tips` | Google generally doesn't support fragments for changing content | `/blog/seo-tips/` |
 
-/* Related */
-.bsl-related-box{background:#f7faf5;border:1px solid #e3ede0;border-radius:12px;padding:22px;margin:20px 0 30px;}
-.bsl-related-box h3{margin:0 0 12px;color:#2b2b2b;}
-.bsl-related-box ul{margin:0;padding-left:20px;}
-.bsl-related-box li{margin-bottom:10px;}
-.bsl-related-box a{font-weight:600 !important;}
+A clean slug also helps you. `/blog/seo-friendly-urls-php` makes sense in your code, sitemap and analytics reports, while `/post/4821` needs a database lookup before anyone knows what it is. For how URL shape matters to AI search, see our post on [URL structure for AI SEO](/url-structure-for-ai-seo/).
 
-/* What we learn today - terminal log style, matches sibling code articles */
-.bsl-learn{margin:26px 0 20px;background:#1e1e1e;border-radius:14px;padding:20px 22px;}
-.bsl-learn h3{font-size:18px;color:#fff;margin:0 0 14px;font-family:'Consolas','Monaco',monospace;}
-.bsl-learn-line{display:flex;gap:10px;padding:6px 0;font-family:'Consolas','Monaco',monospace;font-size:14px;}
-.bsl-learn-line .ok{color:#5DB92E;}
-.bsl-learn-line p{margin:0;color:#d4d4d4;}
-</style>
+![Seven steps that turn a page title into an SEO-friendly URL in PHP, from transliteration to 301 redirects](/images/infographics/ig-generate-seo-friendly-urls-php-1.webp)
 
-<div class="bsl-meta-row">
-<span class="bsl-meta-pill">Technical SEO</span>
-<span class="bsl-meta-pill">SEO-Friendly URLs</span>
-<span class="bsl-meta-pill">PHP</span>
-<span class="bsl-meta-pill">Slugs</span>
-</div>
+## Step 1: Write a slugify function in PHP
 
-<p class="bsl-lede">A URL like /post.php?id=4821 tells a search engine and a user absolutely nothing. A URL like /blog/seo-friendly-urls-php tells them everything before the page even loads. Turning the first into the second is a single PHP function, and this guide gives you the complete, working code.</p>
+This function does the whole conversion in one pass. It uses the intl extension's [transliterator_transliterate()](https://www.php.net/manual/en/transliterator.transliterate.php) when it's installed, and falls back to [iconv()](https://www.php.net/manual/en/function.iconv.php) when it isn't.
 
-<p>SEO-friendly URLs are automatically generated in PHP by converting a title or heading into a clean, lowercase, hyphen-separated slug, stripping special characters, transliterating accented letters, and checking the result against existing records to guarantee it stays unique.</p>
+```php
+<?php
+declare(strict_types=1);
 
-<p>We covered the writing side of this in our <a href="/how-to-write-seo-friendly-blog/" target="_blank" rel="noopener">SEO-friendly blog posts guide</a>. This article handles the technical half: the actual PHP that turns a title into a clean, working URL automatically.</p>
-
-<div class="bsl-stat-grid">
-<div class="bsl-stat-card"><div class="bsl-stat-num">3-5</div><p>words is the ideal slug length range for both readability and search performance</p></div>
-<div class="bsl-stat-card"><div class="bsl-stat-num">1</div><p>PHP function handles transliteration, cleanup, and formatting in a single pass</p></div>
-<div class="bsl-stat-card"><div class="bsl-stat-num">301</div><p>redirect status code required any time an already-indexed slug changes</p></div>
-</div>
-
-<h2 id="what-turning-a-title-into-a-slug-actually-looks-like">What Turning a Title Into a Slug Actually Looks Like</h2>
-<div class="bsl-transform">
-<div class="bsl-transform-row">
-<div class="bsl-transform-box bad">10 Content Writing Mistakes That Reduce Rankings!</div>
-<div class="bsl-transform-arrow">→</div>
-<div class="bsl-transform-box good">10-content-writing-mistakes-that-reduce-rankings</div>
-</div>
-</div>
-
-<h2 id="step-1-the-core-slugify-function">Step 1: The Core Slugify Function</h2>
-<p>This single function handles transliteration, lowercasing, and cleanup in one pass, using PHP's built-in <a href="https://www.php.net/manual/en/function.iconv.php" target="_blank" rel="noopener">iconv function</a>.</p>
-
-<div class="bsl-code-box">
-<pre><span class="k">&lt;?php</span>
-<span class="k">function</span> <span class="f">slugify</span>(<span class="k">string</span> <span class="v">$text</span>, <span class="k">string</span> <span class="v">$separator</span> = <span class="s">'-'</span>): <span class="k">string</span> {
-    <span class="c">// Transliterate accented and Unicode characters to plain ASCII</span>
-    <span class="v">$text</span> = <span class="f">iconv</span>(<span class="s">'UTF-8'</span>, <span class="s">'ASCII//TRANSLIT//IGNORE'</span>, <span class="v">$text</span>);
-
-    <span class="c">// Lowercase everything</span>
-    <span class="v">$text</span> = <span class="f">strtolower</span>(<span class="v">$text</span>);
-
-    <span class="c">// Replace anything that isn't a letter or number with the separator</span>
-    <span class="v">$text</span> = <span class="f">preg_replace</span>(<span class="s">'/[^a-z0-9]+/'</span>, <span class="v">$separator</span>, <span class="v">$text</span>);
-
-    <span class="c">// Trim separators from both ends</span>
-    <span class="v">$text</span> = <span class="f">trim</span>(<span class="v">$text</span>, <span class="v">$separator</span>);
-
-    <span class="c">// Collapse repeated separators into a single one</span>
-    <span class="v">$text</span> = <span class="f">preg_replace</span>(<span class="s">'/'</span> . <span class="f">preg_quote</span>(<span class="v">$separator</span>, <span class="s">'/'</span>) . <span class="s">'+/'</span>, <span class="v">$separator</span>, <span class="v">$text</span>);
-
-    <span class="k">return</span> <span class="v">$text</span>;
-}
-
-<span class="k">echo</span> <span class="f">slugify</span>(<span class="s">'10 Content Writing Mistakes That Reduce Rankings!'</span>);
-<span class="c">// Output: 10-content-writing-mistakes-that-reduce-rankings</span></pre>
-</div>
-<p class="bsl-code-caption">A complete, working slugify function using PHP's built-in iconv transliteration</p>
-<h2 id="step-2-guaranteeing-uniqueness-against-a-database">Step 2: Guaranteeing Uniqueness Against a Database</h2>
-<p>Two posts titled the same thing will otherwise generate identical slugs. This version checks the database and appends a number if needed.</p>
-
-<div class="bsl-code-box">
-<pre><span class="k">&lt;?php</span>
-<span class="k">function</span> <span class="f">generateUniqueSlug</span>(<span class="f">PDO</span> <span class="v">$pdo</span>, <span class="k">string</span> <span class="v">$title</span>, ?<span class="k">int</span> <span class="v">$excludeId</span> = <span class="k">null</span>): <span class="k">string</span> {
-    <span class="v">$baseSlug</span> = <span class="f">slugify</span>(<span class="v">$title</span>);
-    <span class="v">$slug</span> = <span class="v">$baseSlug</span>;
-    <span class="v">$counter</span> = <span class="s">2</span>;
-
-    <span class="k">while</span> (<span class="f">slugExists</span>(<span class="v">$pdo</span>, <span class="v">$slug</span>, <span class="v">$excludeId</span>)) {
-        <span class="v">$slug</span> = <span class="v">$baseSlug</span> . <span class="s">'-'</span> . <span class="v">$counter</span>;
-        <span class="v">$counter</span>++;
+function slugify(string $text, string $separator = '-', int $maxLength = 60): string
+{
+    // 1. Turn accented and non-Latin letters into plain ASCII
+    if (function_exists('transliterator_transliterate')) {
+        $ascii = transliterator_transliterate('Any-Latin; Latin-ASCII; Lower()', $text);
+    } else {
+        $ascii = iconv('UTF-8', 'ASCII//TRANSLIT//IGNORE', $text);
     }
-    <span class="k">return</span> <span class="v">$slug</span>;
-}
+    $text = ($ascii === false) ? $text : $ascii;
 
-<span class="k">function</span> <span class="f">slugExists</span>(<span class="f">PDO</span> <span class="v">$pdo</span>, <span class="k">string</span> <span class="v">$slug</span>, ?<span class="k">int</span> <span class="v">$excludeId</span> = <span class="k">null</span>): <span class="k">bool</span> {
-    <span class="v">$sql</span> = <span class="s">"SELECT COUNT(*) FROM posts WHERE slug = :slug"</span>;
-    <span class="v">$params</span> = [<span class="s">'slug'</span> =&gt; <span class="v">$slug</span>];
+    // 2. Lowercase and drop apostrophes, so "Don't" becomes "dont"
+    $text = strtolower($text);
+    $text = str_replace(["'", '"', '`'], '', $text);
 
-    <span class="k">if</span> (<span class="v">$excludeId</span> !== <span class="k">null</span>) {
-        <span class="v">$sql</span> .= <span class="s">" AND id != :id"</span>;
-        <span class="v">$params</span>[<span class="s">'id'</span>] = <span class="v">$excludeId</span>;
+    // 3. Replace every run of other characters with one separator
+    $text = preg_replace('/[^a-z0-9]+/', $separator, $text);
+    $text = trim($text, $separator);
+
+    // 4. Cut long slugs at a word boundary
+    if (strlen($text) > $maxLength) {
+        $text = substr($text, 0, $maxLength);
+        $cut = strrpos($text, $separator);
+        if ($cut !== false) {
+            $text = substr($text, 0, $cut);
+        }
     }
 
-    <span class="v">$stmt</span> = <span class="v">$pdo</span>-&gt;<span class="f">prepare</span>(<span class="v">$sql</span>);
-    <span class="v">$stmt</span>-&gt;<span class="f">execute</span>(<span class="v">$params</span>);
-    <span class="k">return</span> (<span class="k">int</span>) <span class="v">$stmt</span>-&gt;<span class="f">fetchColumn</span>() &gt; <span class="s">0</span>;
-}</pre>
-</div>
-<p class="bsl-code-caption">Appends -2, -3, and so on until an unused slug is found; excludeId prevents false positives when editing an existing post</p>
-
-<h2 id="step-3-putting-it-together-on-save">Step 3: Putting It Together on Save</h2>
-<div class="bsl-code-box">
-<pre><span class="k">&lt;?php</span>
-<span class="v">$title</span> = <span class="v">$_POST</span>[<span class="s">'title'</span>];
-<span class="v">$slug</span> = <span class="f">generateUniqueSlug</span>(<span class="v">$pdo</span>, <span class="v">$title</span>);
-
-<span class="v">$stmt</span> = <span class="v">$pdo</span>-&gt;<span class="f">prepare</span>(<span class="s">"INSERT INTO posts (title, slug, created_at) VALUES (:title, :slug, NOW())"</span>);
-<span class="v">$stmt</span>-&gt;<span class="f">execute</span>([<span class="s">'title'</span> =&gt; <span class="v">$title</span>, <span class="s">'slug'</span> =&gt; <span class="v">$slug</span>]);</pre>
-</div>
-<p class="bsl-code-caption">A complete insert flow: title comes in, a guaranteed-unique SEO-friendly URL goes into the database</p>
-
-<h2 id="step-4-making-the-url-actually-work">Step 4: Making the URL Actually Work</h2>
-<p>Generating the slug is only half the job. The server needs to route that clean URL to the right script.</p>
-
-<div class="bsl-tabs">
-<div class="bsl-tab-buttons">
-<button class="bsl-tab-btn active" onclick="bslTab(event,'bsl-apache')">Apache (.htaccess)</button>
-<button class="bsl-tab-btn" onclick="bslTab(event,'bsl-nginx')">NGINX</button>
-</div>
-<div id="bsl-apache" class="bsl-tab-panel active">
-<div class="bsl-code-box">
-<pre><span class="v">RewriteEngine</span> On
-<span class="v">RewriteCond</span> %{REQUEST_FILENAME} !-f
-<span class="v">RewriteCond</span> %{REQUEST_FILENAME} !-d
-<span class="v">RewriteRule</span> ^blog/([a-z0-9-]+)/?$ blog-post.php?slug=$1 [L,QSA]</pre>
-</div>
-</div>
-<div id="bsl-nginx" class="bsl-tab-panel">
-<div class="bsl-code-box">
-<pre><span class="v">location</span> /blog/ {
-    <span class="v">rewrite</span> ^/blog/([a-z0-9-]+)/?$ /blog-post.php?slug=$1 last;
-}</pre>
-</div>
-</div>
-</div>
-
-<h2 id="live-slug-generator">Live Slug Generator</h2>
-<p>Type a title below to see the exact SEO-friendly URL the PHP function above would generate.</p>
-
-<div class="bsl-calc">
-<div class="bsl-calc-header">
-<h3>Live Slug Generator</h3>
-<p>Mirrors the slugify() function's logic in real time</p>
-</div>
-<div class="bsl-calc-body">
-<div class="bsl-calc-row">
-<label>Page Title</label>
-<input type="text" id="bslInput" value="10 Content Writing Mistakes That Reduce Rankings!" oninput="bslGenerate()">
-</div>
-<div class="bsl-calc-output" id="bslOutput">10-content-writing-mistakes-that-reduce-rankings</div>
-<div class="bsl-calc-meta" id="bslMeta">3 words · 48 characters</div>
-</div>
-</div>
-
-<script>
-function bslTab(evt, id){
-  var panels = document.querySelectorAll('.bsl-tab-panel');
-  var btns = document.querySelectorAll('.bsl-tab-btn');
-  panels.forEach(function(p){p.classList.remove('active');});
-  btns.forEach(function(b){b.classList.remove('active');});
-  document.getElementById(id).classList.add('active');
-  evt.currentTarget.classList.add('active');
+    return $text;
 }
-function bslGenerate(){
-  var input = document.getElementById('bslInput').value;
-  var slug = input
-    .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, '-')
-    .replace(/^-+|-+$/g, '')
-    .replace(/-+/g, '-');
-  document.getElementById('bslOutput').innerText = slug || '(empty)';
-  var wordCount = slug ? slug.split('-').length : 0;
-  document.getElementById('bslMeta').innerText = wordCount + ' words · ' + slug.length + ' characters';
+
+echo slugify('10 Content Writing Mistakes That Reduce Rankings!');
+// 10-content-writing-mistakes-that-reduce-rankings
+```
+
+Why it's written this way:
+
+- The regex already collapses repeats. `[^a-z0-9]+` matches a whole run, so `"Hello   World!!"` becomes `hello-world` with no second clean-up pass.
+- Apostrophes are removed first. Without that line, "Don't" turns into `don-t`.
+- The length cap cuts at a hyphen. A 60 character limit never leaves half a word at the end.
+- The `false` check matters. Both transliteration functions return `false` on failure, so the code keeps the original text instead of passing `false` on.
+
+### What the function returns
+
+These are real outputs from our test run, using the intl path:
+
+| Title | slugify() output |
+|---|---|
+| 10 Content Writing Mistakes That Reduce Rankings! | `10-content-writing-mistakes-that-reduce-rankings` |
+| Café Crème: Déjà Vu in São Paulo | `cafe-creme-deja-vu-in-sao-paulo` |
+| Don't Use Underscores_In URLs | `dont-use-underscores-in-urls` |
+| Größe & Straße 2026 | `grosse-strasse-2026` |
+| Москва и Санкт-Петербург | `moskva-i-sankt-peterburg` |
+| C++ vs C# in 2026? | `c-vs-c-in-2026` |
+| `!!!` | empty string (handled in Step 3) |
+
+Note the C++ row. Symbols that carry meaning disappear, so check slugs for titles like that by hand.
+
+![Real slugify output from a PHP 8.3 test, showing titles with accents, apostrophes and symbols turned into clean slugs](/images/infographics/ig-generate-seo-friendly-urls-php-2.webp)
+
+### Test the function before you trust it
+
+Slug bugs are quiet. A broken regex still returns a string, and you only notice when a URL looks wrong in search results. Keep a small test file next to the function and run it after every change:
+
+```php
+<?php
+// test-slugify.php: run with "php test-slugify.php" after every change
+require __DIR__ . '/slugify.php';
+
+$cases = [
+    '10 Content Writing Mistakes That Reduce Rankings!' => '10-content-writing-mistakes-that-reduce-rankings',
+    'Café Crème: Déjà Vu in São Paulo'                  => 'cafe-creme-deja-vu-in-sao-paulo',
+    "Don't Use Underscores_In URLs"                      => 'dont-use-underscores-in-urls',
+    '  ---Hello   World---  '                           => 'hello-world',
+    '!!!'                                               => '',
+];
+
+$failed = 0;
+foreach ($cases as $input => $expected) {
+    $actual = slugify($input);
+    if ($actual !== $expected) {
+        $failed++;
+        echo "FAIL: '$input' gave '$actual', expected '$expected'\n";
+    }
 }
-</script>
 
-<h2 id="why-seo-friendly-urls-matter-beyond-rankings">Why SEO-Friendly URLs Matter Beyond Rankings</h2>
-<p>According to <a href="https://www.achromatic.dev/tools/slug-generator" target="_blank" rel="noopener">Achromatic's guide to SEO-friendly slugs</a>, a clean URL improves click-through rate directly, since users can see what a page is about before ever clicking the search result.</p>
+echo $failed === 0 ? "All slug tests passed\n" : "$failed test(s) failed\n";
+exit($failed === 0 ? 0 : 1);
+```
 
-<p>SEO-friendly URLs also make internal linking easier to manage. A URL like <code>/blog/seo-friendly-urls-php</code> is self-documenting in code, on a sitemap, or in analytics reports, unlike an opaque numeric ID that requires a database lookup to understand.</p>
-<h2 id="transliteration-options-beyond-the-basic-function">Transliteration Options Beyond the Basic Function</h2>
-<p>According to <a href="https://sluggenerator.online/create-seo-friendly-url-slugs-in-php/" target="_blank" rel="noopener">Slug Generator's guide to creating SEO-friendly URL slugs in PHP</a>, PHP's intl extension offers ICU-based transliteration for cases where iconv's simpler approach does not cover a specific language well enough.</p>
+It exits with code 1 when a case fails, so you can also run it in a deploy script. Add a row every time you meet a title that came out badly, such as one with symbols like C++ or a language you haven't tested.
 
-<p>According to <a href="https://ourcodeworld.com/articles/read/253/creating-url-slugs-properly-in-php-including-transliteration-support-for-utf-8" target="_blank" rel="noopener">Our Code World's guide to creating URL slugs properly in PHP</a>, a custom character map is another option for teams needing precise control over how specific accented or Cyrillic characters convert, beyond what a generic transliteration function provides by default.</p>
+## Step 2: Choose how to transliterate
 
-<h2 id="testing-your-seo-friendly-url-setup-end-to-end">Testing Your SEO-Friendly URL Setup End to End</h2>
-<p>According to <a href="https://www.php.net/manual/en/function.preg-replace.php" target="_blank" rel="noopener">PHP's official preg_replace documentation</a>, testing the slugify function against edge cases, titles with numbers, punctuation, and mixed languages, catches formatting issues before they reach production.</p>
+Transliteration is where most slug functions go wrong. You have three practical options.
 
-<p>Once the PHP side generates a correct SEO-friendly URL, confirm the rewrite rule actually resolves it by visiting the new URL directly in a browser, not just linking to it internally.</p>
+| Method | Needs | Handles | Watch out for |
+|---|---|---|---|
+| `transliterator_transliterate()` | intl extension | Accented Latin, Cyrillic, Greek and other scripts | Not installed on every shared host |
+| `iconv('UTF-8', 'ASCII//TRANSLIT//IGNORE', ...)` | iconv extension | Most accented Latin letters | Behaviour depends on the system iconv |
+| `cocur/slugify` (Composer) | mbstring | Rules for many languages, framework bridges | An extra dependency to maintain |
 
-<p>According to <a href="https://www.edureka.co/community/163996/generate-seo-friendly-urls-slugs" target="_blank" rel="noopener">Edureka's community discussion on generating SEO-friendly URL slugs</a>, a working rewrite rule returns the correct page with a 200 status; a broken one returns a 404 even though the slug itself was generated correctly.</p>
+### intl Transliterator
 
-<h2 id="common-mistakes-to-avoid">Common Mistakes to Avoid</h2>
-<div class="bsl-table-wrap">
-<table class="bsl-table">
-<thead>
-<tr><th>Mistake</th><th>Why It Matters</th></tr>
-</thead>
-<tbody>
-<tr><td>Using auto-increment IDs as the slug</td><td><code>/post/4821</code> means nothing to users or search engines</td></tr>
-<tr><td>Changing a slug without a 301 redirect</td><td>Breaks every existing backlink and indexed search result</td></tr>
-<tr><td>Leaving slugs 8-10+ words long</td><td>3-5 words performs best for both readability and search</td></tr>
-<tr><td>Skipping transliteration entirely</td><td>Accented characters get silently stripped, mangling the slug</td></tr>
-<tr><td>All-numeric slugs</td><td>Some frameworks route pure numbers to ID-based logic unexpectedly</td></tr>
-</tbody>
-</table>
-</div>
+The [PHP manual](https://www.php.net/manual/en/transliterator.transliterate.php) lists the function under the intl extension. A user note on that page shows the rule `Any-Latin; Latin-ASCII; Lower()` turning "Übérmensch på høyeste nivå! И я люблю PHP!" into "ubermensch pa hoyeste niva! i a lublu php!". That's the rule our function uses.
 
-<h2 id="handling-slug-changes-safely">Handling Slug Changes Safely</h2>
-<p>According to <a href="https://devtoolhub.net/blog/url-slug-best-practices/" target="_blank" rel="noopener">DevToolHub's 2026 URL slug best practices guide</a>, once a URL is indexed, has backlinks, or has been shared, changing the slug breaks every one of those existing references unless a redirect is put in place.</p>
+### iconv and its limits
 
-<p>According to <a href="https://richdevtools.com/articles/web/url-slug-best-practices" target="_blank" rel="noopener">Rich Dev Tools' guide to URL slug rules and SEO impact</a>, a simple redirects table mapping old slugs to new ones, checked before a 404 response, handles this cleanly without manual .htaccess edits for every single change.</p>
-<h2 id="faqs-on-generating-seo-friendly-urls-in-php">FAQs on Generating SEO-Friendly URLs in PHP</h2>
+The [iconv manual](https://www.php.net/manual/en/function.iconv.php) says `//TRANSLIT` approximates characters the target encoding can't hold and `//IGNORE` discards them. It also warns that support for these suffixes "depend[s] on the system's iconv implementation", and that the function returns `false` on failure.
 
-<div class="bsl-faq-item">
-<div class="bsl-faq-q">Do I need a library to generate SEO-friendly URLs in PHP?</div>
-<div class="bsl-faq-a">No. PHP's built-in iconv and preg_replace functions handle transliteration and cleanup without any external dependency, as shown in the slugify function above.</div>
-</div>
-<div class="bsl-faq-item">
-<div class="bsl-faq-q">How do I handle two posts with the same title?</div>
-<div class="bsl-faq-a">Check the generated slug against existing database records, and append a number like -2 or -3 if a match is found, as covered in Step 2 above.</div>
-</div>
-<div class="bsl-faq-item">
-<div class="bsl-faq-q">What happens if I change a slug after the page is already indexed?</div>
-<div class="bsl-faq-a">The old URL stops working unless you add a 301 redirect from the old slug to the new one. Skipping this breaks existing backlinks and search rankings tied to that URL.</div>
-</div>
-<div class="bsl-faq-item">
-<div class="bsl-faq-q">How long should a generated slug be?</div>
-<div class="bsl-faq-a">3 to 5 words performs best for SEO-friendly URLs. Google does not penalize longer URLs directly, but shorter, keyword-focused slugs tend to perform better in both search results and click-through rate.</div>
-</div>
-<div class="bsl-faq-item">
-<div class="bsl-faq-q">Does this slugify function handle non-English characters?</div>
-<div class="bsl-faq-a">Yes, for accented Latin characters like é, ñ, and ü, through iconv's transliteration. Non-Latin scripts like Chinese or Arabic require a more advanced transliteration library.</div>
-</div>
-<div class="bsl-faq-item">
-<div class="bsl-faq-q">Should the slug include stop words like "the" or "and"?</div>
-<div class="bsl-faq-a">Removing common stop words is optional but often recommended, since it shortens the slug and keeps focus on the actual keywords the page targets.</div>
-</div>
+We saw that in our test. On a server with glibc iconv, `Café Größe Москва` became `Cafe Grosse ??????`. The Latin letters worked, but the Russian word turned into question marks, which the slug regex then removes. If your titles use non-Latin scripts, install intl.
 
-<div class="bsl-related-box">
-<h3>Related Articles</h3>
-<ul>
-<li><a href="/how-to-write-seo-friendly-blog/" target="_blank" rel="noopener">How to Write SEO-Friendly Blog Posts That Rank on Google</a></li>
-<li><a href="/build-xml-sitemap-generator-php/" target="_blank" rel="noopener">Build Your Own XML Sitemap Generator in PHP</a></li>
-<li><a href="/what-is-canonical-tag/" target="_blank" rel="noopener">What Is Canonicalization? Fixing Duplicate Content Before It Costs You Rankings</a></li>
-<li><a href="/crawl-budget-explained/" target="_blank" rel="noopener">Crawl Budget Explained: Why Google Might Be Ignoring Half Your Site</a></li>
-</ul>
-</div>
+A user note on the same manual page also reports that `ASCII//TRANSLIT` replaces every non-ASCII character with `?` when the `LC_CTYPE` locale is C or POSIX. If you rely on iconv, set a UTF-8 locale with `setlocale(LC_CTYPE, 'en_US.UTF-8');` and test on the real server.
 
-<div class="bsl-learn">
-<h3>&gt; what_we_learn_today.log</h3>
-<div class="bsl-learn-line"><span class="ok">[OK]</span><p>iconv transliteration handles accented characters without any external library</p></div>
-<div class="bsl-learn-line"><span class="ok">[OK]</span><p>A database uniqueness check prevents duplicate slugs from colliding</p></div>
-<div class="bsl-learn-line"><span class="ok">[OK]</span><p>Generating the slug is only half the job; server rewrite rules make it live</p></div>
-<div class="bsl-learn-line"><span class="ok">[OK]</span><p>3-5 words is the sweet spot for slug length</p></div>
-<div class="bsl-learn-line"><span class="ok">[OK]</span><p>Never change an indexed slug without a 301 redirect in place</p></div>
-<div class="bsl-learn-line"><span class="ok">[OK]</span><p>Avoid auto-increment IDs and all-numeric slugs entirely</p></div>
-</div>
+### A library: cocur/slugify
 
-</div>
+If you already use Composer, the cocur/slugify README shows this setup:
+
+```php
+<?php
+// composer require cocur/slugify
+use Cocur\Slugify\Slugify;
+
+$slugify = new Slugify();
+echo $slugify->slugify('Hello World!');      // hello-world
+echo $slugify->slugify('Hello World!', '_'); // hello_world
+```
+
+The library has transliteration rules for many languages, including Arabic, German, Turkish, Russian, Chinese and Korean. Rule order matters: by default German turns `ä` into `ae`, and after `activateRuleSet('turkish')` it becomes `a`. The README lists bridges for Symfony, Laravel, Twig and other frameworks.
+
+If you're on Laravel, you don't need it. The Laravel docs show `Str::slug('Laravel 5 Framework', '-')` returning `laravel-5-framework`.
+
+### Keeping non-English words in the URL
+
+Google says to use your audience's language in URLs. If your readers search in German or Hindi, you can keep letters as they are and percent encode the link:
+
+```php
+<?php
+function slugifyUnicode(string $text, string $separator = '-'): string
+{
+    $text = mb_strtolower($text, 'UTF-8');
+    $text = preg_replace('/[^\p{L}\p{N}]+/u', $separator, $text);
+
+    return trim($text, $separator);
+}
+
+echo slugifyUnicode('Gemüse kaufen in München'); // gemüse-kaufen-in-münchen
+echo rawurlencode(slugifyUnicode('Gemüse kaufen')); // gem%C3%BCse-kaufen
+```
+
+If you do this, the router pattern in Step 5 has to accept Unicode letters too.
+
+## Step 3: Make every slug unique in the database
+
+Two posts with the same title produce the same slug. This code checks the `posts` table and adds `-2`, `-3` and so on until it finds a free one. Both functions use prepared statements; our guide to [PHP PDO prepared statements](/php-pdo-prepared-statements/) explains why.
+
+```php
+<?php
+function slugExists(PDO $pdo, string $slug, ?int $excludeId = null): bool
+{
+    $sql    = 'SELECT COUNT(*) FROM posts WHERE slug = :slug';
+    $params = ['slug' => $slug];
+
+    if ($excludeId !== null) {
+        $sql .= ' AND id != :id';
+        $params['id'] = $excludeId;
+    }
+
+    $stmt = $pdo->prepare($sql);
+    $stmt->execute($params);
+
+    return (int) $stmt->fetchColumn() > 0;
+}
+
+function generateUniqueSlug(PDO $pdo, string $title, ?int $excludeId = null): string
+{
+    $baseSlug = slugify($title);
+    if ($baseSlug === '') {
+        $baseSlug = 'post'; // a title like "!!!" leaves nothing to use
+    }
+
+    $slug    = $baseSlug;
+    $counter = 2;
+
+    while (slugExists($pdo, $slug, $excludeId)) {
+        $slug = $baseSlug . '-' . $counter;
+        $counter++;
+    }
+
+    return $slug;
+}
+```
+
+`$excludeId` matters when you edit a post. Without it, the post finds its own slug and moves to `-2` for no reason. In our test, three posts titled "Hello World", "Hello World!" and "hello world" got `hello-world`, `hello-world-2` and `hello-world-3`.
+
+### Generate the slug once, when the post is saved
+
+Store the slug in the database and treat it as part of the post. Don't build it from the title on every page view. If you did, fixing a typo in a title would quietly change the URL, and every link to the old one would break.
+
+So the rule is simple: create the slug when the post is first saved, and change it only on purpose, through the `changeSlug()` function in Step 6. Editors can then correct titles freely without touching the URL.
+
+### Add a UNIQUE index
+
+The check above has a gap. Two requests can check the same slug at the same moment and both see it as free. Let the database be the final judge:
+
+```sql
+CREATE TABLE posts (
+    id         INT AUTO_INCREMENT PRIMARY KEY,
+    title      VARCHAR(255) NOT NULL,
+    slug       VARCHAR(80)  NOT NULL,
+    body       TEXT,
+    created_at DATETIME     NOT NULL,
+    UNIQUE KEY uniq_slug (slug)
+);
+
+CREATE TABLE slug_redirects (
+    old_slug VARCHAR(80) PRIMARY KEY,
+    post_id  INT NOT NULL
+);
+```
+
+Then catch the duplicate key error and try again. PDO reports it with SQLSTATE `23000`:
+
+```php
+<?php
+function createPost(PDO $pdo, string $title): string
+{
+    for ($try = 0; $try < 3; $try++) {
+        $slug = generateUniqueSlug($pdo, $title);
+        try {
+            $stmt = $pdo->prepare(
+                'INSERT INTO posts (title, slug, created_at) VALUES (:title, :slug, NOW())'
+            );
+            $stmt->execute(['title' => $title, 'slug' => $slug]);
+
+            return $slug;
+        } catch (PDOException $e) {
+            // 23000 = integrity constraint violation: another request took the slug first
+            if ($e->getCode() !== '23000') {
+                throw $e;
+            }
+        }
+    }
+
+    throw new RuntimeException('Could not save a unique slug');
+}
+```
+
+This needs PDO in exception mode (`PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION`). Validate the title before you save it.
+
+### Backfill slugs for existing posts
+
+If your site already has posts that open at `post.php?id=4821`, you don't need to add slugs by hand. This one-off script finds every post without a slug and gives it a unique one:
+
+```php
+<?php
+// backfill-slugs.php: give every old post without a slug a unique one
+require __DIR__ . '/config.php';   // creates $pdo
+require __DIR__ . '/slugify.php';  // slugify(), slugExists(), generateUniqueSlug()
+
+$rows   = $pdo->query("SELECT id, title FROM posts WHERE slug IS NULL OR slug = '' ORDER BY id")
+              ->fetchAll(PDO::FETCH_ASSOC);
+$update = $pdo->prepare('UPDATE posts SET slug = :slug WHERE id = :id');
+
+foreach ($rows as $row) {
+    $slug = generateUniqueSlug($pdo, $row['title'], (int) $row['id']);
+    $update->execute(['slug' => $slug, 'id' => $row['id']]);
+    echo $row['id'] . ' => ' . $slug . "\n";
+}
+```
+
+Run it once from the command line and read the printed list before you switch on the new URLs. In our test, a second "Hello World" post got `hello-world-2` because the first already owned `hello-world`, and "Größe 2026" became `grosse-2026`.
+
+After the backfill, the old `post.php?id=` addresses still work, so each post now opens at two addresses. Send each of them a 301 to the matching `/blog/slug/` URL, using the same redirect code as in Step 6. That way, links people already shared keep working and point to one address.
+
+## Step 4: Optional clean-ups
+
+### Remove stop words
+
+Dropping words like "the" and "and" gives a shorter slug. It's optional, and the function below never returns an empty slug:
+
+```php
+<?php
+function removeStopWords(string $slug, array $stopWords = ['a', 'an', 'and', 'the', 'of', 'to', 'in', 'for', 'on', 'with']): string
+{
+    $words = explode('-', $slug);
+    $kept  = array_filter($words, fn ($w) => !in_array($w, $stopWords, true));
+
+    return $kept ? implode('-', $kept) : $slug;
+}
+
+echo removeStopWords(slugify('The Complete Guide to SEO-Friendly URLs in PHP'));
+// complete-guide-seo-friendly-urls-php
+```
+
+Read the result before you use it. Removing "to" from "how to" titles sometimes changes the meaning.
+
+### Keep slugs short
+
+Google's guide asks for simple, descriptive URLs and doesn't give a word limit. A slug of a few keywords is easy to read in search results and easy to share. The `$maxLength` argument in `slugify()` stops a 15 word title from becoming a 15 word URL. In our test, a long title was cut to `how-to-automatically-generate-seo-friendly-urls-in-php-with`.
+
+## Step 5: Route SEO-friendly URLs to PHP with Apache or Nginx
+
+Generating the slug is only half the job. The server has to send `/blog/your-slug/` to the script that shows the post.
+
+### Apache (.htaccess)
+
+```apache
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^blog/([a-z0-9-]+)/?$ blog-post.php?slug=$1 [L,QSA]
+```
+
+The [Apache flags documentation](https://httpd.apache.org/docs/2.4/rewrite/flags.html) explains the two flags. `L` stops processing further rules once this one matches. `QSA` keeps the visitor's query string, so `/blog/seo-tips/?ref=mail` still passes `ref=mail` to PHP. The two `RewriteCond` lines skip real files and folders, so your images and CSS still load.
+
+### Nginx
+
+```nginx
+location /blog/ {
+    rewrite ^/blog/([a-z0-9-]+)/?$ /blog-post.php?slug=$1 last;
+}
+```
+
+Nginx's config pitfalls page recommends `try_files` for front controllers instead of `if` checks. Its example is `try_files $uri $uri/ /index.php?q=$uri&$args;`. If you route every request through one `index.php`, use that pattern with the front controller below.
+
+### The PHP side: look up the slug
+
+```php
+<?php
+declare(strict_types=1);
+// blog-post.php: show one post by its slug
+require __DIR__ . '/config.php'; // creates $pdo
+
+$slug = $_GET['slug'] ?? '';
+
+// Only accept slugs our own function could have made
+if (!preg_match('/^[a-z0-9]+(?:-[a-z0-9]+)*$/', $slug)) {
+    http_response_code(404);
+    exit('Page not found');
+}
+
+$stmt = $pdo->prepare('SELECT id, title, body FROM posts WHERE slug = :slug');
+$stmt->execute(['slug' => $slug]);
+$post = $stmt->fetch(PDO::FETCH_ASSOC);
+
+if (!$post) {
+    // Old slug? Send a permanent redirect to the current URL
+    $stmt = $pdo->prepare(
+        'SELECT p.slug FROM slug_redirects r JOIN posts p ON p.id = r.post_id WHERE r.old_slug = :slug'
+    );
+    $stmt->execute(['slug' => $slug]);
+    $newSlug = $stmt->fetchColumn();
+
+    if ($newSlug !== false) {
+        header('Location: /blog/' . $newSlug . '/', true, 301);
+        exit;
+    }
+
+    http_response_code(404);
+    exit('Page not found');
+}
+
+echo '<h1>' . htmlspecialchars($post['title'], ENT_QUOTES, 'UTF-8') . '</h1>';
+```
+
+A missing post returns a real 404, not a 200 page that says "not found". The title is escaped before output. Our guide to [dynamic meta tags in PHP](/dynamic-meta-tags-php/) covers the title tag and description for the same page.
+
+### Pick one form: with or without the trailing slash
+
+Both rules above accept `/blog/your-slug` and `/blog/your-slug/`, so one post answers at two URLs. Choose one form, use it in every internal link and sitemap, and redirect the other. These lines send the version without a slash to the version with one:
+
+```php
+<?php
+// Put this at the top of blog-post.php, after the slug check
+$path = parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH) ?: '/';
+
+if (substr($path, -1) !== '/') {
+    $query = $_SERVER['QUERY_STRING'] ?? '';
+    header('Location: ' . $path . '/' . ($query !== '' ? '?' . $query : ''), true, 301);
+    exit;
+}
+```
+
+Behind Apache with the `.htaccess` rule above, `REQUEST_URI` still holds the clean URL the visitor asked for, not `blog-post.php`, so the check works there too.
+
+### Front controller alternative
+
+With one `index.php` for every URL, read the path yourself:
+
+```php
+<?php
+declare(strict_types=1);
+// index.php: one front controller for every clean URL
+$path = parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH) ?: '/';
+
+if (preg_match('#^/blog/([a-z0-9]+(?:-[a-z0-9]+)*)/?$#', $path, $m)) {
+    $_GET['slug'] = $m[1];
+    require __DIR__ . '/blog-post.php';
+    exit;
+}
+
+http_response_code(404);
+echo 'Page not found';
+```
+
+We tested this with PHP's built-in server. `/blog/hello-new-world/` returned 200, the old `/blog/hello-world` returned a 301 to the new URL, and `/blog/x_y` returned 404.
+
+## Step 6: Change a slug safely with a 301 redirect
+
+Once a URL is indexed, linked or shared, changing its slug breaks those references unless you redirect. Google's [redirects documentation](https://developers.google.com/search/docs/crawling-indexing/301-redirects) says a permanent redirect (301 or 308) tells its indexing pipeline that the target should be canonical. A temporary one (302 or 307) does not. It also says a server side redirect "has the highest chance of being interpreted correctly by Google". For more on the difference, read [301 vs 302 redirects](/301-vs-302-redirects-google-ranking-signals/).
+
+This function updates the slug and stores the old one in `slug_redirects`, which the router above already checks:
+
+```php
+<?php
+function changeSlug(PDO $pdo, int $postId, string $newTitle): string
+{
+    $old = $pdo->prepare('SELECT slug FROM posts WHERE id = :id');
+    $old->execute(['id' => $postId]);
+    $oldSlug = (string) $old->fetchColumn();
+
+    $newSlug = generateUniqueSlug($pdo, $newTitle, $postId);
+    if ($newSlug === $oldSlug) {
+        return $oldSlug;
+    }
+
+    $pdo->beginTransaction();
+    $pdo->prepare('UPDATE posts SET slug = :slug WHERE id = :id')
+        ->execute(['slug' => $newSlug, 'id' => $postId]);
+    $pdo->prepare('INSERT INTO slug_redirects (old_slug, post_id) VALUES (:old, :id)')
+        ->execute(['old' => $oldSlug, 'id' => $postId]);
+    $pdo->commit();
+
+    return $newSlug;
+}
+```
+
+Because the redirect row points at the post ID, not at a slug, a post renamed twice still redirects in one hop. For bigger sites, our [redirect manager in PHP](/redirect-manager-in-php/) handles many 301s at once. If you need a one-off rule in Apache, the flags page shows the form `[R=301,L]`; without `=301`, `R` sends a 302.
+
+## Checklist before you go live
+
+1. `slugify()` runs on your real server, and accented titles come out right.
+2. The intl extension is installed, or you've tested iconv with your locale.
+3. The `slug` column has a UNIQUE index.
+4. Editing a post passes its ID as `$excludeId`.
+5. Empty slugs fall back to a safe default.
+6. The rewrite rule sends `/blog/slug/` to PHP, while images and CSS still load.
+7. Unknown slugs return a real 404 status.
+8. Every slug change writes a row to `slug_redirects` and returns a 301.
+9. Internal links and your XML sitemap use the new URLs.
+10. Each URL resolves in a browser when you visit it directly, not just through an internal link.
+
+## Common mistakes with SEO-friendly URLs in PHP
+
+| Mistake | What happens | Fix |
+|---|---|---|
+| Using auto-increment IDs as the URL | `/post/4821` means nothing to users or search engines | Generate a slug from the title |
+| Using underscores | Google recommends hyphens as word separators | Separate words with `-` |
+| Mixed case URLs | Google treats `/APPLE` and `/apple` as different URLs | Lowercase every slug |
+| Relying on iconv with non-Latin titles | Words turn into `?` and vanish | Use intl `Transliterator` |
+| No UNIQUE index | Two posts can save the same slug at the same time | Add the index and catch `23000` |
+| Changing a slug with no redirect | Backlinks and search results hit a 404 | Store the old slug and send a 301 |
+| Returning 200 for missing posts | Error pages look like real content | Send `http_response_code(404)` |
+| All-numeric slugs | Some routers treat pure numbers as IDs | Make sure a slug contains words |
+
+## FAQ about SEO-friendly URLs in PHP
+
+### How do I create an SEO-friendly URL in PHP?
+
+Convert the title to a slug with a function like `slugify()` above, save it in a unique `slug` column, and add an Apache or Nginx rewrite rule that sends `/blog/slug/` to a PHP script. That script looks the slug up with a prepared statement.
+
+### Should I use hyphens or underscores in URLs?
+
+Use hyphens. Google's URL structure guide recommends hyphens over underscores, and its October 2026 wording says hyphens clearly signal a word boundary.
+
+### Do I need a library to generate slugs in PHP?
+
+No. `transliterator_transliterate()` or `iconv()` plus `preg_replace()` is enough for most sites. A library like cocur/slugify helps if you need language specific rules, and Laravel already has `Str::slug()`.
+
+### How do I handle two posts with the same title?
+
+Check the database before saving and add `-2`, `-3` and so on until the slug is free. Also put a UNIQUE index on the column and retry on error `23000`, so two requests at once can't both save it.
+
+### What happens if I change a slug after the page is indexed?
+
+The old URL breaks unless you redirect it. Send a permanent 301 from the old slug to the new one. Google uses a permanent redirect as a signal that the new URL should be canonical.
+
+### How long should a URL slug be?
+
+Google doesn't set a limit, but asks for simple, descriptive URLs. Keep the main keywords and cut the rest. Our function caps slugs at 60 characters and always cuts at a hyphen.
+
+### Can a URL slug contain non-English characters?
+
+Yes. Google suggests using your audience's language and percent encoding non-ASCII characters in links, so `gemüse` becomes `gem%C3%BCse`. Use `slugifyUnicode()` and `rawurlencode()` for that, or transliterate to ASCII if you prefer plain Latin URLs.

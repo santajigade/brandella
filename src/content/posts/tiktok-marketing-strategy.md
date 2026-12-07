@@ -1,422 +1,286 @@
 ---
-title: "TikTok Marketing Strategy: 7 Proven Tips for Businesses"
+title: "TikTok Marketing Strategy: A 2026 Guide for Businesses"
 slug: "tiktok-marketing-strategy"
 date: "2026-10-14T05:49:11"
-updated: "2026-10-14T05:49:34"
+updated: "2026-12-07T08:50:00+05:30"
 author: "santajigade"
 categories: ["social"]
 primaryCategory: "social"
-description: "Build a TikTok marketing strategy that works in 2026, Spark Ads, TikTok Shop, the For You Page algorithm, and creator deals, explained."
+tags: ["TikTok", "TikTok marketing", "Spark Ads", "TikTok Shop", "social media strategy"]
+description: "Build a TikTok marketing strategy for 2026: 7 steps, how the For You feed ranks videos, Spark Ads, TikTok Shop, creators, a 30 day plan and mistakes."
 focusKeyword: "TikTok marketing strategy"
 takeaways:
-  - "TikTok reports a potential ad reach of 2.21 billion people, and its average engagement of 3.70% far exceeds Instagram at 0.48%."
-  - "The For You Page ranks videos on watch time, completion and early momentum, and about 96% of a post's reach happens within the first 10 days."
-  - "Spark Ads boost an existing organic post and credit all engagement back to it, making them the best starting format for most small businesses."
-  - "TikTok Shop global GMV reached $50.3 billion in the first half of 2026, up 92% year over year, across the Shop tab, video and live shopping."
-  - "Organic content should hook viewers in the first two to three seconds and entertain or educate before selling, with creator partnerships adding reach and social proof."
+  - "A TikTok marketing strategy is a written plan for goals, audience, content, posting, paid support, creators and measurement, not ad hoc posting."
+  - "TikTok says follower count is not a direct ranking factor; strong signals such as finishing a longer video weigh more."
+  - "Metricool found 96% of a post's reach and nearly 98% of its interactions arrive in the first 10 days."
+  - "Spark Ads boost organic posts and are the easiest paid start; Hootsuite lists minimums of $20 a day per ad group and $50 per campaign."
+  - "TikTok Shop GMV hit $50.3 billion in the first half of 2026, up 92%, with about 40% coming through video."
 image: "/wp-content/uploads/2026/10/TikTok-marketing-strategy.webp"
 imageAlt: "TikTok marketing strategy"
-words: 2067
+words: 3244
 views: 15
-format: "html"
+kind: "guide"
+format: "md"
 ---
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<style>
-@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap');
 
-#bx-article, #bx-article * { box-sizing: border-box; }
-#bx-article {
-  --bx-disp: 'Open Sans', sans-serif;
-  --bx-body: 'Open Sans', sans-serif;
-  --bx-green: #5DB92E;
-  --bx-green-deep: #4a9e24;
-  --bx-charcoal: #2b2b2b;
-  --bx-charcoal-soft: #4a4a4a;
-  --bx-dark: #20272C;
-  font-family: var(--bx-body);
-  font-weight: 400;
-  font-size: 17px;
-  line-height: 1.75;
-  color: var(--bx-charcoal);
-  max-width: 860px;
-  margin: 0 auto;
-  padding: 10px 18px 40px;
-}
-#bx-article a { color: var(--bx-green-deep); text-decoration: none; font-weight: 600; }
-#bx-article a:hover { color: var(--bx-charcoal); }
-#bx-article p { font-size: 17px; margin: 0 0 16px; }
-#bx-article img, #bx-article svg { max-width: 100%; height: auto; }
+A TikTok marketing strategy is a written plan for how your business uses TikTok: the goal, the audience, what you post and how often, how you use paid ads and creators, and how you measure results. The short version: hook people in the first three seconds, entertain or teach before you sell, post on a steady schedule, put money behind the videos that already work, and judge each post over its first ten days.
 
-.bx-pills { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 20px; }
-.bx-pill {
-  font-family: var(--bx-disp); font-size: 13px; font-weight: 700;
-  color: var(--bx-green-deep); background: #eef8e6; border: 1px solid var(--bx-green);
-  padding: 5px 14px; border-radius: 30px; letter-spacing: .3px;
-}
+This guide covers how to build that plan in 2026. It includes what TikTok itself says about its For You feed, the ad formats and budgets, TikTok Shop, creator deals, a worked 30 day plan and the mistakes that cost businesses the most.
 
-.bx-lede {
-  font-style: italic; font-size: 17px; color: var(--bx-charcoal-soft);
-  border-left: 4px solid var(--bx-green); padding: 6px 20px; margin: 0 0 28px;
-}
+## What is a TikTok marketing strategy?
 
-.bx-section-head { margin: 46px 0 18px; }
-.bx-num {
-  font-family: var(--bx-disp); font-weight: 800; font-size: 15px; color: var(--bx-green-deep);
-  letter-spacing: 2px; display: block; margin-bottom: 4px;
-}
-#bx-article h2.bx-h2 {
-  font-family: var(--bx-disp); font-weight: 700; font-size: 25px; color: var(--bx-charcoal);
-  margin: 0 0 10px; line-height: 1.35;
-}
-.bx-rule { width: 64px; height: 4px; background: var(--bx-green); border-radius: 2px; }
+TikTok marketing is using TikTok to reach customers, through organic videos, ads, creators, live streams or TikTok Shop. A strategy is what turns that into a system. Without one, most business accounts post a few product clips, get a few hundred views and give up.
 
-h3.bx-h3 { font-family: var(--bx-disp); font-weight: 700; font-size: 20px; color: var(--bx-charcoal); margin: 26px 0 12px; }
+A complete plan answers six questions:
 
-.bx-code-wrap { margin: 18px 0 26px; border-radius: 10px; overflow: hidden; background: #1e1e2e; box-shadow: 0 2px 10px rgba(0,0,0,.15); }
-.bx-code-title {
-  background: #171724; color: #a9adc1; font-family: 'Courier New', monospace; font-size: 13px;
-  padding: 10px 16px; border-bottom: 1px solid #2f2f45; letter-spacing: .3px;
-}
-.bx-code-wrap pre { margin: 0; padding: 18px 20px; overflow-x: auto; }
-.bx-code-wrap code { font-family: 'Courier New', Consolas, monospace; font-size: 16px; line-height: 1.65; color: #e4e4f0; white-space: pre; }
-.tok-kw { color: #c792ea; }
-.tok-fn { color: #82aaff; }
-.tok-str { color: #f5d76e; }
-.tok-val { color: #f78c50; }
-.tok-cm  { color: #7c7f93; font-style: italic; }
-.tok-sel { color: #9ece6a; }
-.tok-prop{ color: #7fdbca; }
+| Part of the plan | Question it answers | Example decision |
+|---|---|---|
+| Goal | What should TikTok do for the business? | 1,000 followers by the end of Q1, or a set number of Shop sales |
+| Audience | Who are we talking to, and what do they search for? | Two customer personas and their top search terms |
+| Content | What do we post, in what mix? | 70% entertaining, 20% educational, 10% promotional |
+| Cadence | How often, and when? | 3 to 5 posts a week, the first hour after posting spent on comments |
+| Paid and creators | Where do we spend money? | Spark Ads on the best organic post each week, two creator deals a quarter |
+| Measurement | How do we know it works? | Watch time, completion rate, saves, search traffic share, sales |
 
-.bx-shot { margin: 18px 0 28px; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 10px rgba(0,0,0,.15); }
-.bx-shot img { display: block; width: 100%; }
-.bx-shot-caption { font-size: 14px; color: var(--bx-charcoal-soft); text-align: center; margin: 8px 0 0; font-style: italic; }
+The sample goals in the table come from FitSmallBusiness's TikTok strategy guide, which also suggests a 1% or higher average engagement rate as a Q2 target for a new account.
 
-.bx-tip { background: #eef8e6; border-left: 4px solid var(--bx-green); border-radius: 8px; padding: 16px 20px; margin: 20px 0 26px; }
-.bx-tip-label {
-  display: flex; align-items: center; gap: 8px; font-family: var(--bx-disp); font-weight: 800;
-  font-size: 14px; letter-spacing: 1.2px; color: var(--bx-green-deep); text-transform: uppercase; margin: 0 0 6px;
-}
-.bx-tip-label::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--bx-green); display: inline-block; }
-.bx-tip p { margin: 0; font-size: 17px; color: var(--bx-charcoal); }
+## Why TikTok matters for businesses in 2026
 
-.bx-fact { background: #eef8e6; border: 1px solid #d9edcd; border-radius: 10px; padding: 16px 20px 16px 60px; margin: 20px 0 26px; position: relative; }
-.bx-fact::before {
-  content: "?"; position: absolute; left: 16px; top: 18px; width: 28px; height: 28px; border-radius: 50%;
-  background: var(--bx-charcoal); color: var(--bx-green); font-family: var(--bx-disp); font-weight: 800; font-size: 15px;
-  display: flex; align-items: center; justify-content: center;
-}
-.bx-fact-label {
-  display: block; font-family: var(--bx-disp); font-weight: 800; font-size: 14px;
-  letter-spacing: 1.2px; color: var(--bx-charcoal-soft); text-transform: uppercase; margin: 0 0 4px;
-}
-.bx-fact p { margin: 0; font-size: 17px; color: var(--bx-charcoal); }
+TikTok's own ad tools report a potential ad reach of 2.21 billion people as of April 2026, according to DataReportal figures collected by [SocialPilot](https://www.socialpilot.co/blog/tiktok-statistics). That is ad reach, not monthly users. In the US alone, TikTok serves more than 200 million Americans and 7.5 million businesses.
 
-.bx-table-wrap { overflow-x: auto; margin: 20px 0 30px; border-radius: 10px; }
-table.bx-table { width: 100%; border-collapse: collapse; font-size: 17px; min-width: 620px; }
-table.bx-table thead tr { background: #2b2b2b !important; }
-table.bx-table thead th { background: #2b2b2b !important; color: #ffffff !important; font-family: var(--bx-disp); font-weight: 700; text-align: left; padding: 13px 14px; font-size: 17px; }
-table.bx-table tbody td { padding: 12px 14px; font-size: 17px; border-bottom: 1px solid #e7f2dd; }
-table.bx-table tbody tr:nth-child(odd) { background: #f4faef; }
-table.bx-table tbody tr:nth-child(even) { background: #ffffff; }
+Engagement is the bigger reason. Socialinsider's 2026 benchmarks, based on 70 million posts, put average TikTok engagement at 3.70%, up 49% year over year. Instagram sits at 0.48% and Facebook at 0.15%.
 
-.bx-checklist { list-style: none; margin: 18px 0 28px; padding: 0; display: grid; gap: 12px; }
-.bx-checklist li {
-  background: #fff; border: 1px solid #e9e9e9; border-left: 4px solid var(--bx-green);
-  border-radius: 8px; padding: 14px 16px 14px 44px; position: relative; font-size: 17px;
-}
-.bx-checklist li::before {
-  content: "✓"; position: absolute; left: 14px; top: 13px; color: var(--bx-green-deep); font-weight: 800; font-size: 17px;
-}
-.bx-checklist b { color: var(--bx-charcoal); }
+People also search on it. An Adobe Express survey of 807 US consumers in January 2026 found 49% use TikTok as a search engine, up from 41% in 2024. TikTok for Business research says 61% of users discover new brands or products on the platform.
 
-.bx-faq { margin: 20px 0 30px; display: grid; gap: 12px; }
-.bx-faq-item {
-  border: 1px solid #e6efe0; border-radius: 12px; background: #fff;
-  transition: border-color .2s ease, box-shadow .2s ease;
-}
-.bx-faq-item.open { border-color: var(--bx-green); box-shadow: 0 2px 12px rgba(93,185,46,.1); }
-.bx-faq-q {
-  width: 100%; text-align: left; background: none; border: none; cursor: pointer;
-  display: flex; align-items: center; gap: 14px;
-  font-family: var(--bx-disp); font-weight: 700; font-size: 17px; color: var(--bx-charcoal);
-  padding: 16px 44px 16px 16px; position: relative;
-}
-.bx-faq-num {
-  flex-shrink: 0; width: 30px; height: 30px; border-radius: 50%; background: var(--bx-green);
-  color: #fff; font-family: var(--bx-disp); font-weight: 800; font-size: 13px;
-  display: flex; align-items: center; justify-content: center;
-}
-.bx-faq-q::after {
-  content: "+"; position: absolute; right: 16px; top: 50%; transform: translateY(-50%);
-  color: var(--bx-green-deep); font-size: 22px; font-weight: 400; transition: transform .25s ease;
-}
-.bx-faq-item.open .bx-faq-q::after { transform: translateY(-50%) rotate(45deg); }
-.bx-faq-a { max-height: 0; overflow: hidden; transition: max-height .3s ease; }
-.bx-faq-a p {
-  margin: 0 16px 16px 60px; padding: 2px 0 2px 16px; font-size: 17px; color: var(--bx-charcoal-soft);
-  border-left: 3px solid #d9edcd;
-}
+![Four TikTok statistics for 2026: 2.21 billion ad reach, 3.70% engagement, 49% use it as a search engine, $50.3 billion Shop GMV](/images/infographics/ig-tiktok-marketing-strategy-1.webp)
 
-.bx-related { margin: 34px 0; }
-.bx-related h3 {
-  font-family: var(--bx-disp); font-size: 19px; color: var(--bx-charcoal); margin: 0 0 16px;
-  display: flex; align-items: center; gap: 10px;
-}
-.bx-related h3::before {
-  content: ""; width: 22px; height: 4px; background: var(--bx-green); border-radius: 2px; display: inline-block;
-}
-.bx-related-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-.bx-related-card {
-  display: flex; align-items: center; gap: 12px; background: #fff;
-  border: 1px solid #e6efe0; border-left: 4px solid var(--bx-green); border-radius: 10px;
-  padding: 15px 16px; transition: box-shadow .2s ease, border-color .2s ease;
-}
-.bx-related-card:hover { border-color: var(--bx-green); box-shadow: 0 2px 12px rgba(93,185,46,.12); }
-.bx-related-title { font-family: var(--bx-disp); font-weight: 700; font-size: 15px; color: var(--bx-charcoal); line-height: 1.4; }
-.bx-related-arrow { margin-left: auto; color: var(--bx-green-deep); font-size: 18px; flex-shrink: 0; }
-@media (max-width: 640px) { .bx-related-grid { grid-template-columns: 1fr; } }
+If you already market on Instagram, compare the two channels before you split your budget. Our [Instagram marketing guide for businesses](/instagram-marketing-guide-businesses/) covers the other half of most short video plans.
 
-.bx-learn { margin: 34px 0 8px; }
-.bx-learn h2 { font-family: var(--bx-disp); font-size: 22px; color: var(--bx-charcoal); margin-bottom: 14px; }
-.bx-learn-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-.bx-learn-card {
-  border: 1px solid #e3efdc; border-radius: 10px; padding: 12px 14px 12px 18px; background: #fbfefa;
-  display: flex; gap: 10px; align-items: flex-start; position: relative; overflow: hidden;
-}
-.bx-learn-card::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 4px; background: var(--bx-green); }
-.bx-learn-num {
-  flex-shrink: 0; width: 28px; height: 28px; border-radius: 50%; background: var(--bx-green);
-  color: #fff; font-family: var(--bx-disp); font-weight: 800; font-size: 13px;
-  display: flex; align-items: center; justify-content: center;
-}
-.bx-learn-card h4 { margin: 0 0 3px; font-family: var(--bx-disp); font-size: 15px; color: var(--bx-charcoal); }
-.bx-learn-card p { margin: 0; font-size: 15px; line-height: 1.5; color: var(--bx-charcoal-soft); }
-@media (max-width: 640px) { .bx-learn-grid { grid-template-columns: 1fr; } }
+## How the TikTok algorithm decides what gets seen
 
-.bx-cta {
-  background: linear-gradient(120deg, var(--bx-green) 0%, var(--bx-green-deep) 100%);
-  border-radius: 14px; padding: 38px 32px; text-align: center; margin: 40px 0 20px; color: #fff;
-}
-.bx-cta h3 { font-family: var(--bx-disp); font-size: 24px; margin: 0 0 10px; color: #fff; }
-.bx-cta p { color: #eafbe0; margin: 0 0 22px; font-size: 17px; }
-.bx-cta-btns { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
-.bx-cta-btns a {
-  background: #fff; color: var(--bx-green-deep) !important; font-family: var(--bx-disp); font-weight: 700;
-  padding: 12px 26px; border-radius: 30px; font-size: 15px;
-}
-.bx-cta-btns a.bx-cta-outline { background: transparent; color: #fff !important; border: 2px solid #fff; }
+TikTok explains its ranking in its own post on [how TikTok recommends videos For You](https://newsroom.tiktok.com/en-us/how-tiktok-recommends-videos-for-you/). The For You feed uses three groups of signals:
 
-.bx-ad { text-align: center; margin: 34px 0; padding: 18px 0; border-top: 1px dashed #cfcfcf; border-bottom: 1px dashed #cfcfcf; }
+- **User interactions:** videos you like or share, accounts you follow, comments you post and content you create.
+- **Video information:** captions, sounds and hashtags.
+- **Device and account settings:** language, country and device type. These carry lower weight because users do not actively choose them as preferences.
 
-.bx-author {
-  margin: 40px 0 20px; background: #fff; border: 1px solid #e6efe0; border-left: 4px solid var(--bx-green);
-  border-radius: 12px; padding: 24px; display: flex; gap: 20px; align-items: flex-start;
-}
-.bx-author-photo { width: 84px; height: 84px; border-radius: 50%; object-fit: cover; flex-shrink: 0; border: 3px solid #eef8e6; }
-.bx-author-label {
-  font-family: var(--bx-disp); font-weight: 800; font-size: 12px; letter-spacing: 1.2px;
-  color: var(--bx-green-deep); text-transform: uppercase; margin: 0 0 4px;
-}
-.bx-author-name { font-family: var(--bx-disp); font-size: 19px; margin: 0 0 4px; }
-.bx-author-name a { color: var(--bx-charcoal); }
-.bx-author-role { font-size: 14px; color: var(--bx-charcoal-soft); margin: 0 0 10px; font-weight: 600; }
-.bx-author-bio { font-size: 15px; color: var(--bx-charcoal-soft); margin: 0 0 14px; line-height: 1.6; }
-.bx-author-links { display: flex; gap: 10px; flex-wrap: wrap; }
-.bx-author-links a {
-  font-size: 13px; font-weight: 700; background: #eef8e6; color: var(--bx-green-deep) !important;
-  padding: 8px 16px; border-radius: 30px;
-}
-.bx-author-links a:hover { background: var(--bx-green); color: #fff !important; }
-@media (max-width: 640px) {
-  .bx-author { flex-direction: column; align-items: center; text-align: center; }
-  .bx-author-links { justify-content: center; }
-}
-</style>
+Strong signals count for more than weak ones. TikTok's example of a strong signal is finishing a longer video; a weak one is the viewer and creator being in the same country.
 
-<div id="bx-article">
+TikTok also says follower count and past viral videos are **not direct factors**. A big account usually gets more views because it has built a bigger audience, not because the system scores followers. This is why a new business account can still reach the For You page.
 
-<div class="bx-pills">
-  <span class="bx-pill">Social</span>
-</div>
+Third party research adds detail. Hootsuite ranks watch time, completion rate, replays and shares as the strongest signals, with likes only moderate. It also notes TikTok has never confirmed a points system, and that more than 30% of TikTok users watch on mute.
 
-<p>Hey! If your business is still treating TikTok like an optional side channel while your customers spend over an hour a day scrolling it, this one's for you. We're going to walk through exactly how to turn casual posting into a real growth channel.</p>
+Timing also matters. Metricool's algorithm study found that 96% of a post's total reach and nearly 98% of its interactions happen within the first 10 days after publishing. Treat the first hours after posting as work: reply to comments and watch the early numbers.
 
-<p class="bx-lede"><em>Picture this: you post a product video, it gets a few hundred views, and then... nothing. Meanwhile a competitor with half your budget is selling out a product line from a single clip. The difference almost always comes down to having an actual TikTok marketing strategy instead of just showing up and hoping the algorithm notices you.</em></p>
+## How to build a TikTok marketing strategy in 7 steps
 
-<div class="bx-section-head">
-  <span class="bx-num">01</span>
-  <h2 class="bx-h2" id="why-a-tiktok-marketing-strategy-matters-for-businesses-right-now">Why a TikTok Marketing Strategy Matters for Businesses Right Now</h2>
-  <div class="bx-rule"></div>
-</div>
+The top guides from Hootsuite, Buffer, Sprout Social and TikTok for Business all follow roughly the same order. Here it is as one plan.
 
-<p>TikTok's own ad tools report a potential ad reach of 2.21 billion people worldwide as of April 2026, and the platform serves more than 200 million Americans and 7.5 million businesses in the US alone. That is not a niche audience anymore; it is a mainstream shopping and discovery channel that sits alongside Google and Instagram in a lot of buying journeys.</p>
+![Seven steps to build a TikTok marketing strategy, from setting a goal to boosting winners with Spark Ads](/images/infographics/ig-tiktok-marketing-strategy-2.webp)
 
-<p>What makes a TikTok marketing strategy worth the effort is engagement, not just reach. Socialinsider's 2025 benchmark data, reported by <a href="https://www.socialpilot.co/blog/tiktok-statistics" target="_blank" rel="noopener">SocialPilot</a>, puts average TikTok engagement at 3.70%, compared with 0.48% on Instagram and 0.15% on Facebook. Adobe also found that 49% of US consumers now use TikTok as a search engine, which changes how businesses should think about discovery, not just advertising.</p>
+### 1. Set one business goal and the KPI that proves it
 
-<p>If you already run a presence on other platforms, it helps to see where TikTok fits next to them; our <a href="/instagram-marketing-guide-businesses/">Instagram marketing guide for businesses</a> and general <a href="/digital-marketing-tips-2026/">digital marketing tips for 2026</a> cover the broader channel mix this strategy needs to plug into.</p>
+Pick one main goal: brand awareness, community, user generated content, leads or sales. Then pick the number that shows it is working. Awareness is judged by reach and follower growth, Shop sales by GMV and product link clicks.
 
-<div class="bx-tip">
-  <p class="bx-tip-label">Tip</p>
-  <p>Before writing a single script, spend 30 minutes just scrolling your industry's hashtags. The format, pacing, and hooks that are already working in your niche are the fastest shortcut to a working TikTok marketing strategy.</p>
-</div>
+### 2. Research your audience and audit your competitors
 
-<div class="bx-section-head">
-  <span class="bx-num">02</span>
-  <h2 class="bx-h2" id="how-the-for-you-page-algorithm-decides-what-gets-seen">How the For You Page Algorithm Decides What Gets Seen</h2>
-  <div class="bx-rule"></div>
-</div>
+Build simple customer personas and check what they watch. Hootsuite suggests auditing 3 to 5 similar brands: what formats they post, which videos took off, and what their comments ask for. TikTok's Creative Center has a Keyword Insights tool that shows the top keywords for your audience and industry.
 
-<p>The For You Page is not a popularity contest where follower count wins. According to <a href="https://metricool.com/tiktok-algorithm" target="_blank" rel="noopener">Metricool's 2026 algorithm research</a>, TikTok ranks videos using a mix of user behavior signals (likes, comments, shares, watch time, saves) and video attributes (captions, hashtags, sounds, and how fast a clip is gaining engagement right after posting).</p>
+A tool for [social media listening](/social-media-listening/) also helps here, because it shows what people already say about your category on TikTok and elsewhere.
 
-<p>Two findings matter most for a business account. First, completion rate and early momentum carry real weight; a video that gets watched to the end and picked up quickly in its first hours tends to get pushed further. Second, Metricool's analysis found that roughly 96% of a post's total reach happens within the first 10 days, so the usual advice to "just wait and see" rarely pays off.</p>
+### 3. Switch to a Business Account and finish your profile
 
-<p>That early window is also why a documented posting cadence matters more on TikTok than on most platforms. Businesses running a deliberate posting plan treat the first hour after publishing as active work: replying to comments, sharing the video to Stories or groups, and watching the analytics dashboard rather than walking away.</p>
+On TikTok, go to your profile menu, then Settings and privacy, Account, and Switch to Business Account. TikTok says a Business Account unlocks performance insights, creative tools and business features. Hootsuite lists analytics, the commercial music library, calls to action and DM auto replies.
 
+Then finish the profile:
 
-<div class="bx-section-head">
-  <span class="bx-num">03</span>
-  <h2 class="bx-h2" id="setting-up-tiktok-ads-manager-and-using-spark-ads">Setting Up TikTok Ads Manager and Using Spark Ads</h2>
-  <div class="bx-rule"></div>
-</div>
+- A clear logo and your business name as the username.
+- A bio under 80 characters that says what you sell.
+- Up to 3 pinned videos that explain who you are.
+- A website link, which Buffer says needs more than 1,000 followers on a business account or proof of business registration.
 
-<p>Paid support is where a TikTok marketing strategy usually graduates from "testing" to "scaling." TikTok Ads Manager offers several automated solutions under its <code>Smart+</code> umbrella, which can automate targeting, budget, and placement across TikTok, Pangle, Lemon8, and the Global App Bundle. Per TikTok's own announcement, <a href="https://ads.tiktok.com/business/en/blog/smart-plus-ai-performance-solution" target="_blank" rel="noopener">TikTok for Business</a> reports that Smart+ Catalog Ads delivered a 29% improvement in cost per acquisition compared with manually built campaigns during its closed beta.</p>
+One trade off: Sprout Social points out that business accounts get limited access to the sound library.
 
-<p>The format most small and mid sized businesses should start with, though, is <code>Spark Ads</code>. Spark Ads let you boost an existing organic post, either your own or a creator's (with their authorization), and all the resulting likes, comments, shares, and follows get credited back to the original post, not to a throwaway ad unit. TikTok's help documentation confirms each ads account can run up to 10,000 Spark Ads at once, with no restrictions on the organic video's ratio, resolution, or file size before it is sparked.</p>
+### 4. Plan content pillars with the 70-20-10 mix
 
-<div class="bx-fact">
-  <span class="bx-fact-label">Did You Know</span>
-  <p>Spark Ads keep working for your account after the campaign budget runs out, because the engagement they generate stays attached to the organic post itself, according to <a href="https://ads.tiktok.com/help/article/spark-ads?lang=en" target="_blank" rel="noopener">TikTok's own Business Help Center</a>.</p>
-</div>
+Metricool's 2026 guide recommends a 70-20-10 split: 70% entertainment, 20% educational and 10% promotional. Pick three or four content pillars that fit that mix, such as behind the scenes, product demos, customer questions and quick tips.
 
-<p>In practice, this means your organic content and your paid budget should never be planned separately. Your best performing organic clip of the week is usually your best Spark Ads candidate, not a brand new script built just for the ad account.</p>
+Series work well. Buffer's guide recommends recurring content series, and TikTok's creative guide for small businesses reports that Sovereign Hill gained 26K followers after spinning off a behind the scenes series. Put your pillars into a calendar so posting does not depend on mood; our guide to [content calendar planning](/content-calendar-planning/) shows how.
 
+### 5. Write for TikTok search
 
-<div class="bx-section-head">
-  <span class="bx-num">04</span>
-  <h2 class="bx-h2" id="turning-tiktok-shop-into-a-real-sales-channel">Turning TikTok Shop Into a Real Sales Channel</h2>
-  <div class="bx-rule"></div>
-</div>
+Hootsuite says TikTok now reads captions, voiceovers and on screen text, including spoken words, to understand what a video is about. Hashtags carry less weight than they used to. Use the exact words people type into search, and say your main topic out loud in the first three seconds, as Metricool advises.
 
-<p>TikTok Shop has moved well past the experimental phase. Momentum Works data, as reported by <a href="https://www.tubefilter.com/2026/08/06/tiktok-shop-gross-merchandise-value-gmv-50-billion/" target="_blank" rel="noopener">Tubefilter</a>, shows global gross merchandise value reached $50.3 billion in the first half of 2026, up 92% year over year, with full year 2026 projected near $123.5 billion. US GMV alone hit $11.8 billion year to date, roughly doubling since last year, after the US overtook Southeast Asia as the Shop's largest market.</p>
+Metricool also found posts with hashtags get about 5% more views and 10% more interactions. Use one or two specific hashtags rather than generic ones like #fyp. In TikTok analytics, check the share of traffic coming from search: that tells you if your TikTok SEO is working.
 
-<p>That same reporting breaks down how the GMV is earned: roughly half through the Shop tab itself, about 40% through shoppable video, and around 8% through live shopping. Any business building a TikTok marketing strategy around Shop needs all three surfaces covered, not just a product link in a bio.</p>
+### 6. Post on a steady schedule
 
-<p>Pricing matters too. Coverage from <a href="https://www.mediapost.com/publications/article/410022/turn-these-7-tiktok-shop-mistakes-into-wins.html" target="_blank" rel="noopener">MediaPost</a> notes that products in the $100 to $200 range are now performing well on Shop, while sales above $200 remain rare, a shift from the platform's early impulse buy reputation. The same coverage warns against copying an Amazon or Shopify style storefront; TikTok Shop performs better when the storefront still feels like discovery content, not a catalog page.</p>
+Advice on frequency varies a lot:
 
-<div class="bx-tip">
-  <p class="bx-tip-label">Tip</p>
-  <p>Keep only 10% to 20% of your Shop content tied to trending sounds or challenges. The rest should be evergreen product demos and reviews that keep selling long after a trend fades.</p>
-</div>
+| Source | Recommended posting frequency |
+|---|---|
+| TikTok (as quoted by Hootsuite, Buffer and Sprout) | 1 to 4 posts a day |
+| Hootsuite research | 3 to 5 posts a week |
+| Sprout Social | At least twice a week |
+| TikTok small business guide | A set schedule; daily posting is not required |
 
-<div class="bx-section-head">
-  <span class="bx-num">05</span>
-  <h2 class="bx-h2" id="building-an-organic-content-strategy-that-actually-gets-watched">Building an Organic Content Strategy That Actually Gets Watched</h2>
-  <div class="bx-rule"></div>
-</div>
+Buffer found creators who posted at least once a week for 20 or more weeks got 450% more engagement per post than those who posted fewer than five times in the same period. Most small teams can manage 3 to 5 posts a week.
 
-<p>Paid tools amplify content; they rarely fix weak content. A sustainable TikTok marketing strategy still rests on organic output that earns watch time on its own. That means short, fast opening hooks (the first two to three seconds decide whether someone keeps watching), native sounds and text overlays instead of polished ad style voiceovers, and formats built for the platform rather than repurposed from elsewhere.</p>
+Best times differ by study. Hootsuite's tests point to Thursday 6 to 9 am and Saturday 10 am to 6 pm, Buffer's analysis to Sunday 8 pm, Tuesday 4 pm and Wednesday 5 pm, and Metricool to 6 to 9 pm. Test these slots against your own analytics.
 
-<p>Our roundup of <a href="/7-creative-video-marketing-ideas/">creative video marketing ideas</a> is a useful starting list if your team is short on formats; day in the life clips, before and after demos, and quick myth busting videos all transfer well to TikTok's native style.</p>
+### 7. Boost what works and review monthly
 
-<p>Entertainment and education still outperform hard selling. TikTok's own research, cited across multiple industry sources, found that 61% of users say they discover new brands on the platform, usually through content that did not feel like an ad first. Treat the sales pitch as the second thing a video does, after it has earned someone's attention.</p>
+Your best organic video of the week is usually your best ad. Boost it with Spark Ads or Promote (covered below), then review your analytics once a month and drop what does not move your KPI.
 
+## Content that gets watched: hooks, length and formats
 
-<div class="bx-section-head">
-  <span class="bx-num">06</span>
-  <h2 class="bx-h2" id="working-with-creators-through-tiktok-one">Working With Creators Through TikTok One</h2>
-  <div class="bx-rule"></div>
-</div>
+Hootsuite calls early watch time the strongest ranking signal, and Metricool advises hooking viewers in the first 1 to 2 seconds. TikTok's small business guide suggests a simple ad structure: hook, unique selling point, call to action.
 
-<p>Few businesses can sustain a daily posting cadence on their own voice alone, which is why creator partnerships are now a core part of most TikTok marketing strategy plans, not an extra. TikTok's official help documentation describes <code>TikTok One</code> as the platform's hub for brands, agencies, and creators to source talent, manage contracts, approve content, and track campaign performance in one place, with partner insights shared only when the advertiser consents to it.</p>
+Video length is less settled than most guides admit:
 
-<p>If your team is new to structuring these deals, our guide to <a href="/influencer-marketing-best-practices-b2b/">influencer marketing best practices</a> walks through briefing, approval workflows, and disclosure requirements that apply just as much to TikTok as to other platforms. The same discovery and briefing principles that work for a LinkedIn creator program, covered in our <a href="/linkedin-marketing-strategy/">LinkedIn marketing strategy guide</a>, carry over surprisingly well.</p>
+| Source | What it says about length |
+|---|---|
+| TikTok Business Library (via Sprout Social) | 21 to 34 seconds is optimal for businesses |
+| Buffer, analysis of over 1 million posts | Videos over 60 seconds get at least 43.2% more reach and 63.8% more watch time |
+| Metricool | Average video length is about 45 seconds |
+| Hootsuite | Length is neutral; what matters is whether people watch to the end |
 
-<p>Prioritize creators whose audience overlaps with yours over creators with the biggest follower count. A smaller creator with a genuinely engaged niche audience will usually outperform a broad reach account on both cost and conversion.</p>
+The practical answer: make the video as long as it can hold attention. A product demo might need 25 seconds; a how-to may earn 90. Videos can be up to 10 minutes recorded in the app and up to 60 minutes uploaded, according to Buffer.
 
-<div class="bx-section-head">
-  <span class="bx-num">07</span>
-  <h2 class="bx-h2" id="tracking-analytics-and-avoiding-common-mistakes">Tracking Analytics and Avoiding Common Mistakes</h2>
-  <div class="bx-rule"></div>
-</div>
+Formats that suit businesses include product demos, before and after clips, behind the scenes, day in the life, customer questions answered on video, and Duets or Stitches. Our list of [creative video marketing ideas](/7-creative-video-marketing-ideas/) has more. Two more details matter:
 
-<p>TikTok's native analytics dashboard, inside Business Suite, tracks post level data (views, average watch time, completion percentage, traffic source) and account level data (profile views, follower growth, and for Shop sellers, product link clicks and GMV). Coverage from <a href="https://blog.hootsuite.com/tiktok-analytics/" target="_blank" rel="noopener">Hootsuite's blog</a> suggests many brands treat 4% to 6% engagement rate as a healthy benchmark, though the right number depends heavily on your industry and audience size.</p>
+- **Captions on.** TikTok recommends auto generated captions, and with more than 30% of users watching on mute, text on screen carries the message.
+- **Carousels count.** Buffer found videos get 18% more views than text posts and 7% more than photos or carousels, so carousels are a fair second format. They allow up to 35 images.
 
-<p>No TikTok marketing strategy survives contact with the platform without a few mistakes along the way. These are the ones that cost businesses the most time and budget.</p>
+Humor helps. A TikTok study run by Lumen found 7 in 10 viewers say making people laugh is the most enjoyable part of TikTok ads.
 
-<div class="bx-checklist">
-  <li><b>Chasing every trend.</b> Keep most output evergreen and tie only a small share of content to cultural moments, or your feed loses a consistent brand voice.</li>
-  <li><b>Treating TikTok Shop like a catalog.</b> Build storefronts and product videos that still feel like discovery content, not a repurposed Amazon listing.</li>
-  <li><b>Leading with the sale.</b> Entertain or educate first; the pitch should land after you have earned attention, not before.</li>
-  <li><b>Ignoring creators entirely.</b> A brand only posting from its own account misses the social proof and reach that creator partnerships provide.</li>
-  <li><b>Judging campaigns on day one.</b> Since most of a post's reach lands within its first ten days, give content and ad tests time before calling them a failure.</li>
-  <li><b>Measuring only short term ROAS.</b> Balance performance metrics with brand lift and audience growth, or you will underfund content that pays off slowly.</li>
-</div>
+## TikTok ads: Spark Ads, Promote and Smart+
 
-<p>Also worth tracking over the social media KPIs you already monitor elsewhere; our guide on <a href="/social-media-kpis-every-marketer-should-track/">social media KPIs every marketer should track</a> lays out which numbers to compare across platforms so your TikTok marketing strategy does not get judged by the wrong yardstick.</p>
+Paid support is where a TikTok marketing strategy moves from testing to scaling. Hootsuite lists the main ad formats and budgets:
 
-<div class="bx-faq">
-  <div class="bx-faq-item open">
-    <button class="bx-faq-q"><span class="bx-faq-num">1</span>How much budget does a TikTok marketing strategy need to start?</button>
-    <div class="bx-faq-a"><p>There is no fixed minimum. Many businesses start with organic posting alone, then add a small daily budget to Spark Ads once a specific video is already proving itself with real engagement.</p></div>
-  </div>
-  <div class="bx-faq-item open">
-    <button class="bx-faq-q"><span class="bx-faq-num">2</span>What is the difference between Spark Ads and a normal in feed ad?</button>
-    <div class="bx-faq-a"><p>Spark Ads boost an existing organic post, your own or an authorized creator's, and credit engagement back to that post. A standard in feed ad is a new, standalone ad unit with no organic history attached to it.</p></div>
-  </div>
-  <div class="bx-faq-item open">
-    <button class="bx-faq-q"><span class="bx-faq-num">3</span>Do small businesses really see results from TikTok Shop?</button>
-    <div class="bx-faq-a"><p>Platform reported figures suggest so: small businesses promoting on TikTok report sales increases, and US small business Shop sales grew substantially through 2025 as GMV scaled across the Shop tab, video, and live formats.</p></div>
-  </div>
-  <div class="bx-faq-item open">
-    <button class="bx-faq-q"><span class="bx-faq-num">4</span>How often should a business post to see algorithm momentum?</button>
-    <div class="bx-faq-a"><p>Consistency matters more than volume. Several posts a week, with full attention paid to the first hours after each one goes live, tends to beat an irregular high volume schedule.</p></div>
-  </div>
-  <div class="bx-faq-item open">
-    <button class="bx-faq-q"><span class="bx-faq-num">5</span>Should every business build a presence on TikTok?</button>
-    <div class="bx-faq-a"><p>Not automatically. A TikTok marketing strategy works best when your audience's age group and purchase behavior line up with the platform's demographics, so check your own customer data before committing a content calendar to it.</p></div>
-  </div>
-</div>
+| Ad format | What it does | Minimum budget |
+|---|---|---|
+| In-Feed Ads | Standard ads in the For You feed | $20 a day per ad group, $50 a day per campaign |
+| Spark Ads | Boost an existing organic post, yours or a creator's | Same as In-Feed |
+| Shopping Ads | Promote products from your catalog or Shop | Same as In-Feed |
+| Search Ads | Show in TikTok search results | Same as In-Feed |
+| TopView, Branded Hashtag Challenge, Branded Effects | Large brand awareness placements | Custom priced |
 
+**Spark Ads** are the best start for most small businesses. They let you use organic posts and their features in your ads. You can use your own linked account, or get an authorization code from a creator, who generates it in the app under the video's Ad settings. TikTok's [Spark Ads creation guide](https://ads.tiktok.com/resources/help/article/spark-ads-creation-guide) also sets some limits:
 
-<div class="bx-learn">
-  <h2 id="learn-today">Learn Today</h2>
-  <div class="bx-learn-grid">
-    <div class="bx-learn-card"><span class="bx-learn-num">1</span><div><h4>TikTok marketing strategy</h4><p>A documented plan covering organic content, paid support, creator collaborations, and analytics review, rather than ad hoc posting.</p></div></div>
-    <div class="bx-learn-card"><span class="bx-learn-num">2</span><div><h4>Spark Ads</h4><p>A TikTok ad format that boosts an existing organic post while crediting engagement back to that original post.</p></div></div>
-    <div class="bx-learn-card"><span class="bx-learn-num">3</span><div><h4>For You Page</h4><p>TikTok's main discovery feed, ranked by watch time, completion rate, and early engagement momentum.</p></div></div>
-    <div class="bx-learn-card"><span class="bx-learn-num">4</span><div><h4>TikTok Shop</h4><p>The platform's native commerce system, selling through the Shop tab, shoppable video, and live streams.</p></div></div>
-    <div class="bx-learn-card"><span class="bx-learn-num">5</span><div><h4>TikTok One</h4><p>TikTok's hub for connecting brands, agencies, and creators for sourcing, contracting, and campaign tracking.</p></div></div>
-    <div class="bx-learn-card"><span class="bx-learn-num">6</span><div><h4>Completion rate</h4><p>The share of viewers who watch a video all the way through, a strong signal in TikTok's ranking system.</p></div></div>
-  </div>
-</div>
+- Each Ads Manager account can run up to 10,000 Spark Ads.
+- You can batch authorize up to 20 video codes at a time.
+- You cannot edit a post's caption after it is authorized as an ad.
+- A private video becomes public once it is used in a campaign.
 
-<div class="bx-cta">
-  <h3>Ready to put your TikTok marketing strategy into action?</h3>
-  <p>Explore more Brandella Journal guides on SEO and digital marketing.</p>
-  <div class="bx-cta-btns">
-    <a href="/">Browse All Guides</a>
-    <a class="bx-cta-outline" href="/7-creative-video-marketing-ideas/">Get More Video Content Ideas</a>
-  </div>
-</div>
+**Promote** lets you boost organic videos, photo posts and LIVEs inside the TikTok app with a few taps. It is the simplest paid option if you do not want to open Ads Manager yet.
 
+**Smart+** is TikTok's automation suite. Per [TikTok's Smart+ page](https://ads.tiktok.com/business/blog/smart-plus-ai-performance-solution), it can automate targeting, budget, placements, catalog ads and creative, module by module. Automatic placement serves ads across TikTok, Pangle, Lemon8 and the Global App Bundle where available. TikTok says Smart+ Catalog Ads showed a 29% better CPA than manual campaigns in closed beta, citing its own 2025 data and noting results may vary.
 
-</div>
+## Turning TikTok Shop into a sales channel
 
-<script>
-document.querySelectorAll('.bx-faq-item').forEach(function(item){
-  var q = item.querySelector('.bx-faq-q');
-  var a = item.querySelector('.bx-faq-a');
-  a.style.maxHeight = a.scrollHeight + 'px';
-  q.addEventListener('click', function(){
-    var isOpen = item.classList.contains('open');
-    if (isOpen) {
-      item.classList.remove('open');
-      a.style.maxHeight = '0px';
-    } else {
-      item.classList.add('open');
-      a.style.maxHeight = a.scrollHeight + 'px';
-    }
-  });
-});
-</script>
+TikTok Shop is now a large store in its own right. Momentum Works data reported by [Tubefilter](https://www.tubefilter.com/2026/08/06/tiktok-shop-gross-merchandise-value-gmv-50-billion/) shows global GMV of $50.3 billion in the first half of 2026, up 92% year over year. Full year GMV is projected at $123.5 billion, and US GMV was $11.8 billion so far in 2026.
+
+How it sells matters for your plan. Slightly more than half of that value came through the Shop tab, about 40% through video and 8% through live shopping. If you sell on Shop, cover all three: product listings, shoppable videos and lives.
+
+MediaPost's list of TikTok Shop mistakes adds three practical points:
+
+- Products at $100 to $200 now sell well, but sales above $200 are still rare.
+- Do not copy an Amazon or Shopify storefront; users notice when it feels out of place.
+- Keep 10% to 20% of output tied to trends and the rest evergreen. Trends often last about three days, so prepare assets and approvals ahead.
+
+## Working with creators through TikTok One
+
+Few businesses can post every day in their own voice, which is why creators are part of most plans now. [TikTok One](https://ads.tiktok.com/business/en/blog/tiktok-one-creative-platform) is TikTok's platform for creator marketing. It includes:
+
+- **Creator AI Search:** paste a brief and get up to 200 matching creators.
+- **Creator Marketplace:** discovery, open casting calls, automated briefing, approvals and analytics.
+- **Partner Exchange:** TikTok approved creative agencies for production.
+- **Content Suite (beta):** finds ad eligible creator videos and offers 365 days of ad usage, synced to Ads Manager for Spark Ads.
+
+TikTok says creator content from TikTok One boosted with Spark Ads had a 159% higher engagement rate than non creator content at the same CPM, based on its internal North American data from February 2024 to January 2025.
+
+Pick creators whose audience matches your customers, not the ones with the most followers. For briefing, approvals and disclosure, our guide to [influencer marketing best practices](/influencer-marketing-best-practices-b2b/) applies to TikTok too.
+
+## Worked example: a 30 day TikTok plan for a small skincare brand
+
+Here is how the steps above fit together for a fictional small brand selling a $35 face serum, with a goal of first Shop sales in month one.
+
+| Week | Focus | Posts | Paid |
+|---|---|---|---|
+| 1 | Set up Business Account and Shop, audit 4 competitor accounts, list 20 search terms from Creative Center | 3 posts: founder intro, how the serum is made, a myth about serums | None |
+| 2 | Start two series: "Skin question of the day" and "30 second routine" | 4 posts, captions on, main keyword spoken in the first 3 seconds | None |
+| 3 | Reply to the best comments with video replies; send product to 3 small creators | 4 posts, one shoppable demo | Spark Ad on the best week 2 post at $20 a day |
+| 4 | Review analytics: watch time, completion, saves, search traffic share, product clicks | 4 posts, repeat the best format | Keep the Spark Ad if cost per click is acceptable; authorize the best creator video |
+
+The ratios follow the 70-20-10 rule: most posts entertain or teach, and only the shoppable demo and Spark Ad sell directly. Each post is judged after ten days, not on day one.
+
+## Track TikTok analytics that matter
+
+A Business Account gives you post level and account level data. Metricool says success in 2026 is measured less by going viral and more by these:
+
+- **Average watch time and completion rate:** whether your hook and pacing hold attention.
+- **Saves and shares per view:** Metricool says saves now matter more than likes for organic reach.
+- **Traffic source:** the search share shows if your TikTok SEO is working.
+- **Follower growth and profile views:** whether viewers want more.
+- **Product clicks, Shop conversion rate and GMV:** for sellers.
+
+Compare these with your other channels using the same yardstick. Our guide to [social media KPIs every marketer should track](/social-media-kpis-every-marketer-should-track/) explains which numbers to line up across platforms.
+
+## Common TikTok marketing mistakes
+
+- **Leading with the sale.** People come to be entertained, educated or inspired. Hard selling turns them off.
+- **Chasing every trend.** Keep most content evergreen and tie only 10% to 20% to trends.
+- **Treating TikTok Shop like a catalog.** Shop content should still feel like something you would watch.
+- **Judging posts on day one.** Most reach arrives over the first ten days.
+- **Copying content from other platforms.** Hootsuite lists unoriginal content, such as watermarked posts, among the content types TikTok will not recommend.
+- **Asking for likes.** Metricool found like CTAs reduce likes by 60%, while posts with a question get 26% more comments.
+- **Ignoring creators.** They bring social proof and reach your own account cannot.
+- **Measuring only ROAS.** Balance short term returns with brand lift and audience growth, or you will cut content that pays off slowly.
+
+## TikTok marketing strategy checklist
+
+Use this before you launch or review your plan:
+
+- One business goal and one KPI written down
+- Customer personas and a list of search terms they use
+- 3 to 5 competitor accounts audited
+- Business Account with logo, 80 character bio and 3 pinned videos
+- Three or four content pillars in a 70-20-10 mix
+- Captions on, keyword in caption, on screen text and speech
+- One or two specific hashtags per post
+- A posting schedule you can keep for 20 weeks
+- First hour after each post blocked for comments
+- Spark Ads or Promote ready for the best weekly post
+- A creator shortlist in TikTok One
+- Monthly analytics review against the KPI
+
+## FAQ about TikTok marketing strategy
+
+### What is a TikTok marketing strategy?
+
+It is a written plan for using TikTok to reach business goals. It covers the goal, audience, content mix, posting schedule, ads, creator partnerships and how results are measured.
+
+### How do I create a TikTok marketing strategy for a small business?
+
+Set one goal, research your audience and 3 to 5 competitors, switch to a Business Account, plan content pillars, write for TikTok search, post on a steady schedule, and boost your best organic posts with Spark Ads or Promote.
+
+### How often should a business post on TikTok?
+
+TikTok's own advice, as quoted by several tools, is 1 to 4 posts a day, but Hootsuite's research points to 3 to 5 a week as realistic. Consistency matters most: Buffer found weekly posting over 20 weeks brought 450% more engagement per post.
+
+### How much does TikTok advertising cost?
+
+Hootsuite lists a minimum of $20 a day per ad group and $50 a day per campaign for In-Feed, Spark, Shopping and Search ads. TopView, Branded Hashtag Challenges and Branded Effects are custom priced.
+
+### What is the difference between Spark Ads and In-Feed Ads?
+
+Spark Ads boost an existing organic post, your own or an authorized creator's. A standard In-Feed ad is a new ad built in Ads Manager with no organic post behind it.
+
+### What is the 70-20-10 rule on TikTok?
+
+It is a content mix: 70% entertainment, 20% educational and 10% promotional. Metricool recommends it as one of the keys to a modern TikTok marketing strategy.
+
+### Does TikTok marketing work for B2B companies?
+
+It can if your buyers are on the platform. Check your own customer data first. Educational series, behind the scenes content and creator partnerships suit B2B better than hard selling.

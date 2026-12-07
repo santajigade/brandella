@@ -1,414 +1,399 @@
 ---
-title: "Build Your First AI Chatbot Using OpenAI API"
+title: "Build an AI Chatbot With the OpenAI API: 2026 Guide"
 slug: "build-ai-chatbot-openai-api"
 date: "2026-08-02T09:11:54"
-updated: "2026-08-02T11:57:11"
+updated: "2026-12-07T09:30:00+05:30"
 author: "santajigade"
 categories: ["artificial-intelligence"]
 primaryCategory: "artificial-intelligence"
-description: "Build a real, working AI chatbot with the OpenAI API and Node.js complete backend, frontend, conversation memory, and a cost estimator."
+tags: ["OpenAI API", "Responses API", "Node.js", "chatbot"]
+description: "Build an AI chatbot with the OpenAI API and Node.js: a Responses API server, a chat page, memory, streaming, model costs and safe deployment."
 focusKeyword: "AI chatbot"
 takeaways:
-  - "An OpenAI chatbot needs two parts: a backend server that calls the chat completions endpoint and a frontend chat interface that talks to it."
-  - "Never put the OpenAI API key in frontend JavaScript; store it in a .env file or host environment variables and route requests through the backend."
-  - "The model has no memory between API calls, so the full conversation history must be resent with every request to give the chatbot memory."
-  - "The gpt-4o-mini model costs $0.15 per million input tokens and $0.60 per million output tokens, making it the practical default for most chatbots."
-  - "The system message sets personality and rules, temperature controls variation, max_tokens caps reply length and cost, and rate limiting should be added before going live."
+  - "OpenAI recommends the Responses API for new projects; Chat Completions still works, so older chatbot code does not break."
+  - "Keep the API key on a server. The browser only talks to your own /chat route, which calls OpenAI."
+  - "Memory comes from previous_response_id, a Conversations API object or resending history, and earlier turns are always billed as input."
+  - "gpt-6-luna costs $0.10 per million input tokens and $0.50 per million output tokens, so a small support bot can run for a few dollars a month."
+  - "Before launch, add per visitor rate limits, input length caps, max_output_tokens and a hashed safety_identifier."
 image: "/wp-content/uploads/2026/08/AI-chatbot.webp"
 imageAlt: "AI chatbot"
-words: 1572
+words: 2840
 views: 70
-format: "html"
+kind: "guide"
+format: "md"
 ---
-<div class="bai-wrap">
-<style>
-.bai-wrap{font-family:'Segoe UI', Arial, sans-serif;font-size:17px;line-height:1.75;color:#2e2e2e;max-width:100%;}
-.bai-wrap h2{font-size:25px;color:#2b2b2b;margin:36px 0 16px;font-weight:800;border-left:5px solid #5DB92E;padding-left:14px;}
-.bai-wrap h3{font-size:19px;color:#2b2b2b;margin:18px 0 10px;font-weight:700;}
-.bai-wrap p{margin:0 0 14px;font-size:17px;}
-.bai-wrap a{color:#3f9421;font-weight:600;text-decoration:none;}
-.bai-wrap a:hover{color:#2f7418;text-decoration:none;}
-.bai-wrap ul,.bai-wrap ol{margin:0 0 16px;padding-left:22px;}
-.bai-wrap li{margin-bottom:8px;font-size:17px;}
 
-.bai-lede{font-size:20px;color:#333;font-style:italic;margin:0 0 18px;line-height:1.6;border-left:3px solid #5DB92E;padding-left:16px;}
+To build an AI chatbot with the OpenAI API, you need two small pieces: a server that holds your secret API key and calls the Responses API, and a chat page that sends each message to that server. With Node.js, Express and the official `openai` package, a working version fits in about 80 lines of code.
 
-.bai-meta-row{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 24px;}
-.bai-meta-pill{background:#eef8e8;color:#3f9421;border:1px solid #cdeabb;border-radius:20px;padding:6px 16px;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;}
+Below is that AI chatbot built step by step, plus the parts most tutorials skip: memory across several turns, streaming replies, real cost numbers for every current model, and the safety settings you need before strangers use it. We checked every model name, price and endpoint against OpenAI's own documentation in December 2026.
 
-/* Stat cards */
-.bai-stat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:20px 0 30px;}
-.bai-stat-card{background:#f7faf5;border:1px solid #e3ede0;border-radius:12px;padding:22px 16px;text-align:center;}
-.bai-stat-num{font-size:32px;font-weight:800;color:#5DB92E;margin-bottom:6px;}
-.bai-stat-card p{margin:0;font-size:17px;color:#4a4a4a;}
-@media(max-width:820px){.bai-stat-grid{grid-template-columns:1fr;}}
+If you want the bigger picture first, our guide on [what an AI agent is](/what-is-an-ai-agent/) explains how a chatbot differs from an agent that takes actions. This article is the hands on build.
 
-/* Architecture diagram */
-.bai-arch{margin:20px 0 30px;background:#fff;border:1px solid #e3ede0;border-radius:14px;padding:26px 22px;}
-.bai-arch-row{display:flex;align-items:center;gap:6px;flex-wrap:wrap;justify-content:center;}
-.bai-arch-step{background:#f7faf5;border:2px solid #5DB92E;border-radius:10px;padding:14px 12px;text-align:center;font-size:13px;font-weight:700;color:#2b2b2b;flex:1;min-width:120px;}
-.bai-arch-step .n{display:block;color:#5DB92E;font-size:11px;font-weight:800;margin-bottom:4px;}
-.bai-arch-arrow{color:#5DB92E;font-weight:800;font-size:18px;}
-@media(max-width:820px){.bai-arch-row{flex-direction:column;}}
+## What changed for OpenAI chatbots in 2026
 
-/* Warning callout */
-.bai-warning{margin:20px 0 30px;background:#fdecec;border-left:5px solid #c95d5d;border-radius:0 10px 10px 0;padding:18px 20px;}
-.bai-warning strong{color:#a33;display:block;margin-bottom:4px;}
-.bai-warning p{margin:0;color:#7a3a3a;}
+Most chatbot tutorials that rank today were written for models and endpoints that are now old. If you are starting now, three things have changed.
 
-/* Code block */
-.bai-code-box{background:#1e1e1e;border-radius:12px;padding:20px 22px;margin:20px 0 10px;overflow-x:auto;}
-.bai-code-box pre{margin:0;font-family:'Consolas','Monaco',monospace;font-size:13px;line-height:1.6;color:#d4d4d4;white-space:pre;}
-.bai-code-box .k{color:#c586c0;}
-.bai-code-box .s{color:#ce9178;}
-.bai-code-box .c{color:#6a9955;}
-.bai-code-box .v{color:#9cdcfe;}
-.bai-code-box .f{color:#dcdcaa;}
-.bai-code-caption{font-size:14px;color:#7a7a7a;margin:8px 0 26px;text-align:center;}
+First, the endpoint. OpenAI's [migration guide](https://developers.openai.com/api/docs/guides/migrate-to-responses) says that while Chat Completions remains supported, Responses is recommended for all new projects. The same guide notes that the Assistants API was sunset on August 26, 2026, and is no longer available, so any tutorial built on assistants and threads will not run.
 
-/* Steps */
-.bai-steps{display:flex;flex-direction:column;gap:14px;margin:20px 0 30px;}
-.bai-step{display:flex;gap:16px;background:#fff;border:1px solid #e3ede0;border-radius:12px;padding:18px 20px;align-items:flex-start;}
-.bai-step-num{width:36px;height:36px;border-radius:50%;background:#5DB92E;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:17px;flex-shrink:0;}
-.bai-step h3{margin:0 0 6px;font-size:17px;}
-.bai-step p{margin:0;font-size:17px;color:#4a4a4a;}
+Second, the models. The [OpenAI models page](https://developers.openai.com/api/docs/models) now lists GPT-6.2 Astra as the flagship, GPT-6.2 Sol as the everyday model, GPT-6.1 Terra as a fast, efficient model, and GPT-6 Luna as "our most efficient model for focused, high-volume tasks." Tutorials that hard code `gpt-3.5-turbo` or `gpt-4` show code that no longer reflects the current lineup.
 
-/* Table */
-.bai-table-wrap{overflow-x:auto;margin:20px 0 30px;}
-.bai-table{width:100%;border-collapse:collapse;font-size:16px;}
-.bai-table th{background:#2b2b2b;color:#fff;padding:12px 14px;text-align:left;font-weight:700;}
-.bai-table td{padding:12px 14px;border-bottom:1px solid #e3ede0;}
-.bai-table tr:nth-child(even) td{background:#f7faf5;}
-.bai-table code{font-family:'Consolas','Monaco',monospace;font-size:13px;background:#f2f5f0;padding:2px 6px;border-radius:4px;}
+Third, memory. The Responses API can keep the conversation on OpenAI's side, so your server no longer has to resend a growing array of messages on every turn (although you can still do that if you prefer).
 
-/* Interactive calculator */
-.bai-calc{border-radius:16px;overflow:hidden;border:1px solid #e3ede0;margin:20px 0 32px;}
-.bai-calc-header{background:#2b2b2b;color:#fff;padding:18px 22px;}
-.bai-calc-header h3{margin:0 0 4px;font-size:19px;color:#fff;}
-.bai-calc-header p{margin:0;font-size:14px;color:#c7d9c0;}
-.bai-calc-body{padding:22px;background:#fff;}
-.bai-calc-row{display:flex;gap:14px;align-items:center;padding:10px 0;border-bottom:1px solid #f0f2f0;flex-wrap:wrap;}
-.bai-calc-row:last-of-type{border-bottom:none;}
-.bai-calc-row label{font-size:15px;font-weight:700;color:#2b2b2b;width:220px;flex-shrink:0;}
-.bai-calc-row input,.bai-calc-row select{flex:1;min-width:120px;padding:8px 10px;border-radius:8px;border:1px solid #e3ede0;font-size:14px;color:#3a3a3a;font-family:'Segoe UI',Arial,sans-serif;background:#f7faf5;}
-.bai-calc-result{margin-top:18px;background:#f7faf5;border:1px solid #e3ede0;border-radius:10px;padding:18px;text-align:center;}
-.bai-calc-result-num{font-size:26px;font-weight:800;color:#3f9421;margin-bottom:4px;}
-.bai-calc-result p{margin:0;font-size:14px;color:#4a4a4a;}
+| Old tutorial pattern | What to use in 2026 |
+|---|---|
+| `chat.completions.create` with a `messages` array | `responses.create` with `instructions` and `input` |
+| `completion.choices[0].message.content` | `response.output_text` |
+| Resend the full history yourself | `previous_response_id` or a Conversations API object |
+| Assistants API threads | Responses API plus Conversations (Assistants is sunset) |
+| `max_tokens` | `max_output_tokens`, which also counts reasoning tokens |
+| `gpt-4o-mini` as the cheap default | `gpt-6-luna` for high volume, `gpt-6.2-sol` for harder questions |
 
-/* FAQ */
-.bai-faq-item{margin-bottom:14px;}
-.bai-faq-q{background:#f2f5f0;border-radius:8px 8px 0 0;padding:14px 18px;font-weight:700;color:#2b2b2b;font-size:17px;}
-.bai-faq-a{background:#fff;border:1px solid #eef1ec;border-top:none;border-radius:0 0 8px 8px;padding:16px 18px;font-size:17px;color:#4a4a4a;}
+## How an OpenAI AI chatbot works
 
-/* Related */
-.bai-related-box{background:#f7faf5;border:1px solid #e3ede0;border-radius:12px;padding:22px;margin:20px 0 30px;}
-.bai-related-box h3{margin:0 0 12px;color:#2b2b2b;}
-.bai-related-box ul{margin:0;padding-left:20px;}
-.bai-related-box li{margin-bottom:10px;}
-.bai-related-box a{font-weight:600 !important;}
+The model has no idea who your visitor is or what they asked a minute ago. Every reply is the result of one HTTPS request to `https://api.openai.com/v1/responses` that carries your API key, your instructions, the new message and (optionally) a pointer to the earlier turns.
 
-/* What we learn today - terminal log style */
-.bai-learn{margin:26px 0 20px;background:#1e1e1e;border-radius:14px;padding:20px 22px;}
-.bai-learn h3{font-size:18px;color:#fff;margin:0 0 14px;font-family:'Consolas','Monaco',monospace;}
-.bai-learn-line{display:flex;gap:10px;padding:6px 0;font-family:'Consolas','Monaco',monospace;font-size:14px;}
-.bai-learn-line .ok{color:#5DB92E;}
-.bai-learn-line p{margin:0;color:#d4d4d4;}
-</style>
+So there is always a middle layer: the browser cannot hold the key, so it talks to your server, and your server talks to OpenAI.
 
-<div class="bai-meta-row">
-<span class="bai-meta-pill">AI Development</span>
-<span class="bai-meta-pill">AI Chatbot</span>
-<span class="bai-meta-pill">OpenAI API</span>
-<span class="bai-meta-pill">Node.js</span>
-</div>
+![Six step flow of one AI chatbot message from the browser to a Node.js server, the OpenAI Responses API and back](/images/infographics/ig-build-ai-chatbot-openai-api-1.webp)
 
-<p class="bai-lede">Building an AI chatbot used to mean training your own language model. Today it means calling an API. This guide builds a genuinely working AI chatbot, backend and frontend, using the OpenAI API and Node.js, in roughly the time it takes to read through it once.</p>
+In the build below:
 
-<p>An AI chatbot built on the <a href="https://platform.openai.com/docs/api-reference/chat" target="_blank" rel="noopener">OpenAI API</a> works by sending user messages to OpenAI's chat completions endpoint through a backend server, then returning the model's response to a frontend chat interface.</p>
+- The chat page (index.html) shows the messages, sends the visitor's text to `/chat` with `fetch()`, and remembers the last response ID.
+- The server (server.js) checks the input, adds your instructions, calls `responses.create`, and returns only the reply text and the new ID.
+- OpenAI generates the reply, stores the response so the next turn can point back to it, and bills you per token.
 
-<p>The backend exists specifically to keep your API key hidden from anyone viewing the page's source code.</p>
+## What you need before you start
 
-<p>We covered the strategic side of AI agents in our <a href="/what-is-an-ai-agent/" target="_blank" rel="noopener">AI agent guide</a>. This article is the hands-on build: real, working code for an actual AI chatbot, end to end.</p>
+You need Node.js installed, an OpenAI account with API access, and a code editor. You do not need any machine learning knowledge.
 
-<div class="bai-stat-grid">
-<div class="bai-stat-card"><div class="bai-stat-num">$0.15</div><p>per 1 million input tokens using OpenAI's cost-effective gpt-4o-mini model</p></div>
-<div class="bai-stat-card"><div class="bai-stat-num">2</div><p>parts every AI chatbot needs: a backend that calls the API, and a frontend chat UI</p></div>
-<div class="bai-stat-card"><div class="bai-stat-num">1</div><p>rule above all others: never call the OpenAI API directly from frontend JavaScript</p></div>
-</div>
+1. Create an API key in the OpenAI dashboard and keep it somewhere private.
+2. Check your usage tier. OpenAI's [rate limits guide](https://developers.openai.com/api/docs/guides/rate-limits) lists a Free tier for allowed geographies, then paid tiers called Build, Launch and Grow that unlock automatically as your total credit purchases grow (Build starts at $5 in purchases).
+3. Pick a model. For a support or FAQ bot, `gpt-6-luna` is the sensible start. Move to `gpt-6.2-sol` only if answers need deeper reasoning.
 
-<h2 id="how-this-ai-chatbot-is-structured">How This AI Chatbot Is Structured</h2>
-<div class="bai-arch">
-<div class="bai-arch-row">
-<div class="bai-arch-step"><span class="n">1</span>User Types a Message</div>
-<div class="bai-arch-arrow">→</div>
-<div class="bai-arch-step"><span class="n">2</span>Frontend Sends fetch() to /chat</div>
-<div class="bai-arch-arrow">→</div>
-<div class="bai-arch-step"><span class="n">3</span>Express Backend Calls OpenAI</div>
-<div class="bai-arch-arrow">→</div>
-<div class="bai-arch-step"><span class="n">4</span>Response Returns to Chat UI</div>
-</div>
-</div>
+## Step 1: Set up the Node.js project
 
-<div class="bai-warning">
-<strong>Security Warning</strong>
-<p>Never put your OpenAI API key in frontend JavaScript. Anyone viewing your page's source code could copy it and run up charges on your account. Always route requests through a backend server, as shown below.</p>
-</div>
+Create a folder, install four packages, and add a `.env` file for the key.
 
-<h2 id="step-1-project-setup">Step 1: Project Setup</h2>
-<p>According to <a href="https://naveen-v-v.medium.com/chatbot-with-openai-api-and-nodejs-7e1efc871604" target="_blank" rel="noopener">a tutorial on building a chatbot with the OpenAI API and Node.js</a>, four packages cover everything this AI chatbot needs.</p>
-<div class="bai-code-box">
-<pre><span class="c"># Create a new project folder</span>
-mkdir ai-chatbot &amp;&amp; <span class="f">cd</span> ai-chatbot
+```bash
+mkdir ai-chatbot && cd ai-chatbot
 npm init -y
+npm pkg set type=module
+npm install openai express express-rate-limit dotenv
+mkdir public
+```
 
-<span class="c"># Install dependencies</span>
-npm install express openai dotenv cors</pre>
-</div>
-<p class="bai-code-caption">Four packages: a web server, the official OpenAI SDK, environment variable support, and CORS handling</p>
+Then create a file called `.env` in the same folder, add it to `.gitignore`, and never commit it:
 
-<div class="bai-code-box">
-<pre><span class="c"># .env file, keep this out of version control</span>
-<span class="v">OPENAI_API_KEY</span>=sk-your-actual-key-here
-<span class="v">PORT</span>=5000</pre>
-</div>
-<p class="bai-code-caption">Store your API key here, never directly in your code</p>
+```bash
+OPENAI_API_KEY=sk-your-key-here
+PORT=3000
+```
 
-<h2 id="step-2-the-backend-server">Step 2: The Backend Server</h2>
-<p>This Express server exposes a single /chat endpoint that receives a message and returns the AI chatbot's response, using the <a href="https://www.npmjs.com/package/openai" target="_blank" rel="noopener">official openai npm package</a>.</p>
+The official SDK reads `OPENAI_API_KEY` from the environment by default, which is the variable name OpenAI's quickstart uses too. The `dotenv` package loads it from the `.env` file while you develop on your own machine.
 
-<div class="bai-code-box">
-<pre><span class="c">// server.js</span>
-<span class="k">import</span> <span class="v">express</span> <span class="k">from</span> <span class="s">'express'</span>;
-<span class="k">import</span> <span class="v">cors</span> <span class="k">from</span> <span class="s">'cors'</span>;
-<span class="k">import</span> <span class="v">dotenv</span> <span class="k">from</span> <span class="s">'dotenv'</span>;
-<span class="k">import</span> <span class="v">OpenAI</span> <span class="k">from</span> <span class="s">'openai'</span>;
+## Step 2: Write the chatbot server with the Responses API
 
-<span class="v">dotenv</span>.<span class="f">config</span>();
+This Express server serves the chat page from `public/` and exposes one route, `POST /chat`. It sends the visitor's message to `gpt-6-luna`, passes the previous response ID so the bot remembers the conversation, and returns the reply.
 
-<span class="k">const</span> <span class="v">app</span> = <span class="f">express</span>();
-<span class="v">app</span>.<span class="f">use</span>(<span class="f">cors</span>());
-<span class="v">app</span>.<span class="f">use</span>(<span class="v">express</span>.<span class="f">json</span>());
+```js
+// server.js
+import "dotenv/config";
+import express from "express";
+import { rateLimit } from "express-rate-limit";
+import OpenAI from "openai";
 
-<span class="k">const</span> <span class="v">openai</span> = <span class="k">new</span> <span class="f">OpenAI</span>({ <span class="v">apiKey</span>: <span class="v">process</span>.<span class="v">env</span>.<span class="v">OPENAI_API_KEY</span> });
+const app = express();
+const client = new OpenAI(); // reads OPENAI_API_KEY
 
-<span class="v">app</span>.<span class="f">post</span>(<span class="s">'/chat'</span>, <span class="k">async</span> (<span class="v">req</span>, <span class="v">res</span>) =&gt; {
-  <span class="k">const</span> { <span class="v">message</span> } = <span class="v">req</span>.<span class="v">body</span>;
-  <span class="k">if</span> (!<span class="v">message</span>) {
-    <span class="k">return</span> <span class="v">res</span>.<span class="f">status</span>(<span class="s">400</span>).<span class="f">json</span>({ <span class="v">error</span>: <span class="s">'Message is required'</span> });
+app.use(express.json({ limit: "10kb" }));
+app.use(express.static("public"));
+
+// Each IP may send 30 messages per 15 minutes
+app.use("/chat", rateLimit({
+  windowMs: 15 * 60 * 1000,
+  limit: 30,
+  standardHeaders: "draft-7",
+  legacyHeaders: false,
+}));
+
+const INSTRUCTIONS = `You are the help desk assistant for GreenLeaf Plants.
+Answer in 3 short sentences or fewer, in plain English.
+Only answer questions about plant care, orders and delivery.
+If you are not sure, say so and suggest emailing help@example.com.`;
+
+app.post("/chat", async (req, res) => {
+  const { message, previousId } = req.body;
+
+  if (typeof message !== "string" || !message.trim() || message.length > 1000) {
+    return res.status(400).json({ error: "Please send 1 to 1000 characters." });
   }
 
-  <span class="k">try</span> {
-    <span class="k">const</span> <span class="v">completion</span> = <span class="k">await</span> <span class="v">openai</span>.<span class="v">chat</span>.<span class="v">completions</span>.<span class="f">create</span>({
-      <span class="v">model</span>: <span class="s">'gpt-4o-mini'</span>,
-      <span class="v">messages</span>: [
-        { <span class="v">role</span>: <span class="s">'system'</span>, <span class="v">content</span>: <span class="s">'You are a helpful, concise assistant.'</span> },
-        { <span class="v">role</span>: <span class="s">'user'</span>, <span class="v">content</span>: <span class="v">message</span> }
-      ],
-      <span class="v">temperature</span>: <span class="s">0.7</span>,
-      <span class="v">max_tokens</span>: <span class="s">300</span>
+  try {
+    const response = await client.responses.create({
+      model: "gpt-6-luna",
+      instructions: INSTRUCTIONS,
+      input: message.trim(),
+      previous_response_id: previousId || undefined,
+      reasoning: { effort: "none" },
+      max_output_tokens: 400,
     });
 
-    <span class="v">res</span>.<span class="f">json</span>({ <span class="v">reply</span>: <span class="v">completion</span>.<span class="v">choices</span>[<span class="s">0</span>].<span class="v">message</span>.<span class="v">content</span> });
-  } <span class="k">catch</span> (<span class="v">error</span>) {
-    <span class="v">console</span>.<span class="f">error</span>(<span class="s">'OpenAI API error:'</span>, <span class="v">error</span>.<span class="v">message</span>);
-    <span class="v">res</span>.<span class="f">status</span>(<span class="s">500</span>).<span class="f">json</span>({ <span class="v">error</span>: <span class="s">'Something went wrong'</span> });
+    res.json({ reply: response.output_text, id: response.id });
+  } catch (err) {
+    console.error("OpenAI error:", err.status, err.message);
+    res.status(500).json({ error: "The assistant is busy. Please try again." });
   }
 });
 
-<span class="v">app</span>.<span class="f">listen</span>(<span class="v">process</span>.<span class="v">env</span>.<span class="v">PORT</span> || <span class="s">5000</span>, () =&gt; {
-  <span class="v">console</span>.<span class="f">log</span>(<span class="s">'AI chatbot server running'</span>);
-});</pre>
-</div>
-<p class="bai-code-caption">The complete backend: receives a message, calls OpenAI, returns the reply as JSON</p>
+app.listen(process.env.PORT || 3000, () => {
+  console.log("AI chatbot running on http://localhost:" + (process.env.PORT || 3000));
+});
+```
 
-<h2 id="step-3-the-frontend-chat-interface">Step 3: The Frontend Chat Interface</h2>
-<div class="bai-code-box">
-<pre>&lt;div id=<span class="s">"chat-window"</span>&gt;&lt;/div&gt;
-&lt;input type=<span class="s">"text"</span> id=<span class="s">"chat-input"</span> placeholder=<span class="s">"Type a message..."</span>&gt;
-&lt;button onclick=<span class="s">"sendMessage()"</span>&gt;Send&lt;/button&gt;
+Why some of these lines are there:
 
-&lt;script&gt;
-<span class="k">async</span> <span class="k">function</span> <span class="f">sendMessage</span>() {
-  <span class="k">const</span> <span class="v">input</span> = <span class="v">document</span>.<span class="f">getElementById</span>(<span class="s">'chat-input'</span>);
-  <span class="k">const</span> <span class="v">message</span> = <span class="v">input</span>.<span class="v">value</span>.<span class="f">trim</span>();
-  <span class="k">if</span> (!<span class="v">message</span>) <span class="k">return</span>;
+- `instructions` is sent on every call on purpose. OpenAI's text generation guide describes top level instructions as guidance for a single turn, so they are not carried forward when you chain with `previous_response_id`.
+- `reasoning: { effort: "none" }` keeps short support answers fast. The models page lists "none" as a supported effort level for GPT-6 Luna (GPT-6.2 Sol starts at "low").
+- `max_output_tokens` is, in the words of the API reference, "an upper bound for the number of tokens that can be generated for a response," including reasoning tokens. It caps both reply length and cost.
+- `output_text` is a helper in the Responses SDK that joins the text output for you, so you do not dig through arrays.
 
-  <span class="f">appendMessage</span>(<span class="s">'user'</span>, <span class="v">message</span>);
-  <span class="v">input</span>.<span class="v">value</span> = <span class="s">''</span>;
+## Step 3: Build the chat page
 
-  <span class="k">const</span> <span class="v">response</span> = <span class="k">await</span> <span class="f">fetch</span>(<span class="s">'/chat'</span>, {
-    <span class="v">method</span>: <span class="s">'POST'</span>,
-    <span class="v">headers</span>: { <span class="s">'Content-Type'</span>: <span class="s">'application/json'</span> },
-    <span class="v">body</span>: <span class="f">JSON.stringify</span>({ <span class="v">message</span> })
+Save this as `public/index.html`. It needs no framework: plain HTML, a little CSS and `fetch()`.
+
+```html
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GreenLeaf help chat</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 640px; margin: 2rem auto; }
+    #log { border: 1px solid #ddd; border-radius: 8px; padding: 1rem; height: 60vh; overflow-y: auto; }
+    .msg { margin: 0 0 .75rem; } .user { text-align: right; } .bot { color: #1f5f1f; }
+    form { display: flex; gap: .5rem; margin-top: .75rem; } input { flex: 1; padding: .6rem; }
+  </style>
+</head>
+<body>
+  <div id="log" aria-live="polite"></div>
+  <form id="chat">
+    <input id="text" maxlength="1000" placeholder="Ask about plant care or your order" autocomplete="off">
+    <button>Send</button>
+  </form>
+  <script>
+    const log = document.getElementById("log");
+    const form = document.getElementById("chat");
+    const input = document.getElementById("text");
+    let previousId = sessionStorage.getItem("chatId");
+
+    function add(cls, text) {
+      const p = document.createElement("p");
+      p.className = "msg " + cls;
+      p.textContent = text; // textContent, never innerHTML
+      log.appendChild(p);
+      log.scrollTop = log.scrollHeight;
+      return p;
+    }
+
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const message = input.value.trim();
+      if (!message) return;
+      add("user", message);
+      input.value = "";
+      const thinking = add("bot", "Typing...");
+      try {
+        const res = await fetch("/chat", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ message, previousId }),
+        });
+        const data = await res.json();
+        thinking.textContent = data.reply || data.error;
+        if (data.id) { previousId = data.id; sessionStorage.setItem("chatId", data.id); }
+      } catch {
+        thinking.textContent = "Network error. Please try again.";
+      }
+    });
+  </script>
+</body>
+</html>
+```
+
+Run `node server.js`, open `http://localhost:3000`, and ask two related questions in a row ("Do snake plants need sun?" then "How often should I water it?"). If the second answer knows "it" means the snake plant, memory works.
+
+The page writes replies with `textContent`, so a reply that contains HTML is shown as text instead of running in the page. And the input has `maxlength="1000"`, matching the server check. If you want stronger checks on the page itself, our guide to [vanilla JavaScript form validation](/vanilla-javascript-form-validation/) shows the pattern.
+
+## Step 4: Give your AI chatbot memory
+
+A chatbot without memory answers every message as if it were the first. OpenAI's [conversation state guide](https://developers.openai.com/api/docs/guides/conversation-state) describes three ways to fix that, and the build above uses the second.
+
+| Memory method | How it works | Best for | Watch out for |
+|---|---|---|---|
+| Manual history | Keep an array of turns and send it all as `input`, often with `store: false` | Full control, no data stored at OpenAI | Your code must trim old turns; for reasoning models, keep every item in `output` |
+| `previous_response_id` | Pass the last `response.id`; OpenAI links the new turn to the old ones | Simple web chats like this one | Response objects are saved for 30 days by default |
+| Conversations API | Create a conversation once with `client.conversations.create()` and pass its ID as `conversation` | Chats that continue across devices or days | Conversation items are not subject to the 30 day limit, so plan deletion |
+
+Cost catches people out here. The guide says that even when using `previous_response_id`, all previous input tokens in the chain are billed as input tokens. So turn 10 of a conversation costs more than turn 1.
+
+For long chats, the same guide points to compaction. The Responses API can compact older context on the server with `context_management` and a `compact_threshold`, and there is a separate `/responses/compact` endpoint. For a support bot, a simpler rule also works: start a fresh conversation after about 20 turns.
+
+## Step 5: Stream replies word by word
+
+Waiting several seconds for a full paragraph feels slow. Streaming sends the reply as it is written, the way ChatGPT itself does.
+
+OpenAI's streaming guide uses `stream: true` and a `for await` loop. The events that matter for a chatbot are `response.created`, `response.output_text.delta` (each new piece of text), `response.completed` and `error`.
+
+```js
+// Streaming version of the /chat route (plain text chunks)
+app.post("/chat-stream", async (req, res) => {
+  const { message, previousId } = req.body; // validate exactly as in /chat
+  res.setHeader("Content-Type", "text/plain; charset=utf-8");
+
+  const stream = await client.responses.create({
+    model: "gpt-6-luna",
+    instructions: INSTRUCTIONS,
+    input: message,
+    previous_response_id: previousId || undefined,
+    max_output_tokens: 400,
+    stream: true,
   });
 
-  <span class="k">const</span> <span class="v">data</span> = <span class="k">await</span> <span class="v">response</span>.<span class="f">json</span>();
-  <span class="f">appendMessage</span>(<span class="s">'bot'</span>, <span class="v">data</span>.<span class="v">reply</span> || <span class="s">'Something went wrong.'</span>);
-}
+  for await (const event of stream) {
+    if (event.type === "response.created") res.setHeader("X-Response-Id", event.response.id);
+    if (event.type === "response.output_text.delta") res.write(event.delta);
+  }
+  res.end();
+});
+```
 
-<span class="k">function</span> <span class="f">appendMessage</span>(<span class="v">sender</span>, <span class="v">text</span>) {
-  <span class="k">const</span> <span class="v">window_</span> = <span class="v">document</span>.<span class="f">getElementById</span>(<span class="s">'chat-window'</span>);
-  <span class="v">window_</span>.<span class="v">innerHTML</span> += <span class="s">`&lt;p&gt;&lt;strong&gt;${sender}:&lt;/strong&gt; ${text}&lt;/p&gt;`</span>;
-}
-&lt;/script&gt;</pre>
-</div>
-<p class="bai-code-caption">A minimal chat UI: no framework required, just fetch() talking to your own backend</p>
-<h2 id="step-4-adding-conversation-memory">Step 4: Adding Conversation Memory</h2>
-<p>According to <a href="https://cloudinary.com/blog/quick-answers-better-experience-chatbot-openai-nodejs-react" target="_blank" rel="noopener">Cloudinary's guide to building a developer chatbot with OpenAI</a>, the model itself has no memory between separate API calls, so the full conversation array must be resent every time.</p>
-<p>The basic version above forgets everything after each message. Passing the full conversation history back to the API gives the AI chatbot actual memory.</p>
+On the page, read the body with `res.body.getReader()`, append each chunk to the bot message, and save the `X-Response-Id` header as the new `previousId`. If you are deciding how to make requests from the browser in the first place, our comparison of [Fetch API vs Axios](/fetch-api-vs-axios/) walks through the differences.
 
-<div class="bai-code-box">
-<pre><span class="c">// Track conversation on the frontend</span>
-<span class="k">let</span> <span class="v">conversationHistory</span> = [
-  { <span class="v">role</span>: <span class="s">'system'</span>, <span class="v">content</span>: <span class="s">'You are a helpful, concise assistant.'</span> }
-];
+The streaming guide also warns that partial output is harder to moderate, so if your chatbot is public and open ended, weigh speed against review.
 
-<span class="c">// Inside sendMessage(), before the fetch call:</span>
-<span class="v">conversationHistory</span>.<span class="f">push</span>({ <span class="v">role</span>: <span class="s">'user'</span>, <span class="v">content</span>: <span class="v">message</span> });
+## Choose the right OpenAI model and estimate the cost
 
-<span class="c">// Send the full history instead of a single message</span>
-<span class="v">body</span>: <span class="f">JSON.stringify</span>({ <span class="v">messages</span>: <span class="v">conversationHistory</span> })
+For most chatbots the model choice is a cost decision. All prices below come from the [OpenAI API pricing page](https://developers.openai.com/api/docs/pricing) (standard tier, short context of up to 272K input tokens) in December 2026.
 
-<span class="c">// After getting a reply, add it to history too</span>
-<span class="v">conversationHistory</span>.<span class="f">push</span>({ <span class="v">role</span>: <span class="s">'assistant'</span>, <span class="v">content</span>: <span class="v">data</span>.<span class="v">reply</span> });</pre>
-</div>
-<p class="bai-code-caption">Update the backend's messages field to accept req.body.messages instead of a single string</p>
+![Price per million input and output tokens for six OpenAI models used in AI chatbots, from gpt-6-luna to gpt-6.2-astra](/images/infographics/ig-build-ai-chatbot-openai-api-2.webp)
 
-<h2 id="cost-estimator-for-your-ai-chatbot">Cost Estimator for Your AI Chatbot</h2>
-<p>According to <a href="https://publicapis.io/blog/how-to-use-chatgpt-api" target="_blank" rel="noopener">a complete 2026 tutorial on using the ChatGPT API</a>, gpt-4o-mini pricing sits at $0.15 per million input tokens and $0.60 per million output tokens, making it dramatically cheaper than larger models for most AI chatbot use cases.</p>
-<p>Estimate your monthly OpenAI API cost based on expected conversation volume.</p>
+| Model | Input per 1M tokens | Cached input | Output per 1M tokens | Good chatbot use |
+|---|---|---|---|---|
+| `gpt-6-luna` | $0.10 | $0.01 | $0.50 | FAQ, support and lead capture bots |
+| `gpt-4o-mini` | $0.15 | $0.075 | $0.60 | Existing older bots |
+| `gpt-5.4-mini` | $0.75 | $0.075 | $4.50 | Older mid range option |
+| `gpt-6.1-terra` | $1.00 | $0.05 | $5.00 | Image questions, natural writing |
+| `gpt-6.2-sol` | $2.00 | $0.10 | $10.00 | Product advice, multi step questions |
+| `gpt-6.2-astra` | $8.00 | $0.40 | $40.00 | Hard reasoning and coding help |
 
-<div class="bai-calc">
-<div class="bai-calc-header">
-<h3>AI Chatbot Cost Estimator</h3>
-<p>Based on gpt-4o-mini pricing: $0.15 per 1M input tokens, $0.60 per 1M output tokens</p>
-</div>
-<div class="bai-calc-body">
+Notice that `gpt-6-luna` is now cheaper than `gpt-4o-mini`, the model most 2024 and 2025 tutorials recommended as the budget pick. The models page lists a 1.05M token context window and up to 128K output tokens for both Luna and Sol, far more than any chat needs.
 
-<div class="bai-calc-row">
-<label>Conversations per Month</label>
-<input type="number" id="baiConvos" value="5000">
-</div>
-<div class="bai-calc-row">
-<label>Avg. Messages per Conversation</label>
-<input type="number" id="baiMessages" value="4">
-</div>
-<div class="bai-calc-row">
-<label>Avg. Tokens per Message</label>
-<input type="number" id="baiTokens" value="150">
-</div>
+### A worked cost example
 
-<div class="bai-calc-result">
-<div class="bai-calc-result-num" id="baiCost">$0.00 / month</div>
-<p id="baiCostDetail">Enter your numbers above to estimate monthly cost.</p>
-</div>
+Say a small online shop expects 10,000 chats a month, with 6 messages from the visitor per chat. Because earlier turns are billed again on every turn, assume an average of 1,500 input tokens (instructions plus history) and 200 output tokens per turn. That is 60,000 turns a month.
 
-</div>
-</div>
+| Model | Cost per turn | Monthly cost for 60,000 turns |
+|---|---|---|
+| `gpt-6-luna` | $0.00025 | about $15 |
+| `gpt-4o-mini` | $0.000345 | about $21 |
+| `gpt-6.2-sol` | $0.005 | about $300 |
+| `gpt-6.2-astra` | $0.020 | about $1,200 |
 
-<script>
-function baiEstimate(){
-  var convos = parseFloat(document.getElementById('baiConvos').value) || 0;
-  var msgs = parseFloat(document.getElementById('baiMessages').value) || 0;
-  var tokens = parseFloat(document.getElementById('baiTokens').value) || 0;
-  var totalTokens = convos * msgs * tokens;
-  var inputCost = (totalTokens * 0.6 / 1000000) * 0.15;
-  var outputCost = (totalTokens * 0.4 / 1000000) * 0.60;
-  var total = inputCost + outputCost;
-  document.getElementById('baiCost').innerText = '$' + total.toFixed(2) + ' / month';
-  document.getElementById('baiCostDetail').innerText = 'Based on ' + Math.round(totalTokens).toLocaleString() + ' total tokens across all conversations.';
-}
-document.getElementById('baiConvos').addEventListener('input', baiEstimate);
-document.getElementById('baiMessages').addEventListener('input', baiEstimate);
-document.getElementById('baiTokens').addEventListener('input', baiEstimate);
-baiEstimate();
-</script>
-<h2 id="key-parameters-that-shape-your-ai-chatbot-s-behavior">Key Parameters That Shape Your AI Chatbot's Behavior</h2>
-<p>According to <a href="https://www.kartikkalia.in/blog/openai-chat-completion-api-tutorial/" target="_blank" rel="noopener">a complete guide to the OpenAI Chat Completion API</a>, understanding these four parameters covers most of what shapes an AI chatbot's actual behavior.</p>
-<div class="bai-table-wrap">
-<table class="bai-table">
-<thead>
-<tr><th>Parameter</th><th>What It Controls</th></tr>
-</thead>
-<tbody>
-<tr><td><code>system</code> role message</td><td>Sets the AI chatbot's personality, tone, and behavior rules</td></tr>
-<tr><td><code>temperature</code></td><td>0 for focused, predictable answers; up to 1+ for more creative variation</td></tr>
-<tr><td><code>max_tokens</code></td><td>Caps response length, directly controlling cost per reply</td></tr>
-<tr><td><code>model</code></td><td>gpt-4o-mini for cost-efficiency; larger models for more complex reasoning</td></tr>
-</tbody>
-</table>
-</div>
+These are our own estimates from the listed prices, before any cache discount. Real bills move with reply length and with reasoning tokens, which count as output. So start on Luna, measure answer quality on your real questions, and only move up if it fails.
 
-<h2 id="deploying-your-ai-chatbot">Deploying Your AI Chatbot</h2>
-<div class="bai-steps">
-<div class="bai-step">
-<div class="bai-step-num">1</div>
-<div>
-<h3>Choose a Hosting Platform</h3>
-<p>According to <a href="https://dev.to/djamware_tutorial_eba1a61/build-an-ai-chatbot-with-openai-api-and-nodejs-complete-guide-4l2h" target="_blank" rel="noopener">DEV Community's complete guide to building an AI chatbot</a>, platforms supporting Node.js directly work well for small to medium chatbot deployments without added infrastructure complexity.</p>
-</div>
-</div>
-<div class="bai-step">
-<div class="bai-step-num">2</div>
-<div>
-<h3>Set Environment Variables on the Host</h3>
-<p>Add your OPENAI_API_KEY as an environment variable in your hosting platform's dashboard, never committed to your code repository.</p>
-</div>
-</div>
-<div class="bai-step">
-<div class="bai-step-num">3</div>
-<div>
-<h3>Add Rate Limiting Before Going Live</h3>
-<p>According to <a href="https://www.freecodecamp.org/news/how-to-build-a-chatbot-with-openai-chatgpt-nodejs-and-react" target="_blank" rel="noopener">freeCodeCamp's guide to building a chatbot with OpenAI, Node.js, and React</a>, without limits, a single visitor sending rapid requests can generate unexpected costs. Basic rate limiting middleware protects against this before real traffic arrives.</p>
-</div>
-</div>
-</div>
+## Make your AI chatbot safe before it goes live
 
-<h2 id="faqs-on-building-an-ai-chatbot-with-openai-api">FAQs on Building an AI Chatbot With OpenAI API</h2>
+Anyone who finds a public chatbot can run up your OpenAI bill. These settings come mostly from OpenAI's [safety best practices](https://developers.openai.com/api/docs/guides/safety-best-practices).
 
-<div class="bai-faq-item">
-<div class="bai-faq-q">Do I need to know machine learning to build an AI chatbot?</div>
-<div class="bai-faq-a">No. The OpenAI API provides a pre-trained model through a simple API call. Building an AI chatbot this way requires standard web development skills, not machine learning expertise.</div>
-</div>
-<div class="bai-faq-item">
-<div class="bai-faq-q">Why do I need a backend server instead of calling OpenAI directly from the browser?</div>
-<div class="bai-faq-a">Calling the API directly from frontend JavaScript exposes your API key in the page's source code, where anyone could copy and misuse it. A backend keeps the key hidden and never sent to the browser.</div>
-</div>
-<div class="bai-faq-item">
-<div class="bai-faq-q">Which OpenAI model should I use for a basic AI chatbot?</div>
-<div class="bai-faq-a">gpt-4o-mini offers strong performance at a fraction of the cost of larger models, making it the practical default for most chatbot use cases unless complex reasoning is specifically required.</div>
-</div>
-<div class="bai-faq-item">
-<div class="bai-faq-q">How do I give my AI chatbot memory of the conversation?</div>
-<div class="bai-faq-a">Pass the full conversation history, not just the latest message, back to the API on every request. The model has no memory of its own between separate API calls.</div>
-</div>
-<div class="bai-faq-item">
-<div class="bai-faq-q">How much does running an AI chatbot actually cost?</div>
-<div class="bai-faq-a">It depends entirely on volume and message length. Using gpt-4o-mini, costs stay low for moderate traffic, roughly cents to a few dollars per thousand typical conversations, though costs scale with usage.</div>
-</div>
-<div class="bai-faq-item">
-<div class="bai-faq-q">Can this same approach work with other AI providers?</div>
-<div class="bai-faq-a">Yes. The same backend-proxy pattern applies to Anthropic's Claude API or other providers, generally requiring only changes to the SDK import and the specific API call syntax.</div>
-</div>
+Keep the key on the server. It lives only in server environment variables, never in front end JavaScript, a public repo or a mobile app bundle. If it leaks, revoke it in the dashboard and create a new one.
 
-<div class="bai-related-box">
-<h3>Related Articles</h3>
-<ul>
-<li><a href="/what-is-an-ai-agent/" target="_blank" rel="noopener">What Is an AI Agent? A Guide for Marketers in 2026</a></li>
-<li><a href="/how-claude-ai-selects-trusted-sources/" target="_blank" rel="noopener">How Claude AI Selects Trusted Sources</a></li>
-<li><a href="/how-chatgpt-chooses-websites-for-answers/" target="_blank" rel="noopener">How ChatGPT Chooses Websites for Its Answers</a></li>
-<li><a href="/build-xml-sitemap-generator-php/" target="_blank" rel="noopener">Build Your Own XML Sitemap Generator in PHP</a></li>
-</ul>
-</div>
+Limit each visitor. OpenAI's rate limits are defined at the organization and project level, not per user. Without your own limit, one visitor hammering `/chat` can use up the quota for everyone. The `express-rate-limit` middleware in Step 2 is the minimum.
 
-<div class="bai-learn">
-<h3>&gt; what_we_learn_today.log</h3>
-<div class="bai-learn-line"><span class="ok">[OK]</span><p>An AI chatbot needs two parts: a backend calling OpenAI, and a frontend chat UI</p></div>
-<div class="bai-learn-line"><span class="ok">[OK]</span><p>Never expose your API key in frontend JavaScript, ever</p></div>
-<div class="bai-learn-line"><span class="ok">[OK]</span><p>The system role message sets the chatbot's personality and behavior rules</p></div>
-<div class="bai-learn-line"><span class="ok">[OK]</span><p>Conversation memory requires sending the full message history each request</p></div>
-<div class="bai-learn-line"><span class="ok">[OK]</span><p>gpt-4o-mini balances cost and capability for most chatbot use cases</p></div>
-<div class="bai-learn-line"><span class="ok">[OK]</span><p>Add rate limiting before deploying publicly to control unexpected costs</p></div>
-</div>
+Cap input and output. The safety guide says limiting how much text a user can input helps avoid prompt injection, and limiting output tokens reduces the chance of misuse. That is exactly what the 1,000 character check and `max_output_tokens: 400` do.
 
-</div>
+Send a safety identifier. OpenAI recommends a `safety_identifier` string that uniquely identifies each user. Hash the email or username so no personal data is sent, or use a session ID for visitors who are not logged in.
+
+```js
+import { createHash } from "node:crypto";
+const safetyId = createHash("sha256").update(req.sessionID || req.ip).digest("hex");
+// then add to responses.create: safety_identifier: safetyId
+```
+
+Moderate and test. OpenAI's Moderation API is free to use and can screen inputs or outputs. The safety guide also recommends red teaming your bot with inputs designed to break it, and having a human review outputs wherever possible.
+
+Handle errors. The rate limits guide says each official SDK automatically retries eligible 429 and 503 responses. For your own retries, use exponential backoff with random jitter and respect the `Retry-After` header.
+
+## Deploy the chatbot
+
+Any host that runs Node.js works: a VPS, a platform that deploys from GitHub, or a serverless function if you turn the Express route into a handler. The steps are the same on each.
+
+1. Push the code to a private repository with `.env` listed in `.gitignore`.
+2. Add `OPENAI_API_KEY` as an environment variable in the host's dashboard.
+3. Serve the site over HTTPS and point your domain at it.
+4. Set a monthly budget and usage alerts in the OpenAI dashboard.
+5. Pin the model in code. OpenAI's text generation guide recommends pinning production apps to specific model snapshots and running evals when you upgrade, because behaviour can change between versions.
+6. Log errors, not conversations, unless your privacy policy says you store chats.
+
+To put the bot on an existing website, load the chat page in a small fixed position panel or an iframe, and keep the server on the same domain so you do not need CORS at all.
+
+## Launch checklist for your AI chatbot
+
+Run through this list before you share the link:
+
+- [ ] API key only on the server, `.env` in `.gitignore`
+- [ ] Responses API with a current model such as `gpt-6-luna`
+- [ ] Clear `instructions`: role, tone, length, topics allowed, what to do when unsure
+- [ ] Memory tested over at least 3 related questions
+- [ ] Input limited to about 1,000 characters on the page and on the server
+- [ ] `max_output_tokens` set
+- [ ] Per IP rate limit on `/chat`
+- [ ] Hashed `safety_identifier` sent with each request
+- [ ] Replies shown with `textContent`, not `innerHTML`
+- [ ] Friendly error message when OpenAI is busy
+- [ ] Monthly budget alert set in the OpenAI dashboard
+- [ ] 20 real customer questions tested, including a few designed to trick the bot
+
+Good instructions often matter more for answer quality than a bigger model. Our [prompt engineering guide](/prompt-engineering-marketing-professionals/) covers how to write a role, rules and examples that keep a bot on topic.
+
+## Common mistakes when building an OpenAI chatbot
+
+- Calling OpenAI from the browser. Anyone can open developer tools and copy the key. Even tutorials that do this say it is only for local testing.
+- Copying a 2023 tutorial. `openai.ChatCompletion.create`, `Configuration` and `OpenAIApi` belong to old SDK versions, and Assistants API code no longer runs at all.
+- Forgetting that history costs money. Every earlier turn is billed again as input, so long chats get more expensive per message.
+- Using `innerHTML` for replies. A reply can contain HTML or a script tag. Write text, not markup.
+- No output cap. Without `max_output_tokens`, one odd question can produce a very long, very expensive answer.
+- Picking the flagship by default. For FAQ style bots, Astra costs 80 times more per input token than Luna for answers your visitors will not notice.
+- No plan for "I don't know". Tell the bot what to say when it is unsure, or it may guess.
+
+The same server pattern works for other AI features too. Our [AI image generator with Node.js](/ai-image-generator-using-api/) tutorial uses the same backend proxy idea for images.
+
+## FAQ about building an AI chatbot with the OpenAI API
+
+### Can I build my own chatbot with the ChatGPT API?
+
+Yes. "ChatGPT API" is the everyday name people use for the OpenAI API, and this guide is exactly that build: your own chat page and your own instructions, with OpenAI's models answering behind it. You pay per token on the API platform.
+
+### Is the OpenAI API free to use?
+
+Not in general. You pay per million tokens at the rates on OpenAI's pricing page. The usage tiers table lists a Free tier with a $100 monthly usage limit in allowed geographies, and paid tiers start after $5 in credit purchases.
+
+### Should I use the Responses API or Chat Completions?
+
+Use Responses for anything new. OpenAI recommends it for all new projects and says it gave a 40% to 80% improvement in cache utilization compared with Chat Completions in internal tests. Chat Completions is still supported, so existing bots can move one flow at a time.
+
+### Which OpenAI model is best for a chatbot?
+
+For most support, FAQ and lead capture bots, `gpt-6-luna`, which OpenAI describes as its most efficient model for high volume tasks. Use `gpt-6.2-sol` when questions need more reasoning, and keep `gpt-6.2-astra` for hard technical help.
+
+### How do I make my chatbot remember the conversation?
+
+Pass the previous `response.id` as `previous_response_id`, create a conversation with the Conversations API, or resend the history yourself. The model has no memory between requests without one of these.
+
+### How much does it cost to run an AI chatbot with the OpenAI API?
+
+It depends on traffic and message length. In our example, 60,000 chat turns a month cost about $15 on `gpt-6-luna` and about $300 on `gpt-6.2-sol`. Set `max_output_tokens` and a budget alert to keep costs predictable.
+
+### Do I need to know Python or machine learning?
+
+No. The model is already trained, so you only need basic web skills. This guide uses JavaScript and Node.js; OpenAI also has official SDKs for Python and other languages, and the server pattern is the same for any AI provider.

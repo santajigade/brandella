@@ -1,410 +1,290 @@
 ---
-title: "Search Console Performance Report: 5 Essential Metrics"
+title: "Search Console Performance Report: How to Read and Use It"
 slug: "search-console-performance-report"
 date: "2026-10-01T05:15:52"
-updated: "2026-10-01T05:16:13"
+updated: "2026-12-07T08:49:00+05:30"
 author: "santajigade"
 categories: ["google-search-console"]
 primaryCategory: "google-search-console"
-description: "A search console performance report turns a spreadsheet of queries into a clear action list. See the 5 metrics that actually tell you what to fix."
+tags: ["Google Search Console", "Performance report", "CTR", "average position", "SEO reporting"]
+description: "Search Console performance report guide: what clicks, impressions, CTR and position mean, how to filter and export the data, and how to find quick wins."
 focusKeyword: "search console performance report"
 takeaways:
-  - "The Performance report is built on four metrics: clicks, impressions, click through rate and average position, which only tell the full story together."
-  - "The quickest wins are queries with an average position between four and fifteen, since Google already trusts the page but it has not reached the top three."
-  - "Ignore queries with fewer than fifty impressions across a ninety day window, because smaller samples are too noisy to act on with confidence."
-  - "Ahrefs found position one click through rate fell by roughly 34.5 percent when an AI Overview appeared, so lower CTR does not always mean weaker content."
-  - "Search Console keeps only sixteen months of data with a lag of about two to three days, so export your data monthly to keep a longer archive."
+  - "The Performance report shows clicks, impressions, CTR and average position for Google Search, split by query, page, country, device, search appearance and date."
+  - "Average position is the topmost spot your link held for each query, averaged, so one number can hide a first place and a twentieth place."
+  - "The quickest wins are queries at average position 4 to 15 with real impressions, because Google already shows the page but it misses the top three."
+  - "The web interface shows and exports up to 1,000 rows and keeps 16 months of data, so export monthly or set up the bulk export to BigQuery."
+  - "AI Overviews and AI Mode now have their own Generative AI performance report with clicks, impressions and CTR, which helps explain falling CTR."
 image: "/wp-content/uploads/2026/10/search-console-performance-report.webp"
 imageAlt: "search console performance report"
-words: 2168
+words: 3087
 views: 17
-format: "html"
+kind: "guide"
+format: "md"
 ---
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<style>
-@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap');
 
-#bx-article, #bx-article * { box-sizing: border-box; }
-#bx-article {
-  --bx-disp: 'Open Sans', sans-serif;
-  --bx-body: 'Open Sans', sans-serif;
-  --bx-green: #5DB92E;
-  --bx-green-deep: #4a9e24;
-  --bx-charcoal: #2b2b2b;
-  --bx-charcoal-soft: #4a4a4a;
-  --bx-dark: #20272C;
-  font-family: var(--bx-body);
-  font-weight: 400;
-  font-size: 17px;
-  line-height: 1.75;
-  color: var(--bx-charcoal);
-  max-width: 860px;
-  margin: 0 auto;
-  padding: 10px 18px 40px;
-}
-#bx-article a { color: var(--bx-green-deep); text-decoration: none; font-weight: 600; }
-#bx-article a:hover { color: var(--bx-charcoal); }
-#bx-article p { font-size: 17px; margin: 0 0 16px; }
-#bx-article img, #bx-article svg { max-width: 100%; height: auto; }
+The Search Console performance report shows how your site does in Google Search: how many people saw your pages (impressions), how many clicked (clicks), the share who clicked (CTR) and where you ranked on average (position). You can split those numbers by query, page, country, device, search appearance and date, and filter or compare any of them.
 
-.bx-pills { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 20px; }
-.bx-pill {
-  font-family: var(--bx-disp); font-size: 13px; font-weight: 700;
-  color: var(--bx-green-deep); background: #eef8e6; border: 1px solid var(--bx-green);
-  padding: 5px 14px; border-radius: 30px; letter-spacing: .3px;
-}
+Below we go through each part of the report, then turn it into a short list of pages to fix. The facts come from Google's own Search Console Help pages, checked in December 2026, plus two large click through rate studies.
 
-.bx-lede {
-  font-style: italic; font-size: 17px; color: var(--bx-charcoal-soft);
-  border-left: 4px solid var(--bx-green); padding: 6px 20px; margin: 0 0 28px;
-}
+If your property is not set up yet, start with our guide to [Search Console setup and AI powered configuration](/google-search-console-ai-powered-configuration/), then come back here.
 
-.bx-section-head { margin: 46px 0 18px; }
-.bx-num {
-  font-family: var(--bx-disp); font-weight: 800; font-size: 15px; color: var(--bx-green-deep);
-  letter-spacing: 2px; display: block; margin-bottom: 4px;
-}
-#bx-article h2.bx-h2 {
-  font-family: var(--bx-disp); font-weight: 700; font-size: 25px; color: var(--bx-charcoal);
-  margin: 0 0 10px; line-height: 1.35;
-}
-.bx-rule { width: 64px; height: 4px; background: var(--bx-green); border-radius: 2px; }
+![Search Console performance report numbers to know: 4 metrics, 6 table tabs, 1,000 rows in the interface and 16 months of history](/images/infographics/ig-search-console-performance-report-1.webp)
 
-h3.bx-h3 { font-family: var(--bx-disp); font-weight: 700; font-size: 20px; color: var(--bx-charcoal); margin: 26px 0 12px; }
+## What the Search Console performance report shows
 
-.bx-code-wrap { margin: 18px 0 26px; border-radius: 10px; overflow: hidden; background: #1e1e2e; box-shadow: 0 2px 10px rgba(0,0,0,.15); }
-.bx-code-title {
-  background: #171724; color: #a9adc1; font-family: 'Courier New', monospace; font-size: 13px;
-  padding: 10px 16px; border-bottom: 1px solid #2f2f45; letter-spacing: .3px;
-}
-.bx-code-wrap pre { margin: 0; padding: 18px 20px; overflow-x: auto; }
-.bx-code-wrap code { font-family: 'Courier New', Consolas, monospace; font-size: 16px; line-height: 1.65; color: #e4e4f0; white-space: pre; }
-.tok-kw { color: #c792ea; }
-.tok-fn { color: #82aaff; }
-.tok-str { color: #f5d76e; }
-.tok-val { color: #f78c50; }
-.tok-cm  { color: #7c7f93; font-style: italic; }
-.tok-sel { color: #9ece6a; }
-.tok-prop{ color: #7fdbca; }
+Google's [Performance report help page](https://support.google.com/webmasters/answer/7576553) says the report shows how your search traffic changes over time, where it comes from, which queries bring people in and which pages have the highest and lowest click through rate. It opens on the last three months of click and impression data for your site.
 
-.bx-shot { margin: 18px 0 28px; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 10px rgba(0,0,0,.15); }
-.bx-shot img { display: block; width: 100%; }
-.bx-shot-caption { font-size: 14px; color: var(--bx-charcoal-soft); text-align: center; margin: 8px 0 0; font-style: italic; }
+The screen has two parts. The chart at the top shows your totals over time. The table below breaks those totals down by one dimension at a time, and both respond to the filters you set at the top.
 
-.bx-tip { background: #eef8e6; border-left: 4px solid var(--bx-green); border-radius: 8px; padding: 16px 20px; margin: 20px 0 26px; }
-.bx-tip-label {
-  display: flex; align-items: center; gap: 8px; font-family: var(--bx-disp); font-weight: 800;
-  font-size: 14px; letter-spacing: 1.2px; color: var(--bx-green-deep); text-transform: uppercase; margin: 0 0 6px;
-}
-.bx-tip-label::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--bx-green); display: inline-block; }
-.bx-tip p { margin: 0; font-size: 17px; color: var(--bx-charcoal); }
+The data comes from Google's own records of searches, not from a third party estimate, so it is the best place to start any SEO review.
 
-.bx-fact { background: #eef8e6; border: 1px solid #d9edcd; border-radius: 10px; padding: 16px 20px 16px 60px; margin: 20px 0 26px; position: relative; }
-.bx-fact::before {
-  content: "?"; position: absolute; left: 16px; top: 18px; width: 28px; height: 28px; border-radius: 50%;
-  background: var(--bx-charcoal); color: var(--bx-green); font-family: var(--bx-disp); font-weight: 800; font-size: 15px;
-  display: flex; align-items: center; justify-content: center;
-}
-.bx-fact-label {
-  display: block; font-family: var(--bx-disp); font-weight: 800; font-size: 14px;
-  letter-spacing: 1.2px; color: var(--bx-charcoal-soft); text-transform: uppercase; margin: 0 0 4px;
-}
-.bx-fact p { margin: 0; font-size: 17px; color: var(--bx-charcoal); }
+### Search types you can choose
 
-.bx-table-wrap { overflow-x: auto; margin: 20px 0 30px; border-radius: 10px; }
-table.bx-table { width: 100%; border-collapse: collapse; font-size: 17px; min-width: 620px; }
-table.bx-table thead tr { background: #2b2b2b !important; }
-table.bx-table thead th { background: #2b2b2b !important; color: #ffffff !important; font-family: var(--bx-disp); font-weight: 700; text-align: left; padding: 13px 14px; font-size: 17px; }
-table.bx-table tbody td { padding: 12px 14px; font-size: 17px; border-bottom: 1px solid #e7f2dd; }
-table.bx-table tbody tr:nth-child(odd) { background: #f4faef; }
-table.bx-table tbody tr:nth-child(even) { background: #ffffff; }
+The Search type filter is always on, and it decides which part of Google you are looking at. Google lists five options:
 
-.bx-checklist { list-style: none; margin: 18px 0 28px; padding: 0; display: grid; gap: 12px; }
-.bx-checklist li {
-  background: #fff; border: 1px solid #e9e9e9; border-left: 4px solid var(--bx-green);
-  border-radius: 8px; padding: 14px 16px 14px 44px; position: relative; font-size: 17px;
-}
-.bx-checklist li::before {
-  content: "✓"; position: absolute; left: 14px; top: 13px; color: var(--bx-green-deep); font-weight: 800; font-size: 17px;
-}
-.bx-checklist b { color: var(--bx-charcoal); }
+| Search type | What it covers |
+|---|---|
+| Web: text-based | Queries typed into the normal search bar |
+| Web: multimodal | Image based searches such as Google Lens, Circle to Search, uploaded images and Chrome image search |
+| Image | The Google Images tab |
+| Video | The Google Videos tab |
+| News | The News tab and the news view in Search results |
 
-.bx-faq { margin: 20px 0 30px; display: grid; gap: 12px; }
-.bx-faq-item {
-  border: 1px solid #e6efe0; border-radius: 12px; background: #fff;
-  transition: border-color .2s ease, box-shadow .2s ease;
-}
-.bx-faq-item.open { border-color: var(--bx-green); box-shadow: 0 2px 12px rgba(93,185,46,.1); }
-.bx-faq-q {
-  width: 100%; text-align: left; background: none; border: none; cursor: pointer;
-  display: flex; align-items: center; gap: 14px;
-  font-family: var(--bx-disp); font-weight: 700; font-size: 17px; color: var(--bx-charcoal);
-  padding: 16px 44px 16px 16px; position: relative;
-}
-.bx-faq-num {
-  flex-shrink: 0; width: 30px; height: 30px; border-radius: 50%; background: var(--bx-green);
-  color: #fff; font-family: var(--bx-disp); font-weight: 800; font-size: 13px;
-  display: flex; align-items: center; justify-content: center;
-}
-.bx-faq-q::after {
-  content: "+"; position: absolute; right: 16px; top: 50%; transform: translateY(-50%);
-  color: var(--bx-green-deep); font-size: 22px; font-weight: 400; transition: transform .25s ease;
-}
-.bx-faq-item.open .bx-faq-q::after { transform: translateY(-50%) rotate(45deg); }
-.bx-faq-a { max-height: 0; overflow: hidden; transition: max-height .3s ease; }
-.bx-faq-a p {
-  margin: 0 16px 16px 60px; padding: 2px 0 2px 16px; font-size: 17px; color: var(--bx-charcoal-soft);
-  border-left: 3px solid #d9edcd;
-}
+Discover and Google News have separate reports. Google's common tasks help page says you cannot combine Search, News and Discover in the browser, so export each one if you want to compare them.
 
-.bx-related { margin: 34px 0; }
-.bx-related h3 {
-  font-family: var(--bx-disp); font-size: 19px; color: var(--bx-charcoal); margin: 0 0 16px;
-  display: flex; align-items: center; gap: 10px;
-}
-.bx-related h3::before {
-  content: ""; width: 22px; height: 4px; background: var(--bx-green); border-radius: 2px; display: inline-block;
-}
-.bx-related-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-.bx-related-card {
-  display: flex; align-items: center; gap: 12px; background: #fff;
-  border: 1px solid #e6efe0; border-left: 4px solid var(--bx-green); border-radius: 10px;
-  padding: 15px 16px; transition: box-shadow .2s ease, border-color .2s ease;
-}
-.bx-related-card:hover { border-color: var(--bx-green); box-shadow: 0 2px 12px rgba(93,185,46,.12); }
-.bx-related-title { font-family: var(--bx-disp); font-weight: 700; font-size: 15px; color: var(--bx-charcoal); line-height: 1.4; }
-.bx-related-arrow { margin-left: auto; color: var(--bx-green-deep); font-size: 18px; flex-shrink: 0; }
-@media (max-width: 640px) { .bx-related-grid { grid-template-columns: 1fr; } }
+### Date ranges and the 24 hour view
 
-.bx-learn { margin: 34px 0 8px; }
-.bx-learn h2 { font-family: var(--bx-disp); font-size: 22px; color: var(--bx-charcoal); margin-bottom: 14px; }
-.bx-learn-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-.bx-learn-card {
-  border: 1px solid #e3efdc; border-radius: 10px; padding: 12px 14px 12px 18px; background: #fbfefa;
-  display: flex; gap: 10px; align-items: flex-start; position: relative; overflow: hidden;
-}
-.bx-learn-card::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 4px; background: var(--bx-green); }
-.bx-learn-num {
-  flex-shrink: 0; width: 28px; height: 28px; border-radius: 50%; background: var(--bx-green);
-  color: #fff; font-family: var(--bx-disp); font-weight: 800; font-size: 13px;
-  display: flex; align-items: center; justify-content: center;
-}
-.bx-learn-card h4 { margin: 0 0 3px; font-family: var(--bx-disp); font-size: 15px; color: var(--bx-charcoal); }
-.bx-learn-card p { margin: 0; font-size: 15px; line-height: 1.5; color: var(--bx-charcoal-soft); }
-@media (max-width: 640px) { .bx-learn-grid { grid-template-columns: 1fr; } }
+The date filter is also always on. Besides the usual ranges, there is a 24 hour view that shows hourly points, including preliminary data that is still being collected.
 
-.bx-cta {
-  background: linear-gradient(120deg, var(--bx-green) 0%, var(--bx-green-deep) 100%);
-  border-radius: 14px; padding: 38px 32px; text-align: center; margin: 40px 0 20px; color: #fff;
-}
-.bx-cta h3 { font-family: var(--bx-disp); font-size: 24px; margin: 0 0 10px; color: #fff; }
-.bx-cta p { color: #eafbe0; margin: 0 0 22px; font-size: 17px; }
-.bx-cta-btns { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
-.bx-cta-btns a {
-  background: #fff; color: var(--bx-green-deep) !important; font-family: var(--bx-disp); font-weight: 700;
-  padding: 12px 26px; border-radius: 30px; font-size: 15px;
-}
-.bx-cta-btns a.bx-cta-outline { background: transparent; color: #fff !important; border: 2px solid #fff; }
+You can group the chart by day, week or month. Weekly and monthly views smooth out the normal up and down between weekdays and weekends, which makes real trends easier to see.
 
-.bx-ad { text-align: center; margin: 34px 0; padding: 18px 0; border-top: 1px dashed #cfcfcf; border-bottom: 1px dashed #cfcfcf; }
-</style>
+## How to open the report in 5 steps
 
-<div id="bx-article">
+1. Sign in to Google Search Console and pick your property.
+2. Click **Performance** in the left menu, then **Search results**.
+3. Above the chart, click the four metric boxes (Total clicks, Total impressions, Average CTR, Average position) so all four show.
+4. Set the date range. Use the last 28 days for weekly checks and 3 to 6 months when you look for patterns.
+5. Choose a table tab (Queries, Pages, Countries, Devices, Search appearance or Dates) and click any column heading to sort.
 
-<div class="bx-pills">
-  <span class="bx-pill">SEO</span>
-  <span class="bx-pill">Google Search Console</span>
-</div>
+Clicking a row in the table adds it as a filter. So clicking a query and then opening the Pages tab shows which of your pages appear for that query.
 
-<p>Hey! If you have ever stared at a spreadsheet of queries in Search Console and thought "okay, now what do I actually do with this," this one is for you. We are going to turn that raw table into a short list of pages you can fix this week.</p>
+## The four metrics in the Search Console performance report
 
-<p class="bx-lede"><em>Picture this: a page you wrote months ago is sitting on page two of Google, quietly collecting thousands of impressions and almost no clicks. You would never notice it by scrolling your own site. But a Search Console Performance Report would show it to you in about thirty seconds, if you know where to look.</em></p>
+Every number in the report comes down to four metrics. Google defines each one on its [impressions, position and clicks help page](https://support.google.com/webmasters/answer/7042828?hl%3Den).
 
-<div class="bx-section-head">
-  <span class="bx-num">01</span>
-  <h2 class="bx-h2" id="what-a-search-console-performance-report-actually-shows-you">What a Search Console Performance Report Actually Shows You</h2>
-  <div class="bx-rule"></div>
-</div>
+| Metric | Google's meaning | What to watch for |
+|---|---|---|
+| Clicks | A click that takes the user out of Google Search, Discover or News to your site | Clicks that stay flat while impressions rise |
+| Impressions | A user saw, or could have seen, a link to your site | High impressions with very few clicks |
+| CTR | Clicks divided by impressions | A rate far below others at the same position |
+| Average position | Your topmost position for each query, averaged across queries | Pages sitting just below the top three |
 
-<p>Open Search Console and click Performance in the left sidebar, and you land on the Search results view. This is the only place Google hands you real data about how people found your site in organic search, straight from its own logs rather than a third party estimate.</p>
+Clicks that keep the user inside Google, such as a query refinement, do not count. A plain visible URL under a blue link is not counted as an impression, because only real links count.
 
-<p>The Search Console Performance Report is built around one table and one chart, both of which respond live to whatever filters and date range you set at the top of the page. Every row in that table represents either a query, a page, a country, a device, or a search appearance type, depending on which tab you have selected.</p>
+### When an impression counts
 
-<p>Before you dig into the technique in this guide, it helps to have your property configured properly so the data you are reading is complete and accurate. Our <a href="/google-search-console-ai-powered-configuration/">guide to setting up Search Console</a> walks through verification and sitemap submission if you have not done that yet.</p>
+In general, an impression counts when your link is on the results page the user loaded, even if they never scroll down to it. There are exceptions:
 
-<div class="bx-tip">
-  <p class="bx-tip-label">Tip</p>
-  <p>Set your date range to the last twenty eight days for day to day monitoring, but switch to three or six months whenever you are hunting for quick wins. A short window hides patterns that only show up over time.</p>
-</div>
+- **Carousels:** the item must be scrolled into view inside the carousel.
+- **People also ask and FAQ style results:** the impression counts only when the user expands the section.
+- **Image search tab and infinite scroll:** the item must be scrolled into view.
+- **Discover:** one impression per result per session, even if the user scrolls back.
 
+That is how a page can collect thousands of impressions and almost no clicks. Being on page one but at the bottom still counts as seen.
 
-<div class="bx-section-head">
-  <span class="bx-num">02</span>
-  <h2 class="bx-h2" id="the-four-metrics-behind-every-number">The Four Metrics Behind Every Number</h2>
-  <div class="bx-rule"></div>
-</div>
+### How average position is calculated
 
-<p>Every row in the Performance report reduces down to four measurements, and Google defines them precisely rather than leaving them open to interpretation. Clicks are, in Google's own words, how often someone clicked a link from Google to your site. Impressions count how often a link to your site was seen in results, even if nobody scrolled far enough to notice it, according to <a href="https://support.google.com/webmasters/answer/7042828?hl=en">Search Console Help</a>.</p>
+Position is counted from top to bottom on the main side of the page, then top to bottom on the side panel. For each query, Google takes the topmost spot your link held, then averages those spots across all queries.
 
-<p>Click through rate is simply clicks divided by impressions, expressed as a percentage, and average position is where your link typically sat on the results page, counted from the top down. None of these four numbers tells the full story on its own, which is exactly why the Search Console Performance Report pairs them together in one view.</p>
+Google gives a simple example: a link at position 2 for one query and position 3 for another has an average position of 2.5. A whole AI Overview takes one position, and every link inside it gets that same position. Ads do not take a position.
 
-<table class="bx-table">
-  <thead><tr style="background:#2b2b2b !important;"><th style="background:#2b2b2b !important; color:#ffffff !important;">Metric</th><th style="background:#2b2b2b !important; color:#ffffff !important;">What It Measures</th><th style="background:#2b2b2b !important; color:#ffffff !important;">What To Watch For</th></tr></thead>
-  <tbody>
-    <tr><td>Clicks</td><td>Visits that started from a Google result</td><td>Flat clicks despite rising impressions</td></tr>
-    <tr><td>Impressions</td><td>Times your link appeared, even unscrolled</td><td>High volume with little traffic to show</td></tr>
-    <tr><td>Click through rate</td><td>Clicks as a share of impressions</td><td>A rate far below the average for that position</td></tr>
-    <tr><td>Position</td><td>Average rank across all matching queries</td><td>Pages hovering just below the first page</td></tr>
-  </tbody>
-</table>
+Position 11 does not always mean page two. Google notes it could be the top right spot in a knowledge panel on desktop, or the first result on the second page.
 
-<div class="bx-fact">
-  <span class="bx-fact-label">Did You Know</span>
-  <p>An analysis of roughly four million Google results found the top ranking page captures about 27.6 percent of all clicks for its query, and the top three results combine for over half of them, according to <a href="https://backlinko.com/google-ctr-stats">Backlinko</a>.</p>
-</div>
+### Property versus page totals
 
-<div class="bx-section-head">
-  <span class="bx-num">03</span>
-  <h2 class="bx-h2" id="why-a-good-position-does-not-always-mean-clicks">Why a Good Position Does Not Always Mean Clicks</h2>
-  <div class="bx-rule"></div>
-</div>
+The chart counts by property. If two of your pages show for the same search, that is one impression for your site, and the topmost position is the one reported.
 
-<p>It is tempting to treat position as the only metric that matters, but click through rate can swing wildly between two pages sitting at the same spot. A benchmark study cited by <a href="https://www.semrush.com/blog/google-search-console-keywords">Semrush</a> puts average click through rate near 39.8 percent at position one, dropping to 18.7 percent at position two and 10.2 percent at position three, and the same research notes that only about 0.63 percent of searchers ever click something on page two at all.</p>
+The table works differently. On the Queries, Countries, Devices and Dates tabs it also counts by property, but on the Pages and Search appearance tabs it counts by page. Google's About the data help page uses this example: three of your URLs appear for "fun pets for children" at positions 1, 2 and 3, and the user clicks all of them.
 
-<p>The landscape has also shifted recently because of AI generated summaries appearing above the organic results. Ahrefs analyzed three hundred thousand keywords and found position one click through rate fell by roughly 34.5 percent when an AI Overview appeared on the page, and a separate study of seven hundred thousand keywords by Amsive found informational queries without a brand name lost around 20 percent of their clicks, as reported by <a href="https://searchengineland.com/google-ai-overviews-hurt-click-through-rates-454428">Search Engine Land</a>.</p>
+| View | Impressions | CTR | Position |
+|---|---|---|---|
+| By property (chart, Queries tab) | 1 | 100% | 1 |
+| By page (Pages tab) | 1 for each URL | 33% for each URL | 2 on average |
 
-<p>That shift matters for how you read your own Search Console Performance Report. A page that used to convert impressions into clicks reliably at position three might now show a lower click through rate simply because an AI summary sits above it, not because your content got worse.</p>
+So totals in the chart and the table can differ, and that is normal. CTR and average position are usually higher when you look at property totals.
 
+## Dimensions: what each tab tells you
 
-<div class="bx-section-head">
-  <span class="bx-num">04</span>
-  <h2 class="bx-h2" id="the-position-four-to-fifteen-opportunity">The Position Four to Fifteen Opportunity</h2>
-  <div class="bx-rule"></div>
-</div>
+Each tab answers a different question. Google's dimensions help page adds a few details that trip people up.
 
-<p>Here is the actual quick win technique at the center of this guide. Open the Queries tab in your Search Console Performance Report, sort the table by impressions from highest to lowest, and scan for rows with an average position somewhere between four and fifteen. Those queries already rank, Google already trusts the page enough to show it often, but it has not quite broken into the top three where most of the clicks land.</p>
+| Tab | What it groups by | Detail to know |
+|---|---|---|
+| Queries | The search terms that led to your site | Rare queries are hidden to protect privacy; not available for multimodal search |
+| Pages | The final URL after redirects | Clicks on a duplicate URL count toward the canonical URL |
+| Countries | Country where the search was made | Country level only, no cities |
+| Devices | Desktop, tablet or mobile | Useful to spot mobile only problems |
+| Search appearance | Result type, such as rich results | Counts by page; you cannot filter by more than one at a time |
+| Dates | Day, week (Sunday to Saturday) or month | All dates use Pacific Time, except the 24 hour view |
 
-<p><a href="https://www.searchenginejournal.com/python-seo-striking-distance/423009/">Search Engine Journal</a> describes this group as striking distance keywords, originally defined as positions four through twenty, though the article notes the range is meant to be adjusted rather than treated as a fixed rule. A more recent playbook from <a href="https://www.gscwizard.com/learn/playbooks/striking-distance.html">GSC Wizard</a> narrows the practical sweet spot to positions five through fifteen, arguing that pushing a page from position fifteen to position three is a far easier lift than pushing it from position five.</p>
+If a page you expect to see is missing, check its canonical URL. Our walkthrough of the [URL Inspection tool](/url-inspection-tool-diagnose-indexing-problems/) shows how to find which URL Google treats as the main one and why a page is not indexed.
 
-<p>That same playbook recommends ignoring any query with fewer than fifty impressions across a ninety day window, since smaller samples are too noisy to act on with confidence. One worked example it cites shows a query sitting at a 1.3 percent click through rate despite thirty four hundred impressions in ninety days, which is exactly the kind of row worth your time.</p>
+### The branded and non-branded filter
 
-<p>Once you have your short list, cross check the surviving queries against your existing keyword research to confirm search intent before you touch the page. Our <a href="/best-keyword-research-tools-compared/">comparison of keyword research tools</a> is a useful second opinion if a query looks promising but unfamiliar.</p>
+Since 2025 the Query filter has a Branded and Non-branded option. Google says the data starts on 11 March 2025, it is not available for sub-properties or sites with few impressions, and some queries may be classed wrongly.
 
-<div class="bx-tip">
-  <p class="bx-tip-label">Tip</p>
-  <p>For each query in the four to fifteen range, open the matching page and check whether that exact phrase actually appears in the title tag, the first paragraph, and at least one heading. A Search Console Performance Report full of near misses, where the keyword is implied but never written out, is one of the easiest fixes you will find all month.</p>
-</div>
+Use it before you hunt for SEO opportunities, because brand searches have high CTR and hide the generic queries you can actually grow. Our guide to the [branded vs non-branded filter](/branded-queries-filter-in-search-console/) walks through it step by step.
 
-<div class="bx-section-head">
-  <span class="bx-num">05</span>
-  <h2 class="bx-h2" id="stacking-query-page-country-and-device-filters">Stacking Query, Page, Country, and Device Filters</h2>
-  <div class="bx-rule"></div>
-</div>
+## Filters, regex and comparisons
 
-<p>The dimension tabs along the top of the Search Console Performance Report, covering queries, pages, countries, devices, search appearance, and dates, are not meant to be used one at a time. According to <a href="https://support.google.com/webmasters/answer/17011259?hl=en">Search Console Help</a>, you can apply several filters together so the table only shows rows that match every condition at once.</p>
+You can stack several filters. Google's [advanced filtering help page](https://support.google.com/webmasters/answer/17011165) gives the example of country equals USA and device equals Mobile, so the table only shows rows that match both.
 
-<p>A practical combination for the four to fifteen technique looks like this: filter to a single page, add a country filter for your main market, then switch to the Queries tab to see exactly which search terms are dragging that page's average position down. Flip to the Devices tab afterward, since a page that performs fine on desktop but badly on mobile often has a technical cause rather than a content one.</p>
+Query and page filters offer "contains", "does not contain", "exact" and "Custom (regex)". Text matching is not case sensitive. Regex uses RE2 syntax and is a partial match unless you add `^` or `$`.
 
-<p>Before you act on any list of queries, filter out your own brand terms so they do not crowd out the generic opportunities you are actually looking for. Search Console has a built in way to do this, which our <a href="/branded-queries-filter-in-search-console/">guide to the branded queries filter</a> explains step by step, and a similar manual approach using combined filters is described by <a href="https://resignal.com/blog/how-to-find-seo-quick-wins-in-google-search-console-low-ctr-keywords/">Resignal</a>, which recommends a wide six month window when exporting data to spot topic patterns across many queries at once.</p>
+Here are regex filters that work in the Query filter:
 
+```
+Questions:              ^(how|what|why|when|where|which|who|can|does|is)\b
+Brand variants:         brandella|brandela|brandella journal
+Comparison searches:    \b(vs|versus|alternative|alternatives)\b
+Case sensitive match:   (?-i)SEO
+```
 
-<div class="bx-section-head">
-  <span class="bx-num">06</span>
-  <h2 class="bx-h2" id="common-mistakes-people-make-reading-the-report">Common Mistakes People Make Reading the Report</h2>
-  <div class="bx-rule"></div>
-</div>
+For the Page filter, a regex such as `/blog/|/guides/` shows only URLs in those two folders. Use "Doesn't match regex" to exclude a pattern instead.
 
-<p>Most of the confusion around this report comes from treating it like a ranking tracker instead of a log of real search behavior. It is neither wrong nor broken when a number looks odd, it is usually just being measured differently than you expect.</p>
+### Comparison mode
 
-<p>If a page is missing from the Search Console Performance Report entirely, that is an indexing question, not a performance question, and pulling it apart with filters will not help. Our <a href="/url-inspection-tool-diagnose-indexing-problems/">walkthrough of the URL Inspection tool</a> is the right next step for that specific problem.</p>
+Pick **Compare** in the filter box to put two values side by side: two date ranges, two countries, two devices, two pages or two search types. The table then shows a Difference column, and sorting by it shows what changed most.
 
-<div class="bx-checklist">
-  <li><b>Judging a page by total clicks alone.</b> Compare click through rate against the typical rate for that position before calling a page a failure.</li>
-  <li><b>Acting on a query with only a handful of impressions.</b> Wait for a larger sample, roughly fifty impressions or more, before you change anything.</li>
-  <li><b>Comparing data across two different date ranges that are different lengths.</b> Always compare periods of equal length, such as this month against last month.</li>
-  <li><b>Forgetting that average position is an average.</b> A page can show position six while actually ranking first for one query and twentieth for another.</li>
-  <li><b>Chasing every dip in the chart.</b> Short term wiggles are normal; a real trend needs several weeks to confirm itself.</li>
-</div>
+Only one comparison can run at a time. When you compare date ranges, Google suggests weekly or monthly grouping to remove the day of week effect, and you should always compare periods of the same length.
 
+## What is a good CTR in Search Console?
 
-<div class="bx-section-head">
-  <span class="bx-num">07</span>
-  <h2 class="bx-h2" id="what-the-data-will-not-tell-you">What the Data Will Not Tell You</h2>
-  <div class="bx-rule"></div>
-</div>
+There is no single good number, because CTR depends on position, the type of query and what else Google shows on the page. Two studies give a useful frame.
 
-<p>A Search Console Performance Report is honest but incomplete, and knowing its edges saves you from chasing phantom problems. Google retains this data for only sixteen months, after which older rows are permanently removed from the interface, as noted by <a href="https://seotesting.com/google-search-console/data-limitations/">SEO Testing</a>.</p>
+[Backlinko's study of about 4 million Google results](https://backlinko.com/google-ctr-stats?preview=true) found the first result gets a 27.6% CTR, the top three results take 54.4% of all clicks and only 0.63% of searchers click anything on page two. It uses Search Console data supplied through Semrush.
 
-<p>The numbers you see are also not instant. Search Console itself warns of a lag between when activity happens and when it shows up in your account, and in practice that gap typically runs about two to three days, per the same source and Google's own <a href="https://support.google.com/webmasters/answer/96568?hl=en">About Search Console data</a> documentation. Rows for very rare, low volume queries are also omitted from the table to protect searcher privacy, which mostly affects long tail terms rather than the mid volume rows this guide focuses on.</p>
+For whole sites, [Ahrefs' 2026 CTR study](https://ahrefs.com/blog/ctr-study) of 422,421 websites found a typical site wide CTR of 1% to 2%. Ahrefs suggests aiming above the median for your industry rather than chasing one fixed number.
 
-<p>Pair the Performance report with your crawl data for a fuller picture, since a page can look fine in one and still have a problem the other would catch. Our <a href="/understanding-crawl-stats-report/">guide to the Crawl Stats report</a> covers the crawling side of that equation.</p>
+### Why CTR falls even when rankings hold
 
-<div class="bx-tip">
-  <p class="bx-tip-label">Tip</p>
-  <p>Export your Performance report data on a regular schedule, monthly works well, so you keep a running archive beyond the sixteen month window Search Console itself retains.</p>
-</div>
+AI Overviews change the maths. In the same Ahrefs study, clicks to the top organic result fell about 58% when an AI Overview appeared, up from about 34.5% in its earlier study. AI Overviews showed on 57.9% of question queries.
 
-<div class="bx-faq">
-  <div class="bx-faq-item open">
-    <button class="bx-faq-q"><span class="bx-faq-num">1</span>What is a Search Console Performance Report used for?</button>
-    <div class="bx-faq-a"><p>It shows real data on how your site appeared and performed in Google Search results, broken down by query, page, country, device, and date, so you can see which pages earn clicks and which ones only earn impressions.</p></div>
-  </div>
-  <div class="bx-faq-item open">
-    <button class="bx-faq-q"><span class="bx-faq-num">2</span>Why does my average position look higher than where I actually rank?</button>
-    <div class="bx-faq-a"><p>Average position is calculated across every query and every search where your page appeared, so a page ranking first for a rare query and twentieth for a common one will show a blended middle number rather than either extreme.</p></div>
-  </div>
-  <div class="bx-faq-item open">
-    <button class="bx-faq-q"><span class="bx-faq-num">3</span>How far back does Search Console data go?</button>
-    <div class="bx-faq-a"><p>The Performance report keeps roughly sixteen months of history. Anything older than that is deleted from the interface, so it is worth exporting your data periodically if you want a longer archive.</p></div>
-  </div>
-  <div class="bx-faq-item open">
-    <button class="bx-faq-q"><span class="bx-faq-num">4</span>What counts as a good quick win in the four to fifteen position range?</button>
-    <div class="bx-faq-a"><p>Look for queries with at least fifty impressions over a recent ninety day stretch, an average position between four and fifteen, and a click through rate noticeably below what similar positions typically earn. Those are the rows most likely to respond to a focused edit.</p></div>
-  </div>
-  <div class="bx-faq-item open">
-    <button class="bx-faq-q"><span class="bx-faq-num">5</span>Why is my click through rate lower than it used to be at the same position?</button>
-    <div class="bx-faq-a"><p>Features like AI generated summaries now sit above organic results for many informational queries and absorb a share of clicks that used to go to the top ranking pages, so a lower click through rate does not always mean your content declined.</p></div>
-  </div>
-</div>
+So a lower CTR at the same position does not always mean your title got worse. Check whether an AI Overview now sits above you before you rewrite anything.
 
-<div class="bx-learn">
-  <h2 id="learn-today">Learn Today</h2>
-  <div class="bx-learn-grid">
-    <div class="bx-learn-card"><span class="bx-learn-num">1</span><div><h4>Impression</h4><p>A count of how often your link was shown in a search result, whether or not anyone noticed it.</p></div></div>
-    <div class="bx-learn-card"><span class="bx-learn-num">2</span><div><h4>Click Through Rate</h4><p>Clicks divided by impressions, shown as a percentage, for a query, page, or any other dimension.</p></div></div>
-    <div class="bx-learn-card"><span class="bx-learn-num">3</span><div><h4>Average Position</h4><p>The typical rank of your link across every matching search, counted from the top of the results down.</p></div></div>
-    <div class="bx-learn-card"><span class="bx-learn-num">4</span><div><h4>Striking Distance Keyword</h4><p>A query ranking close enough to the first page that a small content edit can realistically push it higher.</p></div></div>
-    <div class="bx-learn-card"><span class="bx-learn-num">5</span><div><h4>Search Appearance</h4><p>A dimension showing which special result types, such as rich results, your pages qualified for.</p></div></div>
-    <div class="bx-learn-card"><span class="bx-learn-num">6</span><div><h4>AI Overview</h4><p>A generated summary Google can place above organic results for some queries, which can change click patterns.</p></div></div>
-  </div>
-</div>
+## Find quick wins: queries at position 4 to 15
 
-<div class="bx-cta">
-  <h3>Turn Your Performance Report Into a To Do List</h3>
-  <p>Explore more Brandella Journal guides on SEO and digital marketing.</p>
-  <div class="bx-cta-btns">
-    <a href="/">Browse All Guides</a>
-    <a class="bx-cta-outline" href="/google-search-console-ai-powered-configuration/">Set Up Search Console Properly</a>
-  </div>
-</div>
+This is where the report earns its keep. You look for queries where Google already shows your page fairly high but not in the top three, where most clicks go.
 
-</div>
+![Steps to find quick wins in the Search Console performance report: last 3 months, Queries tab, sort by impressions, keep position 4 to 15, drop tiny queries, find the page, add the exact phrase, compare later](/images/infographics/ig-search-console-performance-report-2.webp)
 
-<script>
-document.querySelectorAll('.bx-faq-item').forEach(function(item){
-  var q = item.querySelector('.bx-faq-q');
-  var a = item.querySelector('.bx-faq-a');
-  a.style.maxHeight = a.scrollHeight + 'px';
-  q.addEventListener('click', function(){
-    var isOpen = item.classList.contains('open');
-    if (isOpen) {
-      item.classList.remove('open');
-      a.style.maxHeight = '0px';
-    } else {
-      item.classList.add('open');
-      a.style.maxHeight = a.scrollHeight + 'px';
-    }
-  });
-});
-</script>
+Search Engine Journal calls these striking distance keywords and defines them as positions 4 to 20 in its Python tutorial, adding that the range should be adjusted for each site. SEOTesting uses positions 11 to 30 instead, aiming to move page two queries onto page one. We use 4 to 15, because those pages are close enough that one focused edit can move them.
+
+### A worked example
+
+Say your Queries tab shows these three rows for the last three months:
+
+| Query | Impressions | Clicks | CTR | Position | Action |
+|---|---|---|---|---|---|
+| search console performance report | 3,400 | 44 | 1.3% | 7.2 | Top priority: big volume, close to the top |
+| what is average position in gsc | 620 | 9 | 1.5% | 11.8 | Add a clear answer section and a FAQ |
+| gsc regex examples | 35 | 1 | 2.9% | 9.0 | Too few impressions, wait |
+
+The first row is the best target. It has thousands of impressions, sits on page one and earns very few clicks. Click it, open the Pages tab to find the ranking page and check that the exact phrase appears in the title tag, the first paragraph and at least one heading.
+
+The third row has too few impressions to judge. Our rule of thumb is to ignore queries with fewer than about 50 impressions over three months, because small numbers swing too much to act on.
+
+Before you edit, confirm the search intent with a second tool. Our [keyword research tools comparison](/best-keyword-research-tools-compared/) covers the main options.
+
+### Low CTR pages
+
+Google's own tip for low CTR pages is simple: select CTR, open the Pages tab and sort by CTR from lowest. Then update the title and description, or make the content match the queries people actually use.
+
+## Data limits and how to export
+
+The report does not show everything, and knowing where it stops saves you from chasing problems that are not real.
+
+| Limit | What it means | Workaround |
+|---|---|---|
+| 1,000 rows | The interface and the spreadsheet export show up to 1,000 rows per table | Use the Search Console API or bulk data export |
+| 16 months | Older data is removed | Export monthly to keep an archive |
+| 2 to 3 days lag | Google says collected data is normally ready in 2 to 3 days | Use the 24 hour view for very recent trends |
+| Anonymized queries | Rare queries are hidden for privacy | Look at page totals for the full count |
+| Preliminary data | The newest data can still change, shown as a dotted line | Wait before you judge the last day |
+
+Anonymized queries count in the chart totals but drop out once you apply a query filter. That is why the sum of your query rows almost never equals the page total, as SEOTesting also points out.
+
+### Export options
+
+The Export button above the table downloads the chart and table data. Values shown as "~" or "-" become zeros in the file, so do not read those as real zeros.
+
+For more than 1,000 rows, you have two routes. The Search Console API lets you pull data with code, and our guide to [Search Console data pulls with Python](/google-search-console-data-pulls-with-python/) shows how. The bulk data export sends a daily copy of your data to Google BigQuery.
+
+Google's bulk export setup page says you need a Google Cloud project with billing, the first export runs up to 48 hours after setup and it only includes data from the day of the export onward. Storage and queries cost money beyond a free level, so it suits larger sites.
+
+## The Generative AI performance report (2026)
+
+AI search now has its own report. The [Generative AI performance report](https://support.google.com/webmasters/answer/16984139?hl=en) covers AI Overviews and AI Mode, and Google says it reached all properties worldwide by 31 August 2026.
+
+It shows clicks, impressions and CTR from those AI features, with Pages, Countries, Dates and Devices tabs. It does not cover Search Labs experiments or the Gemini app, and the usual 1,000 row table limit applies. If the report is missing, your property probably has too few impressions in AI features.
+
+Google added clicks and CTR to this report in December 2026. Our news story on [Search Console AI clicks going live](/search-console-ai-clicks-live/) explains what changed and how to compare AI CTR with your normal search CTR.
+
+## A monthly Performance report checklist
+
+Run this once a month. It takes about 30 minutes for a small site.
+
+- Compare the last 28 days with the previous 28 days, and the last 3 months with the same 3 months last year.
+- Sort by the Difference column on the Pages tab to find the biggest winners and losers.
+- Turn on the Non-branded filter and list queries at position 4 to 15 with real impressions.
+- Sort Pages by CTR from lowest and pick two titles and descriptions to rewrite.
+- Check the Devices tab for pages that do much worse on mobile than on desktop.
+- Open the Generative AI performance report and note pages that earn AI impressions.
+- Export the Queries and Pages tables and save them in a dated folder.
+- Write down what you changed and when, so you can match it to future changes in the chart.
+
+## Common mistakes when reading the report
+
+**Judging a page by clicks alone.** Compare its CTR with other pages at a similar position before you call it a failure.
+
+**Acting on tiny numbers.** A query with 12 impressions can show 0% CTR one month and 25% the next. Wait for a bigger sample.
+
+**Comparing periods of different lengths.** Thirty one days against twenty eight days will always look like growth. Use the Compare option with equal periods.
+
+**Forgetting that position is an average.** A page at position 6 might rank first for one query and twentieth for another. Look at the Queries tab for that page.
+
+**Mixing property and page totals.** The chart and the Pages tab count differently, so their totals will not match.
+
+**Reading "~" or "-" as zero.** These mean the data is not available, not that nothing happened.
+
+**Treating a missing page as a ranking problem.** If a page has no data at all, it is usually an indexing issue, so check indexing first.
+
+## FAQ about the Search Console performance report
+
+### What is the Search Console performance report used for?
+
+It shows how your site appears and performs in Google Search, with clicks, impressions, CTR and average position broken down by query, page, country, device, search appearance and date. Use it to find which pages earn clicks, which only earn impressions and what changed after an update.
+
+### What does average position mean in Google Search Console?
+
+It is the topmost position your link held for each query, averaged across all queries where it got an impression. A position of 2 for one query and 3 for another gives 2.5.
+
+### Why are my impressions high but clicks low?
+
+Your page may rank low on page one, sit below an AI Overview or have a title that does not match the query. Check the average position and CTR together for those queries, then improve the title and description.
+
+### How do I export more than 1,000 rows from Search Console?
+
+The interface and its export stop at 1,000 rows. To get more, use the Search Console API, a tool built on it, or the bulk data export to BigQuery.
+
+### How often is Performance report data updated?
+
+Google says collected data is normally available in 2 to 3 days. The newest data can be preliminary and change, and the 24 hour view shows hourly data for the most recent day.
+
+### How far back does Search Console data go?
+
+The Performance report keeps 16 months of data. Export your tables every month if you want a longer history.
+
+### Does the Performance report include AI Overviews and AI Mode?
+
+AI Overviews and AI Mode have their own Generative AI performance report with clicks, impressions and CTR. In the main report, a whole AI Overview counts as one position, and every link inside it shares that position.
