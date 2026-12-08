@@ -220,6 +220,9 @@ function imageSize(src: string): [number, number] | null {
 
 /** Add width and height to local <img> tags that lack them, so the page does not jump while loading (CLS). */
 export function withImageSizes(html: string) {
+  // Official source images are downloaded at deploy time; if one failed, drop its whole figure instead of showing a broken image.
+  html = html.replace(/<figure\b[^>]*>(?:(?!<\/figure>)[\s\S])*?<img\b[^>]*\ssrc="(\/images\/source\/[^"]+)"[\s\S]*?<\/figure>/gi, (fig, src) =>
+    existsSync('public' + decodeURI(src)) ? fig : '');
   return html.replace(/<img\b[^>]*>/gi, (tag) => {
     if (/\swidth=/i.test(tag)) return tag;
     const src = (tag.match(/\ssrc="([^"]+)"/i) || [])[1];

@@ -18,6 +18,9 @@ env:
   # SHA256 ED25519 fingerprint shown in hPanel > SSH Access. Deploy is skipped while empty.
   HOST_FINGERPRINT: "SHA256:NVYjqWkmDu8zJlqJ47rWJWGWev9j1Rqius7bBICJVWw"
 
+permissions:
+  contents: write
+
 jobs:
   deploy:
     runs-on: ubuntu-latest
@@ -41,6 +44,19 @@ jobs:
           if [ -z "$NEW" ]; then echo "No new articles."; exit 0; fi
           pip install -q pillow
           python3 scripts/make_ig.py $NEW
+
+      - name: Download official source images (listed in src/data/source-images.json)
+        continue-on-error: true
+        run: |
+          pip install -q pillow
+          python3 scripts/fetch_source_images.py
+          if [ -n "$(git status --porcelain public/images/source)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add public/images/source
+            git commit -q -m "Save official source images [skip ci]"
+            git pull -q --rebase origin main && git push -q origin HEAD:main || echo "::warning::Could not push source images; they are still deployed this run."
+          fi
 
       - run: npm ci
       - run: npm run build

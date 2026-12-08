@@ -107,13 +107,24 @@ Santaji asked for related infographics between the paragraphs of every article.
 - The featured image (cover) must still show at the top of the article: after the build, `grep -c post-hero dist/<slug>/index.html` must print 1.
 - Look at every graphic with the Read tool; fix text that wraps badly or overflows.
 - Commit them with the post: also `git add public/images/infographics/ig-<slug>-*.webp`.
-- Never use stock photos, photos of real people, or images copied from other sites.
+- Never use stock photos or photos of real people. The only images from other sites allowed are official company images under 5c, with a credit.
+
+## 5c. Real visuals (at least 1 per post, Santaji 2026-12-08)
+Every article needs at least one real visual from the story, in addition to the cover and infographics: a data chart, an official screenshot or image, or an embedded original post. Pick what the source actually offers; 1 to 3 per post.
+- **Data chart** (when the source publishes numbers: a report, survey, earnings, a study). Write a spec in the scratchpad and run `python3 scripts/make_chart.py <spec.json>` (types `bar`, `hbar`, `line`; see the script header). Use only numbers printed in the source text you opened; never estimate values from a picture. The `source` line names the publisher, e.g. `Data: GPTZero AI Vision report, Dec 2026`. Look at the chart with Read.
+- **Official image** (a screenshot or product image the company itself published in its own newsroom, blog, help center or developer docs about this news). Find the direct image URL in the page with WebFetch (ask it for the image URLs and their alt text). Never use images from news sites, competitors, social media users, stock libraries, or photos of people. Add it to `src/data/source-images.json` as `"/images/source/<slug>-1.webp": {"url": "<direct image URL>", "credit": "<Company>", "page": "<page URL>"}`. The deploy workflow downloads it (the workspace cannot); if the download fails the figure is dropped automatically, so the article never shows a broken image.
+- **Embedded post** (when the news comes from an official company or executive post on X or LinkedIn). X: `<blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/<user>/status/<id>"></a></blockquote><script async src="https://platform.twitter.com/widgets.js"></script>`. LinkedIn (only when the activity id is in the URL): `<iframe src="https://www.linkedin.com/embed/feed/update/urn:li:activity:<id>" height="560" width="100%" frameborder="0" allowfullscreen title="LinkedIn post by <name>" loading="lazy"></iframe>`. Wrap either in a figure with a caption.
+- Charts and official images are inserted as HTML figures with a credit caption, never as plain Markdown:
+  `<figure class="src-visual"><img src="/images/charts/chart-<slug>-1.webp" alt="<what it shows, 10+ characters>"><figcaption>Chart: Brandella Journal, data from <a href="<source URL>" rel="nofollow noopener" target="_blank">Publisher</a></figcaption></figure>`
+  `<figure class="src-visual"><img src="/images/source/<slug>-1.webp" alt="<what it shows>"><figcaption>Image: <a href="<page URL>" rel="nofollow noopener" target="_blank">Google</a></figcaption></figure>`
+- Put the visual right after the paragraph it supports, and mention it in the text ("The chart below shows ...").
+- Commit `public/images/charts/chart-<slug>-*.webp` and `src/data/source-images.json` with the post.
 
 ## 6. Check, build, publish
 - `python3 scripts/check_post.py <slug1> <slug2> ...` must print OK for every post. Fix every FAIL; read the warnings and fix them where sensible.
 - `grep -P "[\x{2013}\x{2014}]" src/content/posts/<slug>.md` must print nothing.
 - `npm run build` must pass, and `dist/<slug>/index.html` must exist for each post.
-- Commit only the new posts, covers and infographics: `git add src/content/posts/<slugs>.md public/images/covers/<slugs>.webp public/images/infographics/ig-<slug>-*.webp`, message `news: <N> articles <YYYY-MM-DD HH:MM IST>`, then `git pull --rebase` and `git push`.
+- Commit only the new posts, covers and infographics: `git add src/content/posts/<slugs>.md public/images/covers/<slugs>.webp public/images/infographics/ig-<slug>-*.webp public/images/charts/chart-<slug>-*.webp src/data/source-images.json`, message `news: <N> articles <YYYY-MM-DD HH:MM IST>`, then `git pull --rebase` and `git push`.
 - Wait for the Deploy to Hostinger run (`gh run list -R santajigade/brandella -L 1`) and confirm it succeeded. If it fails, read the log and fix.
 
 Linking from an older post: for each new article, add one contextual link to it from one older, genuinely related post (insert an anchor in an existing sentence or add one short sentence; change nothing else in that post) so the new article is not orphaned. Commit that file with the news posts.

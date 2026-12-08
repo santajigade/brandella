@@ -82,6 +82,17 @@ def check(slug):
     img = fm.get("image", "")
     if img and not os.path.exists(os.path.join(ROOT, "public", img.lstrip("/"))):
         fails.append("image file missing: " + img)
+    manifest = json.load(open(os.path.join(ROOT, "src/data/source-images.json")))
+    for fig in re.findall(r"<figure\b.*?</figure>", body, re.S):
+        src = (re.search(r'<img\b[^>]*\ssrc="([^"]+)"', fig) or [None, ""])[1]
+        if src.startswith("/images/source/") and src not in manifest:
+            fails.append("source image not listed in src/data/source-images.json: " + src)
+        if src.startswith("/images/charts/") and not os.path.exists(os.path.join(ROOT, "public", src.lstrip("/"))):
+            fails.append("chart missing: " + src)
+        if src and "<figcaption" not in fig:
+            fails.append("figure needs a figcaption with the source credit: " + src)
+        if src and not re.search(r'\salt="[^"]{10,}"', fig):
+            fails.append("figure image needs descriptive alt text: " + src)
     for alt, src in re.findall(r"!\[([^\]]*)\]\(([^)\s]+)\)", body):
         if src.startswith("/") and not os.path.exists(os.path.join(ROOT, "public", src.lstrip("/"))):
             fails.append("body image missing: " + src)

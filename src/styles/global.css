@@ -344,3 +344,9 @@ html.embed .bx-ad-wrap { display: none !important; }
 /* Hide ad spaces Google could not fill (data-ad-status="unfilled"), label included */
 ins.adsbygoogle[data-ad-status="unfilled"] { display: none !important; }
 .ad-slot:has(ins.adsbygoogle[data-ad-status="unfilled"]) { display: none !important; }
+
+/* Real visuals from the story: charts, official images and embedded posts (DAILY_NEWS.md 5c) */
+.post-body figure.src-visual { margin: 28px 0; text-align: center; }
+.post-body figure.src-visual img { border: 1px solid var(--line); border-radius: 8px; }
+.post-body figure.src-visual iframe { max-width: 100%; border: 1px solid var(--line); border-radius: 8px; }
+.post-body figure.src-visual .twitter-tweet { margin: 0 auto !important; }
