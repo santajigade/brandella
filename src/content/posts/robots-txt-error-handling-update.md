@@ -46,7 +46,7 @@ The page now says Google treats "all 4xx errors, except 429, as if a valid robot
 
 This lines up with Google's page on [how HTTP status codes affect its crawlers](https://developers.google.com/crawling/docs/troubleshooting/http-status-codes), which says 429 is "considered a server error" and that 5xx and 429 errors make Google's crawlers "temporarily slow down with crawling." Once the server returns 2xx again, Google gradually raises the crawl rate.
 
-Google also repeats an old warning: "Don't use 401 and 403 status codes for limiting the crawl rate." On robots.txt those codes still mean "no robots.txt," so Google will crawl without restrictions. Google made the same point back in 2023 in its post [Don't use 403s or 404s for rate limiting](https://developers.google.com/search/blog/2023/02/dont-404-my-yum). Our guide to [robots.txt basics and examples](/robots-txt-complete-guide/) covers how the file itself works.
+Google also repeats an old warning: "Don't use 401 and 403 status codes for limiting the crawl rate." On robots.txt those codes still mean "no robots.txt," so Google will crawl without restrictions. Google made the same point back in 2023 in its post [Don't use 403s or 404s for rate limiting](https://developers.google.com/search/blog/2023/02/dont-404-my-yum). Our guide to [robots.txt basics and examples](/robots-txt-complete-guide/) covers how the file itself works. Google also documents that robots.txt is checked at every redirect hop, as explained in our post on the [Google sitemap documentation update](/google-sitemap-documentation-update/).
 
 ## What happens when robots.txt stays unreachable
 

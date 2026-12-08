@@ -87,4 +87,4 @@ If your feed is managed through a third party tool, ask the provider to confirm 
 
 A disapproved promotion during Black Friday week means lost visibility at the moment shoppers compare offers most. The fix takes minutes per promotion, but only if you find the problem first.
 
-Shopping performance also depends on clean measurement. If you rely on lead or sale data to judge promotions, our guides on [enhanced conversions](/enhanced-conversions-explained-setup-benefits/) and the recent [Merchant Center outage](/google-merchant-center-outage-november-6/) show where reporting gaps can appear.
+Shopping performance also depends on clean measurement. If you rely on lead or sale data to judge promotions, our guides on [enhanced conversions](/enhanced-conversions-explained-setup-benefits/) and the recent [Merchant Center outage](/google-merchant-center-outage-november-6/) show where reporting gaps can appear. To see how promotions compare with sale prices and price drops, use the new [Merchant Center unified pricing view](/merchant-center-unified-pricing-view/).

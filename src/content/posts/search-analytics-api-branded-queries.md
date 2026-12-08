@@ -84,7 +84,7 @@ These are Brandella's suggested steps, not official Google instructions.
 
 ## Limits to keep in mind
 
-The brand classification is Google's own. You cannot edit which queries count as branded through the API, so treat it as a consistent signal rather than a perfect label.
+The brand classification is Google's own. You cannot edit which queries count as branded through the API, so treat it as a consistent signal rather than a perfect label. Google can also change the label itself, as it did with the [branded query classification change on December 5, 2026](/branded-query-classification-search-console/).
 
 Totals can also differ from table rows because of anonymized queries and data truncation, which was already true in the [Search Console performance report](/search-console-performance-report/). Compare like with like: same dates, same search type and same filters.
 
