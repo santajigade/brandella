@@ -68,6 +68,10 @@ The rules differ between the holiday period, October 15 to January 5, and the re
 | Gap between deals for same offer | At least 60 days | At least 15 days |
 | Deal must expire within | 7 days | 7 days |
 
+The chart below puts the two sets of rules side by side.
+
+<figure class="src-visual"><img src="/images/charts/chart-merchant-center-promotion-titles-no-dates-1.webp" alt="Bar chart comparing Deal Ends annotation rules in the holiday period and the rest of the year"><figcaption>Chart: Brandella Journal, data from <a href="https://support.google.com/merchants/answer/17371375" rel="nofollow noopener" target="_blank">Google Merchant Center Help</a></figcaption></figure>
+
 A sale price only counts if both `sale_price` and `sale_price_effective_date` are present. That links the two changes neatly. Google wants dates in structured fields, where it can turn them into a countdown badge, not inside free text titles.
 
 ## What merchants should do now

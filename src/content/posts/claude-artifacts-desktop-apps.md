@@ -38,6 +38,10 @@ You need Claude for Mac or Claude for Windows, version 6.28899.0 or later. The h
 
 "Install as app" is also in the Share menu. On a Mac, installed apps go into a "Claude Apps" folder inside your home Applications folder. On Windows they appear in a "Claude Apps" folder in the Start menu, and you can add a desktop shortcut. You can also open them from File > Apps in Claude Desktop.
 
+Here is how installed artifact apps look on a desktop in Anthropic's announcement.
+
+<figure class="src-visual"><img src="/images/source/claude-artifacts-desktop-apps-1.webp" alt="Pixel art desktop of demo apps made as Claude artifacts, with the Library app menu open and four app windows"><figcaption>Image: <a href="https://claude.com/resources/articles/install-as-app" rel="nofollow noopener" target="_blank">Anthropic</a></figcaption></figure>
+
 To open an app you have to be online and signed in to Claude Desktop. Anthropic says apps use your Claude account, so there is no API key or separate login.
 
 ## Permissions: three levels of access

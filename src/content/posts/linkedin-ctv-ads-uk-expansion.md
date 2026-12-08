@@ -58,6 +58,10 @@ PPC Land also notes that on launch day LinkedIn's help page still listed only th
 
 LinkedIn shared an early adopter case. Cisco reached 52% more midmarket accounts than with In-Feed Video Ads alone, and saw 141% higher Lead Gen Form completion among people who had seen its CTV Ads. LinkedIn also says people who saw a brand's CTV Ad first cost 30% less to turn into sales leads, based on 2025 US and Canada campaign data.
 
+The chart below puts these LinkedIn figures side by side.
+
+<figure class="src-visual"><img src="/images/charts/chart-linkedin-ctv-ads-uk-expansion-1.webp" alt="Bar chart of results LinkedIn reports for CTV Ads: 141% higher form completion, 52% more accounts reached, 30% lower lead cost"><figcaption>Chart: Brandella Journal, data from <a href="https://ppc.land/linkedin-takes-job-role-tv-ad-targeting-to-the-uk-its-third-market/" rel="nofollow noopener" target="_blank">LinkedIn via PPC Land</a></figcaption></figure>
+
 These are LinkedIn's own numbers, not independent research. [Digiday's report](https://digiday.com/marketing/linkedin-brings-its-b2b-ad-targeting-to-u-k-connected-tvs/) quotes agency leaders who want more clarity on how LinkedIn matches members to shared household TVs, and who found pricing higher than other direct CTV options in the US.
 
 ## Is LinkedIn CTV right for your brand?

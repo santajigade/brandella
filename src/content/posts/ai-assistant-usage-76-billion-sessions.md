@@ -51,6 +51,10 @@ ChatGPT still dominates, with sessions up 24% year over year. No competitor has 
 - **Grok:** up 123% year over year, but down 24% from its March 2026 peak of 1.82 billion sessions to 1.38 billion in September.
 - **Perplexity:** down 27% year over year, and down 38% from its October 2025 peak.
 
+The chart below shows how fast each assistant grew in the year to September 2026.
+
+<figure class="src-visual"><img src="/images/charts/chart-ai-assistant-usage-76-billion-sessions-1.webp" alt="Bar chart of year over year session growth: Claude 1901%, Gemini 182%, Grok 123%, ChatGPT 24%"><figcaption>Chart: Brandella Journal, data from <a href="https://graphite.io/research/the-state-of-genai" rel="nofollow noopener" target="_blank">Graphite</a></figcaption></figure>
+
 Forbes, which [covered the same study](https://www.forbes.com/sites/conormurray/2026/11/09/chatgpt-is-regaining-ai-market-share-over-top-rivals-claude-and-gemini-study-says/), focused on ChatGPT regaining share. Graphite says ChatGPT lost about one percentage point of share per month from January to June 2026, then recovered about 0.27 points per month from July to September.
 
 ## Why the search engine comparison was dropped
@@ -64,6 +68,10 @@ Graphite does give two Google figures. It says AI Overviews appeared in 23% of U
 ## AI referral traffic is small but undercounted
 
 AI sends less than 1% of traffic to websites on average, according to the report, based on a sample of 43,000 US domains. Worldwide, ChatGPT accounts for 60% of AI referrals, Gemini 14% and Claude 10%.
+
+The chart below compares each assistant's share of AI referrals worldwide and in the US.
+
+<figure class="src-visual"><img src="/images/charts/chart-ai-assistant-usage-76-billion-sessions-2.webp" alt="Bar chart of AI referral traffic share in July 2026: ChatGPT 60% worldwide and 66% US, Gemini 14% and 10%, Claude 10% and 11%"><figcaption>Chart: Brandella Journal, data from <a href="https://graphite.io/research/the-state-of-genai" rel="nofollow noopener" target="_blank">Graphite</a></figcaption></figure>
 
 Graphite argues this number understates AI's impact, because people who discover a brand in an AI answer often arrive later as direct or branded search visitors. The report also notes that desktop app usage is not measured, so desktop share is likely undercounted. Most measured usage is on phones: 89% worldwide in Q3 2026, with 86% happening inside apps.
 

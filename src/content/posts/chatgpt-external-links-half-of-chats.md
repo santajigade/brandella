@@ -42,9 +42,17 @@ Here are the main numbers, as reported by PPC Land from Konitzny's charts.
 
 The jump was sudden. The share reached 41% on October 9. The chart marks October 7 as the day GPT-6 became ChatGPT's default model, though the post does not prove that the model change caused the rise.
 
+The chart below shows how quickly the share of chats with an external link climbed in October.
+
+<figure class="src-visual"><img src="/images/charts/chart-chatgpt-external-links-half-of-chats-1.webp" alt="Bar chart of ChatGPT chats with an external link rising from about 10% to 47.8%"><figcaption>Chart: Brandella Journal, data from <a href="https://ppc.land/chatgpt-links-to-websites-in-nearly-half-of-chats-up-from-10-peec-ai-finds/" rel="nofollow noopener" target="_blank">Peec AI via PPC Land</a></figcaption></figure>
+
 ## Links are not the same as citations
 
 One finding stands out for SEO teams. According to the study, 63% of linked URLs were not among the cited sources in the same chat, and 47% of linked domains were not among the cited domains.
+
+The chart below compares the two overlap figures.
+
+<figure class="src-visual"><img src="/images/charts/chart-chatgpt-external-links-half-of-chats-2.webp" alt="Bar chart showing 63% of linked URLs and 47% of linked domains were not cited sources"><figcaption>Chart: Brandella Journal, data from <a href="https://ppc.land/chatgpt-links-to-websites-in-nearly-half-of-chats-up-from-10-peec-ai-finds/" rel="nofollow noopener" target="_blank">Peec AI via PPC Land</a></figcaption></figure>
 
 In other words, the site ChatGPT cites as a source and the site it links to for the reader can be different. Being cited does not guarantee the click, and a site can earn a link without being the main source. Our explainer on [how Google AI Mode decides which websites to cite](/how-google-ai-mode-decides-cite-websites/) covers a similar split in Google's AI answers.
 

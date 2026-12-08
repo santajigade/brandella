@@ -48,7 +48,15 @@ The launch post lists several improvements that map directly to marketing tasks:
 - **Documents and spreadsheets:** output follows the conventions of fields like sales and finance, with more direct writing.
 - **Web and visual design:** better visual reasoning for layouts and imagery, including turning a written brief into an interactive browser experience.
 
+Here is how it looks in practice: OpenAI's launch post shows a spreadsheet workbook and valuation built by GPT-6.2 Astra.
+
+<figure class="src-visual"><img src="/images/source/gpt-6-2-astra-sol-marketers-1.webp" alt="Workbook cover and discounted cash flow valuation built by GPT-6.2 Astra"><figcaption>Image: <a href="https://openai.com/index/introducing-gpt-6-2-astra-sol/" rel="nofollow noopener" target="_blank">OpenAI</a></figcaption></figure>
+
 OpenAI also published benchmark claims. On GDPval v2, Astra is up 6.2 points from GPT-6 Astra while using 22% fewer output tokens, and Sol is up 5.3 points from GPT-6.1 Sol. These are OpenAI's own figures. As with any launch benchmark, test on your real tasks before you switch a workflow. For context on the competition, see our look at [Claude Fable 5.2 for marketers](/claude-fable-5-2-marketers/), which OpenAI uses as a comparison point in several of its benchmark claims.
+
+The chart below shows the token savings OpenAI and its early customers reported for Astra, each against a different baseline.
+
+<figure class="src-visual"><img src="/images/charts/chart-gpt-6-2-astra-sol-marketers-1.webp" alt="Bar chart of token savings reported for GPT-6.2 Astra: Legora 62%, ClickUp 40%, Harvey 34.5%, GDPval v2 22%"><figcaption>Chart: Brandella Journal, data from <a href="https://openai.com/index/introducing-gpt-6-2-astra-sol/" rel="nofollow noopener" target="_blank">OpenAI</a></figcaption></figure>
 
 ## The new GPT-6.2 Astra prompting rules
 

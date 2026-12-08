@@ -52,7 +52,7 @@ Every ad in these placements carries a "Sponsored" label. Google also says paid 
 
 Google splits the rollout into two layers. Ads above or below an AI Overview run in every country and language where AI Overviews are available. Ads inside AI Overviews and AI Mode are English only, in a list of markets that includes the United States, Australia, Canada, India, Kenya, Malaysia, New Zealand, Nigeria, the Philippines and Singapore. Indonesia is listed for AI Overviews only and Pakistan for text ads only. Google says the list may not be complete.
 
-India is on the list, so English exact and phrase match campaigns aimed at Indian users can already place ads inside AI answers. We covered the earlier market expansion in our post on [AI Mode ads reaching 10 more countries](/google-ai-mode-ads-multiturn-expansion/).
+India is on the list, so English exact and phrase match campaigns aimed at Indian users can already place ads inside AI answers. We covered the earlier market expansion in our post on [AI Mode ads reaching 10 more countries](/google-ai-mode-ads-multiturn-expansion/). The image below is the one Google used when it took ads in AI Mode global.
 
 ## What the help page does not tell you
 

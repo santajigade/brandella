@@ -35,6 +35,10 @@ OpenAI built the wallet with American Express, Mastercard and Visa, as [9to5Mac 
 
 The wallet works inside dot conversations. The dots themselves are OpenAI's personal agents, introduced in a separate [dots announcement](https://openai.com/index/introducing-dots/).
 
+Here is the launch image OpenAI published with the announcement.
+
+<figure class="src-visual"><img src="/images/source/chatgpt-wallet-ai-agent-purchases-1.webp" alt="OpenAI launch image for the Introducing ChatGPT Wallet announcement"><figcaption>Image: <a href="https://openai.com/index/introducing-chatgpt-wallet/" rel="nofollow noopener" target="_blank">OpenAI</a></figcaption></figure>
+
 ## How ChatGPT Wallet keeps card details hidden
 
 The security model is the part merchants should understand, because it changes what lands in your checkout. Before each purchase, the shopper reviews the items, the total and the selected card, then approves it with a security check such as Face ID or a fingerprint. Each approval creates a purchase record.

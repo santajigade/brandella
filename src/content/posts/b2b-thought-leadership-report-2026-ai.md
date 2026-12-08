@@ -47,11 +47,19 @@ Buyers pass good content around, just not where you can see it. Edelman says 89%
 
 The reasons are practical. 73% shared because the piece had useful data, research or evidence, and 57% because it was relevant to a decision already under way. That is why engagement numbers alone undercount impact, and the report itself suggests brand lift studies, qualitative feedback and social listening as better measures.
 
+The chart below shows where buyers shared thought leadership and why.
+
+<figure class="src-visual"><img src="/images/charts/chart-b2b-thought-leadership-report-2026-ai-1.webp" alt="Bar chart of B2B thought leadership sharing: 89% private channels, 67% social or public, 73% for useful data, 57% for a live decision"><figcaption>Chart: Brandella Journal, data from <a href="https://www.edelman.com/insights/thought-leadership-isnt-just-what-you-say-its-what-people-do-it" rel="nofollow noopener" target="_blank">Edelman</a></figcaption></figure>
+
 ## Thought leadership can win or lose the shortlist
 
 The report also links content to vendor choice. Edelman says 76% found thought leadership shared in their buying group helpful for judging whether a vendor understood their needs, and 52% said it helped their group choose a vendor.
 
 On the other side, 59% of final decision makers said poor or missing thought leadership contributed to a vendor being dropped. And when asked what builds trust most, 56% chose showing a clear understanding of their challenges, against only 14% who chose product or service strength.
+
+The chart below compares the two answers on what builds trust most.
+
+<figure class="src-visual"><img src="/images/charts/chart-b2b-thought-leadership-report-2026-ai-2.webp" alt="Bar chart of what builds B2B buyer trust: 56% understanding of challenges versus 14% product strength"><figcaption>Chart: Brandella Journal, data from <a href="https://www.edelman.com/insights/thought-leadership-isnt-just-what-you-say-its-what-people-do-it" rel="nofollow noopener" target="_blank">Edelman</a></figcaption></figure>
 
 | What buyers said | Share |
 |---|---|

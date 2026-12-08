@@ -21,6 +21,10 @@ format: "md"
 
 ChatGPT visual ads have started appearing for some users while ChatGPT creates an image. [Dataconomy reported on November 11, 2026](https://dataconomy.com/2026/11/11/chatgpt-begins-showing-ads-during-image-generation/) that users now see a banner reading "Here's an ad while we create your image," followed by images from a single advertiser that disappear once the generated picture is ready.
 
+Here is how the format looks in OpenAI's own example.
+
+<figure class="src-visual"><img src="/images/source/chatgpt-visual-ads-image-generation-1.webp" alt="Two ChatGPT mobile screens showing Heirloom Grocery visual ads with Learn more buttons during image generation"><figcaption>Image: <a href="https://openai.com/index/new-chatgpt-ads-format-and-measurement/" rel="nofollow noopener" target="_blank">OpenAI</a></figcaption></figure>
+
 OpenAI first announced the format in early October in its post on a [new ChatGPT ads format and measurement partners](https://openai.com/index/new-chatgpt-ads-format-and-measurement/). At the time, [BleepingComputer reported](https://www.bleepingcomputer.com/news/artificial-intelligence/openai-will-show-visual-ads-in-chatgpt-while-you-generate-images/) that the test would start later in October in the US with an initial group of advertisers.
 
 This is the first ChatGPT ad placement built around a waiting moment rather than an answer. For brands with strong visuals, such as fashion, home, travel and food, it opens a new kind of inventory. For everyone else, it is a sign of how fast OpenAI is adding formats.

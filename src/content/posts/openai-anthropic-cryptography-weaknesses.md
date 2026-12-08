@@ -18,7 +18,7 @@ imageAlt: "OpenAI and Anthropic joint statement on cryptography weaknesses"
 format: "md"
 ---
 
-On December 5, 2026, OpenAI and Anthropic published a [joint statement on recent advances in cryptography](https://openai.com/index/joint-statement-recent-advances-cryptography). It says "researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet." TechCrunch also links to [Anthropic's copy of the statement](https://www.anthropic.com/news/joint-statement-cryptography).
+On December 5, 2026, OpenAI and Anthropic published a [joint statement on recent advances in cryptography](https://openai.com/index/joint-statement-recent-advances-cryptography). It says "researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet." TechCrunch also links to [Anthropic's copy of the statement](https://www.anthropic.com/news/joint-statement-cryptography). Here is the title card OpenAI published with the statement.
 
 The OpenAI Anthropic cryptography news isn't a typical marketing story, but cryptography is what protects HTTPS, and that covers your website, logins, checkout and the tools your team signs into. The companies say this is not an immediate threat, and nothing they published calls for panic.
 

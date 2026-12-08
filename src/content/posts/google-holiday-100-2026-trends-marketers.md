@@ -51,6 +51,10 @@ Here are the trends with percentages, as reported by the two outlets.
 
 Some trends came without a percentage. Social Media Today says perfume is now the top gift set type searched, a utility jacket is "searched more than ever," and a ski mug is "a breakout search." TODAY notes that skin tints with SPF nearly doubled and Rothy's bags doubled.
 
+The chart below shows the search growth figures Google published in its own Holiday 100 post.
+
+<figure class="src-visual"><img src="/images/charts/chart-google-holiday-100-2026-trends-marketers-1.webp" alt="Bar chart of rising gift searches in Google Holiday 100 2026, led by a lymphatic sculpting face brush at 400%"><figcaption>Chart: Brandella Journal, data from <a href="https://blog.google/products-and-platforms/products/shopping/holiday-100-gift-guide-2026/" rel="nofollow noopener" target="_blank">Google</a></figcaption></figure>
+
 ## What the trends say about holiday demand
 
 A few patterns stand out. Fashion and beauty dominate the biggest jumps, with sweaters, jeans, sandals and face tools all well above 250%. Nostalgia shows up too, with a classic toy train set up 240% and roller skates up 180%.

@@ -45,6 +45,10 @@ The Commission's summary page does not list each commitment. The details below c
 | Advice to consult a lawyer before reporting | Shown | Dropped |
 | Reasons in an appeal | Appeals possible, but no reasons could be given | Written explanation with up to three attachments |
 
+The chart below shows the change in clicks needed to report illegal content.
+
+<figure class="src-visual"><img src="/images/charts/chart-meta-dsa-commitments-reporting-appeals-1.webp" alt="Bar chart: reporting illegal content took 11 to 20 clicks before Meta's commitments and two clicks after"><figcaption>Chart: Brandella Journal, data from <a href="https://ec.europa.eu/commission/presscorner/detail/en/IP_26_2616" rel="nofollow noopener" target="_blank">European Commission</a></figcaption></figure>
+
 According to DPA, the Commission considered that "unnecessary requirements" had made reporting harder, including the need to give a legal justification. On appeals, users will be able to submit a written explanation of why their post follows the rules.
 
 DPA also reports that Meta agreed to the changes to avoid a penalty payment, and that the relevant proceedings will be closed once Meta has implemented them.

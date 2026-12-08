@@ -52,6 +52,12 @@ HubSpot also reaffirmed the fourth quarter and full year 2026 guidance it first 
 
 The release credits Rangan's time as CEO, which started in September 2021, with strong growth. Customers rose from about 135,000 to more than 311,000, and revenue grew from $1.3 billion in 2021 to an expected $3.7 billion in 2026. Her tenure also included building AI into the product.
 
+The charts below show both numbers from the release.
+
+<figure class="src-visual"><img src="/images/charts/chart-hubspot-ceo-brian-halligan-returns-1.webp" alt="Bar chart of HubSpot customers growing from 135,000 in 2021 to more than 311,000 in 2026"><figcaption>Chart: Brandella Journal, data from <a href="https://www.sec.gov/Archives/edgar/data/0001404655/000119312526457055/d77303dex991.htm" rel="nofollow noopener" target="_blank">HubSpot</a></figcaption></figure>
+
+<figure class="src-visual"><img src="/images/charts/chart-hubspot-ceo-brian-halligan-returns-2.webp" alt="Bar chart of HubSpot revenue rising from $1.3 billion in 2021 to an expected $3.7 billion in 2026"><figcaption>Chart: Brandella Journal, data from <a href="https://www.sec.gov/Archives/edgar/data/0001404655/000119312526457055/d77303dex991.htm" rel="nofollow noopener" target="_blank">HubSpot</a></figcaption></figure>
+
 The context around the change is tougher. [CX Today reported](https://cxtoday.com/halligan-returns-to-hubspot-calling-it-a-refounding) that HubSpot cut about 660 jobs, roughly 7% of its workforce, around five weeks before the change and reorganised product teams around customer outcomes. The same report says some Breeze agents, including the Breeze Customer Agent, already use pay per result pricing charged per resolved conversation.
 
 ## What the refounding could mean for marketers

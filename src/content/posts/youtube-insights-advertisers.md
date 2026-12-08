@@ -35,7 +35,9 @@ Google lists four things advertisers can do:
 
 ## How is it different from Insights Finder?
 
-The groundwork was laid at Cannes. In a June 23, 2026 post, [Cannes Lions 2026: Strengthen creative campaigns with new tools from YouTube](https://blog.google/products/ads-commerce/youtube-insights-tools-cannes-lions-2026/), Romana Pawar, Senior Director of Product Management for YouTube Ads, described "new insights tools built with Gemini." Those included trending insights in the U.S. inside Google Ads Insights Finder, some brand pulse report metrics shown inside Insights Finder, and a new Content and Creator Insights API for partners.
+The groundwork was laid at Cannes. In a June 23, 2026 post, [Cannes Lions 2026: Strengthen creative campaigns with new tools from YouTube](https://blog.google/products/ads-commerce/youtube-insights-tools-cannes-lions-2026/), Romana Pawar, Senior Director of Product Management for YouTube Ads, described "new insights tools built with Gemini." Those included trending insights in the U.S. inside Google Ads Insights Finder, some brand pulse report metrics shown inside Insights Finder, and a new Content and Creator Insights API for partners. Google showed the trending insights view with the illustrative mock below.
+
+<figure class="src-visual"><img src="/images/source/youtube-insights-advertisers-1.webp" alt="Google mock of trending insights showing top skincare content and graphs of trending sub-topics"><figcaption>Image: <a href="https://blog.google/products/ads-commerce/youtube-insights-tools-cannes-lions-2026/" rel="nofollow noopener" target="_blank">Google</a></figcaption></figure>
 
 The December launch gathers that work under a YouTube name and adds two pieces that were not in the Cannes list: creator-led conversations and the paid vs organic view.
 

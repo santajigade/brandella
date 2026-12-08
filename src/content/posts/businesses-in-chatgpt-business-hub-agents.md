@@ -31,13 +31,25 @@ For marketers, this is the first time ChatGPT offers something close to a Google
 
 Business Hub is the management side. According to Reuters, companies can claim their business in ChatGPT and, after verification, update key details and add product feeds with pricing and availability.
 
+Here is how the claim screen looks in OpenAI's announcement, using its demo brand.
+
+<figure class="src-visual"><img src="/images/source/businesses-in-chatgpt-business-hub-agents-1.webp" alt="ChatGPT Business Hub screen for claiming a business profile, with a Claim profile button"><figcaption>Image: <a href="https://openai.com/index/introducing-businesses-chatgpt/" rel="nofollow noopener" target="_blank">OpenAI</a></figcaption></figure>
+
 [The Next Web reported](https://thenextweb.com/news/openai-businesses-in-chatgpt-business-agents) that verified companies get a blue check, and that the hub shows how often ChatGPT mentions a business, how many users click through to its website, and common conversation topics. [Unite.AI noted](https://www.unite.ai/openai-launches-business-hub-and-business-agents-in-chatgpt/) that claiming a profile does not guarantee higher placement or more sales, and that claiming is limited to eligible businesses with a website.
 
 The data is aggregated. Reuters says insights include mentions, views and website clicks, and only appear once interactions pass certain thresholds. OpenAI says it does not share users' conversations or Business Agent chats with businesses.
 
+The insights view in OpenAI's screenshot below shows these metrics.
+
+<figure class="src-visual"><img src="/images/source/businesses-in-chatgpt-business-hub-agents-2.webp" alt="ChatGPT Business Hub insights dashboard with mentions, profile views, website clicks and top topics"><figcaption>Image: <a href="https://openai.com/index/introducing-businesses-chatgpt/" rel="nofollow noopener" target="_blank">OpenAI</a></figcaption></figure>
+
 ## How Business Agents work
 
 When a business shows up in a ChatGPT answer, a user can open its profile and start a chat with that business's agent. The Next Web says the agent answers using the company's own product details, and that these chats are labeled and kept separate from ChatGPT's own answers.
+
+Here is how a Business Agent chat looks in ChatGPT, from OpenAI's announcement.
+
+<figure class="src-visual"><img src="/images/source/businesses-in-chatgpt-business-hub-agents-3.webp" alt="A ChatGPT Business Agent answering a shopper gift question with product recommendations"><figcaption>Image: <a href="https://openai.com/index/introducing-businesses-chatgpt/" rel="nofollow noopener" target="_blank">OpenAI</a></figcaption></figure>
 
 The same report lists the rules agents must follow: they must disclose that they are AI, keep prices accurate and avoid pressure tactics. Purchases and sharing personal data need the user's explicit approval. For now, buyers are sent to the brand's own website to complete a purchase.
 

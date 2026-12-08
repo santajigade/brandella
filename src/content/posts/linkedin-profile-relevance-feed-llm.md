@@ -57,6 +57,10 @@ Social Media Today reports these results from LinkedIn's online experiments:
 
 The biggest number is the drop in hide rate. People were far less likely to hide posts they were shown, which suggests the matches felt more relevant. LinkedIn says the change should also help creators reach relevant audiences beyond their immediate networks.
 
+The chart below shows the size of each change LinkedIn reported.
+
+<figure class="src-visual"><img src="/images/charts/chart-linkedin-profile-relevance-feed-llm-1.webp" alt="Bar chart of LinkedIn Profile Relevance test results, with hide rate down 18.8% and cold start viral engagement up 17.7%"><figcaption>Chart: Brandella Journal, data from LinkedIn Engineering via <a href="https://www.socialmediatoday.com/news/linkedin-explains-its-improved-content-recommendation-system/874206/" rel="nofollow noopener" target="_blank">Social Media Today</a></figcaption></figure>
+
 ## What LinkedIn Profile Relevance means for B2B marketers
 
 If the feed compares posts with member profiles, then clarity about who a post is for matters more than ever. A vague, general post gives the model little to match. A post that clearly speaks to, say, finance leaders in India gives it topic, role, seniority and location signals all at once.

@@ -39,6 +39,10 @@ There is one inconsistency on the page. The opening line names US, Australia and
 
 Google launched the [Universal Commerce Protocol](https://blog.google/products/ads-commerce/agentic-commerce-ai-tools-protocol-retailers-platforms/) (UCP) on January 11, 2026 as "a new open standard for agentic commerce." The same post said UCP would power checkout on eligible listings in AI Mode and the Gemini app for U.S. retailers, and that Google would "work with retailers to expand globally."
 
+The graphic below is the one Google published with the names of the companies backing UCP at launch.
+
+<figure class="src-visual"><img src="/images/source/ai-mode-checkout-australia-india-1.webp" alt="Google graphic with logos of major companies supporting the Universal Commerce Protocol"><figcaption>Image: <a href="https://blog.google/products/ads-commerce/agentic-commerce-ai-tools-protocol-retailers-platforms/" rel="nofollow noopener" target="_blank">Google</a></figcaption></figure>
+
 In February, Google's [2026 ads and commerce outlook](https://blog.google/products/ads-commerce/digital-advertising-commerce-2026/) said UCP powered checkout was rolling out for US shoppers buying from Etsy and Wayfair, with Shopify, Target and Walmart coming soon. Last week we covered the [UCP checkout terms](/ucp-checkout-terms-uk-canada-australia/) adding the UK, Canada and Australia. The help page change is the next step in that direction, and the first official text we have seen that names India.
 
 | Item | Earlier wording | Current help page |

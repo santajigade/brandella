@@ -42,6 +42,10 @@ Here is how the rates stand on Google's help page as of this week.
 | India | Regulatory Operating Cost | No longer applies since September 1, 2024 | No change |
 | Canada | DST Fee | Removed | No change |
 
+The chart below shows the three rates that change on January 1, 2027.
+
+<figure class="src-visual"><img src="/images/charts/chart-google-ads-surcharges-france-italy-2027-1.webp" alt="Bar chart of Google Ads Regulatory Operating Cost now and from January 2027 in France, Italy and Turkey"><figcaption>Chart: Brandella Journal, data from <a href="https://support.google.com/google-ads/answer/9750227?hl=en" rel="nofollow noopener" target="_blank">Google Ads Help</a></figcaption></figure>
+
 Google says the fees cover the cost of doing business in these places, including complying with Digital Services Tax laws and, for Turkey and India, rising regulatory complexity.
 
 ## How surcharges are calculated and billed

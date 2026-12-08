@@ -33,6 +33,10 @@ The [official get started page on Chrome for Developers](https://developer.chrom
 
 Each guide is tied to a [Baseline](https://web.dev/baseline) target, so the advice matches the browsers you need to support. If you set no target, it defaults to Widely available features, and it can load fallbacks or polyfills for newer features. You can set your target in `AGENTS.md` or `CLAUDE.md`.
 
+Here are the coding agents and editors the Chrome team shows as supporting Modern Web Guidance.
+
+<figure class="src-visual"><img src="/images/source/modern-web-guidance-ai-coding-agents-1.webp" alt="Logos of coding agents and IDEs that support Modern Web Guidance, including Antigravity, JetBrains WebStorm and GitHub Copilot"><figcaption>Image: <a href="https://developer.chrome.com/blog/modern-web-guidance-v1" rel="nofollow noopener" target="_blank">Chrome for Developers</a></figcaption></figure>
+
 ## What is new in version 1.0
 
 According to the release notes, version 1.0 ships 203 use case guides covering 250 web platform features. The main changes:

@@ -23,6 +23,10 @@ WordPress market share has dropped to 38.4% of all websites, according to the [W
 
 The fall is steep by WordPress standards. [Search Engine Journal](https://www.searchenginejournal.com/wordpress-drops-to-38-5-of-the-web-down-nearly-5-points-in-a-year/598175/), working from W3Techs history data, reports that WordPress was on 43.2% of all websites a year earlier, a drop of 4.8 points. Over the same period, sites with no detected CMS grew from 28.6% to 33.0%.
 
+The chart below compares the main shares a year earlier with November 23, 2026.
+
+<figure class="src-visual"><img src="/images/charts/chart-wordpress-market-share-38-percent-1.webp" alt="Bar chart of share of all websites a year earlier vs November 23, 2026 for WordPress, no detected CMS, Shopify and Wix"><figcaption>Chart: Brandella Journal, data from <a href="https://www.searchenginejournal.com/wordpress-drops-to-38-5-of-the-web-down-nearly-5-points-in-a-year/598175/" rel="nofollow noopener" target="_blank">W3Techs via Search Engine Journal</a></figcaption></figure>
+
 If you build, run or market WordPress sites, nothing breaks today, and WordPress is still far ahead of every rival. The numbers do show where new websites are going, which affects the platforms your SEO, tracking and development skills need to cover.
 
 ![WordPress market share in November 2026: 38.4% of all websites, 57.3% of CMS sites, 33% with no detected CMS, 43.2% a year earlier](/images/infographics/ig-wordpress-market-share-38-percent-1.webp)
@@ -49,6 +53,10 @@ Here is the top 10 on November 25, 2026:
 ## How fast WordPress market share is falling
 
 Search Engine Journal's month by month reading of W3Techs data shows the decline speeding up. WordPress fell by less than 0.5 points in each of the first seven months of the year, then 0.5 points in August, 0.5 in September and 0.7 in October. In November alone it had already lost 1.1 points by November 23.
+
+The chart below shows the points WordPress lost in each of the last four months.
+
+<figure class="src-visual"><img src="/images/charts/chart-wordpress-market-share-38-percent-2.webp" alt="Bar chart of WordPress monthly drop in share: 0.5 points in August and September, 0.7 in October, 1.1 in November to the 23rd"><figcaption>Chart: Brandella Journal, data from <a href="https://www.searchenginejournal.com/wordpress-drops-to-38-5-of-the-web-down-nearly-5-points-in-a-year/598175/" rel="nofollow noopener" target="_blank">W3Techs via Search Engine Journal</a></figcaption></figure>
 
 On the market share measure, the same report says WordPress went from 60.5% to 57.3% of CMS sites over the year. Shopify rose from 4.9% to 5.5% of all websites and Wix from 4.1% to 4.2%. No single rival is taking WordPress's place. The bigger change is the growth of sites W3Techs cannot match to any CMS it tracks.
 

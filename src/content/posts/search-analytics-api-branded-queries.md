@@ -51,6 +51,10 @@ If you have not used brand segmentation before, our guide to the [branded querie
 
 Google introduced web multimodal reporting in Search Console in [September 2026](https://developers.google.com/search/blog/2026/09/web-multimodal-in-sc). It covers searches where people point a camera, circle something on screen or upload a picture instead of typing.
 
+Here is how the multimodal filter looks in the Search Console Performance report.
+
+<figure class="src-visual"><img src="/images/source/search-analytics-api-branded-queries-1.webp" alt="Search Console Performance report with the new web multimodal filter"><figcaption>Image: <a href="https://developers.google.com/search/blog/2026/09/web-multimodal-in-sc" rel="nofollow noopener" target="_blank">Google Search Central</a></figcaption></figure>
+
 With the API change, that data can sit next to your normal Web, Image and News numbers in any automated report. For ecommerce, recipe, fashion and home sites, this is often the first clean way to see how much traffic comes from people searching with images.
 
 A minimal request body looks like this:

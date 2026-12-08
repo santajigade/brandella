@@ -21,6 +21,10 @@ format: "md"
 
 The second Google Ads Creative Drop is out, and it is aimed squarely at the holiday rush. In a post titled [Inside Creative Drop #2](https://business.google.com/us/accelerate/announcements/optimize-holiday-ads-with-google-ai-creative-drop-2/), published in early November 2026 on Google's Accelerate with Google site, the Google Ads product teams walk through three AI features: campaign translation, festive image edits in Asset Studio and video made with Gemini Omni 1.2.
 
+Here is the official image Google published with the announcement.
+
+<figure class="src-visual"><img src="/images/source/google-ads-creative-drop-2-holiday-ai-tools-1.webp" alt="Google's Inside Creative Drop #2 card announcing new AI features for holiday campaigns"><figcaption>Image: <a href="https://business.google.com/us/accelerate/announcements/optimize-holiday-ads-with-google-ai-creative-drop-2/" rel="nofollow noopener" target="_blank">Google</a></figcaption></figure>
+
 Creative Drop is a monthly series, and this edition is less about brand new products and more about how to use them for seasonal campaigns. Each feature comes with a tip from the product manager behind it, which is the most useful part for advertisers.
 
 If you run Search, YouTube or Performance Max campaigns and want to scale creative or reach new language markets before the end of the year, here is what changed and how to test it safely.

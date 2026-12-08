@@ -37,6 +37,10 @@ Google describes it as a closed set decision endpoint in the Gemini API. One req
 
 Every answer includes a confidence value from 0 to 1. Google says this lets your code send unclear cases to a fallback model or a human reviewer instead of trusting every result.
 
+Here is how Google illustrated a decision on an image, with a spill detected and a suggested next action.
+
+<figure class="src-visual"><img src="/images/source/gemini-decisions-api-marketers-1.webp" alt="Gemini Decisions API example detecting a spill in an image and returning the next action wipe_with_cloth"><figcaption>Image: <a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/" rel="nofollow noopener" target="_blank">Google</a></figcaption></figure>
+
 ## Gemini Decision 1 limits, speed and pricing
 
 These are the figures from Google's announcement:
@@ -54,6 +58,10 @@ These are the figures from Google's announcement:
 The shared input is billed once per request, no matter how many questions you ask about it. Google also says there are no thinking token charges and no separate fees for audio transcription or OCR. It claims the model is "nearly 5x cheaper" than Gemini 3.5 Flash-Lite across its benchmark suite.
 
 On quality, Google says Gemini Decision 1 "leads across the suite" on its benchmarks for routing, reasoning, ranking and multimodal tasks. Those are Google's own tests. [SiliconANGLE's report](https://siliconangle.com/2026/11/11/google-enters-the-decision-model-market-with-gemini-decisions-api/) notes that Google compared it with OpenAI's Decisions API and Jev, so you should run your own tests before switching.
+
+The benchmark table Google published is shown below.
+
+<figure class="src-visual"><img src="/images/source/gemini-decisions-api-marketers-2.webp" alt="Google benchmark table comparing the Gemini Decisions API with other APIs"><figcaption>Image: <a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/" rel="nofollow noopener" target="_blank">Google</a></figcaption></figure>
 
 ## Where marketers can use it
 

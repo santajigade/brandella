@@ -33,6 +33,12 @@ Hydrogen is the fast, cost efficient member of the Gemini 4 family. The [model a
 
 Google's own numbers say Hydrogen scores 51 on the Artificial Analysis Intelligence Index at its default high thinking level, against 50 for Argon. Compared with Gemini 3.8 Flash, Google says it finishes tasks 2.5 times faster and cuts fabricated claims by more than 5x. These are Google's figures, so treat them as claims until independent tests appear.
 
+The charts below show Google's reported Intelligence Index scores and the Terminal-Bench 4.1 gap with Gemini 3.8 Flash.
+
+<figure class="src-visual"><img src="/images/charts/chart-gemini-4-hydrogen-google-search-seo-1.webp" alt="Bar chart of Artificial Analysis Intelligence Index scores: Gemini 4 Hydrogen 54 at xhigh, 51 at high, Gemini 4 Argon 50"><figcaption>Chart: Brandella Journal, data from <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/" rel="nofollow noopener" target="_blank">Google</a></figcaption></figure>
+
+<figure class="src-visual"><img src="/images/charts/chart-gemini-4-hydrogen-google-search-seo-2.webp" alt="Bar chart of Terminal-Bench 4.1 scores: Gemini 4 Hydrogen 57% versus Gemini 3.8 Flash 18.2%"><figcaption>Chart: Brandella Journal, data from <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/" rel="nofollow noopener" target="_blank">Google</a></figcaption></figure>
+
 Developers pay $1.50 per million input tokens and $7.50 per million output tokens, with a 1 million token context window. In the Gemini app, free users get Hydrogen through automatic model selection when it fits the prompt.
 
 ## What changes in Google Search with Gemini 4 Hydrogen
@@ -48,6 +54,10 @@ The Search post lists four practical changes. None of them comes with a number, 
 | Languages | More nuanced responses across all supported AI Mode languages |
 
 Google credits better instruction following and tool calling for the improved understanding. In plain terms, the model should do a better job of breaking a messy question into parts and searching for each part.
+
+Here is how Google showed the difference in a search for neighborhoods in Boston.
+
+<figure class="src-visual"><img src="/images/source/gemini-4-hydrogen-google-search-seo-1.webp" alt="Google smartphone comparison of an older Gemini model and Gemini 4 Hydrogen answering a search about neighborhoods in Boston"><figcaption>Image: <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/" rel="nofollow noopener" target="_blank">Google</a></figcaption></figure>
 
 ## Why query fan-out matters for your traffic
 

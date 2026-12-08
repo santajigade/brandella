@@ -34,6 +34,12 @@ Google describes it this way: "Promotion Mode helps you capture extra traffic an
 - It lowers your Target ROAS for a while, by a tolerance you set between 5% and 90%.
 - It can add an optional extra daily budget for the promotion dates.
 
+Google's help page includes a worked example: a 500% Target ROAS with a 20% tolerance, and a $100 average daily budget with $50 extra for a 5 day promotion. The charts below show those numbers.
+
+<figure class="src-visual"><img src="/images/charts/chart-promotion-mode-shopping-campaigns-1.webp" alt="Bar chart of Google's Promotion Mode example: Target ROAS drops from 500% to 400% during the promotion"><figcaption>Chart: Brandella Journal, data from <a href="https://support.google.com/google-ads/answer/18111661?hl=en" rel="nofollow noopener" target="_blank">Google Ads Help</a></figcaption></figure>
+
+<figure class="src-visual"><img src="/images/charts/chart-promotion-mode-shopping-campaigns-2.webp" alt="Bar chart of Google's Promotion Mode example: daily budget rises from $100 to $150 during the promotion"><figcaption>Chart: Brandella Journal, data from <a href="https://support.google.com/google-ads/answer/18111661?hl=en" rel="nofollow noopener" target="_blank">Google Ads Help</a></figcaption></figure>
+
 Once the promotion is over, Google says, "your targets and budgets automatically return to their previous settings." If those targets or budgets moved a lot, Google suggests allowing 1 to 2 conversion cycles for Smart Bidding to settle. Turning Promotion Mode off early ends the promotion and returns the campaign to its normal settings.
 
 The feature is still labelled "currently in an open beta", so the rules may change.

@@ -1,1 +1,247 @@
-{}
+{
+  "/images/source/microsoft-clarity-agentic-analytics-1.webp": {
+    "url": "https://clarity.microsoft.com/blog/wp-content/uploads/2026/11/Agentic-Analytics-dash-1024x859.png",
+    "credit": "Microsoft Clarity",
+    "page": "https://clarity.microsoft.com/blog/clarity-connects-agents-llms-people/"
+  },
+  "/images/source/gemini-omni-1-2-flash-video-for-marketers-1.webp": {
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-omni-1.2_FZLql41.width-1300.png",
+    "credit": "Google",
+    "page": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/"
+  },
+  "/images/source/google-ads-creative-drop-2-holiday-ai-tools-1.webp": {
+    "url": "https://www.gstatic.com/marketing-cms/assets/images/ads/1c/4c/496f057d4eea9af7b10020b29137/cd2-3x2-card-01.webp=n-w1050-h700-fcrop64=1,00000000ffffffff-rw",
+    "credit": "Google",
+    "page": "https://business.google.com/us/accelerate/announcements/optimize-holiday-ads-with-google-ai-creative-drop-2/"
+  },
+  "/images/source/google-ads-language-targeting-removed-search-1.webp": {
+    "url": "https://developers.google.com/static/ads/blog/images/LanguageTargeting.png",
+    "credit": "Google",
+    "page": "https://developers.google.com/ads/blog/posts/2026/08/google-ads-language-targeting-changes"
+  },
+  "/images/source/google-aggregator-unit-things-to-do-eea-1.webp": {
+    "url": "https://developers.google.cn/static/search/docs/images/aggregator-unit.png?hl=zh-cn",
+    "credit": "Google",
+    "page": "https://developers.google.cn/search/docs/appearance/aggregator-unit"
+  },
+  "/images/source/businesses-in-chatgpt-business-hub-agents-1.webp": {
+    "url": "https://images.ctfassets.net/kftzwdyauwt9/7gikt5P6RIMW21EE9m6ufd/a61f7348c058fbf195e3cd3cee509bfe/introducing-businesses-chatgpt-inline-01-pre-claim.png?w=3840&q=90&fm=webp",
+    "credit": "OpenAI",
+    "page": "https://openai.com/index/introducing-businesses-chatgpt/"
+  },
+  "/images/source/businesses-in-chatgpt-business-hub-agents-2.webp": {
+    "url": "https://images.ctfassets.net/kftzwdyauwt9/3jmbfXBdvv18XBFTeLm1ZJ/e15576b324a43a8a9306e385490b4cb5/businesses-in-chatgpt-business-insights.png?w=3840&q=90&fm=webp",
+    "credit": "OpenAI",
+    "page": "https://openai.com/index/introducing-businesses-chatgpt/"
+  },
+  "/images/source/businesses-in-chatgpt-business-hub-agents-3.webp": {
+    "url": "https://images.ctfassets.net/kftzwdyauwt9/3RPWSZdNGmGtugwiNzAkSH/9ce1bc7e4d50f7989d0497ded2f05b5e/businesses-in-chatgpt-customer-conversation.png?w=3840&q=90&fm=webp",
+    "credit": "OpenAI",
+    "page": "https://openai.com/index/introducing-businesses-chatgpt/"
+  },
+  "/images/source/google-ai-mode-ads-multiturn-expansion-1.webp": {
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Screenshot_2026-10-29_at_01.03.4.width-1200.format-webp.webp",
+    "credit": "Google",
+    "page": "https://blog.google/intl/en-africa/products/ads-in-ai-mode-expand-to-new-markets/"
+  },
+  "/images/source/modern-web-guidance-ai-coding-agents-1.webp": {
+    "url": "https://developer.chrome.com/static/blog/modern-web-guidance-v1/image/agent-marketplaces.jpg",
+    "credit": "Chrome for Developers",
+    "page": "https://developer.chrome.com/blog/modern-web-guidance-v1"
+  },
+  "/images/source/chatgpt-visual-ads-image-generation-1.webp": {
+    "url": "https://images.ctfassets.net/kftzwdyauwt9/67KkeiDAWPNKV0czIQnrpU/3f3ca0a38f8154a982285b0ba6fa42e7/heirloom-grocery-visual-ads-hero.png?w=3840&q=90&fm=webp",
+    "credit": "OpenAI",
+    "page": "https://openai.com/index/new-chatgpt-ads-format-and-measurement/"
+  },
+  "/images/source/facebook-your-algorithm-ranking-explained-1.webp": {
+    "url": "https://engineering.fb.com/wp-content/uploads/2026/11/Your-algorithm-Figure-1.gif",
+    "credit": "Meta",
+    "page": "https://engineering.fb.com/2026/11/10/ml-applications/your-algorithm-giving-people-more-ways-to-personalize-facebook-recommendations/"
+  },
+  "/images/source/facebook-your-algorithm-ranking-explained-2.webp": {
+    "url": "https://engineering.fb.com/wp-content/uploads/2026/11/Your-algorithm-Figure-3.png",
+    "credit": "Meta",
+    "page": "https://engineering.fb.com/2026/11/10/ml-applications/your-algorithm-giving-people-more-ways-to-personalize-facebook-recommendations/"
+  },
+  "/images/source/moving-to-cdn-googlebot-crawl-spike-1.webp": {
+    "url": "https://developers.google.com/static/search/blog/images/crawling-cdn-captcha.png",
+    "credit": "Google",
+    "page": "https://developers.google.com/search/blog/2026/11/crawling-cdn"
+  },
+  "/images/source/ai-web-development-mistakes-chrome-top-10-1.webp": {
+    "url": "https://developer.chrome.com/static/blog/top-10-things-ai-gets-wrong-in-web-dev/image/overall-eval-pass-rate.png",
+    "credit": "Google Chrome",
+    "page": "https://developer.chrome.com/blog/top-10-things-ai-gets-wrong-in-web-dev"
+  },
+  "/images/source/gemini-4-hydrogen-google-search-seo-1.webp": {
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini4Hydrogen-03-Boston-full.width-1200.format-webp.webp",
+    "credit": "Google",
+    "page": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
+  },
+  "/images/source/gemini-decisions-api-marketers-1.webp": {
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/decisions-hero-hud_l8rnHOK.width-1200.format-webp.webp",
+    "credit": "Google",
+    "page": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/"
+  },
+  "/images/source/gemini-decisions-api-marketers-2.webp": {
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision__benchmarks__tab.width-1200.format-webp_3LrengT.webp",
+    "credit": "Google",
+    "page": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/"
+  },
+  "/images/source/google-ads-invalid-traffic-overview-card-1.webp": {
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/resized_05_Laptop_Overview_Unblurred_With_D.max-1440x810.png",
+    "credit": "Google",
+    "page": "https://blog.google/products/ads-commerce/invalid-traffic-overview-google-ads/"
+  },
+  "/images/source/cross-origin-storage-api-chrome-1.webp": {
+    "url": "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/cross-origin-storage/usg5dq7dhm.png",
+    "credit": "Hugging Face",
+    "page": "https://huggingface.co/blog/cross-origin-storage"
+  },
+  "/images/source/chatgpt-wallet-ai-agent-purchases-1.webp": {
+    "url": "https://images.ctfassets.net/kftzwdyauwt9/2xTvIZkcQhKk3VNFioQ4CR/4efb84a6adbddb41311f6b18158fad8b/introducing-chatgpt-wallet-social.png?w=1600&h=900&fit=fill",
+    "credit": "OpenAI",
+    "page": "https://openai.com/index/introducing-chatgpt-wallet/"
+  },
+  "/images/source/facebook-additional-profiles-removed-1.webp": {
+    "url": "https://about.fb.com/wp-content/uploads/2023/09/02_Flow.gif?resize=960%2C836",
+    "credit": "Meta",
+    "page": "https://about.fb.com/news/2023/09/you-can-now-have-multiple-personal-profiles-on-facebook/"
+  },
+  "/images/source/ask-maps-appointment-booking-calls-1.webp": {
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Ask_Maps_November_herosocial.width-1300.png",
+    "credit": "Google",
+    "page": "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/"
+  },
+  "/images/source/gemini-notebook-interactive-sites-1.webp": {
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/blog_hero_periodic_table3_2784x1566.max-1440x810.png",
+    "credit": "Google",
+    "page": "https://blog.google/innovation-and-ai/products/gemini-notebook/interactive-sites/"
+  },
+  "/images/source/search-analytics-api-branded-queries-1.webp": {
+    "url": "https://developers.google.com/static/search/blog/images/lens_pr_image_new@2x.png",
+    "credit": "Google Search Central",
+    "page": "https://developers.google.com/search/blog/2026/09/web-multimodal-in-sc"
+  },
+  "/images/source/gootloader-seo-poisoning-fbi-wordpress-1.webp": {
+    "url": "https://www.justice.gov/sites/default/files/styles/banner/public/2026-11/picture6_1.png?itok=1VJZ7kcz",
+    "credit": "US Justice Department",
+    "page": "https://www.justice.gov/opa/pr/gootloader-malware-disrupted-international-cyber-operation"
+  },
+  "/images/source/gpt-6-2-astra-sol-marketers-1.webp": {
+    "url": "https://cdn.openai.com/mdx-assets/e193aefe-5e58-431c-8cd2-adadac0c1496/a65f0cc2-bfdc-4ad6-8a93-12628621bc0f.c298a622.webp",
+    "credit": "OpenAI",
+    "page": "https://openai.com/index/introducing-gpt-6-2-astra-sol/"
+  },
+  "/images/source/microsoft-web-iq-broadly-available-1.webp": {
+    "url": "https://www.microsoft.com/en-us/webiq/images/webiq-performance-freshness-static.png",
+    "credit": "Microsoft",
+    "page": "https://www.microsoft.com/en-us/webiq"
+  },
+  "/images/source/chrome-158-xslt-xml-sitemaps-1.webp": {
+    "url": "https://developer.chrome.com/static/docs/web-platform/deprecating-xslt/image/deprecation-message.png",
+    "credit": "Google Chrome",
+    "page": "https://developer.chrome.com/docs/web-platform/deprecating-xslt"
+  },
+  "/images/source/microsoft-advertising-ai-labels-1.webp": {
+    "url": "https://about.ads.microsoft.com/adobe/dynamicmedia/deliver/dm-aid--95b6fe0c-299f-4ce6-a3b0-3de90ea069c7/pub-bodyimage06-90713-844x303.png?preferwebp=true&quality=85",
+    "credit": "Microsoft Advertising",
+    "page": "https://about.ads.microsoft.com/en/blog/post/november-2026/put-ai-to-work-engaging-customers-in-more-places-whats-new-in-microsoft-advertising-this-november"
+  },
+  "/images/source/microsoft-discover-feed-ads-1.webp": {
+    "url": "https://about.ads.microsoft.com/adobe/dynamicmedia/deliver/dm-aid--2aef18b9-b9ce-4d3b-be1f-e64acc6d2324/pub-bodyimage01-90713-844x1120.png?preferwebp=true&quality=85",
+    "credit": "Microsoft Advertising",
+    "page": "https://about.ads.microsoft.com/en/blog/post/november-2026/put-ai-to-work-engaging-customers-in-more-places-whats-new-in-microsoft-advertising-this-november"
+  },
+  "/images/source/google-connected-apps-target-experian-hr-block-1.webp": {
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/resized_Target_-_Still.width-1200.format-webp.webp",
+    "credit": "Google",
+    "page": "https://blog.google/products-and-platforms/products/search/connected-apps-holiday-errands/"
+  },
+  "/images/source/google-search-profiles-global-rollout-1.webp": {
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Profile_Launch_hero_gmeP0Fq.width-1300.png",
+    "credit": "Google",
+    "page": "https://blog.google/products-and-platforms/products/search/a-new-profile-to-help-publishers-and-creators-highlight-their-work-on-search/"
+  },
+  "/images/source/claude-artifacts-desktop-apps-1.webp": {
+    "url": "https://assets.claude.com/1d558aa9dd6599dfad2f4ae46a5f7bcff085d8bb.png",
+    "credit": "Anthropic",
+    "page": "https://claude.com/resources/articles/install-as-app"
+  },
+  "/images/source/cloudflare-search-for-agents-1.webp": {
+    "url": "https://blog.cloudflare.com/_emdash/api/media/file/01M87EH14N63HTQ6BP0TCW5MSP.png",
+    "credit": "Cloudflare",
+    "page": "https://blog.cloudflare.com/search-for-agents/"
+  },
+  "/images/source/cloudflare-search-for-agents-2.webp": {
+    "url": "https://blog.cloudflare.com/_emdash/api/media/file/01M87EH2EVV8N78SFFR6HF1RVD.png",
+    "credit": "Cloudflare",
+    "page": "https://blog.cloudflare.com/search-for-agents/"
+  },
+  "/images/source/personal-intelligence-ai-mode-wallet-drive-1.webp": {
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_pContext_Drive_1118.width-1300.png",
+    "credit": "Google",
+    "page": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/"
+  },
+  "/images/source/microsoft-advertising-messaging-guidelines-api-1.webp": {
+    "url": "https://about.ads.microsoft.com/adobe/dynamicmedia/deliver/dm-aid--a3654241-35d9-46c1-8604-d9abc2c9549e/pub-bodyimage-91130-844x693.png?preferwebp=true&quality=85",
+    "credit": "Microsoft Advertising",
+    "page": "https://about.ads.microsoft.com/en/blog/post/october-2026/build-steer-and-measure-your-campaigns-with-ai-whats-new-in-microsoft-advertising-this-october"
+  },
+  "/images/source/search-console-ai-click-data-1.webp": {
+    "url": "https://developers.google.com/static/search/blog/images/generative-ai-features-performance-report.png",
+    "credit": "Google",
+    "page": "https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports"
+  },
+  "/images/source/ucp-checkout-terms-uk-canada-australia-1.webp": {
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/commerce_inline_3.width-1200.format-webp.webp",
+    "credit": "Google",
+    "page": "https://blog.google/products-and-platforms/products/shopping/shopping-updates-google-marketing-live"
+  },
+  "/images/source/demand-gen-display-opt-out-1.webp": {
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_images/Approved_Milestone_Timeline_cropped.jpg",
+    "credit": "Google",
+    "page": "https://blog.google/products/ads-commerce/google-display-ads-demand-gen/?hl=en"
+  },
+  "/images/source/google-search-personal-knowledge-agent-1.webp": {
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_pContext_Drive_1118.width-1300.png",
+    "credit": "Google",
+    "page": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/"
+  },
+  "/images/source/ai-mode-checkout-australia-india-1.webp": {
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FOR_JAN_11_LAUNCH_UCP_Partner_Lo.width-1200.format-webp.webp",
+    "credit": "Google",
+    "page": "https://blog.google/products/ads-commerce/agentic-commerce-ai-tools-protocol-retailers-platforms/"
+  },
+  "/images/source/gemini-4-live-search-live-1.webp": {
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A_Gemini_4_Live__benchmark__AA.height-605.format-webp.webp",
+    "credit": "Google",
+    "page": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+  },
+  "/images/source/gemini-4-live-search-live-2.webp": {
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A_Gemini_4_Live__benchmark__Ta.height-605.format-webp.webp",
+    "credit": "Google",
+    "page": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+  },
+  "/images/source/chatgptforce-salesforce-chatgpt-ads-1.webp": {
+    "url": "https://www.salesforce.com/ap/news/wp-content/uploads/sites/28/2026/12/Salesforce-and-OpenAI-Introduce-ChatGPTforce-Bringing-the-Power-of-the-1-CRM-into-ChatGPT_2.png",
+    "credit": "Salesforce",
+    "page": "https://www.salesforce.com/ap/news/press-releases/2026/12/03/salesforce-openai-introduce-chatgptforce-bringing-the-power-of-the-1-ai-crm-to-chatgpt/"
+  },
+  "/images/source/clarity-mcp-ai-visibility-1.webp": {
+    "url": "https://clarity.microsoft.com/blog/wp-content/uploads/2025/05/WordpressBlogHero-1920x953-MCP-1-1536x762.png",
+    "credit": "Microsoft Clarity",
+    "page": "https://clarity.microsoft.com/blog/introducing-the-microsoft-clarity-mcp-server-a-smarter-way-to-fetch-analytics-with-ai/"
+  },
+  "/images/source/youtube-insights-advertisers-1.webp": {
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trending_Insights.width-1200.format-webp.webp",
+    "credit": "Google",
+    "page": "https://blog.google/products/ads-commerce/youtube-insights-tools-cannes-lions-2026/"
+  },
+  "/images/source/branded-query-classification-search-console-1.webp": {
+    "url": "https://developers.google.com/static/search/blog/images/search-console-branded-queries-filter.png",
+    "credit": "Google",
+    "page": "https://developers.google.com/search/blog/2025/11/search-console-branded-filter"
+  }
+}

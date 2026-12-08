@@ -30,6 +30,10 @@ Google says claiming one can create or update a knowledge panel, and that people
 
 Google announced Search profiles on [its official blog](https://blog.google/products-and-platforms/products/search/a-new-profile-to-help-publishers-and-creators-highlight-their-work-on-search/) on June 4, 2026, in a post by Search product manager Ibrahim Badr. It calls a profile "a dedicated, shareable space to highlight content across platforms."
 
+Here is the launch image Google used for Search profiles.
+
+<figure class="src-visual"><img src="/images/source/google-search-profiles-global-rollout-1.webp" alt="Google illustration of a phone showing a Search profile, from the June 2026 launch post"><figcaption>Image: <a href="https://blog.google/products-and-platforms/products/search/a-new-profile-to-help-publishers-and-creators-highlight-their-work-on-search/" rel="nofollow noopener" target="_blank">Google</a></figcaption></figure>
+
 Once you claim a profile, you can add an avatar, a bio, your website, your social and video accounts, and other content. [9to5Google](https://9to5google.com/2026/06/04/google-search-profiles/) described a "Pinned" carousel for short videos from Instagram, TikTok and YouTube, plus a "Latest posts" grid that can include articles.
 
 On mobile, people reach a profile from your knowledge panel, by tapping your name above a card in Discover, or through a direct link. There is also a Follow on Google button.

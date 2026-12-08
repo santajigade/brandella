@@ -22,6 +22,10 @@ Gootloader SEO poisoning is now the subject of a public FBI warning. On November
 
 The alert came days after the US Justice Department [announced a takedown](https://www.justice.gov/opa/pr/gootloader-malware-disrupted-international-cyber-operation) on November 12, 2026. It said the malware was removed from more than 100 servers, including compromised WordPress sites, and that Gootloader has infected at least 25,000 computers worldwide since 2018.
 
+Here is the seizure banner the Justice Department published with its announcement.
+
+<figure class="src-visual"><img src="/images/source/gootloader-seo-poisoning-fbi-wordpress-1.webp" alt="Law enforcement seizure banner published by the US Justice Department with the Gootloader takedown"><figcaption>Image: <a href="https://www.justice.gov/opa/pr/gootloader-malware-disrupted-international-cyber-operation" rel="nofollow noopener" target="_blank">US Justice Department</a></figcaption></figure>
+
 Why should marketers and developers care? Because the attack works through search rankings. Hacked, ordinary looking websites are the delivery system, and their owners often do not know.
 
 ![Infographic with key Gootloader numbers from the FBI alert and the Justice Department](/images/infographics/ig-gootloader-seo-poisoning-fbi-wordpress-1.webp)

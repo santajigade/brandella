@@ -23,6 +23,10 @@ Facebook additional profiles are going away. In an update dated November 12, 202
 
 The deadline is close. Meta says additional profiles "will be permanently removed after December 14, 2026." Your main Facebook profile and your Pages will not be affected.
 
+Here is how switching between profiles looked in Meta's own announcement of the feature, the option that disappears after the deadline.
+
+<figure class="src-visual"><img src="/images/source/facebook-additional-profiles-removed-1.webp" alt="Facebook app screen showing how to switch between personal profiles"><figcaption>Image: <a href="https://about.fb.com/news/2023/09/you-can-now-have-multiple-personal-profiles-on-facebook/" rel="nofollow noopener" target="_blank">Meta</a></figcaption></figure>
+
 This matters for social media managers, community builders and creators who used a second profile to run a group, test content or keep a work identity apart from a personal one. Anything tied only to that second profile needs attention in the next four weeks.
 
 ![Facebook additional profiles: what Meta has confirmed](/images/infographics/ig-facebook-additional-profiles-removed-1.webp)

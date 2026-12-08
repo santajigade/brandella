@@ -21,6 +21,10 @@ format: "md"
 
 Google released Gemini Omni 1.2 Flash on November 5, 2026, an update to its video generation and editing model. According to the [official Google announcement](https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/) by Anish Nangia, a product manager at Google DeepMind, the model can now generate and edit clips up to 15 seconds long, up from 10 seconds in Omni 1.1, and it costs 30% less.
 
+Here is the launch image Google published with the announcement.
+
+<figure class="src-visual"><img src="/images/source/gemini-omni-1-2-flash-video-for-marketers-1.webp" alt="Google launch image for Gemini Omni 1.2 Flash surrounded by frames from generated videos"><figcaption>Image: <a href="https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/" rel="nofollow noopener" target="_blank">Google</a></figcaption></figure>
+
 This matters to anyone who makes short video for ads, social posts or product pages. Fifteen seconds is a common length for short form ad placements, and the model is now available in tools many marketing teams already touch, including Google Ads asset studio, Google Vids and the Gemini API.
 
 Below is what actually changed, where you can use it, what it costs, and a simple way to test it before it goes anywhere near a live campaign.
@@ -28,6 +32,10 @@ Below is what actually changed, where you can use it, what it costs, and a simpl
 ## What is new in Gemini Omni 1.2 Flash
 
 Google lists several improvements over Omni 1.1. The headline change is length: clips can run from 3 to 15 seconds, set in one second steps. The other changes are about control and consistency, which is usually where AI video falls apart for brand work.
+
+The chart below shows how the maximum clip length grew from Omni 1.1 to Omni 1.2.
+
+<figure class="src-visual"><img src="/images/charts/chart-gemini-omni-1-2-flash-video-for-marketers-1.webp" alt="Bar chart of maximum clip length: 10 seconds for Omni 1.1 Flash and 15 seconds for Omni 1.2 Flash"><figcaption>Chart: Brandella Journal, data from <a href="https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/" rel="nofollow noopener" target="_blank">Google</a></figcaption></figure>
 
 | Area | Omni 1.2 Flash, per Google |
 |---|---|

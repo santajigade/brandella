@@ -54,6 +54,10 @@ Here is how 2026's broad core updates compare, using dates reported by [Search E
 | November 2026 | November 10 to November 24 |
 | December 2026 | Preannounced November 24, due in December |
 
+The chart below shows how long recent core updates took to roll out, according to the Search Status Dashboard.
+
+<figure class="src-visual"><img src="/images/charts/chart-google-december-2026-core-update-1.webp" alt="Bar chart of Google core update rollout lengths from March 2025 to November 2026, between 11.9 and 18.1 days"><figcaption>Chart: Brandella Journal, data from <a href="https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history" rel="nofollow noopener" target="_blank">Google Search Status Dashboard</a></figcaption></figure>
+
 Rank data from mid November needs care. A Google sign-in wall test cut results reaching some rank trackers on November 18, as we covered in our report on [rank tracker data gaps](/google-sign-in-wall-rank-trackers/).
 
 ## What site owners should do before December

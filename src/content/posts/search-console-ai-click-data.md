@@ -33,6 +33,10 @@ Google's [help page for the Generative AI performance report](https://support.go
 
 You can group that data by pages, countries, dates and devices, and filter by "Web: text-based" or "Web: multimodal" search. Clicks, click-through rate and queries are not in it. Google introduced the report on the [Search Central blog](https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports) in June 2026, and our earlier post on the [Search Console generative AI report bug](/search-console-generative-ai-report-bug/) shows how much SEOs already lean on its impression trend.
 
+Here is how the report looks in Google's launch post.
+
+<figure class="src-visual"><img src="/images/source/search-console-ai-click-data-1.webp" alt="Screenshot of the Generative AI performance report in Google Search Console"><figcaption>Image: <a href="https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports" rel="nofollow noopener" target="_blank">Google Search Central</a></figcaption></figure>
+
 ## The CMA rule behind the December 3 date
 
 The click data requirement sits in the CMA's [publisher conduct requirement for Google search](https://www.gov.uk/find-digital-markets-measures/google-search-publisher-conduct-requirement), first imposed on 3 June 2026. It says Google must "provide publishers with clear and detailed metrics on user engagement with their search content in search generative AI features."

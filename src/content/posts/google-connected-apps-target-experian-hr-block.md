@@ -44,6 +44,10 @@ On credit, Google wrote: "Experian is already live on the Gemini app, and now we
 
 PPC Land walked through the example Google shared. A user makes a request in AI Mode, gets suggestions, invokes Target by typing "@Target", confirms and ends up with a pickup cart of 8 items, including bagels, cream cheese and croissants, with a sub-total of $37.49 at a Nashville store. It reports that the example stops at the cart, with no sign-in, payment or pickup slot screen shown.
 
+Here is the Target example image Google published with its announcement.
+
+<figure class="src-visual"><img src="/images/source/google-connected-apps-target-experian-hr-block-1.webp" alt="Target grocery Connected App example from Google's November 20, 2026 announcement"><figcaption>Image: <a href="https://blog.google/products-and-platforms/products/search/connected-apps-holiday-errands/" rel="nofollow noopener" target="_blank">Google</a></figcaption></figure>
+
 PPC Land also says Google has not explained how products are ranked, who takes the payment or whether ads can appear in these flows. Until Google publishes more, treat those details as unconfirmed.
 
 It cites its own earlier reporting that Connected Apps in Search are limited to AI Mode, the US, English, signed-in users and one linked app per user. Google's November 20 post does not repeat those limits, so check them against your own tests.

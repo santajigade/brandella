@@ -50,6 +50,10 @@ For Discover, PPC Land reports Microsoft's internal figures of 35% higher viewab
 
 The roundup also cites a Microsoft holiday survey. PPC Land reports that 76% of respondents in the US, 74% in Australia and 70% in the UK said they plan to use conversational AI. The same post includes an update to the Microsoft Advertising MCP server, for teams that connect AI tools to their ad accounts.
 
+The chart below shows those survey results by country.
+
+<figure class="src-visual"><img src="/images/charts/chart-ads-in-ai-overviews-on-bing-1.webp" alt="Bar chart of holiday shoppers planning to use conversational AI: US 76%, Australia 74%, UK 70%"><figcaption>Chart: Brandella Journal, data from <a href="https://ppc.land/microsoft-cuts-ads-per-page-35-in-its-new-discover-feed/" rel="nofollow noopener" target="_blank">Microsoft Advertising via PPC Land</a></figcaption></figure>
+
 The roundup also recaps the [Microsoft Advertising automated bidding upgrade](/microsoft-advertising-automated-bidding-upgrade/) announced on November 18.
 
 ## What this means for your Bing traffic

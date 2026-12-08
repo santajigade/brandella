@@ -41,6 +41,10 @@ Until now, two separate features did nearly the same job. Preferred Sources let 
 
 Google also shared two numbers. Use of Preferred Sources "has grown more than 7x this year," and people are "2x more likely to click through to these sites." Those are Google's figures for the old feature, not results for Favorites yet.
 
+The chart below puts those two figures side by side.
+
+<figure class="src-visual"><img src="/images/charts/chart-google-favorites-preferred-sources-1.webp" alt="Bar chart of Google figures: Preferred Sources use grew more than 7x this year and people are 2x more likely to click these sites"><figcaption>Chart: Brandella Journal, data from <a href="https://blog.google/products-and-platforms/products/search/discovery-updates-insights" rel="nofollow noopener" target="_blank">Google</a></figcaption></figure>
+
 ## Where favorited sites show up
 
 Google's new publisher guide, [Help your readers find your site through favorites in Google Search](https://developers.google.com/search/docs/appearance/favorites), explains where the choice has an effect. In Top Stories, a favorited site gets a "Favorite" badge. In AI Mode and AI Overviews, a favorited site is "more likely to appear as a supporting link, highlighted with a 'Favorite' badge."

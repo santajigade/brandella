@@ -25,11 +25,19 @@ Any site running WordPress 7.1.4 or older is affected. Several of the bugs need 
 
 This is the second security release in about three weeks. [Patchstack's write up](https://patchstack.com/articles/wordpress-7-1-5-security-release/) says 7.1.4 fixed seventeen issues, including an unauthenticated core update race condition.
 
+The chart below compares the two releases.
+
+<figure class="src-visual"><img src="/images/charts/chart-wordpress-7-1-5-security-release-1.webp" alt="Bar chart: WordPress 7.1.4 fixed 17 issues and WordPress 7.1.5 fixed 20"><figcaption>Chart: Brandella Journal, data from <a href="https://patchstack.com/articles/wordpress-7-1-5-security-release/" rel="nofollow noopener" target="_blank">Patchstack</a></figcaption></figure>
+
 ![WordPress 7.1.5 security release in numbers](/images/infographics/ig-wordpress-7-1-5-security-release-1.webp)
 
 ## What the WordPress 7.1.5 security release fixes
 
 The fixes cover the REST API, XML-RPC, the Customizer, the block editor and comments. Patchstack, a WordPress security company, says "eighteen of which we have added to the Patchstack database as vulnerabilities; the remaining two are hardening changes with no exploitable path." It also says no CVE identifiers had been assigned when it published.
+
+The chart below shows how Patchstack splits the 20 fixes.
+
+<figure class="src-visual"><img src="/images/charts/chart-wordpress-7-1-5-security-release-2.webp" alt="Chart: 18 of the 20 WordPress 7.1.5 fixes are vulnerabilities and 2 are hardening changes"><figcaption>Chart: Brandella Journal, data from <a href="https://patchstack.com/articles/wordpress-7-1-5-security-release/" rel="nofollow noopener" target="_blank">Patchstack</a></figcaption></figure>
 
 The issues below are the ones site owners should look at first, in the wording of the official list:
 

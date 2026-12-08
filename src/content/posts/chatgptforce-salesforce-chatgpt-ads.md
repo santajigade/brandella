@@ -20,6 +20,10 @@ format: "md"
 
 ChatGPTforce is the name Salesforce gives to its expanded OpenAI partnership, announced on December 2, 2026. The [Salesforce press release](https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/) says it brings Salesforce "directly into ChatGPT," with a plugin for sales, marketing and revenue teams, voice features and OpenAI's dots agents working with live CRM data.
 
+Here is the announcement image Salesforce published with the news.
+
+<figure class="src-visual"><img src="/images/source/chatgptforce-salesforce-chatgpt-ads-1.webp" alt="Salesforce announcement image for ChatGPTforce with OpenAI"><figcaption>Image: <a href="https://www.salesforce.com/ap/news/press-releases/2026/12/03/salesforce-openai-introduce-chatgptforce-bringing-the-power-of-the-1-ai-crm-to-chatgpt/" rel="nofollow noopener" target="_blank">Salesforce</a></figcaption></figure>
+
 For paid media teams, the news is in the advertising section. Salesforce Data 360 customers can now send online and offline conversion signals, including purchases, to ChatGPT Ads. Audience building from the same customer data is described as coming next.
 
 If you are testing ChatGPT Ads, this is a way to feed it sales data from your CRM, not only events from your website.

@@ -21,6 +21,10 @@ format: "md"
 
 Google has started rolling out a Google AI Mode sidebar on the desktop homepage. Robby Stein, VP of Product for Search at Google, [announced it on X](https://x.com/rmstein/status/2123500235930640844) on November 19, 2026: "New on the Google desktop homepage globally: we're rolling out a collapsible sidebar to easily find & jump back into your recent AI searches."
 
+Here is Stein's original post on X.
+
+<figure class="src-visual"><blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/rmstein/status/2123500235930640844"></a></blockquote><script async src="https://platform.twitter.com/widgets.js"></script><figcaption>Post: <a href="https://x.com/rmstein/status/2123500235930640844" rel="nofollow noopener" target="_blank">Robby Stein on X</a></figcaption></figure>
+
 It affects anyone who opens google.com on a computer. Past AI Mode conversations now sit on the left of the homepage, ready to reopen.
 
 For marketers, this points to longer AI Mode sessions. Stein's post links the feature to people coming to Search "with more questions that aren't just one and done," as quoted by [Search Engine Roundtable](https://www.seroundtable.com/google-search-rolls-out-ai-mode-sidebar-42580.html).

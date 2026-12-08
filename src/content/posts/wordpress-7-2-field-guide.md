@@ -24,6 +24,10 @@ If you run WordPress sites for clients, this is the document to read before the 
 
 The scale is large. The guide counts "more than 440 Core Trac tickets", about 150 of them enhancements and over 260 bug fixes, plus about 700 Gutenberg enhancements and nearly 500 Gutenberg bug fixes.
 
+The chart below shows the focus areas with the most Core Trac tickets in WordPress 7.2, next to the 40 tickets for the Editor.
+
+<figure class="src-visual"><img src="/images/charts/chart-wordpress-7-2-field-guide-1.webp" alt="Bar chart of WordPress 7.2 Core Trac tickets: accessibility 48, Editor 40, tests 34, performance 26"><figcaption>Chart: Brandella Journal, data from <a href="https://make.wordpress.org/core/2026/11/20/wordpress-7-2-field-guide/" rel="nofollow noopener" target="_blank">Make WordPress Core</a></figcaption></figure>
+
 ![WordPress 7.2 by the numbers from the field guide](/images/infographics/ig-wordpress-7-2-field-guide-1.webp)
 
 ## WordPress 7.2 release dates

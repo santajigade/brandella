@@ -41,6 +41,10 @@ Large files are becoming normal on the web. The Chrome post names AI models such
 
 A June 2026 [Hugging Face guest post](https://huggingface.co/blog/cross-origin-storage) shows the cost. Loading the Whisper tiny.en model on a second origin duplicated 177 MB of download and storage. The shared ONNX Runtime Wasm file it uses is 4,733 kB, and two different models depend on it, so shared storage would keep only one copy.
 
+Here is how a shared file looks in the Cross-Origin Storage polyfill extension.
+
+<figure class="src-visual"><img src="/images/source/cross-origin-storage-api-chrome-1.webp" alt="A resource seen in the Cross-Origin Storage extension, shared between two origins"><figcaption>Image: <a href="https://huggingface.co/blog/cross-origin-storage" rel="nofollow noopener" target="_blank">Hugging Face</a></figcaption></figure>
+
 | Today | With Cross-Origin Storage |
 | --- | --- |
 | Each site downloads its own copy of a model | A file stored once can be reused by permitted sites |

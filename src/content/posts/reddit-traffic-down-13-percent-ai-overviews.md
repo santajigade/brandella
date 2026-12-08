@@ -45,6 +45,14 @@ It is a sharp reversal. Similarweb's earlier data, also cited in the report, sho
 
 A Reddit spokesperson told Business Insider that the company uses daily and weekly active uniques rather than total visits, which explains the gap with Similarweb. A unique user who visits less often still counts once.
 
+The chart below shows Reddit's daily active uniques from its own results, by region and login status.
+
+<figure class="src-visual"><img src="/images/charts/chart-reddit-traffic-down-13-percent-ai-overviews-1.webp" alt="Bar chart of Reddit daily active uniques in Q3 2025 and Q3 2026 by region and login status"><figcaption>Chart: Brandella Journal, data from <a href="https://www.sec.gov/Archives/edgar/data/1713445/000171344526000114/earningspressreleaseq326.htm" rel="nofollow noopener" target="_blank">Reddit</a></figcaption></figure>
+
+The next chart shows that the growth comes from outside the U.S., where U.S. daily active uniques fell 2% year over year.
+
+<figure class="src-visual"><img src="/images/charts/chart-reddit-traffic-down-13-percent-ai-overviews-2.webp" alt="Bar chart of year over year change in Reddit users in Q3 2026, U.S. versus international"><figcaption>Chart: Brandella Journal, data from <a href="https://www.sec.gov/Archives/edgar/data/1713445/000171344526000114/earningspressreleaseq326.htm" rel="nofollow noopener" target="_blank">Reddit</a></figcaption></figure>
+
 Reddit's CEO Steve Huffman has been open about search. Business Insider reports he said Google AI Overviews "are not traffic drivers" and that Google search traffic was "down meaningfully." He also warned of a possible low double digit drop in unique visitors if the trend continues.
 
 Reddit is also moving toward a mostly logged in experience, which Business Insider says will likely reduce non logged in web traffic further. [Dataconomy's report](https://dataconomy.com/2026/11/12/reddit-traffic-falls-13-as-google-ai-overviews-cut-search/) on the same data also ties the shift to Reddit's earlier move toward mandatory logins outside the US. Its results call logged in and app users "our most engaged and monetizable users."

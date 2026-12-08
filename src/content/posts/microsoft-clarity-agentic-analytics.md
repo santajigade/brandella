@@ -37,11 +37,19 @@ A separate [Clarity study published on October 29](https://clarity.microsoft.com
 | Submit form | 19.85% | 18.56% |
 | Outbound click | 14.28% | 26.99% |
 
+The chart below shows all eight actions that Microsoft reported for both agent and human sessions.
+
+<figure class="src-visual"><img src="/images/charts/chart-microsoft-clarity-agentic-analytics-1.webp" alt="Bar chart comparing the share of AI agent and human sessions with checkout, form, outbound click and other actions"><figcaption>Chart: Brandella Journal, data from <a href="https://clarity.microsoft.com/blog/agentic-analytics-what-agents-do-on-websites/" rel="nofollow noopener" target="_blank">Microsoft Clarity</a></figcaption></figure>
+
 Microsoft adds two caveats that matter. Agent sessions may include a human handoff that Clarity cannot yet separate, and these event counts are independent, so they should not be read as steps in one funnel or as proof that an agent finished a task on its own.
 
 ## What Microsoft Clarity agentic analytics includes
 
 The launch has two parts. The Agent Activity dashboard shows how agent traffic changes over time, which agents visit and what they do, including searches, form submissions, logins, downloads, appointment bookings and checkout.
+
+Here is how the Agent Activity dashboard looks in Clarity.
+
+<figure class="src-visual"><img src="/images/source/microsoft-clarity-agentic-analytics-1.webp" alt="Microsoft Clarity Agent Activity dashboard showing agent traffic over time and agent actions"><figcaption>Image: <a href="https://clarity.microsoft.com/blog/clarity-connects-agents-llms-people/" rel="nofollow noopener" target="_blank">Microsoft Clarity</a></figcaption></figure>
 
 The second part is Simulations. You can test how well agents complete important tasks on your site, and the results show whether the task was completed, how long it took, how many interactions it needed and where to improve. Microsoft says simulations start with commerce and travel scenarios, with more journey types planned. Supported agents come from Google, OpenAI and Anthropic.
 

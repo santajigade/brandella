@@ -59,6 +59,10 @@ Both sides agree on one thing: you never pay more than your maximum bid. The dis
 
 If that is true, the effect would show up as cost per click creeping toward your max bid, especially on peak days, while your competition looked the same. That is a pattern you can test in your own data. It is also a reminder that "the auction got more crowded" is an explanation you should check, not accept. We covered the wider point about trusting platform automation in [AI in PPC: should advertisers be worried](/ai-in-ppc-should-advertisers-be-worried/).
 
+The chart below shows how often advertisers paid their full bid, according to the FTC's original August 2026 release on the case.
+
+<figure class="src-visual"><img src="/images/charts/chart-amazon-ads-ftc-lawsuit-auction-surcharges-1.webp" alt="Bar chart of the FTC allegation that Amazon advertisers paid their full bid 70% of the time in 2022 and about 80% in 2024, up from 30% to 40% in 2021"><figcaption>Chart: Brandella Journal, data from <a href="https://www.ftc.gov/news-events/news/press-releases/2026/08/ftc-states-sue-amazon-over-secret-ad-surcharge-scheme" rel="nofollow noopener" target="_blank">Federal Trade Commission</a></figcaption></figure>
+
 ## What Amazon advertisers should do now
 
 These steps are Brandella's recommendations, not anything required by the FTC or Amazon.

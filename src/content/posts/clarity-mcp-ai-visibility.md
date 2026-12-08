@@ -22,6 +22,10 @@ Microsoft has connected its AI Visibility reports to the Clarity MCP server. In 
 
 MCP, the Model Context Protocol, is the standard that lets tools like Claude Desktop or Visual Studio Code pull data from other services. Clarity [launched its MCP server in June 2025](https://clarity.microsoft.com/blog/introducing-the-microsoft-clarity-mcp-server-a-smarter-way-to-fetch-analytics-with-ai/) so people could ask for metrics such as scroll depth, engagement time and total traffic, filtered by browser, OS, country or device. Now the same connection reaches the reports that show how your site appears in AI answers.
 
+The image below is the one Microsoft used when it launched the Clarity MCP server.
+
+<figure class="src-visual"><img src="/images/source/clarity-mcp-ai-visibility-1.webp" alt="Microsoft Clarity illustration announcing the Clarity MCP server"><figcaption>Image: <a href="https://clarity.microsoft.com/blog/introducing-the-microsoft-clarity-mcp-server-a-smarter-way-to-fetch-analytics-with-ai/" rel="nofollow noopener" target="_blank">Microsoft Clarity</a></figcaption></figure>
+
 You can ask which pages AI platforms cite, which crawlers hit errors and what gaps a Topic Insights report suggests, and get the answer in the chat where you plan the fix.
 
 ![Clarity MCP AI Visibility: the three data areas you can query](/images/infographics/ig-clarity-mcp-ai-visibility-1.webp)

@@ -23,6 +23,10 @@ Ask Maps appointment booking is now rolling out in Google Maps. Google's convers
 
 Google announced the update on November 16, 2026 in a post titled [New Ask Maps features to help with holiday travel and prep](https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/), written by Maz Khorasani, Product Director for Google Maps. Appointment finding launches first in the US, on Android and iOS.
 
+Here is the image Google published with the announcement.
+
+<figure class="src-visual"><img src="/images/source/ask-maps-appointment-booking-calls-1.webp" alt="Google announcement image for the new Ask Maps holiday features"><figcaption>Image: <a href="https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/" rel="nofollow noopener" target="_blank">Google</a></figcaption></figure>
+
 For salons, groomers, garages and home service pros, this is a real shift. A customer may never visit your website or call you directly. Instead, an AI assistant may call your front desk, ask about a 4 p.m. slot and report back.
 
 ![Infographic comparing the four new Ask Maps features and where they are available](/images/infographics/ig-ask-maps-appointment-booking-calls-1.webp)

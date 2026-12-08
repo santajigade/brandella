@@ -53,6 +53,10 @@ Google's [ranking incident history](https://status.search.google.com/products/rG
 
 The two earlier 2026 core updates finished in about 12 days. Google also ran spam updates in June, August and September 2026, so if your traffic moved earlier this year, check which update lines up with the date before you blame this one.
 
+The chart below shows how long each recent core update took, from Google's dashboard.
+
+<figure class="src-visual"><img src="/images/charts/chart-google-november-2026-core-update-1.webp" alt="Horizontal bar chart of rollout time in days for Google core updates from March 2025 to May 2026"><figcaption>Chart: Brandella Journal, data from <a href="https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history" rel="nofollow noopener" target="_blank">Google Search Status Dashboard</a></figcaption></figure>
+
 ## Why you should not react on day one
 
 Google's own guidance is clear about timing. It recommends "waiting at least a full week after a core update completes before analyzing your site in Search Console." Then compare the week after the update with the week before it began.

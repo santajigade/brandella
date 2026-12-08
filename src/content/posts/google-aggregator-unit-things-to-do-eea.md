@@ -31,6 +31,10 @@ It is also the second expansion in two months. On September 18, 2026, Google add
 
 According to Google's [aggregator unit documentation](https://developers.google.com/search/docs/appearance/aggregator-unit), the aggregator unit is a search feature that shows results from several Vertical Search Services, such as online travel agencies, comparison shopping services, metasearch engines and directories. The top ranked provider is expanded by default, users can switch to other providers, and only one aggregator unit appears at a time.
 
+Here is how the aggregator unit looks in Google Search, from Google's own documentation.
+
+<figure class="src-visual"><img src="/images/source/google-aggregator-unit-things-to-do-eea-1.webp" alt="Example of the aggregator unit in Google Search results from Google documentation"><figcaption>Image: <a href="https://developers.google.com/search/docs/appearance/aggregator-unit" rel="nofollow noopener" target="_blank">Google Search Central</a></figcaption></figure>
+
 The [supplier unit](https://developers.google.com/search/docs/appearance/supplier-unit) is the companion feature for direct providers, such as a single hotel, a store or a service business. Google says it only appears when the aggregator unit is shown, and that it gathers supplier information through normal crawling, so no extra data is required for a supplier to appear. Optional supplier feeds can improve the results.
 
 Both units apply only to users in EEA countries.

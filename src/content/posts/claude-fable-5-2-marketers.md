@@ -55,6 +55,10 @@ Anthropic publishes many benchmarks. These are the company's own results, so tre
 - **Chartography (reading charts, no tools):** 73.4%, up from 44.8%.
 - **WANDR relaxed (agentic search):** 82.1%, up from 68.7%.
 
+The chart below compares Fable 5.2 with Fable 5.1 and Opus 5.5 on these four tests.
+
+<figure class="src-visual"><img src="/images/charts/chart-claude-fable-5-2-marketers-1.webp" alt="Bar chart of Claude Fable 5.2, Fable 5.1 and Opus 5.5 scores on AutomationBench, AA-Briefcase, Chartography and WANDR"><figcaption>Chart: Brandella Journal, data from <a href="https://www.anthropic.com/claude-fable-and-mythos-5-2" rel="nofollow noopener" target="_blank">Anthropic</a></figcaption></figure>
+
 One detail is easy to miss. On the AA-Briefcase Elo score, Fable 5.2 (1785) sits slightly below Claude Opus 5.5 (1800). Anthropic itself recommends Opus 5.5 for most coding and knowledge work, with Fable or Mythos for larger, more complex tasks.
 
 ## Which marketing tasks suit Fable 5.2

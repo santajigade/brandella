@@ -53,6 +53,10 @@ None of this is a new ranking factor, so teams already working from Google's peo
 
 The stay informed page says Google gives notice of "actionable policy changes" and "significant ranking changes" such as core updates. The main record is the [Search Status Dashboard](https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history), which has an Atom feed. Google also posts on the Search Central Blog and the documentation changelog.
 
+The chart below shows the ranking updates the dashboard has listed so far in 2026 and how long each took.
+
+<figure class="src-visual"><img src="/images/charts/chart-google-search-ranking-hub-1.webp" alt="Bar chart of 2026 ranking updates on the Google Search Status Dashboard and their rollout length in days"><figcaption>Chart: Brandella Journal, data from <a href="https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history" rel="nofollow noopener" target="_blank">Google Search Status Dashboard</a></figcaption></figure>
+
 For the UK, notice follows the Competition and Markets Authority's fair ranking conduct requirements for Google. The page also gives timing advice. Wait until an update is marked complete "plus at least a week of post-rollout data" before you judge traffic changes. That applies to the [November 2026 core update](/google-november-2026-core-update/) that has just finished.
 
 ## The new ranking feedback route in Search Console

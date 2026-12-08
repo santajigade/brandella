@@ -40,6 +40,10 @@ Adobe measures AI traffic as shoppers clicking a link from an AI source. Non-AI 
 
 Adobe also says AI shoppers were 67% more likely to add products to their carts. On a two-year basis, AI traffic to retail sites is up 1,373%.
 
+The chart below shows how much the AI visitor advantage grew between 2025 and 2026.
+
+<figure class="src-visual"><img src="/images/charts/chart-cyber-monday-ai-traffic-2026-1.webp" alt="Bar chart comparing AI visitors with non-AI visitors on Cyber Monday 2026 and 2025: conversion, revenue per visit, time on site, pages per visit, bounce"><figcaption>Chart: Brandella Journal, data from <a href="https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record" rel="nofollow noopener" target="_blank">Adobe</a></figcaption></figure>
+
 The gap has widened sharply in one year. In 2025 an AI visitor was only slightly better than an average one. In 2026 it was worth roughly twice as much per visit.
 
 ## Cyber Week spending by day
@@ -54,6 +58,10 @@ Cyber Week, which Adobe defines as the five days from Thanksgiving to Cyber Mond
 | Cyber Monday | $15.6 billion | 9.5% |
 
 Thanksgiving and Black Friday grew faster than Cyber Monday, which Adobe puts down to "early, competitive deals." Between 8 pm and 10 pm on Cyber Monday, shoppers spent about $17.5 million every minute.
+
+The chart below shows online spend for each day of Cyber Week.
+
+<figure class="src-visual"><img src="/images/charts/chart-cyber-monday-ai-traffic-2026-2.webp" alt="Bar chart of US online spend by day during Cyber Week 2026, from Thanksgiving to Cyber Monday"><figcaption>Chart: Brandella Journal, data from <a href="https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record" rel="nofollow noopener" target="_blank">Adobe</a></figcaption></figure>
 
 ## What sold, and how shoppers spent
 

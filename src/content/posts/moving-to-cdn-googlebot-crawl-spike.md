@@ -49,6 +49,10 @@ This is the part that can hurt rankings. When admins see a wave of unexpected au
 
 Google's post explains why that backfires. Blanket rules treat all automated clients the same, including verified search crawlers. A CAPTCHA or JavaScript challenge makes Googlebot fail, because it cannot solve it, and it ends up fetching error or challenge pages. If the blocking continues, Google's crawlers back off and pages can start dropping out of Search. The authors list "your pages, shopping listings, and your chicken pictures" as the things at risk.
 
+Google illustrates the problem with the mock CAPTCHA below, the kind of challenge Googlebot cannot solve.
+
+<figure class="src-visual"><img src="/images/source/moving-to-cdn-googlebot-crawl-spike-1.webp" alt="Google mock CAPTCHA asking to select squares with traffic lights from a grid of traffic lights and rubber chickens"><figcaption>Image: <a href="https://developers.google.com/search/blog/2026/11/crawling-cdn" rel="nofollow noopener" target="_blank">Google</a></figcaption></figure>
+
 We covered a related problem recently in [how to verify Googlebot properly](/verify-googlebot-reverse-dns-google-cloud/). The goal is the same here: block bad bots precisely, never all bots at once.
 
 | Situation | Risky reaction | What Google recommends |

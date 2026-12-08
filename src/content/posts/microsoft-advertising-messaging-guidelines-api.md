@@ -33,6 +33,10 @@ Performance Max and AI Max write headlines and descriptions for you. Messaging g
 
 Microsoft says "Messaging guidelines let you provide up to 40 guidelines to help steer generated copy and protect your brand." The feature is "available in open pilot for Performance Max campaigns and Search campaigns that have AI Max enabled." In its [November roundup](https://about.ads.microsoft.com/en/blog/post/november-2026/put-ai-to-work-engaging-customers-in-more-places-whats-new-in-microsoft-advertising-this-november), Microsoft described them as a way to "use plain language instructions to keep AI-generated ad copy on-brand and on-message."
 
+Here is how Microsoft showed messaging guidelines in the campaign creation flow.
+
+<figure class="src-visual"><img src="/images/source/microsoft-advertising-messaging-guidelines-api-1.webp" alt="Microsoft Advertising campaign creation flow with the messaging guidelines setting for AI generated ad copy"><figcaption>Image: <a href="https://about.ads.microsoft.com/en/blog/post/october-2026/build-steer-and-measure-your-campaigns-with-ai-whats-new-in-microsoft-advertising-this-october" rel="nofollow noopener" target="_blank">Microsoft Advertising</a></figcaption></figure>
+
 They work next to term exclusions. Exclusions block exact words, while guidelines handle meaning and tone. [PPC News Feed](https://ppcnewsfeed.com/ppc-news/2026-10/microsoft-adds-messaging-guidelines-to-text-guardrails/) noted in October that Microsoft groups the two together as text guardrails.
 
 ## How MessagingRestrictions works in the API

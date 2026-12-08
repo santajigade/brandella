@@ -23,6 +23,10 @@ Google Ads is rolling out a new card that shows how much Google ads invalid traf
 
 This affects every advertiser who pays per click or per lead. Until now, invalid activity mostly showed up as small adjustments on invoices or in a separate report. The card puts both numbers on the Overview page for the date range you pick.
 
+Here is the image Google published with the announcement.
+
+<figure class="src-visual"><img src="/images/source/google-ads-invalid-traffic-overview-card-1.webp" alt="Google image of the invalid traffic overview in Google Ads shown on a laptop"><figcaption>Image: <a href="https://blog.google/products/ads-commerce/invalid-traffic-overview-google-ads/" rel="nofollow noopener" target="_blank">Google</a></figcaption></figure>
+
 Google's message, as quoted by [Search Engine Roundtable](https://www.seroundtable.com/google-ads-invalid-traffic-ivt-overview-card-42513.html), is that the card gives advertisers "front end transparency into how we protect their campaigns." It is a reporting change, not a change to how Google filters or bills.
 
 ![Google Ads invalid traffic card: estimated savings versus credited cost](/images/infographics/ig-google-ads-invalid-traffic-overview-card-1.webp)

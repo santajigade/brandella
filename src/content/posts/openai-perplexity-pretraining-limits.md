@@ -39,6 +39,10 @@ All numbers are measured on OpenAI's held out internal codebase dataset, for a f
 | About 0.76 | The model began resolving open math problems |
 | About 0.68 to 0.7 | Where Pachocki expects further transformative capabilities |
 
+The chart below shows the three model figures from the post side by side.
+
+<figure class="src-visual"><img src="/images/charts/chart-openai-perplexity-pretraining-limits-1.webp" alt="Bar chart of log perplexity: GPT-3.5 about 0.99, GPT-4 about 0.91, the model that began solving open math problems about 0.76"><figcaption>Chart: Brandella Journal, data from <a href="https://openai.com/index/perplexity-and-intelligence/" rel="nofollow noopener" target="_blank">OpenAI</a></figcaption></figure>
+
 For context, OpenAI's [2022 ChatGPT launch post](https://openai.com/index/chatgpt/) says ChatGPT was fine tuned from a model in the GPT-3.5 series, and [GPT-4](https://openai.com/index/gpt-4-research/) was announced on March 14, 2023.
 
 A footnote says OpenAI's loss curve shows "a steep acceleration in 2026," mostly from research and compute, with a smaller part from automation. The post also argues that "smaller gains on perplexity will correspond to larger leaps in model intelligence."

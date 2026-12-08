@@ -58,6 +58,10 @@ This is part of a larger move. Google's help page [Google Display Ads campaigns 
 
 Campaigns moved with that tool "will have Google Display Network opted in by default", and you cannot unselect it during migration. Migrated campaigns cannot be reverted to Google Display Ads campaigns. With Display and Demand Gen merging, the ad group channel setting becomes the main control over where image and video ads appear. Our [Demand Gen campaigns explained](/demand-gen-campaigns-explained/) guide covers the basics if you are new to the campaign type.
 
+The timeline below is the one Google published for moving Display campaigns into Demand Gen.
+
+<figure class="src-visual"><img src="/images/source/demand-gen-display-opt-out-1.webp" alt="Google timeline for migrating Google Display Ads campaigns into Demand Gen"><figcaption>Image: <a href="https://blog.google/products/ads-commerce/google-display-ads-demand-gen/?hl=en" rel="nofollow noopener" target="_blank">Google</a></figcaption></figure>
+
 ## What advertisers should do now
 
 ![Five checks for the Demand Gen display opt-out change: review API payloads, audit campaigns, find paused ad groups, set channels per ad group, check third party tools](/images/infographics/ig-demand-gen-display-opt-out-2.webp)

@@ -40,6 +40,10 @@ The header image calls this "drop #15", and Google points readers to its [Demand
 
 All results are advertiser case studies published by Google, not independent tests. Treat them as a sign of what is possible, not as a forecast for your account.
 
+The chart below shows the lifts Google reported for Petco and Javvy Coffee.
+
+<figure class="src-visual"><img src="/images/charts/chart-demand-gen-drop-november-2026-1.webp" alt="Bar chart of advertiser results Google cites in the November 2026 Demand Gen drop for Petco and Javvy Coffee"><figcaption>Chart: Brandella Journal, data from <a href="https://blog.google/products/ads-commerce/demand-gen-drop-november-2026/" rel="nofollow noopener" target="_blank">Google</a></figcaption></figure>
+
 ## Product feeds and faster checkout
 
 Product feeds connect a Merchant Center feed to a Demand Gen campaign so your catalog appears with your image and video creatives. Google's [product feeds guide (PDF)](https://services.google.com/fh/files/misc/demand_gen_product_feeds.pdf) says you turn it on in Campaign settings under "Product feeds" with the option "Run a product feed campaign", then choose the Merchant Center account and the feed label you want to advertise. Ads can then show across YouTube, Discover, Gmail and other Google placements.

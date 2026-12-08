@@ -44,6 +44,10 @@ Parts of this are live. In January 2026 Google launched [Personal Intelligence i
 
 That feature is a Labs experiment for eligible Google AI Pro and Ultra subscribers using English in the US, on personal accounts only. Google says "Connecting your Gmail and Google Photos is strictly opt-in" and that AI Mode "doesn't train directly on your Gmail inbox or Google Photos library." We have since covered [Personal Intelligence adding Wallet and Drive](/personal-intelligence-ai-mode-wallet-drive/) and the earlier [Calendar connection](/google-calendar-personal-intelligence-ai-mode/).
 
+Here is the image Google used when it added more apps to Personal Intelligence in Search.
+
+<figure class="src-visual"><img src="/images/source/google-search-personal-knowledge-agent-1.webp" alt="Google Search bar labelled Personal Intelligence surrounded by Wallet, Drive, Gmail, Photos and Calendar icons"><figcaption>Image: <a href="https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/" rel="nofollow noopener" target="_blank">Google</a></figcaption></figure>
+
 On the "doing" side, Yahoo Finance notes that Google has announced AI tools in Search that call local businesses to check prices and availability.
 
 | | Live today | Described in the roadmap |

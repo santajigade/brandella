@@ -50,7 +50,15 @@ The Meltwater report gives a fuller picture. These numbers come straight from it
 
 The report also found that 51% of citations came from members with under 10,000 followers, and it says expertise matters more than follower count. That sits slightly at odds with the way LinkedIn's post frames influencer reach, so read both together. Our takeaway: big audiences help, but a credible specialist with a modest following can still be cited.
 
+The chart below shows how the split between people and Company Pages changes from one AI engine to another, according to Meltwater.
+
+<figure class="src-visual"><img src="/images/charts/chart-linkedin-ai-search-visibility-employee-posts-1.webp" alt="Bar chart of LinkedIn citations from individual profiles versus Company Pages across five AI engines"><figcaption>Chart: Brandella Journal, data from <a href="https://learn.meltwater.com/rs/814-WJU-189/images/2026%20Meltwater%20report%20-%20How%20LinkedIn%20Content%20Wins%20AI%20Search.pdf?version=0" rel="nofollow noopener" target="_blank">Meltwater</a></figcaption></figure>
+
 Top cited articles shared clear structure. Every one used bulleted or numbered lists, 92% used clear H2 or H3 headings, and 67% included hard numbers and data. Formats such as "Best X" lists and side by side comparisons led the pack. Note that the report itself contains a few inconsistent totals, so treat exact shares as directional.
+
+Here is how the cited LinkedIn content breaks down by format in the same report.
+
+<figure class="src-visual"><img src="/images/charts/chart-linkedin-ai-search-visibility-employee-posts-2.webp" alt="Bar chart of LinkedIn citations in AI answers by format: text posts 72%, articles 12%, video 11%"><figcaption>Chart: Brandella Journal, data from <a href="https://learn.meltwater.com/rs/814-WJU-189/images/2026%20Meltwater%20report%20-%20How%20LinkedIn%20Content%20Wins%20AI%20Search.pdf?version=0" rel="nofollow noopener" target="_blank">Meltwater</a></figcaption></figure>
 
 ## Why people beat pages in AI answers
 

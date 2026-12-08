@@ -21,6 +21,10 @@ format: "md"
 
 Google AI Mode ads are now scaling beyond the United States to ten English language markets, including India, Australia and Canada. In the same update, Google is launching multiturn ads in the US, which means ads can appear on the follow-up questions a person asks inside one AI Mode conversation. Google first described the plan in an [October 28 announcement on its regional blog](https://blog.google/intl/en-africa/products/ads-in-ai-mode-expand-to-new-markets/), and the [Google Ads account confirmed the rollout on X on November 9](https://x.com/GoogleAds/status/2119835957184602518).
 
+Here is the Google Ads post on X that confirmed the rollout.
+
+<figure class="src-visual"><blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/GoogleAds/status/2119835957184602518"></a></blockquote><script async src="https://platform.twitter.com/widgets.js"></script><figcaption>Post: <a href="https://x.com/GoogleAds/status/2119835957184602518" rel="nofollow noopener" target="_blank">Google Ads on X</a></figcaption></figure>
+
 This affects almost every advertiser running Search, Shopping or Performance Max in those markets. There is no new campaign type to build and no separate budget, so your existing campaigns can already be serving in AI Mode. That is good for reach, but it also means spend can move into a placement you cannot report on separately.
 
 Below is what Google has confirmed in its [official help page on ads in AI Overviews and AI Mode](https://support.google.com/google-ads/answer/18826097?hl=en), what the multiturn change means, and what to check in your account this week.
@@ -32,6 +36,10 @@ Below is what Google has confirmed in its [official help page on ads in AI Overv
 According to Google's help page, ads within AI Overviews and AI Mode run in the United States, Australia, Canada, India, Kenya, Malaysia, New Zealand, Nigeria, Pakistan, the Philippines and Singapore. Indonesia is listed for AI Overviews only, and Pakistan is limited to text ads. English is the only listed language, and Google notes the list "may not be exhaustive."
 
 Google's October post adds that Brazil, Mexico and the United Kingdom are planned for Q4 2026. Ads placed above or below AI Overviews are a separate case: those can already appear in all countries and languages where AI Overviews are available.
+
+Here is the image Google used to announce the expansion of ads in AI Mode.
+
+<figure class="src-visual"><img src="/images/source/google-ai-mode-ads-multiturn-expansion-1.webp" alt="Google illustration of a search magnifying glass over a globe surrounded by product listings for ads in AI Mode"><figcaption>Image: <a href="https://blog.google/intl/en-africa/products/ads-in-ai-mode-expand-to-new-markets/" rel="nofollow noopener" target="_blank">Google</a></figcaption></figure>
 
 | Market | Ads in AI Mode status |
 |---|---|

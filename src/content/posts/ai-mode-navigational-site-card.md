@@ -20,6 +20,10 @@ format: "md"
 
 Google has added an AI Mode navigational site card for brand searches. When someone types a brand name into AI Mode, the answer can now open with a listing for that brand's own website, with its name, address and sitelinks. Rajan Patel, Google's VP of Engineering for Search, confirmed it on X on December 4, 2026: "We just rolled out that navigational site feature in AIM," as reported by [Search Engine Roundtable](https://www.seroundtable.com/google-ai-mode-navigational-site-feature-42688.html) and [The Keyword](https://www.thekeyword.co/news/google-ai-mode-navigational-site-card).
 
+Here is Patel's post on X.
+
+<figure class="src-visual"><blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/rajanpatel/status/2128869448186822668"></a></blockquote><script async src="https://platform.twitter.com/widgets.js"></script><figcaption>Post: <a href="https://x.com/rajanpatel/status/2128869448186822668" rel="nofollow noopener" target="_blank">Rajan Patel on X</a></figcaption></figure>
+
 Until now, a brand query in AI Mode mostly returned a written answer, with the official site as one link among many. The new card works more like the first blue link in classic Search, which matters to any business that gets branded searches.
 
 ![AI Mode navigational site card: what is confirmed and what is not](/images/infographics/ig-ai-mode-navigational-site-card-1.webp)
@@ -35,6 +39,10 @@ In some searches an AI written response appears below the card. In others, inclu
 Patel said the card-only version may not be what Google intended. "The intent is to show a response with further context below it but perhaps that's not always the case," he wrote, adding that he would check whether it was "a bug or just some non-determinism."
 
 Robby Stein of Google also posted on X that "this is important and we'll continue to do more in this area," according to Search Engine Roundtable.
+
+His post is below.
+
+<figure class="src-visual"><blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/rmstein/status/2128944157981069755"></a></blockquote><script async src="https://platform.twitter.com/widgets.js"></script><figcaption>Post: <a href="https://x.com/rmstein/status/2128944157981069755" rel="nofollow noopener" target="_blank">Robby Stein on X</a></figcaption></figure>
 
 ## What Google has not said yet
 

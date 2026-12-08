@@ -21,6 +21,10 @@ format: "md"
 
 Google AI Mode home services booking is now part of how homeowners find contractors in the US. When someone asks AI Mode for a plumber, handyman or cleaner, the answer can now include buttons to book a job or request a quote through partner platforms, instead of only a phone number and a website link. Robby Stein, VP of Product for Google Search, shared the feature in a [post on X](https://x.com/rmstein/status/2118027605018632408) on Wednesday, November 4, 2026, as reported by [HomePros News](https://homepros.news/google-adds-home-services-booking-to-ai-mode/).
 
+Here is the original post from Robby Stein on X.
+
+<figure class="src-visual"><blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/rmstein/status/2118027605018632408"></a></blockquote><script async src="https://platform.twitter.com/widgets.js"></script><figcaption>Post: <a href="https://x.com/rmstein/status/2118027605018632408" rel="nofollow noopener" target="_blank">Robby Stein on X</a></figcaption></figure>
+
 The named partners are Angi, Thumbtack, Housecall Pro and Jobber, with ServiceTitan described as coming soon. Two of those partners published their own announcements the same day: [Jobber](https://www.prnewswire.com/news-releases/jobber-integrates-with-ai-mode-in-google-search-opening-a-new-customer-acquisition-channel-for-home-and-commercial-service-businesses-302926881.html) and [Housecall Pro](https://www.housecallpro.com/resources/housecall-pro-google-ai-mode-integration/).
 
 This matters to every home service business and to the agencies that run their local marketing. The step between "found you in search" and "booked a job" is getting shorter, and it is happening inside Google's AI answer rather than on your website.

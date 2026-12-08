@@ -47,6 +47,10 @@ The pause came after several weeks of pushback, as reported by Nieman Lab:
 
 Nieman Lab also reported that courts in Norway and Brazil issued preliminary injunctions against the terms, and that the UK Competition and Markets Authority opened a formal investigation. On October 28, Meta's VP of communications Andy Stone said on X that the company does "not plan to make policy changes without a full consultation with industry groups and leaders."
 
+Here is Andy Stone's post on X.
+
+<figure class="src-visual"><blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/andymstone/status/2115470598809735602"></a></blockquote><script async src="https://platform.twitter.com/widgets.js"></script><figcaption>Post: <a href="https://x.com/andymstone/status/2115470598809735602" rel="nofollow noopener" target="_blank">Andy Stone, Meta, on X</a></figcaption></figure>
+
 ## Which Meta crawlers can visit your site today
 
 The terms debate is about permission, but crawling is already happening through Meta's published bots. Meta's [web crawler documentation](https://developers.facebook.com/documentation/sharing/webmasters/web-crawlers) lists five user agents:

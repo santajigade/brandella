@@ -54,6 +54,10 @@ If your team builds its own tools, Google's [developer post](https://blog.google
 
 That changes soon. From November 30, 2026, Google lists the public Carbon price at $4 per million input tokens and $20 per million output tokens, double the introductory rate. Because Carbon also uses more tokens to reason, real costs per task can rise faster than the list price suggests.
 
+The chart below shows how the API price per million tokens doubles from November 30.
+
+<figure class="src-visual"><img src="/images/charts/chart-gemini-4-carbon-ai-mode-marketers-1.webp" alt="Bar chart of Gemini 4 Carbon API prices per million tokens, introductory versus from November 30, 2026"><figcaption>Chart: Brandella Journal, data from <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/" rel="nofollow noopener" target="_blank">Google</a></figcaption></figure>
+
 ## The swarm feature and agent workflows
 
 Google is also previewing a `/swarm` command in Google Antigravity. One prompt becomes a coordinated team of agents that you can track in real time. Carbon takes the roles that need the deepest reasoning, such as planning and checking, while lighter models handle parallel work.
@@ -75,6 +79,10 @@ These steps are Brandella's recommendations, not official Google guidance.
 ## Safety notes from Google's announcement
 
 Google published several safety results with the launch. It says Carbon blocked 99% of trajectories from an adaptive red teaming agent in simulated attacks, and passed 92% of tasks on a 375 task agentic honesty benchmark, compared with 70% for Argon.
+
+The chart below shows two of Google's cyber misuse results for Carbon and Argon, where lower is better.
+
+<figure class="src-visual"><img src="/images/charts/chart-gemini-4-carbon-ai-mode-marketers-2.webp" alt="Bar chart comparing Gemini 4 Carbon and Gemini 4 Argon breach rate per attempt and automated attack query success"><figcaption>Chart: Brandella Journal, data from <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/" rel="nofollow noopener" target="_blank">Google</a></figcaption></figure>
 
 These are useful signals for teams that plan to give AI agents access to accounts, documents or ad platforms. They are still vendor results, so keep human approval on any action that spends money or publishes content.
 

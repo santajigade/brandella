@@ -36,6 +36,10 @@ Microsoft lists three capabilities.
 
 Supported formats are Product Ads, Multimedia Ads, Audience Ads, Display Ads, Video Ads and assets in Performance Max campaigns. The post's example image also shows AI labels in Text Ads with Image Extensions. Microsoft notes that available controls may vary by ad format and workflow.
 
+Here is how the AI labels look in Microsoft's example.
+
+<figure class="src-visual"><img src="/images/source/microsoft-advertising-ai-labels-1.webp" alt="AI labels shown in Product Ads, Multimedia Ads and Text Ads with Image Extensions"><figcaption>Image: <a href="https://about.ads.microsoft.com/en/blog/post/november-2026/put-ai-to-work-engaging-customers-in-more-places-whats-new-in-microsoft-advertising-this-november" rel="nofollow noopener" target="_blank">Microsoft Advertising</a></figcaption></figure>
+
 ## The declaration values, explained
 
 The [AI transparency guide on Microsoft Learn](https://learn.microsoft.com/en-us/advertising/guides/ai-transparency?view=bingads-13) shows how this works underneath. Each image or video asset in the Campaign Management API has a property called `AdvertiserAILabel`, and the same idea exists in hotel property feeds and Microsoft Merchant Center product offers.

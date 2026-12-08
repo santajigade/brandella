@@ -41,6 +41,10 @@ ICANN's record gives the official status in a few fields.
 
 ICANN's [November 17 announcement](https://www.icann.org/en/announcements/details/icann-confirms-2026-round-applications-input-and-objections-period-begins-updated-17-11-2026-en) says it "marked String Confirmation Day by publishing the final list of new generic top-level domain (gTLD) applications." It adds: "There are 1,606 applications proceeding in the round." The announcement does not name .seo.
 
+For context, the chart below shows where the applications revealed in October came from.
+
+<figure class="src-visual"><img src="/images/charts/chart-seo-domain-extension-icann-1.webp" alt="Bar chart of 2026 round new gTLD applications by region, led by North America with 864"><figcaption>Chart: Brandella Journal, data from <a href="https://icann.org/en/announcements/details/icann-reveals-2026-round-applications-for-new-generic-top-level-domains-07-10-2026-en" rel="nofollow noopener" target="_blank">ICANN</a></figcaption></figure>
+
 ## How .seo ended up on the list
 
 According to Domaintechnik, XYZ "originally applied for .logistics and changed its application to .seo after Reveal Day." ICANN confirms that this kind of switch happened at scale: "During the String Replacement Period, applicants chose to replace 152 applied-for strings with an alternate string." ICANN does not say which strings were replaced, so the .logistics detail comes from Domaintechnik only.

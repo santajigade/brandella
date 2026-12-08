@@ -23,6 +23,10 @@ Personal Intelligence in AI Mode is getting three more data sources. In a [Googl
 
 Every connection is opt in. Once a user turns it on, AI Mode can draw on cards, documents and Gemini chats to tailor answers, and Google says recent search context will also shape more responses in AI Overviews and AI Mode.
 
+Google's announcement image below shows Personal Intelligence with the apps it can connect.
+
+<figure class="src-visual"><img src="/images/source/personal-intelligence-ai-mode-wallet-drive-1.webp" alt="Google Search bar showing Personal Intelligence surrounded by Wallet, Drive, Gmail, Photos and Calendar logos"><figcaption>Image: <a href="https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/" rel="nofollow noopener" target="_blank">Google</a></figcaption></figure>
+
 For SEO and content teams, that means two people typing the same query can get answers built from very different personal context. Rank checks from a clean browser will tell you less about what a signed in user actually sees.
 
 ![Personal Intelligence in AI Mode connected apps: Gmail, Calendar and Photos already connected, Wallet rolling out from November 23, 2026, Drive and Gemini app in the coming weeks, Personalization icon coming soon](/images/infographics/ig-personal-intelligence-ai-mode-wallet-drive-1.webp)

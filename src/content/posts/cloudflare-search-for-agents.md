@@ -32,9 +32,17 @@ Once enabled, the search endpoint lives at `/.well-known/search` on your domain.
 
 The response is not an AI answer. Cloudflare's blog says: "this search endpoint returns retrieved content, in Markdown, not a generated answer." The agent gets your own text and works with it.
 
+Here is how it looks when a coding agent, OpenCode, gets its answer through Search for Agents.
+
+<figure class="src-visual"><img src="/images/source/cloudflare-search-for-agents-1.webp" alt="OpenCode coding agent getting its answer while using Cloudflare Search for Agents"><figcaption>Image: <a href="https://blog.cloudflare.com/search-for-agents/" rel="nofollow noopener" target="_blank">Cloudflare</a></figcaption></figure>
+
 To help agents find the endpoint, Cloudflare adds four tags to your page `<head>`: `agent:instructions`, `agent:endpoint`, `agent:method` and `agent:documentation`. If you also use Cloudflare's Markdown for Agents, the same details go into YAML front matter.
 
 You can enable it from the domain's Overview page under Quick Actions, or through the API. Your domain must already be onboarded to the Cloudflare account.
+
+Here is the switch in the Cloudflare dashboard.
+
+<figure class="src-visual"><img src="/images/source/cloudflare-search-for-agents-2.webp" alt="Cloudflare dashboard Quick Actions with the toggle for enabling Search for Agents on a zone"><figcaption>Image: <a href="https://blog.cloudflare.com/search-for-agents/" rel="nofollow noopener" target="_blank">Cloudflare</a></figcaption></figure>
 
 ## The default index settings
 

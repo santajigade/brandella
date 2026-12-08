@@ -21,6 +21,10 @@ format: "md"
 
 Microsoft Web IQ is now available to all Azure customers. In a [Bing blog post dated November 17, 2026](https://blogs.bing.com/webiq/2026/11/web-iq-is-now-broadly-available-build-better-agents-that-keep-up-with-the-world/), Jordi Ribas, President of Search and AI at Microsoft, says the grounding service for AI agents is open more widely and comes "with new, lower pricing."
 
+The chart below shows the list prices on Microsoft's Web IQ product page.
+
+<figure class="src-visual"><img src="/images/charts/chart-microsoft-web-iq-broadly-available-1.webp" alt="Bar chart of Microsoft Web IQ prices per 1,000 calls: Browse $1, Web $7, Commerce $7, Auto $8, Auto Advanced $9"><figcaption>Chart: Brandella Journal, data from <a href="https://www.microsoft.com/en-us/webiq" rel="nofollow noopener" target="_blank">Microsoft</a></figcaption></figure>
+
 Web IQ was [first announced in June 2026](https://blogs.bing.com/search/2026/6/Announcing-Microsoft-Web-IQ/) as "a search engine for AI systems." Instead of showing ten blue links to a person, it returns focused passages of web evidence that an AI agent can use to answer a question.
 
 This matters to marketers and publishers because any company can now plug Bing's index into its own chatbot or agent. Your pages can end up as evidence inside answers on apps you have never heard of, and Microsoft has published controls that decide whether that happens.
@@ -43,6 +47,10 @@ Microsoft also says Web IQ identifies health questions and prioritizes clinicall
 ## The benchmark claims, and their limits
 
 Microsoft published scores on FreshSearch, a benchmark it has open sourced, on a 0 to 100 scale. Web IQ Auto scored 87.5 and Web IQ web scored 81.2. Microsoft lists Parallel at 82.4, Exa 3.0 Auto at 73.5 and Perplexity at 57.9.
+
+Here is how Microsoft presents the FreshSearch results on its Web IQ product page.
+
+<figure class="src-visual"><img src="/images/source/microsoft-web-iq-broadly-available-1.webp" alt="Microsoft chart of FreshSearch freshness benchmark results for Web IQ and other search APIs"><figcaption>Image: <a href="https://www.microsoft.com/en-us/webiq" rel="nofollow noopener" target="_blank">Microsoft</a></figcaption></figure>
 
 In a test of 500 product category queries, Microsoft says its commerce solution returned 57% more matched products than the next closest competitor. It also quotes customer Genspark saying voice assistant response time dropped from 6 seconds to 0.6 seconds.
 

@@ -34,6 +34,10 @@ The difference from today's checkout button is where the sale happens. Google ex
 
 The [UCP developer guide](https://developers.google.com/merchant/ucp) adds that retailers keep "all of your customer data and relationships", and that UCP is expanding into new industries, starting with lodging and food. We explained the wider shopping setup in our post on [Google Connected Apps and the Universal Commerce Protocol](/google-connected-apps-target-experian-hr-block/).
 
+The image below is Google's own overview of UCP categories and brands.
+
+<figure class="src-visual"><img src="/images/source/ucp-checkout-terms-uk-canada-australia-1.webp" alt="Google graphic listing Universal Commerce Protocol categories and brands"><figcaption>Image: <a href="https://blog.google/products-and-platforms/products/shopping/shopping-updates-google-marketing-live" rel="nofollow noopener" target="_blank">Google</a></figcaption></figure>
+
 ## Where each country stands on UCP checkout terms
 
 Google's pages don't all say the same thing yet. Here is what each one states.

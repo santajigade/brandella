@@ -37,6 +37,10 @@ Startup Fortune reports that Podqi reviewed 4,437 domains that appeared in those
 
 The risky site rate varied a lot by platform. Perplexity had the highest rate at 15% of answers, ChatGPT came in at 8% and Gemini at 4%.
 
+The chart below shows the risky answer rate for each chatbot.
+
+<figure class="src-visual"><img src="/images/charts/chart-ai-chatbots-fake-shopping-sites-study-1.webp" alt="Bar chart of AI shopping answers that showed a risky site: Perplexity 15%, ChatGPT 8%, Gemini 4%"><figcaption>Chart: Brandella Journal, data from Podqi via <a href="https://www.gadgetreview.com/ai-chatbots-are-recommending-fake-shopping-websites-to-users-new-study-finds" rel="nofollow noopener" target="_blank">Gadget Review</a></figcaption></figure>
+
 | Chatbot | Answers exposing a risky site |
 |---|---|
 | Perplexity | 15% |

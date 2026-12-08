@@ -22,6 +22,10 @@ The Chrome 158 XSLT removal is why your XML sitemap suddenly looks like a wall o
 
 Most XML sitemaps made by WordPress and SEO plugins ship with an XSLT stylesheet that turns the XML into a readable table in the browser. In Chrome 158 that step is skipped. You see raw tags plus a warning, and clients start emailing that the sitemap is broken.
 
+Here is the warning Chrome shows when it detects XSLT.
+
+<figure class="src-visual"><img src="/images/source/chrome-158-xslt-xml-sitemaps-1.webp" alt="The message Chrome shows when XSLT is detected on a page"><figcaption>Image: <a href="https://developer.chrome.com/docs/web-platform/deprecating-xslt" rel="nofollow noopener" target="_blank">Google Chrome</a></figcaption></figure>
+
 It isn't. The XML is the same file it was last week. Only the browser view changed, and that matters for how you answer clients and what you fix.
 
 ![Chrome 158 XSLT removal: key dates and numbers from Chrome](/images/infographics/ig-chrome-158-xslt-xml-sitemaps-1.webp)

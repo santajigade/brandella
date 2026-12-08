@@ -56,6 +56,10 @@ Images, not search style questions, came out on top. Here is the share of conver
 | Chit-chat and other | 3.0% |
 | Creative writing and roleplay | 2.9% |
 
+The chart below shows the same shares side by side.
+
+<figure class="src-visual"><img src="/images/charts/chart-how-americans-use-chatgpt-sparktoro-study-1.webp" alt="Bar chart of the share of ChatGPT conversations in each of 12 categories in the SparkToro study"><figcaption>Chart: Brandella Journal, data from <a href="https://sparktoro.com/blog/we-analyzed-11800-chatgpt-prompts-from-12000-users-to-answer-how-do-americans-use-ai-tools-in-2026/" rel="nofollow noopener" target="_blank">SparkToro</a></figcaption></figure>
+
 The image result fits with what OpenAI is doing commercially. ChatGPT now shows [visual ads during image generation](/chatgpt-visual-ads-image-generation/), which makes more sense when image work is the single biggest use.
 
 ## How often ChatGPT users research brands

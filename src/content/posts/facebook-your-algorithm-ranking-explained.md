@@ -39,9 +39,17 @@ According to the engineering post, the page has three parts:
 
 People can add interests in plain language, move them between lists or remove them. Changes apply to both Feed and Reels. Meta says the page and the ranking system read from the same preference store, so what people see on the page is what ranking actually uses.
 
+Here is how the Your Algorithm page looks in the Facebook app, as shown in Meta's engineering post.
+
+<figure class="src-visual"><img src="/images/source/facebook-your-algorithm-ranking-explained-1.webp" alt="The Facebook Your Algorithm page with the Lately summary and Interested in list"><figcaption>Image: <a href="https://engineering.fb.com/2026/11/10/ml-applications/your-algorithm-giving-people-more-ways-to-personalize-facebook-recommendations/" rel="nofollow noopener" target="_blank">Meta</a></figcaption></figure>
+
 ## How chosen interests change ranking
 
 Each interest a person adds drives four retrieval sources. Two find matching content directly, through search and clusters of related topics. Two extend reach through the content graph and similarity between items. Candidates that pass a relevance check against the interest then get a boost in late stage ranking.
+
+The diagram below, from the same post, shows where these preferences act in the content ranking funnel.
+
+<figure class="src-visual"><img src="/images/source/facebook-your-algorithm-ranking-explained-2.webp" alt="Meta diagram of where Your Algorithm preferences act in the Facebook ranking funnel"><figcaption>Image: <a href="https://engineering.fb.com/2026/11/10/ml-applications/your-algorithm-giving-people-more-ways-to-personalize-facebook-recommendations/" rel="nofollow noopener" target="_blank">Meta</a></figcaption></figure>
 
 New interests get extra weight for a limited time so people notice the change. After that, Meta relies on how people actually engage with that content.
 

@@ -21,6 +21,10 @@ format: "md"
 
 Google released Gemini 4 Live on December 2, 2026, a new real-time voice model that now runs Gemini Live, Search Live and Google's new intelligent eyewear. In the [official announcement](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/), Bo Li and Evan Crew of the Gemini Audio Team say it cuts "initial latency down to 0.39 seconds (from over a second in our previous generation)." A companion model, Gemini 4 Live Translate, handles live speech translation.
 
+Here is how Google charts the drop in time to first audio.
+
+<figure class="src-visual"><img src="/images/source/gemini-4-live-search-live-1.webp" alt="Google benchmark chart of Artificial Analysis time to first audio for Gemini 4 Live"><figcaption>Image: <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/" rel="nofollow noopener" target="_blank">Google</a></figcaption></figure>
+
 The part marketers should watch is Search Live, the voice mode inside AI Mode. Google says Gemini 4 Live will add "glanceable visual responses generated in real time alongside the audio response", with links to the web, rolling out globally over the coming weeks.
 
 Voice answers that show product comparisons and local results on screen give brands another surface where they can be shown, or left out.
@@ -30,6 +34,10 @@ Voice answers that show product comparisons and local results on screen give bra
 ## What Gemini 4 Live changes
 
 Gemini 4 Live replaces Gemini 3.8 Live, which [9to5Google](https://9to5google.com/2026/12/02/gemini-4-live/) notes arrived in September, and Google says it cuts time to first audio by over 3x. Developers can now set thinking levels per task. At the high thinking level, Google reports a "79.6% Tau Voice v2 score (up from 65.1% on Gemini 3.8 Live)".
+
+The chart below is Google's own Tau Voice v2 accuracy comparison.
+
+<figure class="src-visual"><img src="/images/source/gemini-4-live-search-live-2.webp" alt="Google benchmark chart of Tau Voice v2 accuracy for Gemini 4 Live"><figcaption>Image: <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/" rel="nofollow noopener" target="_blank">Google</a></figcaption></figure>
 
 The model also acknowledges you straight away while it runs tool calls in the background. Google lists a few more features: real-time visual responses, custom voice replication for Tier 3 projects in the Gemini API "backed by verbal consent verification and safety guardrails", and proactive video, where the model can speak up when the scene in front of the camera changes.
 

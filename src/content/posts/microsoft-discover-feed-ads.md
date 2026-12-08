@@ -30,6 +30,10 @@ The same post also confirms that AI Max URL inclusions are rolling out now, whic
 
 Microsoft describes Discover as a feed split into three zones: a catch-up area, stories picked by editors, and an interest-based section. It draws on trusted publishers and more than 3,500 creators. Microsoft's own line is that "Discover clears the clutter and puts discovery first."
 
+Here is how the Discover feed looks in the screenshot Microsoft shared.
+
+<figure class="src-visual"><img src="/images/source/microsoft-discover-feed-ads-1.webp" alt="Microsoft Discover content feed screenshot from the Microsoft Advertising November 2026 update"><figcaption>Image: <a href="https://about.ads.microsoft.com/en/blog/post/november-2026/put-ai-to-work-engaging-customers-in-more-places-whats-new-in-microsoft-advertising-this-november" rel="nofollow noopener" target="_blank">Microsoft Advertising</a></figcaption></figure>
+
 Discover is live in five markets: the US, Canada, the UK, Australia and India. Microsoft did not give a date for other markets.
 
 ## Microsoft Discover feed ads: the numbers Microsoft shared
@@ -69,6 +73,10 @@ Microsoft compares Discover with classic MSN, so advertisers whose ads have appe
 URL inclusions affect Search advertisers using AI Max. If you have left AI Max free to pick landing pages, you now have a way to point it at the sections you want it to use.
 
 Microsoft also opens the post with its own holiday research: 76% of US shoppers, 74% in Australia and 70% in the UK plan to use conversational AI for gift ideas. Microsoft's footnote cites its July 2026 consumer trends research.
+
+The chart below compares the three markets.
+
+<figure class="src-visual"><img src="/images/charts/chart-microsoft-discover-feed-ads-1.webp" alt="Bar chart of holiday shoppers planning to use conversational AI: US 76%, Australia 74%, UK 70%"><figcaption>Chart: Brandella Journal, data from <a href="https://about.ads.microsoft.com/en/blog/post/november-2026/put-ai-to-work-engaging-customers-in-more-places-whats-new-in-microsoft-advertising-this-november" rel="nofollow noopener" target="_blank">Microsoft Advertising</a></figcaption></figure>
 
 ## What advertisers should do now
 

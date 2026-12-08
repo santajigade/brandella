@@ -23,6 +23,10 @@ Microsoft now gives searchers two ways to turn off AI answers in Bing: a preview
 
 The options were set out in a Bing blog post titled [Your choice: Turn AI answers on or off in Bing](https://blogs.bing.com/search/2026/11/your-choice-turn-ai-answers-on-or-off-in-bing/), dated November 11, 2026. The post says plainly that "Bing users should have a choice in how they search." [Search Engine Roundtable](https://www.seroundtable.com/bing-turn-off-ai-search-setting-42520.html) reported that Bing's Jordi Ribas reshared the news on X, saying there had been much interest in the feature.
 
+Here is Jordi Ribas's post on X.
+
+<figure class="src-visual"><blockquote class="twitter-tweet" data-dnt="true"><a href="https://twitter.com/JordiRib1/status/2120638041882517867"></a></blockquote><script async src="https://platform.twitter.com/widgets.js"></script><figcaption>Post: <a href="https://x.com/JordiRib1/status/2120638041882517867" rel="nofollow noopener" target="_blank">Jordi Ribas, Microsoft, on X</a></figcaption></figure>
+
 For SEO and content teams this is a small product change with a useful side effect. It gives you an easy way to see your Bing rankings with and without the AI layer, and it is a reminder that some searchers will deliberately choose the classic results page.
 
 ![Two ways to turn off AI answers in Bing compared](/images/infographics/ig-bing-turn-off-ai-answers-search-1.webp)

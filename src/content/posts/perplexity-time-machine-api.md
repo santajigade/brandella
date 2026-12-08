@@ -37,6 +37,14 @@ A search result is only a snippet. To read full pages as they were, you send the
 
 Perplexity's docs name two uses: evaluating an agent on questions with known answers, and backtesting a forecast. According to The Next Web, Perplexity trained a model on the tool to forecast 2026 Polymarket political events, and it scored 0.80 in Perplexity's own test against the market's 0.79.
 
+Perplexity's launch blog also compared Time Machine with Exa on 1,000 queries per set. The chart below shows how many results carried a publication date.
+
+<figure class="src-visual"><img src="/images/charts/chart-perplexity-time-machine-api-1.webp" alt="Bar chart: share of search results with a publication date, Perplexity Time Machine 98.8 to 99.5 percent vs Exa 66.1 to 77.7 percent"><figcaption>Chart: Brandella Journal, data from <a href="https://perplexity.ai/hub/blog/freeze-the-web-with-perplexity-time-machine" rel="nofollow noopener" target="_blank">Perplexity</a></figcaption></figure>
+
+The next chart shows how often a query returned at least one page flagged for content from after the cutoff.
+
+<figure class="src-visual"><img src="/images/charts/chart-perplexity-time-machine-api-2.webp" alt="Bar chart: queries with a page flagged for post cutoff content, Time Machine 1.8, 2.0 and 3.8 percent vs Exa 6.2, 2.2 and 5.2 percent"><figcaption>Chart: Brandella Journal, data from <a href="https://perplexity.ai/hub/blog/freeze-the-web-with-perplexity-time-machine" rel="nofollow noopener" target="_blank">Perplexity</a></figcaption></figure>
+
 ## Limits worth knowing before you build
 
 Time Machine requests never fetch live. If Perplexity has no stored copy of a page from before the cutoff, search drops it, so you can get fewer results than `max_results` or none at all. The Context API returns `status.type` as `no_content` in that case, and also when the page returned 404 or 410 at the time.

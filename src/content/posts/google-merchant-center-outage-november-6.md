@@ -31,6 +31,10 @@ The official record is brief. At 10:26 AM UTC, Google posted one update on the s
 
 No further update or cause appears on the incident page. The dashboard only shows that the incident ended at 13:00 UTC. The [Merchant API incident history](https://merchants.google.com/status/products/75f9XJD2BcWpo77rMTzT/history) lists the same event with a duration of 8 hours and 30 minutes, and it is the only Merchant API incident listed for October and November.
 
+The chart below compares this outage with the other Merchant API incidents listed for 2026.
+
+<figure class="src-visual"><img src="/images/charts/chart-google-merchant-center-outage-november-6-1.webp" alt="Bar chart of 2026 Merchant API incident durations in hours, from 0.45 hours in February to 168 hours in June"><figcaption>Chart: Brandella Journal, data from <a href="https://merchants.google.com/status/products/75f9XJD2BcWpo77rMTzT/history" rel="nofollow noopener" target="_blank">Google Merchant Center Status Dashboard</a></figcaption></figure>
+
 [Search Engine Roundtable reported](https://www.seroundtable.com/google-confirms-issues-with-merchant-center-42473.html) the problem the same morning and noted forum complaints that Merchant Center accounts were loading slowly and failing to show data on the overview and other pages. Google has not said publicly whether any product data was lost or delayed, so treat that as unconfirmed.
 
 | Detail | What the official dashboard shows |

@@ -33,6 +33,10 @@ Google's help page [About language targeting](https://support.google.com/google-
 
 Instead, "Search ads will automatically match based on the language of your ads." Google says "Language comprehension automatically aligns your ads with user language," and that "We prioritize ads that match the user's search term language."
 
+Google's own Ads developer blog explains the new matching with the diagram below.
+
+<figure class="src-visual"><img src="/images/source/google-ads-language-targeting-removed-search-1.webp" alt="Google diagram showing how language targeting works for Search ads after the change"><figcaption>Image: <a href="https://developers.google.com/ads/blog/posts/2026/08/google-ads-language-targeting-changes" rel="nofollow noopener" target="_blank">Google Ads Developer Blog</a></figcaption></figure>
+
 Google also says "No action is required by advertisers for this change." That is true for keeping campaigns running, but it does not mean nothing changes for your results.
 
 ## What changes in Performance Max and Shopping

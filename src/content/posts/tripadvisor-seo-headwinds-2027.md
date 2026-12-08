@@ -39,6 +39,10 @@ The official release splits the business into two segments. Here are the numbers
 
 Inside Hotels and Other, the release lists hotels revenue of $109.7 million, media and advertising of $27.7 million and other revenue of $14.2 million. The company also confirmed it sold TheFork to American Express, effective November 1, 2026, for net cash of about $741.0 million.
 
+The chart below shows how each revenue line changed against the same quarter last year.
+
+<figure class="src-visual"><img src="/images/charts/chart-tripadvisor-seo-headwinds-2027-1.webp" alt="Bar chart of Tripadvisor Q3 revenue by line: Experiences $294.3M to $284.8M, Hotels $143.1M to $109.7M, Media and advertising $36M to $27.7M, Other $17.4M to $14.2M"><figcaption>Chart: Brandella Journal, data from <a href="https://www.sec.gov/Archives/edgar/data/0001526520/000119312526448538/trip-ex99_1.htm" rel="nofollow noopener" target="_blank">Tripadvisor</a></figcaption></figure>
+
 The release itself never uses the word SEO. But when it explains a goodwill impairment, it points to "changes in the search landscape" and "traffic headwinds." That is unusually direct language for a financial filing.
 
 ## How big the Tripadvisor SEO headwinds are

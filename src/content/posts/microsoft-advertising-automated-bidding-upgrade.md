@@ -47,6 +47,10 @@ Microsoft shares three numbers from its own internal data. These are Microsoft's
 | Search campaigns moving from Target CPA to Target ROAS | About 8% more conversion value on average at similar ROAS | August to September 2026 |
 | Moving from Enhanced CPC to Maximize Conversions with a Target CPA | About 18% more conversions at a similar cost per action | June to July 2026 |
 
+The chart below compares the three gains Microsoft reports.
+
+<figure class="src-visual"><img src="/images/charts/chart-microsoft-advertising-automated-bidding-upgrade-1.webp" alt="Bar chart of Microsoft's reported bidding gains: 18% more conversions, 8% more conversion value, 10% more value per click"><figcaption>Chart: Brandella Journal, data from <a href="https://about.ads.microsoft.com/en/blog/post/november-2026/building-the-next-generation-of-automated-bidding-at-microsoft-advertising" rel="nofollow noopener" target="_blank">Microsoft Advertising</a></figcaption></figure>
+
 Microsoft adds that the biggest value gains come when advertisers optimize on actual transaction values, such as purchase revenue. If you still pass a flat value for every conversion, value based bidding has little to learn from.
 
 ## Microsoft's own advice on bid strategy choice

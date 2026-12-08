@@ -39,6 +39,10 @@ Google gives three kinds of examples in its post:
 
 Once the site is ready, you select "Open in a new tab" to use it, and you can share it with other people.
 
+Google's announcement image below shows an interactive periodic table, one of its own examples.
+
+<figure class="src-visual"><img src="/images/source/gemini-notebook-interactive-sites-1.webp" alt="Interactive periodic table site made with Gemini Notebook, from Google's announcement"><figcaption>Image: <a href="https://blog.google/innovation-and-ai/products/gemini-notebook/interactive-sites/" rel="nofollow noopener" target="_blank">Google</a></figcaption></figure>
+
 ## Who can use Gemini Notebook interactive sites
 
 Google's post sets out the availability clearly, and the details below come straight from it.

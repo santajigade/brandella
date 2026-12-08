@@ -31,6 +31,10 @@ If an AI agent builds your landing pages, forms or theme, these are the bugs mos
 
 Chrome says unguided coding agents pass about 50% of the Modern Web Guidance eval checks, compared with about 90% when the guidance is installed. The chart in the post shows 52% and 91%. These are Chrome's own evals, so treat them as a direction rather than an independent benchmark.
 
+The chart below is the one Chrome published with the post.
+
+<figure class="src-visual"><img src="/images/source/ai-web-development-mistakes-chrome-top-10-1.webp" alt="Chrome chart of average eval pass rates for coding agents, 52% without Modern Web Guidance and 91% with it"><figcaption>Image: <a href="https://developer.chrome.com/blog/top-10-things-ai-gets-wrong-in-web-dev" rel="nofollow noopener" target="_blank">Google Chrome</a></figcaption></figure>
+
 ## The top 10 AI web development mistakes
 
 Here is the list, shortened into what the agent does and what Chrome recommends instead:
