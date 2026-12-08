@@ -67,7 +67,7 @@ Rank data from mid November needs care. A Google sign-in wall test cut results r
 These are Brandella recommendations based on Google's notice and its ranking pages:
 
 1. Close your November analysis. Google advises waiting until an update is complete "plus at least a week of post-rollout data." Compare the week from December 1 with a week before November 10, if December has not started by then.
-2. Mark both updates in your reports: add November 10, November 24 and the December start date (once posted) as annotations in your analytics and rank tracking tools.
+2. Mark both updates in your reports: add November 10, November 24 and the December start date (once posted) as annotations in your analytics and rank tracking tools. The [December 2026 spam update](/google-december-2026-spam-update/) also started on December 8, so mark that date too.
 3. Review pages that answer complex questions, and check whether your guides fully answer the detailed, multi part questions people ask, not just the short head term.
 4. Expect more varied rankings. With personalization in scope, a rank tracker may show one position while real users see others. Lean on Search Console data over single position checks.
 5. Send feedback if it is warranted. Google's [feedback page](https://developers.google.com/search/docs/ranking/submit-feedback) says verified owners can use Submit Feedback in Search Console for dashboard listed updates. It will not change rankings for single URLs.
