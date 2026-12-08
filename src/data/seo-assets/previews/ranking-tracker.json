@@ -1,0 +1,101 @@
+{
+ "sheet": "Rankings",
+ "columns": [
+  "Keyword",
+  "Week 12 (this week)",
+  "Change this week",
+  "Extra clicks at target position",
+  "Alert and next step"
+ ],
+ "rows": [
+  [
+   "trailmint",
+   1,
+   0,
+   0,
+   "Top 3: protect it and keep the page fresh"
+  ],
+  [
+   "waterproof hiking boots",
+   3,
+   1,
+   0,
+   "Top 3: protect it and keep the page fresh"
+  ],
+  [
+   "best hiking backpack",
+   5,
+   0,
+   193,
+   "Striking distance: improve the page to reach the top 3"
+  ],
+  [
+   "how to layer for hiking",
+   12,
+   -6,
+   151,
+   "Big drop: down 6 places this week. Check the page and the results page"
+  ],
+  [
+   "trail running shoes women",
+   11,
+   0,
+   432,
+   "Wrong page ranks: point internal links to the target URL"
+  ],
+  [
+   "tent footprint",
+   "",
+   "",
+   117,
+   "Lost: dropped out of the top 100. Check the page, stock and redirects"
+  ],
+  [
+   "camping stove",
+   27,
+   "",
+   324,
+   "New: started ranking at 27. Add internal links"
+  ],
+  [
+   "hiking gaiters",
+   14,
+   -7,
+   70,
+   "Volatile: moved 9 places in 4 weeks. Wait before changing the page"
+  ],
+  [
+   "merino base layer",
+   11,
+   0,
+   192,
+   "Striking distance: improve the page to reach the top 3"
+  ],
+  [
+   "trekking poles",
+   14,
+   5,
+   228,
+   "Big gain: up 5 places. Find out why and repeat it"
+  ],
+  [
+   "hiking socks",
+   35,
+   0,
+   324,
+   "Deep: rework the page or lower its priority"
+  ],
+  [
+   "how to waterproof a tent",
+   2,
+   0,
+   0,
+   "Top 3: protect it and keep the page fresh"
+  ]
+ ],
+ "formulaCols": [
+  2,
+  3,
+  4
+ ]
+}

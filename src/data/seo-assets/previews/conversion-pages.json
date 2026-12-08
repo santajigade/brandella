@@ -1,0 +1,115 @@
+{
+ "sheet": "Page Audit",
+ "columns": [
+  "Page URL",
+  "Primary goal",
+  "Conversion rate",
+  "Conversion Score (0 to 100)",
+  "Biggest gap",
+  "Extra value a month"
+ ],
+ "rows": [
+  [
+   "https://fitforge.example/products/adjustable-dumbbells/",
+   "Purchase",
+   "2%",
+   84,
+   "Proof near the CTA (reviews, ratings, numbers)",
+   192000
+  ],
+  [
+   "https://fitforge.example/products/folding-treadmill/",
+   "Purchase",
+   "2%",
+   100,
+   "None: test new ideas",
+   0
+  ],
+  [
+   "https://fitforge.example/collections/home-gym-bundles/",
+   "Purchase",
+   "1%",
+   53,
+   "Value proposition clear in the first screen",
+   121500
+  ],
+  [
+   "https://fitforge.example/free-workout-plan/",
+   "Lead form",
+   "3%",
+   81,
+   "Form fields at or under the limit for the goal",
+   1800
+  ],
+  [
+   "https://fitforge.example/home-gym-design/",
+   "Demo or quote",
+   "1%",
+   75,
+   "One primary CTA visible without scrolling",
+   57600
+  ],
+  [
+   "https://fitforge.example/lp/black-friday-racks/",
+   "Purchase",
+   "1%",
+   60,
+   "Message match: headline matches the search or ad promise",
+   38250
+  ],
+  [
+   "https://fitforge.example/blog/best-home-gym-equipment/",
+   "Add to cart",
+   "0%",
+   76,
+   "One primary CTA visible without scrolling",
+   22500
+  ],
+  [
+   "https://fitforge.example/financing/",
+   "Lead form",
+   "5%",
+   100,
+   "None: test new ideas",
+   0
+  ],
+  [
+   "https://fitforge.example/contact/",
+   "Lead form",
+   "2%",
+   43,
+   "Value proposition clear in the first screen",
+   1350
+  ],
+  [
+   "https://fitforge.example/products/smart-rower/",
+   "Purchase",
+   "2%",
+   94,
+   "Price or cost of the next step is clear",
+   38500
+  ],
+  [
+   "https://fitforge.example/club/sign-up/",
+   "Sign up",
+   "4%",
+   70,
+   "Works well on mobile (tap targets, nothing covering the CTA)",
+   2000
+  ],
+  [
+   "https://fitforge.example/products/kettlebell-set/",
+   "Purchase",
+   "3%",
+   100,
+   "None: test new ideas",
+   0
+  ]
+ ],
+ "formulaCols": [
+  2,
+  3,
+  4,
+  5
+ ]
+}
