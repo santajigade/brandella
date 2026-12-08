@@ -36,7 +36,7 @@ const schema = [{
 }];
 const [first, ...rest] = items;
 ---
-<Base title={title} description={cat.description} schema={schema}>
+<Base title={title} description={page > 1 ? `Page ${page} of ${cat.name} articles. ${cat.description}` : cat.description} schema={schema}>
   <div class="container">
     <Breadcrumbs items={crumbs} />
     <header class="archive-head">

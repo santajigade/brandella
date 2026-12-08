@@ -6,7 +6,7 @@ updated: "2026-08-09T08:39:47"
 author: "santajigade"
 categories: ["core-web-vitals", "seo"]
 primaryCategory: "seo"
-description: "Lazy load images with native JavaScript — the one-attribute method, full IntersectionObserver code, and CSS background image handling, with real examples."
+description: "Lazy load images with native JavaScript: the one-attribute method, full IntersectionObserver code, and CSS background image handling, with real examples."
 focusKeyword: "lazy load images"
 takeaways:
   - "The native loading=\"lazy\" attribute lazy loads images with one HTML attribute and is supported by about 95% of global browser traffic."

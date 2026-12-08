@@ -24,7 +24,7 @@ const schema = [{
   mainEntity: { '@type': 'Person', '@id': `${SITE.url}/#author-${author.slug}`, name: author.name, image: author.photo ? absolute(author.photo) : undefined, jobTitle: author.role, description: author.bio, url: absolute(authorUrl(author.slug)), sameAs: [author.linkedin], ...(author.expertise?.length ? { knowsAbout: author.expertise } : {}), ...(author.worksFor ? { worksFor: { '@type': 'Organization', name: author.worksFor.name, url: author.worksFor.url } } : {}), ...(author.education ? { hasCredential: { '@type': 'EducationalOccupationalCredential', credentialCategory: 'degree', name: author.education } } : {}) },
 }];
 ---
-<Base title={page > 1 ? `${author.name}, Page ${page}` : `${author.name}, ${author.role}`} description={author.bio} schema={schema}>
+<Base title={page > 1 ? `${author.name}, Page ${page}` : `${author.name}, ${author.role}`} description={page > 1 ? `Page ${page} of articles by ${author.name}. ${author.bio}` : author.bio} schema={schema}>
   <div class="container">
     <Breadcrumbs items={[{ name: author.name, url: authorUrl(author.slug) }]} />
     <header class="author-head">

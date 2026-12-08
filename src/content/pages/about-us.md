@@ -1,5 +1,5 @@
 ---
-title: "About Us"
+title: "About Brandella Journal: Who We Are and What We Cover"
 slug: "about-us"
 description: "Brandella Journal makes marketing simple. Explore stories, insights, and updates on digital marketing, seo, paid media, artificial intelligence."
 updated: "2025-11-04T10:26:35"

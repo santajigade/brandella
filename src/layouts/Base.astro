@@ -8,7 +8,7 @@ import '../styles/chrome.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import { SITE } from '../config';
-import { absolute } from '../lib/site';
+import { absolute, clipDescription } from '../lib/site';
 
 interface Props {
   title: string;
@@ -21,10 +21,12 @@ interface Props {
   modified?: Date;
   section?: string;
 }
-const { title, description = SITE.description, image, type = 'website', schema = [], noindex = false, published, modified, section } = Astro.props;
+const { title, description: rawDescription = SITE.description, image, type = 'website', schema = [], noindex = false, published, modified, section } = Astro.props;
 const canonical = absolute(Astro.url.pathname);
 const ogImage = absolute(image || '/og-default.png');
-const fullTitle = title.includes(SITE.name) ? title : `${title} | ${SITE.name}`;
+const description = clipDescription(rawDescription);
+// Add the site name only when the title stays within about 60 characters, so Google does not cut it off.
+const fullTitle = title.includes(SITE.name) || title.length + SITE.name.length + 3 > 60 ? title : `${title} | ${SITE.name}`;
 const org = {
   '@context': 'https://schema.org',
   '@type': 'Organization',

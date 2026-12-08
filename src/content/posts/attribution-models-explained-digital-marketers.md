@@ -6,7 +6,7 @@ updated: "2026-08-22T10:09:23"
 author: "santajigade"
 categories: ["ppc-strategy"]
 primaryCategory: "ppc-strategy"
-description: "Attribution models decide which touchpoint gets credit for a sale. GA4 now offers only three — here's how each works and the trap most marketers miss."
+description: "Attribution models decide which touchpoint gets credit for a sale. GA4 now offers only three. Here's how each works and the trap most marketers miss."
 focusKeyword: "Attribution models"
 takeaways:
   - "GA4 now offers three attribution models: data-driven, paid and organic last click, and Google paid channels last click."

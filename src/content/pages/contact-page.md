@@ -1,7 +1,7 @@
 ---
-title: "Contact"
+title: "Contact Brandella Journal: Guest Posts and Partnerships"
 slug: "contact-page"
-description: "We’d love to hear from you! At Brandella Journal, we believe every great story starts with a conversation. Whether you have a question, a suggestion, or"
+description: "Contact Brandella Journal for questions, feedback, guest posts or content partnerships. Email admin@brandella.in and our team will reply."
 updated: "2025-11-04T11:09:46"
 format: "html"
 ---

@@ -2,7 +2,7 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 import categoriesJson from '../data/categories.json';
 import authorsJson from '../data/authors.json';
 import { SITE } from '../config';
-import { existsSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 
 export type Post = CollectionEntry<'posts'>;
 export interface Category {
@@ -186,4 +186,60 @@ export function withInArticleAds(html: string, words: number, client: string, sl
   let out = html;
   for (const at of [...new Set(picks)].sort((a, b) => b - a)) out = out.slice(0, at) + ad + out.slice(at);
   return out;
+}
+
+/** Read width and height of a local image in public/ (webp, png, jpeg, gif) without extra packages. */
+const sizeCache = new Map<string, [number, number] | null>();
+function imageSize(src: string): [number, number] | null {
+  if (sizeCache.has(src)) return sizeCache.get(src)!;
+  let out: [number, number] | null = null;
+  try {
+    const file = 'public' + decodeURI(src.split(/[?#]/)[0]);
+    const b = readFileSync(file);
+    if (b.toString('ascii', 1, 4) === 'PNG') out = [b.readUInt32BE(16), b.readUInt32BE(20)];
+    else if (b.toString('ascii', 0, 3) === 'GIF') out = [b.readUInt16LE(6), b.readUInt16LE(8)];
+    else if (b.toString('ascii', 0, 4) === 'RIFF' && b.toString('ascii', 8, 12) === 'WEBP') {
+      const kind = b.toString('ascii', 12, 16);
+      if (kind === 'VP8X') out = [1 + b.readUIntLE(24, 3), 1 + b.readUIntLE(27, 3)];
+      else if (kind === 'VP8 ') out = [b.readUInt16LE(26) & 0x3fff, b.readUInt16LE(28) & 0x3fff];
+      else if (kind === 'VP8L') { const n = b.readUInt32LE(21); out = [1 + (n & 0x3fff), 1 + ((n >> 14) & 0x3fff)]; }
+    } else if (b[0] === 0xff && b[1] === 0xd8) {
+      let i = 2;
+      while (i < b.length) {
+        if (b[i] !== 0xff) { i++; continue; }
+        const m = b[i + 1];
+        if (m >= 0xc0 && m <= 0xcf && m !== 0xc4 && m !== 0xc8 && m !== 0xcc) { out = [b.readUInt16BE(i + 7), b.readUInt16BE(i + 5)]; break; }
+        i += 2 + b.readUInt16BE(i + 2);
+      }
+    }
+  } catch { out = null; }
+  if (out && !(out[0] > 0 && out[1] > 0)) out = null;
+  sizeCache.set(src, out);
+  return out;
+}
+
+/** Add width and height to local <img> tags that lack them, so the page does not jump while loading (CLS). */
+export function withImageSizes(html: string) {
+  return html.replace(/<img\b[^>]*>/gi, (tag) => {
+    if (/\swidth=/i.test(tag)) return tag;
+    const src = (tag.match(/\ssrc="([^"]+)"/i) || [])[1];
+    if (!src || src.startsWith('//')) return tag;
+    let s: [number, number] | null = null;
+    if (src.startsWith('data:image/png;base64,')) {
+      const b = Buffer.from(src.slice(22, 22 + 40), 'base64');
+      if (b.length >= 24 && b.toString('ascii', 1, 4) === 'PNG') s = [b.readUInt32BE(16), b.readUInt32BE(20)];
+    } else if (src.startsWith('/')) s = imageSize(src);
+    if (!s) return tag;
+    const lazy = /\sloading=/i.test(tag) ? '' : ' loading="lazy" decoding="async"';
+    return tag.replace(/^<img\b/i, `<img width="${s[0]}" height="${s[1]}"${lazy}`);
+  });
+}
+
+/** Keep meta descriptions within about 158 characters, cut at a word boundary. */
+export function clipDescription(d: string, max = 158) {
+  d = (d || '').replace(/\s+/g, ' ').trim();
+  if (d.length <= max) return d;
+  let cut = d.slice(0, max - 1);
+  cut = cut.slice(0, cut.lastIndexOf(' ')).replace(/[\s,;:.(]+$/, '');
+  return cut + '.';
 }

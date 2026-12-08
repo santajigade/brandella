@@ -6,7 +6,7 @@ updated: "2026-08-02T12:12:29"
 author: "santajigade"
 categories: ["content"]
 primaryCategory: "content"
-description: "Learn how to write SEO friendly blog posts that actually rank on Google — keyword placement, structure, density, and the 2026 writing framework."
+description: "Learn how to write SEO friendly blog posts that actually rank on Google: keyword placement, structure, density, and the 2026 writing framework."
 focusKeyword: "SEO Friendly Blog"
 takeaways:
   - "Check which format already ranks for your target keyword before writing, because mismatched search intent is one of the most common reasons posts fail."
