@@ -117,7 +117,8 @@ Every article needs at least one real visual from the story, in addition to the 
 - Charts and official images are inserted as HTML figures with a credit caption, never as plain Markdown:
   `<figure class="src-visual"><img src="/images/charts/chart-<slug>-1.webp" alt="<what it shows, 10+ characters>"><figcaption>Chart: Brandella Journal, data from <a href="<source URL>" rel="nofollow noopener" target="_blank">Publisher</a></figcaption></figure>`
   `<figure class="src-visual"><img src="/images/source/<slug>-1.webp" alt="<what it shows>"><figcaption>Image: <a href="<page URL>" rel="nofollow noopener" target="_blank">Google</a></figcaption></figure>`
-- Put the visual right after the paragraph it supports, and mention it in the text ("The chart below shows ...").
+- Put the visual right after the paragraph it supports. For charts you may mention it in the text ("The chart below shows ..."). For official images and embeds, do not write a separate lead-in sentence (the figure is dropped if the download fails, which would leave the sentence orphaned); put the context in the figcaption instead.
+- Avoid plain promo banners, logos and title cards; prefer real product screenshots, diagrams or data.
 - Commit `public/images/charts/chart-<slug>-*.webp` and `src/data/source-images.json` with the post.
 
 ## 6. Check, build, publish

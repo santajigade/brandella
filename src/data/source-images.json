@@ -54,11 +54,6 @@
     "credit": "OpenAI",
     "page": "https://openai.com/index/new-chatgpt-ads-format-and-measurement/"
   },
-  "/images/source/facebook-your-algorithm-ranking-explained-1.webp": {
-    "url": "https://engineering.fb.com/wp-content/uploads/2026/11/Your-algorithm-Figure-1.gif",
-    "credit": "Meta",
-    "page": "https://engineering.fb.com/2026/11/10/ml-applications/your-algorithm-giving-people-more-ways-to-personalize-facebook-recommendations/"
-  },
   "/images/source/facebook-your-algorithm-ranking-explained-2.webp": {
     "url": "https://engineering.fb.com/wp-content/uploads/2026/11/Your-algorithm-Figure-3.png",
     "credit": "Meta",
@@ -163,11 +158,6 @@
     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Profile_Launch_hero_gmeP0Fq.width-1300.png",
     "credit": "Google",
     "page": "https://blog.google/products-and-platforms/products/search/a-new-profile-to-help-publishers-and-creators-highlight-their-work-on-search/"
-  },
-  "/images/source/claude-artifacts-desktop-apps-1.webp": {
-    "url": "https://assets.claude.com/1d558aa9dd6599dfad2f4ae46a5f7bcff085d8bb.png",
-    "credit": "Anthropic",
-    "page": "https://claude.com/resources/articles/install-as-app"
   },
   "/images/source/cloudflare-search-for-agents-1.webp": {
     "url": "https://blog.cloudflare.com/_emdash/api/media/file/01M87EH14N63HTQ6BP0TCW5MSP.png",
