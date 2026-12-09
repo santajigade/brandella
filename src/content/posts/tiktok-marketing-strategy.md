@@ -54,7 +54,7 @@ People also search on it. An Adobe Express survey of 807 US consumers in January
 
 ![Four TikTok statistics for 2026: 2.21 billion ad reach, 3.70% engagement, 49% use it as a search engine, $50.3 billion Shop GMV](/images/infographics/ig-tiktok-marketing-strategy-1.webp)
 
-If you already market on Instagram, compare the two channels before you split your budget. Our [Instagram marketing guide for businesses](/instagram-marketing-guide-businesses/) covers the other half of most short video plans.
+If you already market on Instagram, compare the two channels before you split your budget. Omdia's [video advertising forecast for 2031](/video-advertising-forecast-2031/) shows how much of that money is heading to Meta, TikTok and YouTube. Our [Instagram marketing guide for businesses](/instagram-marketing-guide-businesses/) covers the other half of most short video plans.
 
 ## How the TikTok algorithm decides what gets seen
 

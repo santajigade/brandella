@@ -37,7 +37,7 @@ Here is how the aggregator unit looks in Google Search, from Google's own docume
 
 The [supplier unit](https://developers.google.com/search/docs/appearance/supplier-unit) is the companion feature for direct providers, such as a single hotel, a store or a service business. Google says it only appears when the aggregator unit is shown, and that it gathers supplier information through normal crawling, so no extra data is required for a supplier to appear. Optional supplier feeds can improve the results.
 
-Both units apply only to users in EEA countries.
+Both units apply only to users in EEA countries. In December they also became eligible to show in AI answers, which we cover in [the aggregator feature in AI Mode](/aggregator-feature-ai-mode/).
 
 ## What changed on November 9
 

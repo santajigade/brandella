@@ -23,7 +23,7 @@ ChatGPT Ads reach and frequency reporting is now live. In a product update email
 
 The email also covered four smaller changes: a default "Learn more" link on single image ads, Business Agents for some businesses outside the US, a switch to hide sale prices in product feed ads, and clearer rejection messages.
 
-For anyone buying ChatGPT Ads, this is the first time the platform reports unique people rather than only impressions and clicks. You can now see whether a budget is reaching new people or showing the same ad to the same users again.
+For anyone buying ChatGPT Ads, this is the first time the platform reports unique people rather than only impressions and clicks. You can now see whether a budget is reaching new people or showing the same ad to the same users again. That matters more as spend grows; OpenAI's CFO later put the [ChatGPT Ads run rate at $3 billion](/chatgpt-ads-3-billion-run-rate/), based on Cyber Monday.
 
 ![ChatGPT Ads product update November 25, 2026: 9 new audience metrics, Learn more link on by default, Business Agents outside the US, policy named on rejected ads](/images/infographics/ig-chatgpt-ads-reach-frequency-metrics-1.webp)
 
