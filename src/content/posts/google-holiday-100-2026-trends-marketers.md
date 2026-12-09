@@ -88,4 +88,4 @@ The Holiday 100 shows national search interest, not your customers specifically.
 
 If a trend from the list is already rising in your own reports, move budget and creative there first. If it is not, test it with a small campaign before committing more.
 
-One more tip: save this year's list. Comparing it with next year's Holiday 100 shows which trends lasted and which faded, which is useful when you plan stock, creative and budgets for the following season.
+One more tip: save this year's list. Comparing it with next year's Holiday 100 shows which trends lasted and which faded, which is useful when you plan stock, creative and budgets for the following season. For trends beyond gifting, [Pinterest Predicts 2027](/pinterest-predicts-2027/) lists 21 that Pinterest expects to grow next year.

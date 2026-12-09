@@ -52,7 +52,7 @@ The text guidelines page carries a warning that likely applies here too: Google 
 
 ## Why Performance Max visual guidelines matter
 
-Performance Max leans heavily on automation, including images it generates or enhances. Until now, advertisers had limited ways to shape those images apart from logos and colours. Visual guidelines give you a direct brief.
+Performance Max leans heavily on automation, including images it generates or enhances. Until now, advertisers had limited ways to shape those images apart from logos and colours. Visual guidelines give you a direct brief. Google's newer image model, [Nano Banana 3 in Google Ads](/nano-banana-3-google-ads/), adds edits to single objects and exact hex colours.
 
 This also ties into Google's wider push on AI creative rules. Our coverage of the [Google Ads AI impersonation ban](/google-ads-ai-impersonation-policy/) and [AI labels in Google Ads](/google-ads-ai-labels-expand-california-korea-vietnam/) shows Google tightening what AI made ads can do. Visual guidelines are the advertiser side of the same story.
 

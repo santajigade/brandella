@@ -248,5 +248,15 @@
     "url": "https://developers.google.com/static/search/docs/images/ecosystem-carousel.png",
     "credit": "Google",
     "page": "https://developers.google.com/search/docs/appearance/ecosystem-carousel"
+  },
+  "/images/source/src-nano-banana-3-google-ads-1.webp": {
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/BrandControl.height-605.format-webp.webp",
+    "credit": "Google",
+    "page": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+  },
+  "/images/source/src-discovery-ads-pilot-google-search-1.webp": {
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/ai_mode_global_ads_hero.width-1200.format-webp.webp",
+    "credit": "Google",
+    "page": "https://blog.google/products/ads-commerce/ads-in-ai-mode-global/"
   }
 }

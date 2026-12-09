@@ -86,6 +86,6 @@ These steps are Brandella's recommendations, not official Google instructions.
 
 ## Why this matters for Indian advertisers
 
-India is one of the biggest English language markets on the new list, and many Indian advertisers rely heavily on broad match and Performance Max. That combination is exactly what Google makes eligible for contextual matching in AI Mode, so Indian accounts may see the biggest change in where their ads appear.
+India is one of the biggest English language markets on the new list, and many Indian advertisers rely heavily on broad match and Performance Max. That combination is exactly what Google makes eligible for contextual matching in AI Mode, so Indian accounts may see the biggest change in where their ads appear. Google is now also piloting [discovery ads for early research questions](/discovery-ads-pilot-google-search/).
 
 If you want a refresher on how AI Mode itself works for users, read [what Google AI Mode is](/what-is-google-ai-mode/). Then spend ten minutes in your search terms report this week. It is the only place where AI Mode traffic leaves any trace in your data.
