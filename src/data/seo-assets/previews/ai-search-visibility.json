@@ -1,0 +1,128 @@
+{
+ "sheet": "Answer Log",
+ "columns": [
+  "Prompt ID",
+  "Assistant",
+  "Brands named, in order",
+  "Mentioned?",
+  "Position",
+  "Answer Score (0 to 100)",
+  "Issue"
+ ],
+ "rows": [
+  [
+   "P01",
+   "ChatGPT",
+   "FreshFork",
+   "No",
+   "",
+   0,
+   "Missing: rivals named, you are not"
+  ],
+  [
+   "P01",
+   "Google AI Mode",
+   "HerbCrate, FreshFork, DinnerDrop",
+   "No",
+   "",
+   0,
+   "Missing: rivals named, you are not"
+  ],
+  [
+   "P01",
+   "Perplexity",
+   "FreshFork, DinnerDrop, HerbCrate",
+   "No",
+   "",
+   0,
+   "Missing: rivals named, you are not"
+  ],
+  [
+   "P02",
+   "ChatGPT",
+   "Saffron Table, HerbCrate, DinnerDrop",
+   "Yes",
+   1,
+   100,
+   "OK"
+  ],
+  [
+   "P02",
+   "Google AI Mode",
+   "DinnerDrop",
+   "No",
+   "",
+   0,
+   "Missing: rivals named, you are not"
+  ],
+  [
+   "P02",
+   "Perplexity",
+   "DinnerDrop, HerbCrate",
+   "No",
+   "",
+   0,
+   "Missing: rivals named, you are not"
+  ],
+  [
+   "P03",
+   "ChatGPT",
+   "DinnerDrop, HerbCrate, Saffron Table",
+   "Yes",
+   3,
+   67,
+   "Named but not cited"
+  ],
+  [
+   "P03",
+   "Google AI Mode",
+   "Saffron Table, DinnerDrop, HerbCrate, FreshFork",
+   "Yes",
+   1,
+   100,
+   "OK"
+  ],
+  [
+   "P03",
+   "Perplexity",
+   "DinnerDrop, Saffron Table",
+   "Yes",
+   2,
+   92,
+   "OK"
+  ],
+  [
+   "P04",
+   "ChatGPT",
+   "DinnerDrop, FreshFork",
+   "No",
+   "",
+   0,
+   "Missing: rivals named, you are not"
+  ],
+  [
+   "P01",
+   "ChatGPT",
+   "HerbCrate, DinnerDrop",
+   "No",
+   "",
+   0,
+   "Missing: rivals named, you are not"
+  ],
+  [
+   "P01",
+   "Google AI Mode",
+   "Saffron Table, DinnerDrop, HerbCrate",
+   "Yes",
+   1,
+   75,
+   "Named but not cited"
+  ]
+ ],
+ "formulaCols": [
+  3,
+  4,
+  5,
+  6
+ ]
+}

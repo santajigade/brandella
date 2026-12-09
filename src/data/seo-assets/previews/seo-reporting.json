@@ -1,0 +1,131 @@
+{
+ "sheet": "KPI Scorecard",
+ "columns": [
+  "KPI",
+  "This month",
+  "Last month",
+  "Change vs last month",
+  "Target",
+  "Status"
+ ],
+ "rows": [
+  [
+   "Organic clicks",
+   18450,
+   17400,
+   "6%",
+   18000,
+   "On track"
+  ],
+  [
+   "Non branded clicks",
+   14080,
+   13260,
+   "6%",
+   13500,
+   "On track"
+  ],
+  [
+   "Impressions",
+   912000,
+   868000,
+   "5%",
+   900000,
+   "On track"
+  ],
+  [
+   "CTR",
+   "2%",
+   "2%",
+   "0%",
+   "2%",
+   "Watch"
+  ],
+  [
+   "Average position",
+   14.2,
+   14.6,
+   -0.4,
+   14,
+   "Watch"
+  ],
+  [
+   "AI feature impressions",
+   141000,
+   118000,
+   "19%",
+   130000,
+   "On track"
+  ],
+  [
+   "AI feature clicks",
+   2950,
+   "",
+   "",
+   3000,
+   "Watch"
+  ],
+  [
+   "Organic sessions",
+   21700,
+   20600,
+   "5%",
+   21000,
+   "On track"
+  ],
+  [
+   "Organic key events",
+   412,
+   398,
+   "4%",
+   480,
+   "Off track"
+  ],
+  [
+   "Key event rate",
+   "2%",
+   "2%",
+   "0%",
+   "2%",
+   "Off track"
+  ],
+  [
+   "Organic revenue or pipeline value",
+   61800,
+   58900,
+   "5%",
+   65000,
+   "Watch"
+  ],
+  [
+   "AI assistant referral sessions",
+   1310,
+   1080,
+   "21%",
+   1000,
+   "On track"
+  ],
+  [
+   "Referring domains",
+   842,
+   835,
+   "1%",
+   850,
+   "Watch"
+  ],
+  [
+   "Indexed pages",
+   486,
+   492,
+   "-1%",
+   500,
+   "Watch"
+  ]
+ ],
+ "formulaCols": [
+  1,
+  2,
+  3,
+  5
+ ]
+}
