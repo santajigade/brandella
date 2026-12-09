@@ -2,7 +2,7 @@
 """Check new Markdown news posts before publishing.
 
 Usage: python3 scripts/check_post.py <slug> [<slug> ...] [--evergreen]
-(--evergreen allows 1200 to 3500 words for guides and reviews)
+(--evergreen allows 1200 to 3500 words for guides and reviews; news needs 1000 to 1400, 800 for posts dated before 2026-12-09 17:00 IST)
 Exit code 1 if any post has a FAIL. Warnings do not block.
 """
 EVERGREEN = False
@@ -108,7 +108,9 @@ def check(slug):
         fails.append("description must be 120 to 160 chars (is %d)" % len(desc))
     text = plain(body)
     words = len(text.split())
-    lo, hi = (1200, 3500) if EVERGREEN else (800, 1400)
+    # News posts dated from 2026-12-09 17:00 IST need 1,000 words (Santaji, 2026-12-09); older posts keep 800.
+    news_lo = 1000 if str(fm.get("date", "")) >= "2026-12-09T17:00" else 800
+    lo, hi = (1200, 3500) if EVERGREEN else (news_lo, 1400)
     if not lo <= words <= hi:
         fails.append("body must be %d to %d words (is %d)" % (lo, hi, words))
     if kw:

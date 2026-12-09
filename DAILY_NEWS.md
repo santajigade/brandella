@@ -52,6 +52,7 @@ Google can spot a repeating template across a site. Never push every story throu
 - Mix shapes across a run: a short explainer with 2 or 3 sections, a deeper analysis, a Q and A style post, a timeline, a comparison, or a story that ends on what to do.
 - Within one run, no two posts may share the same section sequence (for example intro, graphic, table, what changed, what to do, FAQ).
 - Before writing, look at the last 6 posts (`python3 scripts/list_posts.py recent 6`, open them) and choose a different shape.
+- After writing, run `python3 scripts/check_structure.py <slug1> <slug2> ...` (Santaji, 2026-12-09: "keep structure rotating"). It prints each post's shape and compares it with the other new posts and the last 6. Every post must print OK; also fix its warnings (table in the first section, numbered checklist as the last section, same H2 count) unless the story really needs that block there. Habits to rotate: where the table sits, how the post ends (checklist, prose advice, decision table, FAQ, a short outlook), and whether sections use H3 sub headings.
 - Vary intro length, heading style (statements, questions, names of the thing), whether there is a table, FAQ or graphic, and where the practical advice sits.
 - Never add a section only to fill a pattern. A missing FAQ or table is fine.
 File: `src/content/posts/<slug>.md`, Markdown, front matter exactly like this:
@@ -82,7 +83,7 @@ format: "md"
 - Title: focus keyword first, 45 to 60 characters, factual, no clickbait.
 - Slug: short, lowercase, contains the focus keyword, max 60 characters.
 
-Body (800 to 1,200 words, plain clear English):
+Body (1,000 to 1,300 words, plain clear English; Santaji raised the minimum from 800 on 2026-12-09 because posts kept landing just over 800. Fill the length with sourced facts, never padding):
 - Intro of 2 or 3 short paragraphs: what happened, who it affects, why it matters. Focus keyword in the first paragraph.
 - 2 to 6 story specific `##` headings, as many as the story needs (never Conclusion, Summary, Final Thoughts, Overview). The focus keyword in at least one heading.
 - Practical advice is required (Brandella's own angle), but its form varies: a numbered checklist, a short "what to do" section, advice woven into the story sections, a worked example, or a decision table.
@@ -122,7 +123,7 @@ Every article needs at least one real visual from the story, in addition to the 
 - Commit `public/images/charts/chart-<slug>-*.webp` and `src/data/source-images.json` with the post.
 
 ## 6. Check, build, publish
-- `python3 scripts/check_post.py <slug1> <slug2> ...` must print OK for every post. Fix every FAIL; read the warnings and fix them where sensible.
+- `python3 scripts/check_post.py <slug1> <slug2> ...` and `python3 scripts/check_structure.py <slug1> <slug2> ...` must print OK for every post. Fix every FAIL; read the warnings and fix them where sensible.
 - `grep -P "[\x{2013}\x{2014}]" src/content/posts/<slug>.md` must print nothing.
 - `npm run build` must pass, and `dist/<slug>/index.html` must exist for each post.
 - Commit only the new posts, covers and infographics: `git add src/content/posts/<slugs>.md public/images/covers/<slugs>.webp public/images/infographics/ig-<slug>-*.webp public/images/charts/chart-<slug>-*.webp src/data/source-images.json`, message `news: <N> articles <YYYY-MM-DD HH:MM IST>`, then `git pull --rebase` and `git push`.

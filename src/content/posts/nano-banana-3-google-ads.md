@@ -2,6 +2,7 @@
 title: "Nano Banana 3 Reaches Google Ads: What Ad Teams Get"
 slug: "nano-banana-3-google-ads"
 date: "2026-12-09T17:40:00+05:30"
+updated: "2026-12-09T18:10:00+05:30"
 author: "santajigade"
 categories: ["artificial-intelligence"]
 primaryCategory: "artificial-intelligence"
@@ -22,7 +23,13 @@ Google released Nano Banana 3 on December 8, 2026, and Google Ads is on the list
 
 That matters to anyone who makes display, Demand Gen or Performance Max images. Until now, AI image tools in ad platforms mostly regenerated the whole scene when you asked for a small fix.
 
-## What can Nano Banana 3 actually do?
+## Two models in two months
+
+Google is moving fast. [Search Engine Journal noted](https://www.searchenginejournal.com/google-ads-nano-banana-3/600633/) that Nano Banana 2.1 began rolling out to Google Ads on October 6. Nano Banana 3 was announced on December 8, and a day later the [Google Cloud announcement](https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3) made it generally available to businesses through the API. Besides Google Ads, Google listed the Gemini app, Google Search, Google Flow, Google AI Studio and partner tools such as Adobe, Comfy and Figma Weave among the places it is rolling out, so your designers may meet it before your ad accounts do.
+
+Two image models in about nine weeks means the tools inside asset studio can change under you, so note which model made which asset. The Google Ads version of the new model may also arrive in stages rather than all at once.
+
+## What Nano Banana 3 changes in an image
 
 The headline features in Google's post are about editing, not generating from scratch:
 
@@ -36,35 +43,49 @@ Google also lists better consistency across several rounds of edits, steadier su
 
 <figure class="src-visual"><img src="/images/source/src-nano-banana-3-google-ads-1.webp" alt="Nano Banana 3 brand control example showing boxes, a book and a room in one consistent style"><figcaption>Brand and style control: one look carried across several images using reference images. Image: <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/" rel="nofollow noopener" target="_blank">Google</a></figcaption></figure>
 
-Every image made or edited with the model carries Google's invisible SynthID watermark and C2PA Content Credentials. If you also buy media on Microsoft, remember that [Microsoft Advertising now asks you to declare AI images](/microsoft-advertising-ai-labels/), so keep track of which creatives came out of a model.
+## Google Ads gets one sentence
 
-## Where does Google Ads fit in?
+Google's post names Google Ads in a single sentence aimed at enterprises, next to Gemini for business, Google Pics and Workspace. The link points to asset studio inside Google Ads. That is the whole Google Ads detail on offer, and Search Engine Journal pointed out that neither the announcement nor the companion posts say which edits will be available there.
 
-Google's post names Google Ads in a single sentence aimed at enterprises, next to Gemini for business, Google Pics and Workspace. The link points to asset studio inside Google Ads. That is the whole Google Ads detail on offer.
-
-[Search Engine Journal pointed out](https://www.searchenginejournal.com/google-ads-nano-banana-3/600633/) that neither the announcement nor the companion posts say which edits will be available in Google Ads. The same report notes that Nano Banana 2.1 began rolling out to Google Ads on October 6, so new models do reach the ad tools, just not always with every feature.
-
-The [asset studio help page](https://support.google.com/google-ads/answer/16456563) we read still describes the previous model, Nano Banana Pro. It lists product imagery built from one or two product photos, and an AI image editor that can "change backgrounds, add or remove objects, and extend image borders." Projects and generated assets are kept for 55 days. Nothing on that page mentions Nano Banana 3 yet.
+The [asset studio help page](https://support.google.com/google-ads/answer/16456563) we read still describes the previous model, Nano Banana Pro. It lists product imagery built from one or two product photos, and an AI image editor that can "change backgrounds, add or remove objects, and extend image borders." The page names Nano Banana Pro as the model behind its image generation, and nothing on it mentions Nano Banana 3 yet.
 
 ![Comparison of the asset studio help page features and the new Nano Banana 3 editing features](/images/infographics/ig-nano-banana-3-google-ads-1.webp)
 
-Nano Banana 3 is coming to asset studio, but the exact toolset will only be clear once it shows up in your account.
+## What agencies said after early access
 
-## What does it cost, and who is already using it?
+The Cloud post quotes early users, and several come from advertising. Klarna's CTO, Yaron Shaer, said "It understands references and follows prompts precisely." Shivam Rastogi, VP of Engineering at invideo, said "the text comes out spelled correctly, even in long, dense copy." Forest Key of Adobe said the model gives creatives "even more accuracy and consistency across iterative image edits."
 
-Inside Google Ads, asset studio carries no separate price. For teams that build their own image pipelines, the [Google Cloud announcement](https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3) from December 9 gives one figure: $0.034 per image at 1K, "the same price as Nano Banana 2.1." It did not list prices for 2K or the upscaled sizes. The model is generally available in Gemini for business through the API.
+Dentsu, Monks, Omnicom Production, Publicis Production, Runway and Shopify Sidekick are quoted too. These are testimonials Google chose to publish, so treat them as claims to test, not results. For ad teams, the useful claims to check are spelling inside images and consistency across edits.
 
-The Cloud post quotes early users, several of them from advertising. Klarna's CTO, Yaron Shaer, said "It understands references and follows prompts precisely." invideo's Shivam Rastogi said "the text comes out spelled correctly, even in long, dense copy." Dentsu, Monks, Omnicom Production and Publicis Production are also quoted. Those are vendor-selected testimonials, so treat them as claims to test.
+## FAQ about Nano Banana 3 in Google Ads
 
-## How should ad teams test Nano Banana 3 this month?
+### Does Nano Banana 3 cost extra in Google Ads?
+
+Google has not announced a separate charge for asset studio. Outside Google Ads, the Cloud post gives one price: $0.034 per image at 1K, "the same price as Nano Banana 2.1." It listed no prices for 2K or the upscaled sizes.
+
+### Are Nano Banana 3 images marked as AI made?
+
+Yes. Google says every image generated or edited with the model "carries our imperceptible SynthID watermark and C2PA Content Credentials." If you also buy media on Microsoft, note that [Microsoft Advertising now asks you to declare AI images](/microsoft-advertising-ai-labels/).
+
+### When will it show up in my Google Ads account?
+
+Google said the model is "rolling out globally" from December 8 but gave no date for Google Ads. Watch asset studio in your account.
+
+### Can I keep using what I make in asset studio?
+
+The help page says all projects and assets you generate are kept for 55 days, so download anything you want to keep.
+
+## A test plan for this month
 
 This is our advice, not Google's. Start small, because the Google Ads version is still undefined.
 
-1. Check asset studio in each account over the coming days and note which of the new edits actually appear. Write down the date you first see them.
-2. Pick three winning images from your current campaigns. Use the model to change one thing each time (a product color, a price badge, a headline in the image) and keep the rest identical. That is the cleanest test of the object editing claim.
-3. Load your brand colors as hex codes and your fonts by name. If recoloring and font control work, you can drop a lot of manual recoloring.
-4. Test translated text on one market before scaling. Google says the model can translate copy inside a visual, but a native speaker should check every version.
-5. Keep your [Performance Max visual guidelines](/performance-max-visual-guidelines/) up to date so Google's own image generation stays on brand, and check whether [image extraction in Performance Max](/pmax-image-extraction-default/) is already pulling pictures from your site.
-6. Label AI-edited assets in your naming system so you can compare them against human-made ones in asset reports.
+| Test | What to do | What to look for |
+|---|---|---|
+| Availability | Check asset studio in each account over the coming days | Which of the new edits appear, and the date you first see them |
+| One change at a time | Take three winning images and change one thing in each (a product color, a price badge, a headline in the image) | Whether everything else in the image stays identical |
+| Brand control | Load your brand colors as hex codes and your fonts by name | Whether you can drop manual recoloring |
+| Translated text | Translate the copy in one image for one market | A native speaker should check every version before you scale |
+| Guardrails | Keep your [Performance Max visual guidelines](/performance-max-visual-guidelines/) current and check [image extraction in Performance Max](/pmax-image-extraction-default/) | Off brand images that Google made or pulled from your site |
+| Labelling | Mark AI edited assets in your naming system | How they compare with human made assets in asset reports |
 
 If your team already made images with the [holiday AI tools from Creative Drop 2](/google-ads-creative-drop-2-holiday-ai-tools/), run the same briefs through Nano Banana 3 once it appears and compare the results side by side.

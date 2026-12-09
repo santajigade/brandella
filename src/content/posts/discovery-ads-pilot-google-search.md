@@ -2,6 +2,7 @@
 title: "Discovery Ads Pilot: Google Tests Ads for Early Research"
 slug: "discovery-ads-pilot-google-search"
 date: "2026-12-09T17:41:00+05:30"
+updated: "2026-12-09T18:10:00+05:30"
 author: "santajigade"
 categories: ["paid-media", "google-ads"]
 primaryCategory: "google-ads"
@@ -30,38 +31,74 @@ He also pushed back on the idea that Google would simply move old ads into AI an
 
 He left two things open. He did not confirm whether the pilot uses the Conversational Discovery format Google showed in May, and he did not say which advertisers are in it.
 
-## How the discovery ads pilot fits a year of AI ad changes
+## Five ad formats Google has already shown for AI Search
 
-The pilot follows a year of AI ad changes from Google:
+The pilot did not come from nowhere. At [Google Marketing Live on May 20](https://blog.google/products/ads-commerce/google-marketing-live-search-ads/), Google showed a set of ad formats "built with Gemini" for AI Mode and Search. Any of them could be the base for discovery level ads.
+
+### Conversational Discovery ads
+
+Google said the ad "answers a person's specific question," and Gemini builds the creative for that search. Its example was someone asking how to make a house smell like a spa. This is the closest match to what Fox described.
+
+### Highlighted Answers
+
+When AI Mode lists recommendations, a relevant ad can appear inside that list. Google's example was a list of the best language apps for a trip. Like Conversational Discovery ads, it carries an AI explainer and a "Sponsored" label.
+
+### AI-powered Shopping ads
+
+Gemini pulls relevant products and writes a custom explainer for each search. Google said this was coming "in the coming months."
+
+### Business Agent for Leads
+
+Google described it as a feature that "puts a smart brand agent right inside your ad," with a Chat option that answers questions using the advertiser's own website. Lead gen advertisers should watch this one closely.
+
+### Direct Offers
+
+This pilot launched in January 2026 with brands such as Chewy, Gap and L'Oreal. At GML, Google added promotion bundling, native checkout for Universal Commerce Protocol merchants and travel deals with Booking and Expedia.
+
+In the same post, Google cited a survey it commissioned from Ipsos in December 2025, in which "75% of people report making faster, more confident decisions using AI Mode in Search." That is the argument for putting ads earlier in the journey.
+
+<figure class="src-visual"><img src="/images/source/src-discovery-ads-pilot-google-search-1.webp" alt="Google illustration of a search spark over a globe with product listings around it"><figcaption>Google's artwork for the October expansion of ads in AI Mode, the surface where discovery style ads are expected to live. Image: <a href="https://blog.google/products/ads-commerce/ads-in-ai-mode-global/" rel="nofollow noopener" target="_blank">Google</a></figcaption></figure>
+
+## The year so far, in five dates
 
 | When | What Google did |
 |---|---|
 | January 2026 | Direct Offers pilot launched in AI Mode |
-| May 20, 2026 | [Google Marketing Live](https://blog.google/products/ads-commerce/google-marketing-live-search-ads/) showed Conversational Discovery ads and Highlighted Answers |
+| May 20, 2026 | Conversational Discovery ads and Highlighted Answers shown at GML |
 | October 28, 2026 | [Ads in AI Mode expanded](https://blog.google/products/ads-commerce/ads-in-ai-mode-global/) to 10 more markets, multiturn ads launched in the US |
 | Late November 2026 | Discovery ads pilot started, according to Fox |
 | December 7, 2026 | Fox described the pilot in public for the first time |
 
-At Google Marketing Live, Google said a Conversational Discovery ad "answers a person's specific question," with Gemini building creative for that search. Its example was someone asking how to make a house smell like a spa. Highlighted Answers let a relevant ad appear inside a list of recommendations in AI Mode, such as a list of the best language apps for a trip. Both carry an AI explainer and a "Sponsored" label.
-
-<figure class="src-visual"><img src="/images/source/src-discovery-ads-pilot-google-search-1.webp" alt="Google illustration of a search spark over a globe with product listings around it"><figcaption>Google's artwork for the October expansion of ads in AI Mode, the surface where discovery style ads are expected to live. Image: <a href="https://blog.google/products/ads-commerce/ads-in-ai-mode-global/" rel="nofollow noopener" target="_blank">Google</a></figcaption></figure>
-
 The October post explains why research questions are worth chasing. Google said AI Mode queries are "on average, three times longer than traditional searches," and that it plans to add Brazil, Mexico and the United Kingdom in Q4 2026. We covered that rollout in [AI Mode ads expanding to 10 countries](/google-ai-mode-ads-multiturn-expansion/).
-
-## The rules that already apply
-
-You cannot sign up for the pilot, but the rules for ads in AI answers are already written. Google's [help page on ads in AI-powered experiences](https://support.google.com/google-ads/answer/18826097) says existing Search, Shopping and Performance Max campaigns are "automatically eligible" for AI Overviews and AI Mode. Ads inside those answers serve in English in the US and a set of English speaking markets, including India.
-
-There is no separate switch. Asked whether advertisers can opt out, the page answers: "No. AI Overviews and AI Mode are core experiences within Google Search." Negative keywords and brand exclusions still work, and you pay through the same auction with no extra charge. The AI explainers that sit next to these ads are written by Google, and the help page says advertisers "can't manually write, edit, approve, or opt out of them."
-
-Matching is the part that shapes who reaches a research query. AI Max, broad match, Shopping and Performance Max can be matched directly or by context. Exact and phrase match only serve on direct commercial queries, a change we explained in [exact and phrase match ads in AI Overviews](/exact-and-phrase-match-ads-ai-overviews/). A question like "how do I make my house smell nicer" is not a direct commercial query, so tightly matched accounts are unlikely to show there.
 
 ## Getting ready without a launch date
 
 Our view: nothing here needs a rush, but a few habits will decide whether you are ready when discovery ads open up.
 
-Run at least one broad match or AI Max test in each account that sells a considered product, and protect it with solid negatives and brand exclusions. If you want to see which clicks came from AI Max, the [matchtype ValueTrack parameter](/search-term-matchtype-valuetrack-ai-max/) now separates them.
+Matching is the first one. AI Max, broad match, Shopping and Performance Max can be matched to AI answers directly or by context, while exact and phrase match only serve on direct commercial queries, a change we explained in [exact and phrase match ads in AI Overviews](/exact-and-phrase-match-ads-ai-overviews/). A question like "how do I make my house smell nicer" is not a direct commercial query, so tightly matched accounts are unlikely to show there. Run at least one broad match or AI Max test in each account that sells a considered product, and protect it with solid negatives and brand exclusions. The [matchtype ValueTrack parameter](/search-term-matchtype-valuetrack-ai-max/) now shows which clicks came from AI Max.
 
 Then look at your landing pages through a research lens. Gemini builds discovery creative to answer a question, so pages that clearly answer the questions your buyers ask early on give it better material than a product grid. Guides, comparisons and "how to choose" pages are worth tightening now.
 
-Finally, keep an eye on Microsoft too. [Bing already runs ads in its AI answers](/ads-in-ai-overviews-on-bing/) in nearly every market, so you can start learning how research stage ads perform there before Google opens its pilot wider.
+Indian advertisers are already in. India is on the list of markets where ads serve inside AI Overviews and AI Mode in English, so Indian Search, Shopping and Performance Max campaigns are eligible today. And keep an eye on Microsoft: [Bing already runs ads in its AI answers](/ads-in-ai-overviews-on-bing/) in nearly every market, so you can start learning how research stage ads perform there.
+
+## FAQ about the discovery ads pilot
+
+### Can I join Google's discovery ads pilot?
+
+Not that we know of. Fox did not say how advertisers were picked, and Google has published no sign up form or help page for the pilot.
+
+### Can I opt out of ads in AI Overviews and AI Mode?
+
+No. Google's [help page on ads in AI-powered experiences](https://support.google.com/google-ads/answer/18826097) answers: "No. AI Overviews and AI Mode are core experiences within Google Search." You also cannot target only those surfaces. Negative keywords and brand exclusions still apply.
+
+### Do ads in AI answers cost more?
+
+Google says they run in the same auction with the same CPC or conversion based bidding as standard Search, and "You aren't charged extra to participate."
+
+### Who writes the AI explainer next to my ad?
+
+Google does. The help page says advertisers "can't manually write, edit, approve, or opt out of them."
+
+### Which markets get ads inside AI answers today?
+
+In English, the US, Australia, Canada, India, Kenya, Malaysia, New Zealand, Nigeria, the Philippines and Singapore, with Indonesia (AI Overviews only) and Pakistan (text ads only). Ads above or below AI Overviews run in every country where AI Overviews are available.

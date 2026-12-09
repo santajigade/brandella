@@ -22,7 +22,7 @@ Astro static site that replaced the WordPress install in November 2026. Owner: S
 - Article pages auto load up to 6 next articles, each in a same origin iframe (`html.embed` mode hides site chrome), so BX scripts never clash.
 
 ## Daily news
-- Scheduled runs publish news posts by following `DAILY_NEWS.md` (Markdown posts, `format: md`, covers from `scripts/make_cover.py`, checks with `scripts/check_post.py`, duplicate checks with `scripts/list_posts.py`).
+- Scheduled runs publish news posts by following `DAILY_NEWS.md` (Markdown posts, `format: md`, covers from `scripts/make_cover.py`, checks with `scripts/check_post.py`, structure rotation with `scripts/check_structure.py`, duplicate checks with `scripts/list_posts.py`). News posts need 1,000 to 1,300 words (Santaji, 2026-12-09).
 
 ## Real visuals in articles
 - Every news article has at least 1 real visual (DAILY_NEWS.md 5c): charts redrawn from source numbers with `scripts/make_chart.py` (`public/images/charts/chart-<slug>-N.webp`), official company images listed in `src/data/source-images.json` and downloaded by the deploy workflow (`scripts/fetch_source_images.py`, commits them back with [skip ci]; a figure whose image failed is dropped at build), or embedded official X or LinkedIn posts. Always in a `<figure class="src-visual">` with a credit figcaption.
