@@ -62,7 +62,7 @@ The same report lists the rules agents must follow: they must disclose that they
 
 ## How Businesses in ChatGPT connects to ChatGPT Ads
 
-There is a paid layer too. Reuters says businesses can sponsor their Business Agent and use it as the destination for ChatGPT Ads, and sponsored placements are labeled. The Next Web says this builds on Sponsored Agents, which OpenAI began testing in September, and cites Digiday reporting that paying for this placement does not change how often ChatGPT recommends a business.
+There is a paid layer too. Reuters says businesses can sponsor their Business Agent and use it as the destination for ChatGPT Ads, and sponsored placements are labeled. The Next Web says this builds on Sponsored Agents, which OpenAI began testing in September (now [rolling out in Ads Manager as Sponsored Business Agents](/chatgpt-sponsored-business-agents/)), and cites Digiday reporting that paying for this placement does not change how often ChatGPT recommends a business.
 
 If you already run ChatGPT Ads, this gives you a new landing option besides your website. Our recent post on [ChatGPT Ads target CPA and target CPC](/chatgpt-ads-target-cpa-target-cpc/) covers the bidding side.
 

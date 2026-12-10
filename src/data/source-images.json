@@ -273,5 +273,10 @@
     "url": "https://developers.google.com/static/tag-platform/tag-manager/server-side/img/var-visitor-region.png",
     "credit": "Google",
     "page": "https://developers.google.com/tag-platform/tag-manager/server-side/enable-region-specific-settings"
+  },
+  "/images/source/openai-chatgpt-sponsored-business-agents-1.webp": {
+    "url": "https://images.ctfassets.net/kftzwdyauwt9/7gikt5P6RIMW21EE9m6ufd/a61f7348c058fbf195e3cd3cee509bfe/introducing-businesses-chatgpt-inline-01-pre-claim.png?w=3840&q=90&fm=webp",
+    "credit": "OpenAI",
+    "page": "https://openai.com/index/introducing-businesses-chatgpt/"
   }
 }

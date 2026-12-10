@@ -61,7 +61,7 @@ Meta can now exercise its right of defence. It can examine the Commission's inve
 
 If the Commission confirms its view, it can adopt a non-compliance decision. That can carry a fine proportionate to the nature, gravity, recurrence and duration of the breach, of up to 6% of Meta's total worldwide annual turnover. No timeline is given.
 
-These findings are part of formal proceedings the Commission opened in April 2024. The release says complaints from regulators in Ireland, Czechia and Austria also fed into the investigation. This case is separate from the [Meta DSA commitments on reporting and appeals](/meta-dsa-commitments-reporting-appeals/) that the Commission made binding on November 30.
+These findings are part of formal proceedings the Commission opened in April 2024. The release says complaints from regulators in Ireland, Czechia and Austria also fed into the investigation. This case is separate from the [Meta DSA commitments on reporting and appeals](/meta-dsa-commitments-reporting-appeals/) that the Commission made binding on November 30, and from the [EU court ruling on Meta behavioural advertising](/meta-behavioural-advertising-ruling/) that upheld the 2023 EDPB ban.
 
 ## What advertisers and brands should do now
 
