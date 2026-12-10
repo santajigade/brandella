@@ -2,26 +2,26 @@
 
 One line per post: `todo <slug>`, `done <YYYY-MM-DD> <slug>` or `skip <YYYY-MM-DD> <slug> <reason>`. The first 94 follow the full repeated skeleton; the rest have a table near the top plus a numbered checklist. See STRUCTURE_REWORK.md.
 
-todo youtube-studio-insights-replaces-analytics
-todo dv360-brand-partner-access-shared-codes
-todo dv360-api-v5-responsive-youtube-ads
-todo cross-origin-storage-api-chrome
-todo facebook-additional-profiles-removed
-todo amazon-ad-tag-aatsession-cookie
-todo consent-manager-registration-dpdp-india
-todo sponsored-products-ads-on-audible-beta
-todo pmax-household-income-exclusions-beta
-todo linkedin-ai-generated-comments-demoted
-todo linkedin-ai-search-visibility-employee-posts
-todo search-analytics-api-branded-queries
-todo meta-6-second-thruplay-option
-todo ask-admob-gemini-agent-skills
-todo global-privacy-control-adsense-louisiana-vermont
-todo ask-maps-appointment-booking-calls
-todo gemini-notebook-interactive-sites
-todo google-tag-upgraded-tag-manager-container
-todo youtube-co-views-public-view-counts
-todo chatgpt-external-links-half-of-chats
+done 2026-12-10 youtube-studio-insights-replaces-analytics
+done 2026-12-10 dv360-brand-partner-access-shared-codes
+done 2026-12-10 dv360-api-v5-responsive-youtube-ads
+done 2026-12-10 cross-origin-storage-api-chrome
+done 2026-12-10 facebook-additional-profiles-removed
+done 2026-12-10 amazon-ad-tag-aatsession-cookie
+done 2026-12-10 consent-manager-registration-dpdp-india
+done 2026-12-10 sponsored-products-ads-on-audible-beta
+done 2026-12-10 pmax-household-income-exclusions-beta
+done 2026-12-10 linkedin-ai-generated-comments-demoted
+done 2026-12-10 linkedin-ai-search-visibility-employee-posts
+done 2026-12-10 search-analytics-api-branded-queries
+done 2026-12-10 meta-6-second-thruplay-option
+done 2026-12-10 ask-admob-gemini-agent-skills
+done 2026-12-10 global-privacy-control-adsense-louisiana-vermont
+done 2026-12-10 ask-maps-appointment-booking-calls
+done 2026-12-10 gemini-notebook-interactive-sites
+done 2026-12-10 google-tag-upgraded-tag-manager-container
+done 2026-12-10 youtube-co-views-public-view-counts
+done 2026-12-10 chatgpt-external-links-half-of-chats
 todo performance-max-visual-guidelines
 todo optimizely-web-experimentation-malware-attack
 todo how-americans-use-chatgpt-sparktoro-study

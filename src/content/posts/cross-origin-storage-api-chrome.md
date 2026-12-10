@@ -16,82 +16,66 @@ takeaways:
   - "You can test it today with a polyfill extension, but production sites should keep normal caching as the default."
 image: "/images/covers/cross-origin-storage-api-chrome.webp"
 imageAlt: "Cross-Origin Storage API proposal in Chrome"
+updated: "2026-12-10T13:15:00+05:30"
 format: "md"
 ---
 
-The Cross-Origin Storage API is a new browser proposal that would let different websites share one stored copy of a large file, such as an AI model or a WebAssembly module. Thomas Steiner of the Chrome team introduced it on the [Chrome for Developers blog](https://developer.chrome.com/blog/introducing-cross-origin-storage?hl=en) on November 10, 2026, and Search Engine Roundtable flagged the post in its November 13 daily recap.
+The Cross-Origin Storage API is a browser proposal that would let different websites share one stored copy of a large file, such as an AI model or a WebAssembly module. Thomas Steiner of the Chrome team introduced it on the [Chrome for Developers blog](https://developer.chrome.com/blog/introducing-cross-origin-storage?hl=en) on November 10, 2026, and Search Engine Roundtable picked the post up in its November 13 daily recap.
 
-Today, browsers partition their cache by site. If two websites use the same 100 MB model, a visitor downloads and stores it twice. The proposal tries to fix that without reopening the privacy problems that cache partitioning was built to solve.
-
-It is not shipping in Chrome yet. But for teams that build AI features into web pages, it is worth understanding now, because it could change how fast those features load for first time visitors.
+It is not shipping in Chrome. It is worth understanding anyway if you build AI features into web pages, because it tries to solve a cost that grows with every model you add: first time visitors downloading files they already have from another site.
 
 ![Cross-Origin Storage API at a glance: status, how it works and main use cases](/images/infographics/ig-cross-origin-storage-api-chrome-1.webp)
 
-## What the Cross-Origin Storage API does
+## Partitioned caches made big files expensive
 
-The idea is content addressing. Instead of asking for a file by URL, a page asks for it by its cryptographic hash, such as a SHA-256 value. If the browser already holds a file with that hash, and the page is allowed to see it, the page gets it without a network request.
+Browsers partition their cache by site, a change made to close privacy holes in a shared cache. The side effect is duplication. If two websites use the same 100 MB model, a visitor downloads and stores it twice.
 
-The [WICG draft specification](https://wicg.github.io/cross-origin-storage/), dated November 3, 2026, defines one entry point: `navigator.crossOriginStorage.getFileHandle(hash, options)`. The hash has an algorithm and a lowercase hex value, and SHA-1 is rejected. With `create: true` a page can write a new file, and the browser checks that the bytes match the hash before saving.
+Large files are becoming normal on the web, which makes that duplication costly. The Chrome post names AI models such as Gemma or Llama variants as a major motivation, along with Wasm modules from tools like Flutter, shared JavaScript libraries, game engine runtimes such as Godot and Unity, and large icon or emoji fonts.
 
-The Chrome post also lists planned integrations for HTML attributes, a CSS function, JavaScript import attributes and a `fetch()` request option.
+A June 2026 [Hugging Face guest post](https://huggingface.co/blog/cross-origin-storage) puts numbers on it. Loading the Whisper tiny.en model on a second origin duplicated 177 MB of download and storage. The ONNX Runtime Wasm file it relies on is 4,733 kB, and two different models depend on it, so shared storage would keep one copy instead of several.
 
-## Why Chrome is proposing it now
-
-Large files are becoming normal on the web. The Chrome post names AI models such as Gemma or Llama variants as a major motivation, along with Wasm modules from tools like Flutter, shared JavaScript libraries, game engine runtimes such as Godot and Unity, and large icon or emoji fonts.
-
-A June 2026 [Hugging Face guest post](https://huggingface.co/blog/cross-origin-storage) shows the cost. Loading the Whisper tiny.en model on a second origin duplicated 177 MB of download and storage. The shared ONNX Runtime Wasm file it uses is 4,733 kB, and two different models depend on it, so shared storage would keep only one copy.
-
-Here is how a shared file looks in the Cross-Origin Storage polyfill extension.
+The polyfill extension shows what that sharing looks like in practice.
 
 <figure class="src-visual"><img src="/images/source/cross-origin-storage-api-chrome-1.webp" alt="A resource seen in the Cross-Origin Storage extension, shared between two origins"><figcaption>Image: <a href="https://huggingface.co/blog/cross-origin-storage" rel="nofollow noopener" target="_blank">Hugging Face</a></figcaption></figure>
 
-| Today | With Cross-Origin Storage |
+## How the Cross-Origin Storage API finds files by hash
+
+The proposal's core idea is content addressing. A page does not ask for a file by URL. It asks for it by its cryptographic hash, such as a SHA-256 value. If the browser already holds a file with that hash and the page is allowed to see it, the page gets it with no network request.
+
+The [WICG draft specification](https://wicg.github.io/cross-origin-storage/), dated November 3, 2026, defines a single entry point: `navigator.crossOriginStorage.getFileHandle(hash, options)`. The hash carries an algorithm and a lowercase hex value, and SHA-1 is rejected. With `create: true` a page can write a new file, and the browser checks that the bytes match the hash before saving it.
+
+That check matters for sharing between unrelated sites: as we read it, a file saved under a hash has to be the file that hash describes. The Chrome post also lists planned integrations for HTML attributes, a CSS function, JavaScript import attributes and a `fetch()` request option, which would let pages use the store without calling the API directly.
+
+This is also why it is not just the HTTP cache with the walls taken down:
+
+| HTTP cache today | Cross-Origin Storage |
 | --- | --- |
 | Each site downloads its own copy of a model | A file stored once can be reused by permitted sites |
 | Files requested by URL | Files requested by hash |
 | Cache partitioned per site | Sharing limited to named origins or popular public files |
 
-## How privacy is protected
+## Can a shared store avoid the old tracking problem?
 
-The spec is careful here, because shared storage could reveal which sites a person visited. Global sharing to all sites only works for hashes on a Public Hash List, a popularity based allowlist. Otherwise sharing is limited to same site origins or a list of named origins, and a file server can restrict which origins may be named.
+This is where the proposal will be judged, since shared storage could reveal which sites a person has visited. The spec answers in layers.
 
-Browsers may also randomly hide global results to make probing unreliable, and entries do not store the source URL. Access is controlled by a `cross-origin-storage` Permissions Policy feature that defaults to the same origin. No user permission prompt is defined, and users should be able to view and delete entries in browser settings.
+Global sharing, to every site, only works for hashes on a Public Hash List, an allowlist based on popularity. A widely used file says little about any one visitor. Everything else is limited to same site origins or a list of named origins, and a file server can restrict which origins may be named.
 
-## What web teams should do now
+On top of that, browsers may randomly hide global results so probing becomes unreliable, and entries do not store the source URL. Access is controlled by a `cross-origin-storage` Permissions Policy feature that defaults to the same origin. No user permission prompt is defined, and users should be able to view and delete entries in browser settings.
+
+Whether those layers are enough is the question reviewers will test. Our reading is that random hiding involves a trade off: the more often results are hidden, the less of the speed gain is left.
+
+## What it changes for web teams, and what it does not
 
 ![What web teams should do now about the Cross-Origin Storage API](/images/infographics/ig-cross-origin-storage-api-chrome-2.webp)
 
-These steps are Brandella recommendations, not official Chrome guidance.
+There is no direct SEO effect. Faster loads of big AI or Wasm files across sites would help user experience, but the API is not a ranking signal. Big downloads do hurt loading and responsiveness, though, so track [Core Web Vitals in 2026](/core-web-vitals-2026/) on any page that loads a model.
 
-1. **Do not ship it to production yet.** It is an early stage proposal with an Intent to Prototype, and Mozilla and WebKit have only been asked for standards positions.
-2. **Measure your heavy files.** List every file over a few megabytes your pages load, such as models, Wasm and fonts. These are the candidates if the API ships.
-3. **Try the polyfill.** The Chrome post says a polyfill extension is available for Chrome, Firefox and Safari. Test it on a staging site, not on visitors.
-4. **Test with Transformers.js.** If you run browser AI, the Hugging Face post shows an experimental flag, `env.experimental_useCrossOriginStorage = true`, which falls back to the normal Cache API when the API is missing.
-5. **Keep normal caching strong.** Good cache headers still matter most. Our guide to [browser caching for speed and SEO](/browser-caching-explained-website-speed-seo/) covers the basics.
-6. **Watch page experience.** Big downloads hurt loading and responsiveness, so track [Core Web Vitals in 2026](/core-web-vitals-2026/) on pages with AI features.
+Our advice is to prepare without depending on it. List every file over a few megabytes your pages load, such as models, Wasm and fonts; those are the candidates if the API ships. The Chrome post says a polyfill extension is available for Chrome, Firefox and Safari, which is fine for a staging site but not for real visitors. If you run browser AI, the Hugging Face post shows an experimental Transformers.js flag, `env.experimental_useCrossOriginStorage = true`, that falls back to the normal Cache API when the API is missing.
 
-Heavy work in the browser also blocks the main thread, so pair any model loading with [JavaScript Web Workers](/javascript-web-workers/). If your team is new to models, start with [large language models explained](/large-language-models-explained/).
+Meanwhile, ordinary cache headers still do most of the work. Our guide to [browser caching for speed and SEO](/browser-caching-explained-website-speed-seo/) covers them. Heavy model loading also blocks the main thread, so pair it with [JavaScript Web Workers](/javascript-web-workers/), and if your team is new to models, start with [large language models explained](/large-language-models-explained/).
 
-## Who is already experimenting
+## A long road from proposal to Chrome
 
-The Chrome post lists experimental, typically opt in, interest from Emscripten, Flutter, Transformers.js, WebLLM, wllama, Nuxt.js, a Prompt API polyfill and Prebid.js. The spec editors are Thomas Steiner and François Beaufort of Google and Christian Liebel of Thinktecture.
+For now the proposal has an Intent to Prototype, and Mozilla and WebKit have only been asked for standards positions. A W3C TAG design review is underway and cross browser tests are in progress. The spec editors are Thomas Steiner and François Beaufort of Google and Christian Liebel of Thinktecture.
 
-A W3C TAG design review is underway and cross browser tests are in progress. None of that means the API will ship as written, so treat today's method names as subject to change.
-
-## FAQ about the Cross-Origin Storage API
-
-### Can I use the Cross-Origin Storage API in Chrome today?
-
-Not natively. It is an early stage proposal. You can test it with the polyfill extension the Chrome team links in its post.
-
-### Is this the same as the HTTP cache?
-
-No. The HTTP cache is partitioned by site and keyed by URL. Cross-Origin Storage finds files by hash and only shares them under the rules in the spec.
-
-### Does it affect SEO?
-
-Not directly. It could make pages with large AI or Wasm files load faster for returning visitors across sites, which helps user experience, but it is not a ranking signal.
-
-### Could sites use it to track people?
-
-The spec addresses that risk with the Public Hash List, origin limits, random hiding of global results and no stored source URLs.
+Interest is real but cautious. The Chrome post lists experimental, typically opt in, work from Emscripten, Flutter, Transformers.js, WebLLM, wllama, Nuxt.js, a Prompt API polyfill and Prebid.js. None of that guarantees the API ships as written, so expect method names to change. The answers from Mozilla and WebKit, and the TAG review, will say more about its future than any Chrome blog post.
