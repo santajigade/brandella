@@ -55,7 +55,7 @@ Here is how the multimodal filter looks in the Search Console Performance report
 
 <figure class="src-visual"><img src="/images/source/search-analytics-api-branded-queries-1.webp" alt="Search Console Performance report with the new web multimodal filter"><figcaption>Image: <a href="https://developers.google.com/search/blog/2026/09/web-multimodal-in-sc" rel="nofollow noopener" target="_blank">Google Search Central</a></figcaption></figure>
 
-With the API change, that data can sit next to your normal Web, Image and News numbers in any automated report. For ecommerce, recipe, fashion and home sites, this is often the first clean way to see how much traffic comes from people searching with images.
+With the API change, that data can sit next to your normal Web, Image and News numbers in any automated report. For ecommerce, recipe, fashion and home sites, this is often the first clean way to see how much traffic comes from people searching with images. Since December 2026 the API can also return [Search Console API generative AI data](/search-console-api-generative-ai-data/) for AI Overviews and AI Mode.
 
 A minimal request body looks like this:
 

@@ -258,5 +258,20 @@
     "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/ai_mode_global_ads_hero.width-1200.format-webp.webp",
     "credit": "Google",
     "page": "https://blog.google/products/ads-commerce/ads-in-ai-mode-global/"
+  },
+  "/images/source/src-search-console-api-generative-ai-data-1.webp": {
+    "url": "https://developers.google.com/static/search/blog/images/san-genai-web-fullnav.png",
+    "credit": "Google",
+    "page": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights"
+  },
+  "/images/source/src-how-people-searched-2026-1.webp": {
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Post_Day.width-1200.format-webp.webp",
+    "credit": "Google",
+    "page": "https://blog.google/products-and-platforms/products/search/search-ai-transformation-2026/"
+  },
+  "/images/source/src-gtm-geographic-variables-1.webp": {
+    "url": "https://developers.google.com/static/tag-platform/tag-manager/server-side/img/var-visitor-region.png",
+    "credit": "Google",
+    "page": "https://developers.google.com/tag-platform/tag-manager/server-side/enable-region-specific-settings"
   }
 }

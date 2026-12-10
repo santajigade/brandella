@@ -84,7 +84,7 @@ These are Brandella's recommendations, not Google guidance.
 
 ## Keep checking your own data
 
-The Holiday 100 shows national search interest, not your customers specifically. Use it as a starting list, then confirm with your own Search Console queries, site search and sales data. If you check rising searches in Google Trends yourself, note that [Google Trends classic Explore is being retired](/google-trends-classic-explore-retiring/) in favour of a new Explore page.
+The Holiday 100 shows national search interest, not your customers specifically. Use it as a starting list, then confirm with your own Search Console queries, site search and sales data. For the wider picture, Google's data on [how people searched in 2026](/how-people-searched-2026/) shows queries getting longer and more conversational. If you check rising searches in Google Trends yourself, note that [Google Trends classic Explore is being retired](/google-trends-classic-explore-retiring/) in favour of a new Explore page.
 
 If a trend from the list is already rising in your own reports, move budget and creative there first. If it is not, test it with a small campaign before committing more.
 

@@ -64,7 +64,7 @@ These are Brandella's recommendations, not official Google steps.
 5. **Review custom gtag code.** If your site calls `gtag('config')` with custom parameters, check how the new `gtm init` trigger handles it.
 6. **Avoid double tagging.** If your site already runs a separate GTM container, make sure the same GA4 events are not now sent twice.
 
-If you are new to containers, start with our [Google Tag Manager guide for beginners](/google-tag-manager-explained-for-beginners/) and our walkthrough of the [GTM data layer](/gtm-data-layer-explained/).
+If you are new to containers, start with our [Google Tag Manager guide for beginners](/google-tag-manager-explained-for-beginners/) and our walkthrough of the [GTM data layer](/gtm-data-layer-explained/). Web containers have since gained [GTM geographic variables](/gtm-geographic-variables/) for country and region rules.
 
 ## The wider Google tag and GTM timeline
 
