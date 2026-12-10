@@ -1,0 +1,129 @@
+{
+ "sheet": "Test Log",
+ "columns": [
+  "Test name",
+  "Change type",
+  "Status",
+  "Net lift",
+  "Confidence",
+  "Result",
+  "Suggested decision"
+ ],
+ "rows": [
+  [
+   "Benefit and year in category titles",
+   "Title tag",
+   "Read",
+   "13%",
+   "High",
+   "Win",
+   "Roll out to similar pages"
+  ],
+  [
+   "FAQ blocks on product guides",
+   "FAQ or answer block",
+   "Read",
+   "2%",
+   "Low: change smaller than noise",
+   "Flat",
+   "Flat: keep the cheaper version, log the lesson"
+  ],
+  [
+   "Blog to category internal links",
+   "Internal links",
+   "Read",
+   "25%",
+   "Low: no control group",
+   "Win",
+   "Retest with a control group"
+  ],
+  [
+   "AI written meta descriptions",
+   "Meta description",
+   "Read",
+   "-9%",
+   "High",
+   "Loss",
+   "Revert the change"
+  ],
+  [
+   "Product schema on lamp pages",
+   "Schema markup",
+   "Read",
+   "14%",
+   "Low: core update in the window",
+   "Win",
+   "Retest: the result is not reliable yet"
+  ],
+  [
+   "Compressed hero images",
+   "Page speed",
+   "Running: 6 days left",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Refresh 2024 buying guides",
+   "Content refresh",
+   "Add the after numbers",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "New category page layout",
+   "Template layout",
+   "Planned",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Short answer at the top of guides",
+   "FAQ or answer block",
+   "Read",
+   "14%",
+   "Medium: short window",
+   "Win",
+   "Roll out, keep watching"
+  ],
+  [
+   "Benefit titles on product pages",
+   "Title tag",
+   "Read",
+   "10%",
+   "High",
+   "Win",
+   "Roll out to similar pages"
+  ],
+  [
+   "Descriptive alt text on room photos",
+   "Image alt and media",
+   "Read",
+   "10%",
+   "Low: too few pages",
+   "Win",
+   "Retest: the result is not reliable yet"
+  ],
+  [
+   "Related product links in guides",
+   "Internal links",
+   "Read",
+   "18%",
+   "High",
+   "Win",
+   "Roll out to similar pages"
+  ]
+ ],
+ "formulaCols": [
+  2,
+  3,
+  4,
+  5,
+  6
+ ]
+}
