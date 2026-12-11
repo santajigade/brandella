@@ -1,7 +1,7 @@
 ---
 title: "Google Analytics Generative AI Report Brings AI Search Data"
 slug: "google-analytics-generative-ai-report"
-date: "2026-12-11T18:20:00+05:30"
+date: "2026-12-11T17:43:00+05:30"
 author: "santajigade"
 categories: ["seo", "google-search-console"]
 primaryCategory: "google-search-console"

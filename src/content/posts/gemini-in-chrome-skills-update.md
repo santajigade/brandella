@@ -1,7 +1,7 @@
 ---
 title: "Gemini in Chrome Skills Now Run Automatically With Files"
 slug: "gemini-in-chrome-skills-update"
-date: "2026-12-11T18:30:00+05:30"
+date: "2026-12-11T17:46:00+05:30"
 author: "santajigade"
 categories: ["artificial-intelligence"]
 primaryCategory: "artificial-intelligence"

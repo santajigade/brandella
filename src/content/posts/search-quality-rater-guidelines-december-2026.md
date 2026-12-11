@@ -1,7 +1,7 @@
 ---
 title: "Search Quality Rater Guidelines: Old Pages and Fake Dates"
 slug: "search-quality-rater-guidelines-december-2026"
-date: "2026-12-11T18:10:00+05:30"
+date: "2026-12-11T17:40:00+05:30"
 author: "santajigade"
 categories: ["seo", "on-page-seo"]
 primaryCategory: "on-page-seo"
