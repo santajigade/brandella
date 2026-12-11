@@ -56,7 +56,7 @@ Universal Commerce Protocol checkout is the second route Google mentions. It is 
 
 For most performance teams this is the most practical item in the Demand Gen drop. According to Google's [seasonality adjustments help page](https://support.google.com/google-ads/answer/10369906), you can now use them in Demand Gen campaigns that bid with Target ROAS or Target CPA. You schedule an expected conversion rate change for a sale period, Smart Bidding bids more competitively from the first hour, and the campaign returns to normal when the event ends. Google says "no negative adjustment is needed when the promotion is over."
 
-The limits are important. Google calls the feature "ideal for short events of 1 to 7 days" and warns it may work less well over long periods, such as more than 14 days. It also advises using it only when you expect a major conversion rate change, because Smart Bidding already accounts for normal seasonal patterns. A weekend flash sale fits. The whole of November does not.
+The limits are important. Google calls the feature "ideal for short events of 1 to 7 days" and warns it may work less well over long periods, such as more than 14 days. It also advises using it only when you expect a major conversion rate change, because Smart Bidding already accounts for normal seasonal patterns. A weekend flash sale fits. The whole of November does not. Budget matters too: Google's [Demand Gen guidance panel](/demand-gen-guidance-panel-budgets/) now flags daily budgets that are too small for Target CPA or Target ROAS.
 
 If you manage many accounts, an adjustment created at manager account level can apply to all linked client accounts, though clients added later do not inherit it automatically.
 

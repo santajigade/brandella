@@ -55,7 +55,7 @@ On data, Walmart says the gateway helps agents find relevant products "without s
 
 ## Walmart is opening up while Amazon pushes back
 
-Walmart is welcoming outside agents at a time when, as TechCrunch reports, Amazon has taken steps to stop third party AI agents from buying on its site. TechCrunch also notes that Instacart recently joined forces with Muse and that Walmart plans to open the gateway to more developers and AI platforms, so Muse could end up as one of several assistants.
+Walmart is welcoming outside agents at a time when, as TechCrunch reports, Amazon has taken steps to stop third party AI agents from buying on its site. TechCrunch also notes that Instacart recently joined forces with Muse and that Walmart plans to open the gateway to more developers and AI platforms, so Muse could end up as one of several assistants. In the UK, Meta's treatment of rival agents is now the subject of a [CMA investigation into WhatsApp AI agents](/cma-meta-whatsapp-ai-agents/).
 
 Walmart is not giving up its own front door either. Its own agent, Sparky, still sits on Walmart.com, and Walmart frames shopping now as four routes: in stores, online, with Sparky and through an agent.
 

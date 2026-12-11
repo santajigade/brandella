@@ -28,7 +28,7 @@ A terms page is not a launch. Google's other help pages still describe the check
 
 ## What UCP checkout is
 
-Google's [About UCP page](https://support.google.com/merchants/answer/16837055?hl=en) calls the Universal Commerce Protocol "a new open standard for agentic commerce." By integrating with it, a retailer can put a checkout button on eligible product listings in AI Mode in Google Search and in Gemini.
+Google's [About UCP page](https://support.google.com/merchants/answer/16837055?hl=en) calls the Universal Commerce Protocol "a new open standard for agentic commerce." By integrating with it, a retailer can put a checkout button on eligible product listings in AI Mode in Google Search and in Gemini. In December 2026 Google also brought [UCP checkout to YouTube Ads](/ucp-checkout-youtube-ads/) in the US.
 
 The difference from today's checkout button is where the sale happens. Google explains: "With the existing checkout button, the transaction occurs on your site. With the new checkout experience enabled, the checkout happens directly on Google's surfaces while keeping you the merchant of record."
 
