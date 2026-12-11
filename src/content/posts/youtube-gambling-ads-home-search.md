@@ -2,6 +2,7 @@
 title: "YouTube Gambling Ads Now Allowed on Home and Search"
 slug: "youtube-gambling-ads-home-search"
 date: "2026-11-21T07:40:00+05:30"
+updated: "2026-12-11T12:55:00+05:30"
 author: "santajigade"
 categories: ["paid-media", "google-ads"]
 primaryCategory: "google-ads"
@@ -19,17 +20,15 @@ imageAlt: "YouTube gambling ads on Home and Search"
 format: "md"
 ---
 
-YouTube gambling ads can now appear on two of YouTube's most valuable surfaces, the Home feed and Search results. Google posted the change in its [Advertising Policies Help notice](https://support.google.com/adspolicy/answer/18951667?hl=en) on November 19, 2026, and it took effect the same day.
+YouTube gambling ads can now run on two of YouTube's most valuable surfaces, the Home feed and Search results. Google posted the change in an [Advertising Policies Help notice](https://support.google.com/adspolicy/answer/18951667?hl=en) on November 19, 2026, and it took effect the same day: "On November 19, 2026, YouTube's ad requirements will be updated to permit advertising on Home and Search for the following categories where permitted by the Google Ads policies and local law."
 
-Three groups gain access: certified online gambling advertisers, certified fantasy sports advertisers and prediction market advertisers. Everyone else keeps the old rules. If you run campaigns for a betting brand, a sportsbook affiliate or a fantasy app, the inventory you can buy on YouTube just got bigger.
-
-Google's wording is direct: "On November 19, 2026, YouTube's ad requirements will be updated to permit advertising on Home and Search for the following categories where permitted by the Google Ads policies and local law."
+Three groups gain access: certified online gambling advertisers, certified fantasy sports advertisers and prediction market advertisers. Everyone else keeps the old rules. For betting brands, sportsbook affiliates and fantasy apps, the YouTube inventory they can buy just got bigger.
 
 ![YouTube gambling ads on Home and Search: who qualifies after November 19, 2026](/images/infographics/ig-youtube-gambling-ads-home-search-1.webp)
 
-## Who can run YouTube gambling ads on Home and Search
+## Who qualifies for YouTube gambling ads on Home and Search
 
-The notice lists three categories, each with its own condition.
+The notice gives each category its own condition.
 
 | Category | Condition in Google's notice |
 | --- | --- |
@@ -37,63 +36,44 @@ The notice lists three categories, each with its own condition.
 | Online non-casino games (fantasy sports) | Certified fantasy sports advertisers who meet the Gambling and games policy requirements and target the United States or Canada |
 | Prediction markets | A Prediction Markets certification to serve ads in the USA, or an online gambling certification in other regions |
 
-All three still sit under the [Gambling and games policy](https://support.google.com/adspolicy/answer/15132179), so country lists and licence rules there still apply. Home and Search access does not replace certification. You need the certification first.
+All three still sit under the [Gambling and games policy](https://support.google.com/adspolicy/answer/15132179), so its country lists and licence rules still apply. Home and Search access sits on top of certification, not in place of it. The fantasy sports line is the narrowest: a campaign that also targets countries outside the United States and Canada may not qualify there.
 
-## What changed compared with before
+### Why prediction markets need two certifications
 
-YouTube keeps separate ad requirements for its feed surfaces on top of the normal Google Ads policies. Google rewrote those requirements in its [YouTube and Discover Feed ad requirements update](https://support.google.com/adspolicy/answer/17455694) in August 2026, and gambling was one of the restricted categories.
+Prediction markets get their own line, and the rule changes by country. In the US, Google asks for a [Prediction Markets certification](https://support.google.com/adspolicy/answer/16757872). Outside the US, the same advertiser needs an online gambling certification. A prediction market brand that runs in several countries may need both to reach Home and Search everywhere.
 
-In October, Google published a separate [YouTube Masthead notice](https://support.google.com/adspolicy/answer/18429295) that let certified online gambling advertisers use the Masthead. [PPC Land reported](https://ppc.land/gambling-ads-reach-youtube-home-and-search-29-days-after-the-masthead/) that the Home and Search change came 29 days after that Masthead update.
+The US picture has already moved since the notice. Google posted an [update to its Prediction markets policy](https://support.google.com/adspolicy/answer/19017372?hl=en) on December 9, 2026 that prohibits prediction markets ads in Utah, effective the same day. That is a state level carve out inside a country where the category is otherwise certified, and a sign that targeting for this category needs checking state by state, not just country by country.
 
-| Surface | Before | Now |
-| --- | --- | --- |
-| YouTube Masthead | Opened to certified online gambling advertisers in October 2026 | Unchanged |
-| YouTube Home | Not allowed for these categories | Allowed for the three certified groups |
-| YouTube Search | Not allowed for these categories | Allowed for the three certified groups |
+## Twenty nine days from the Masthead to the feed
 
-The notice was posted and applied on the same date, so advertisers got no lead time. If your team plans YouTube budgets weeks ahead, this inventory was not in those plans.
+YouTube keeps separate ad requirements for its feed surfaces on top of the normal Google Ads policies. Google rewrote those in its [YouTube and Discover Feed ad requirements update](https://support.google.com/adspolicy/answer/17455694) in August 2026, and gambling was one of the restricted categories.
 
-## Why the prediction markets line matters
+The opening came in two steps. In October, a separate [YouTube Masthead notice](https://support.google.com/adspolicy/answer/18429295) let certified online gambling advertisers use the Masthead. Home and Search, which had been closed to these categories, followed on November 19. [PPC Land counted](https://ppc.land/gambling-ads-reach-youtube-home-and-search-29-days-after-the-masthead/) 29 days between the two. The Masthead rules did not change this time.
 
-Prediction markets get their own line, and the rule changes by country. In the US, Google asks for a [Prediction Markets certification](https://support.google.com/adspolicy/answer/16757872). Outside the US, the same advertiser needs an online gambling certification.
+Two things stand out. First, the order: Google opened the Masthead before the everyday feed and search placements, and it did so for online gambling only, while the November notice also takes in fantasy sports and prediction markets. Second, the timing. The notice was posted and applied on the same date, so advertisers had no lead time. Teams that plan YouTube budgets weeks ahead did not have this inventory in their plans.
 
-So a prediction market brand that runs in several countries may need two different certifications to reach Home and Search everywhere. Check which one covers each market before you widen targeting.
+There is a competitive point too. Home and Search ads compete with organic videos. A gambling ad there has to earn the click in the first frames and the thumbnail, within what the advertiser's licence allows it to say.
 
-## What gambling and gaming advertisers should do now
+## What decides whether a campaign actually runs
+
+These are our recommendations, based on Google's notices. They are not official Google guidance.
+
+### Certification comes first
+
+Open the certification status in your Google Ads account and check that it covers every country you target, and for prediction markets, that you hold the right certification for each market. Then check targeting against the conditions above: fantasy sports outside the US and Canada, and prediction markets in Utah, are the two places a campaign can fall out of scope.
+
+### Local law is a separate check
+
+The notice applies only "where permitted by the Google Ads policies and local law," and a Google approval does not cover local advertising rules. Re-read the rules for each market before you widen placements.
 
 ![What to check before running YouTube gambling ads on Home and Search](/images/infographics/ig-youtube-gambling-ads-home-search-2.webp)
 
-These are our recommendations, based on Google's notice. They are not official Google guidance.
+### After launch
 
-1. Confirm your certification. Open the certification status in your Google Ads account and make sure it covers every country you target. Home and Search access depends on it.
-2. Check country targeting for fantasy sports. Fantasy sports access applies only when you target the United States or Canada. A campaign that also targets other countries may not qualify there.
-3. Pick the right prediction markets certification. Use the Prediction Markets certification for the US and an online gambling certification elsewhere.
-4. Review video creative for feed and search placements. Home and Search ads compete with organic videos. Make the first frames and thumbnails clear about what you offer and who it is for, within your licence terms.
-5. Watch placement reports for two weeks. Compare views, cost and conversions before and after November 19 so you can see what Home and Search add.
-6. Re-read local law. Google's notice says the change applies "where permitted by the Google Ads policies and local law." A Google approval does not cover local advertising rules.
+Once ads are running, review creative for feed and search placements and watch placement reports for two weeks. Compare views, cost and conversions before and after November 19 so you can see what Home and Search add. Remember that YouTube's public view counts now include some shared TV viewing, as we explained in [YouTube co-views in public view counts](/youtube-co-views-public-view-counts/), when you compare organic and paid video results.
 
-If you also buy YouTube through Display and Video 360, our post on [DV360 API v5 and responsive YouTube ads](/dv360-api-v5-responsive-youtube-ads/) explains a recent change there. For the wider holiday plan, see our [Demand Gen Drop for November 2026](/demand-gen-drop-november-2026/).
+## Where YouTube gambling ads go from here
 
-## How this fits Google's recent ad policy changes
+Google is opening and closing doors for sensitive categories quickly. The Masthead, then Home and Search, then a Utah ban for prediction markets: three changes in about seven weeks, each through a short policy notice. The same month Google also tightened its rules on AI made impersonation, covered in our post on the [Google Ads AI impersonation ban](/google-ads-ai-impersonation-policy/).
 
-This month Google also tightened its rules on AI made impersonation, which we covered in [Google Ads AI impersonation ban](/google-ads-ai-impersonation-policy/). For sensitive categories like gambling, a short policy notice can open new inventory overnight.
-
-YouTube's own reporting is also changing. Public view counts now include some shared TV viewing, which we explained in [YouTube co-views in public view counts](/youtube-co-views-public-view-counts/). Keep that in mind when you compare organic and paid video results on these surfaces.
-
-## FAQ about YouTube gambling ads
-
-### When did YouTube gambling ads become allowed on Home and Search?
-
-On November 19, 2026. Google posted the notice that day and said the change took effect on the same date.
-
-### Do I need a certification to run these ads?
-
-Yes. Online gambling and fantasy sports advertisers must be certified and meet the Gambling and games policy. Prediction markets need a Prediction Markets certification in the US or an online gambling certification in other regions.
-
-### Can fantasy sports ads run on YouTube Home in any country?
-
-No. The notice says certified fantasy sports advertisers qualify when they target the United States or Canada.
-
-### Does this change the YouTube Masthead rules?
-
-No. The Masthead opened to certified online gambling advertisers in a separate October 2026 update. This notice covers Home and Search.
+We expect more of the same. For gambling and gaming advertisers, the Advertising Policies Help change log is now as important as the campaign calendar. If you also buy YouTube through Display and Video 360, our post on [DV360 API v5 and responsive YouTube ads](/dv360-api-v5-responsive-youtube-ads/) explains a recent change there, and our [Demand Gen Drop for November 2026](/demand-gen-drop-november-2026/) covers the wider holiday plan.

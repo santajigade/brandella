@@ -2,6 +2,7 @@
 title: "WordPress 7.1.5 Security Release: 20 Fixes to Install Now"
 slug: "wordpress-7-1-5-security-release"
 date: "2026-11-20T17:50:00+05:30"
+updated: "2026-12-11T12:45:00+05:30"
 author: "santajigade"
 categories: ["development", "php"]
 primaryCategory: "php"
@@ -19,27 +20,27 @@ imageAlt: "WordPress 7.1.5 security release update"
 format: "md"
 ---
 
-The WordPress 7.1.5 security release came out on November 18, 2026. The [official version 7.1.5 page](https://wordpress.org/documentation/wordpress-version/version-7-1-5/) lists 20 security fixes and says "it is recommended that you update your sites immediately."
+The WordPress 7.1.5 security release came out on November 18, 2026 with 20 security fixes. The [official version 7.1.5 page](https://wordpress.org/documentation/wordpress-version/version-7-1-5/) says "it is recommended that you update your sites immediately," and it is not a feature release: the page describes it as featuring "several security fixes" and nothing else.
 
-Any site running WordPress 7.1.4 or older is affected. Several of the bugs need no login, and one could be chained into remote code execution, where an attacker runs their own code on your server.
+Every site on WordPress 7.1.4 or older is affected. Several of the bugs need no login, and one could be chained into remote code execution, where an attacker runs their own code on your server.
 
-This is the second security release in about three weeks. [Patchstack's write up](https://patchstack.com/articles/wordpress-7-1-5-security-release/) says 7.1.4 fixed seventeen issues, including an unauthenticated core update race condition.
-
-The chart below compares the two releases.
+It is also the second security release in about three weeks. [Patchstack's write up](https://patchstack.com/articles/wordpress-7-1-5-security-release/) says 7.1.4 fixed seventeen issues, including an unauthenticated core update race condition.
 
 <figure class="src-visual"><img src="/images/charts/chart-wordpress-7-1-5-security-release-1.webp" alt="Bar chart: WordPress 7.1.4 fixed 17 issues and WordPress 7.1.5 fixed 20"><figcaption>Chart: Brandella Journal, data from <a href="https://patchstack.com/articles/wordpress-7-1-5-security-release/" rel="nofollow noopener" target="_blank">Patchstack</a></figcaption></figure>
 
 ![WordPress 7.1.5 security release in numbers](/images/infographics/ig-wordpress-7-1-5-security-release-1.webp)
 
-## What the WordPress 7.1.5 security release fixes
+## The bugs in the WordPress 7.1.5 security release that need attention first
 
-The fixes cover the REST API, XML-RPC, the Customizer, the block editor and comments. Patchstack, a WordPress security company, says "eighteen of which we have added to the Patchstack database as vulnerabilities; the remaining two are hardening changes with no exploitable path." It also says no CVE identifiers had been assigned when it published.
-
-The chart below shows how Patchstack splits the 20 fixes.
+The fixes touch the REST API, XML-RPC, the Customizer, the block editor and comments. Patchstack, a WordPress security company, counts "eighteen of which we have added to the Patchstack database as vulnerabilities; the remaining two are hardening changes with no exploitable path." No CVE identifiers had been assigned when it published on November 18.
 
 <figure class="src-visual"><img src="/images/charts/chart-wordpress-7-1-5-security-release-2.webp" alt="Chart: 18 of the 20 WordPress 7.1.5 fixes are vulnerabilities and 2 are hardening changes"><figcaption>Chart: Brandella Journal, data from <a href="https://patchstack.com/articles/wordpress-7-1-5-security-release/" rel="nofollow noopener" target="_blank">Patchstack</a></figcaption></figure>
 
-The issues below are the ones site owners should look at first, in the wording of the official list:
+The worst one is a privilege escalation through Template Part block attributes. Patchstack says it "counts as unauthenticated because the attacker only has to get the block markup in front of someone who can open it." In its table the condition is that an editor user opens the content, and the code execution step then goes through "the administrator's own plugin-installation endpoints."
+
+The second one Patchstack flags is a stored XSS in the Comment Date block through its date format. A Contributor can trigger it, and it "needs no interaction: the markup renders on the front end for every visitor on page load."
+
+Here are the issues to look at first, in the wording of the official list:
 
 | Issue | Who can trigger it |
 | --- | --- |
@@ -51,19 +52,15 @@ The issues below are the ones site owners should look at first, in the wording o
 | Multisite takeover of a Super Admin account via Customizer menu previews | Site Administrator |
 | Stored XSS in the Comment Date block via its date format | Contributor and above |
 
-The full list also includes several cross site scripting (XSS) bugs in the block editor, email address disclosure through the REST API comments endpoint, and an authorization bypass when editing comments. Two items are hardening changes. One removes the block editor's Imgur embed variation, whose server side provider no longer exists.
+The rest of the list has several cross site scripting (XSS) bugs in the block editor, email address disclosure through the REST API comments endpoint, and an authorization bypass when editing comments. One of the two hardening changes removes the block editor's Imgur embed variation, whose server side provider no longer exists.
 
 Two of the bugs are credited to Anthropic. The others came from independent researchers, security companies and members of the WordPress Security Team.
 
-## Why the Template Part bug matters most
+Patchstack also spotted a gap in the paperwork. Five of the fixes come from a Gutenberg package update, and while the official page lists eighteen revised files and no revised packages, the shipped release also changes the Comment Date block file and three bundled JavaScript packages.
 
-Patchstack explains that the Template Part issue "counts as unauthenticated because the attacker only has to get the block markup in front of someone who can open it." In its table, the condition is that an editor user opens the content. It adds that the code execution step goes through "the administrator's own plugin-installation endpoints."
+## Sites on older branches
 
-Patchstack also flags the Comment Date XSS, which a Contributor can trigger. It says this one "needs no interaction: the markup renders on the front end for every visitor on page load."
-
-## Older WordPress versions got patches too
-
-WordPress released fixed versions for older branches "as a courtesy." Patchstack says every branch back to 4.7 has a patched release. Older branches got fewer of the 20 fixes because some bugs do not exist in their code.
+WordPress released fixed versions for older branches "as a courtesy," and Patchstack says every branch back to 4.7 has one. Older branches got fewer of the 20 fixes because some of the bugs do not exist in their code.
 
 | Branch | Fixed version | Fixes included |
 | --- | --- | --- |
@@ -74,41 +71,24 @@ WordPress released fixed versions for older branches "as a courtesy." Patchstack
 | 6.0 | 6.0.19 | 18 of 20 |
 | 4.7 | 4.7.40 | 11 of 20 |
 
-Versions 4.6 and older "no longer receive security updates," and the page also says only the most recent version is actively supported. Sites on an old branch should still plan the move to 7.1.5.
+So a site on 6.4 that moves to 6.4.15 still misses one fix. Versions 4.6 and older "no longer receive security updates," and the 7.1.5 page says only the most recent version is actively supported.
 
-Patchstack also notes that five of the fixes come from a Gutenberg package update. It says the official page lists eighteen revised files and no revised packages, while the shipped release also changes the Comment Date block file and three bundled JavaScript packages.
+That most recent version has since changed. WordPress 7.2 came out on December 8, 2026, according to the [WordPress releases page](https://wordpress.org/download/releases/), which describes only the latest release as safe to use and actively maintained. A patched older branch buys you time, but the upgrade path now ends at 7.2.
 
-## How to update to WordPress 7.1.5 now
+## A short checklist before you close the ticket
 
 ![Steps to install the WordPress 7.1.5 security release](/images/infographics/ig-wordpress-7-1-5-security-release-2.webp)
 
-WordPress says you can update from Dashboard, then Updates in your admin area, or download the release from [the WordPress releases page](https://wordpress.org/download/releases/). Patchstack says sites with automatic background updates will pick it up on their own. The checklist below is Brandella's recommendation for busy marketing and content teams.
+You can update from Dashboard, then Updates, in your admin area, or download the release from the same releases page. Patchstack says sites with automatic background updates pick it up on their own, but some hosts and setups turn those off, so confirm the version anyway. Our list for busy marketing and content teams:
 
-1. Check the version on every site you manage, including staging sites, landing page sites and microsites.
-2. Take a fresh backup of files and database before updating.
-3. Update to 7.1.5, or to the fixed version for your branch if a full upgrade needs testing first.
-4. Confirm the version number in the admin footer or the Updates screen after the update.
-5. Review user roles. Patchstack advises auditing "who holds Contributor or higher on your sites," and on multisite, the Administrator list too.
-6. Remove accounts for former staff, agencies and freelancers who no longer need access.
-7. If you do not use XML-RPC, ask your developer or host whether it can be disabled at the server level.
-8. Update plugins at the same time. Plugins carry risk too, as the recent [Rank Math vulnerabilities](/rank-math-vulnerabilities-2026/) show.
+- Check the version on every site you manage, including staging sites, landing page sites and microsites.
+- Take a fresh backup of files and database first.
+- Update, or move to the fixed version for your branch if a full upgrade needs testing.
+- Confirm the version number in the admin footer or on the Updates screen afterwards.
+- Audit "who holds Contributor or higher on your sites," as Patchstack advises, and the Administrator list on multisite.
+- Remove accounts for former staff, agencies and freelancers.
+- If you do not use XML-RPC, ask your developer or host whether it can be disabled at the server level.
+- Update plugins in the same session. They carry risk too, as the recent [Rank Math vulnerabilities](/rank-math-vulnerabilities-2026/) show.
+- Check Search Console for security issues and unexpected new URLs.
 
-A hacked site can also hurt search. Attackers often inject spam pages or redirects, as covered in our post on [Gootloader SEO poisoning](/gootloader-seo-poisoning-fbi-wordpress/). After updating, check Search Console for security issues and unexpected new URLs. If you write custom code for WordPress, our guide to [PHP file upload security](/php-file-upload-security/) covers related hardening basics. For the wider encryption question, see what the [OpenAI Anthropic cryptography statement](/openai-anthropic-cryptography-weaknesses/) means for site owners.
-
-## FAQ about the WordPress 7.1.5 security release
-
-### Is WordPress 7.1.5 a feature release?
-
-No. It is a security release. The official page describes it as featuring "several security fixes" and recommends updating immediately.
-
-### Will my site update to 7.1.5 automatically?
-
-Patchstack says sites with automatic background updates will pick it up on their own. Check the version in your dashboard anyway, because some hosts and setups turn background updates off.
-
-### Do the fixes have CVE numbers?
-
-Not yet. Patchstack says no CVE identifiers had been assigned at the time it published on November 18, 2026.
-
-### I am on WordPress 6.4. Am I protected after updating to 6.4.15?
-
-You get 19 of the 20 fixes. The official page says only the latest version is actively supported, so plan a move to 7.1.5.
+That last point matters because a hacked site hurts search as well. Attackers often inject spam pages or redirects, as in the [Gootloader SEO poisoning](/gootloader-seo-poisoning-fbi-wordpress/) campaign. If you write custom code for WordPress, our guide to [PHP file upload security](/php-file-upload-security/) covers related hardening basics, and for the wider encryption question, see what the [OpenAI Anthropic cryptography statement](/openai-anthropic-cryptography-weaknesses/) means for site owners.

@@ -22,26 +22,26 @@ done 2026-12-10 gemini-notebook-interactive-sites
 done 2026-12-10 google-tag-upgraded-tag-manager-container
 done 2026-12-10 youtube-co-views-public-view-counts
 done 2026-12-10 chatgpt-external-links-half-of-chats
-todo performance-max-visual-guidelines
-todo optimizely-web-experimentation-malware-attack
-todo how-americans-use-chatgpt-sparktoro-study
-todo microsoft-advertising-automated-bidding-upgrade
-todo google-ads-surcharges-france-italy-2027
-todo demand-gen-drop-november-2026
-todo gpt-6-2-astra-sol-marketers
-todo rank-math-vulnerabilities-2026
-todo gemini-4-neon-marketers
-todo ads-in-ai-overviews-on-bing
-todo wordpress-7-1-5-security-release
-todo adsense-for-search-policies-merge-2027
-todo youtube-gambling-ads-home-search
-todo genie-4-gemini-api
-todo facebook-creator-dashboard-web
-todo microsoft-advertising-ai-labels
-todo google-ads-sexual-content-policy-examples
-todo seo-domain-extension-icann
-todo chrome-158-xslt-xml-sitemaps
-todo wordpress-7-2-field-guide
+done 2026-12-11 performance-max-visual-guidelines
+done 2026-12-11 optimizely-web-experimentation-malware-attack
+done 2026-12-11 how-americans-use-chatgpt-sparktoro-study
+done 2026-12-11 microsoft-advertising-automated-bidding-upgrade
+done 2026-12-11 google-ads-surcharges-france-italy-2027
+done 2026-12-11 demand-gen-drop-november-2026
+done 2026-12-11 gpt-6-2-astra-sol-marketers
+done 2026-12-11 rank-math-vulnerabilities-2026
+done 2026-12-11 gemini-4-neon-marketers
+done 2026-12-11 ads-in-ai-overviews-on-bing
+done 2026-12-11 wordpress-7-1-5-security-release
+done 2026-12-11 adsense-for-search-policies-merge-2027
+done 2026-12-11 youtube-gambling-ads-home-search
+done 2026-12-11 genie-4-gemini-api
+done 2026-12-11 facebook-creator-dashboard-web
+done 2026-12-11 microsoft-advertising-ai-labels
+done 2026-12-11 google-ads-sexual-content-policy-examples
+done 2026-12-11 seo-domain-extension-icann
+done 2026-12-11 chrome-158-xslt-xml-sitemaps
+done 2026-12-11 wordpress-7-2-field-guide
 todo eu-political-ads-declaration-google-ads
 todo google-connected-apps-target-experian-hr-block
 todo chatgpt-space-plus-users
