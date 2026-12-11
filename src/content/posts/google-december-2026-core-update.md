@@ -88,4 +88,4 @@ Google says it improves how its systems understand and rank relevant content, in
 
 ### Should I make changes before it rolls out?
 
-Google says its general core update guidance applies, so there is no specific fix. Focus on helpful content and finish your review of the November update first.
+Google says its general core update guidance applies, so there is no specific fix. Focus on helpful content and finish your review of the November update first. Google's updated [search quality rater guidelines](/search-quality-rater-guidelines-december-2026/) also show how raters now judge old pages and fake dates.

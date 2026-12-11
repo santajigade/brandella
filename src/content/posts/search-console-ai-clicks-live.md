@@ -23,7 +23,7 @@ Search Console AI clicks are here. On December 1, 2026, Google said that "starti
 
 On November 30 we wrote that [Search Console AI click data could arrive by December 3](/search-console-ai-click-data/), based on an anonymous source and a UK CMA deadline. Google has now shipped it, two days ahead of that date. Google's announcement does not mention the CMA.
 
-For SEOs this closes the biggest gap in the generative AI report. Until now you could see how often AI Overviews and AI Mode showed your pages, but not how many people clicked through.
+For SEOs this closes the biggest gap in the generative AI report. Until now you could see how often AI Overviews and AI Mode showed your pages, but not how many people clicked through. The same data can now also be read in the [Google Analytics generative AI report](/google-analytics-generative-ai-report/) once Search Console is linked.
 
 ![Search Console AI clicks: Google says nearly a third of clicks from Search AI features go to a site the user had not visited from Search in the past year, and 50% of sites with daily AI impressions get a higher CTR there](/images/infographics/ig-search-console-ai-clicks-live-1.webp)
 

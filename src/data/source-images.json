@@ -278,5 +278,15 @@
     "url": "https://images.ctfassets.net/kftzwdyauwt9/7gikt5P6RIMW21EE9m6ufd/a61f7348c058fbf195e3cd3cee509bfe/introducing-businesses-chatgpt-inline-01-pre-claim.png?w=3840&q=90&fm=webp",
     "credit": "OpenAI",
     "page": "https://openai.com/index/introducing-businesses-chatgpt/"
+  },
+  "/images/source/src-google-analytics-generative-ai-report-1.webp": {
+    "url": "https://developers.google.com/static/search/blog/images/generative-ai-features-performance-report.png",
+    "credit": "Google",
+    "page": "https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports"
+  },
+  "/images/source/src-gemini-in-chrome-skills-update-1.webp": {
+    "url": "https://developer.chrome.com/static/blog/skills-in-gemini-in-chrome/image/skills-library.png",
+    "credit": "Google Chrome",
+    "page": "https://developer.chrome.com/blog/skills-in-gemini-in-chrome"
   }
 }

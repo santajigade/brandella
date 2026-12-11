@@ -43,7 +43,7 @@ For app publishers and the marketers who run their monetisation, ad setup is mov
 | Android migration to Next-Gen | Moving to the newer Google Mobile Ads SDK |
 | validate | Checking an app for setup errors before launch |
 
-The coverage names Antigravity, Claude Code, Codex and Cursor as supported coding assistants. PPC Land reports the install command in the documentation is `npx skills add google/skills/skills/ads`.
+The coverage names Antigravity, Claude Code, Codex and Cursor as supported coding assistants. PPC Land reports the install command in the documentation is `npx skills add google/skills/skills/ads`. Chrome now offers a similar idea for browser tasks with [Gemini in Chrome skills](/gemini-in-chrome-skills-update/).
 
 **The AdMob MCP server (early testing).** MCP is the open standard that lets AI tools connect to outside systems; our [MCP explainer for beginners](/mcp-model-context-protocol-explained-beginners/) covers how it works. According to PPC Land, the AdMob server is meant to read account data, create ad units and manage mediation settings, with approval before updates reach production. It should expand to more developers in early 2027.
 
