@@ -38,7 +38,7 @@ Here is how it looks when a coding agent, OpenCode, gets its answer through Sear
 
 To help agents find the endpoint, Cloudflare adds four tags to your page `<head>`: `agent:instructions`, `agent:endpoint`, `agent:method` and `agent:documentation`. If you also use Cloudflare's Markdown for Agents, the same details go into YAML front matter.
 
-You can enable it from the domain's Overview page under Quick Actions, or through the API. Your domain must already be onboarded to the Cloudflare account.
+You can enable it from the domain's Overview page under Quick Actions, or through the API. Your domain must already be onboarded to the Cloudflare account. Unlike Search for Agents, Cloudflare's newer [page insights sharing setting](/cloudflare-page-insights-sharing/) is on by default, so check it too.
 
 Here is the switch in the Cloudflare dashboard.
 

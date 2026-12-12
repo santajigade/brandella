@@ -43,7 +43,7 @@ The Search Console report has been around for a while. Google [introduced it on 
 | Joined to sessions or key events | No | No, shown separately (Search Engine Land) |
 | Query level data | Not offered in the AI report | Not mentioned by Google |
 
-The last two rows are the ones to remember. The report tells you which pages earn visibility and clicks in AI features, but it will not tell you what those visitors did next. To see that, you still need landing page analysis in Analytics itself, for example with a [free form exploration](/ga4-free-form-exploration/) filtered to the pages the AI report flags.
+The last two rows are the ones to remember. The report tells you which pages earn visibility and clicks in AI features, but it will not tell you what those visitors did next. To see that, you still need landing page analysis in Analytics itself, for example with a [free form exploration](/ga4-free-form-exploration/) filtered to the pages the AI report flags. Retailers are starting to do this publicly: [Chewy said its AI referrals rose 790%](/chewy-ai-referrals-seo/) in Q3 2026 while SEO traffic still grew.
 
 ## The other change: an unassigned imported channel
 

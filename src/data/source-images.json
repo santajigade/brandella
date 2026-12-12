@@ -288,5 +288,10 @@
     "url": "https://developer.chrome.com/static/blog/skills-in-gemini-in-chrome/image/skills-library.png",
     "credit": "Google Chrome",
     "page": "https://developer.chrome.com/blog/skills-in-gemini-in-chrome"
+  },
+  "/images/source/src-cloudflare-page-insights-sharing-1.webp": {
+    "url": "https://blog.cloudflare.com/_image?href=https%3A%2F%2Fblog.cloudflare.com%2F_emdash%2Fapi%2Fmedia%2Ffile%2F01M9BARVP2HVCVV9ZY2C63P502.png&w=715&h=433&f=webp&fit=cover&position=center",
+    "credit": "Cloudflare",
+    "page": "https://blog.cloudflare.com/ai-discovery/"
   }
 }

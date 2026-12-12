@@ -77,5 +77,5 @@ Brandella's own checks, not official Google guidance:
 
 - Work out how much of your YouTube spend sits in the four supported line item types. If most of it runs through Programmatic Non-Guaranteed or instant deals, the API will not help yet.
 - Test in a sandbox advertiser first: create one responsive ad from existing assets, update it, delete it, and confirm each step in the DV360 interface.
-- Pin the API version, log every request and set alerts, so a breaking beta change shows up on day one.
+- Pin the API version, log every request and set alerts, so a breaking beta change shows up on day one. The same habit applies on the Google Ads side, where [Google Ads API v26.3](/google-ads-api-v26-3/) is the latest release.
 - Add a human review step for headlines, logos and creator content, because a script can publish many ads before anyone looks at them.
