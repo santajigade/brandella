@@ -42,26 +42,26 @@ done 2026-12-11 google-ads-sexual-content-policy-examples
 done 2026-12-11 seo-domain-extension-icann
 done 2026-12-11 chrome-158-xslt-xml-sitemaps
 done 2026-12-11 wordpress-7-2-field-guide
-todo eu-political-ads-declaration-google-ads
-todo google-connected-apps-target-experian-hr-block
-todo chatgpt-space-plus-users
-todo microsoft-discover-feed-ads
-todo google-top-10-listicle-advice
-todo meta-commercial-terms-consultation-2027
-todo back-button-hijacking-faq
-todo purchase-signal-annotations-shopping-ads
-todo chatgpt-shopping-results-partnerships
-todo google-sign-in-wall-rank-trackers
-todo meta-ads-aws-quick-connector
-todo openai-perplexity-pretraining-limits
-todo google-search-ranking-hub
-todo google-generative-ai-controls
-todo walmart-meta-muse-agent-shopping
-todo wordpress-market-share-38-percent
-todo google-business-profile-appeals-form
-todo chatgpt-ads-reach-frequency-metrics
-todo personal-intelligence-ai-mode-wallet-drive
-todo perplexity-time-machine-api
+done 2026-12-12 eu-political-ads-declaration-google-ads
+done 2026-12-12 google-connected-apps-target-experian-hr-block
+done 2026-12-12 chatgpt-space-plus-users
+done 2026-12-12 microsoft-discover-feed-ads
+done 2026-12-12 google-top-10-listicle-advice
+done 2026-12-12 meta-commercial-terms-consultation-2027
+done 2026-12-12 back-button-hijacking-faq
+done 2026-12-12 purchase-signal-annotations-shopping-ads
+done 2026-12-12 chatgpt-shopping-results-partnerships
+done 2026-12-12 google-sign-in-wall-rank-trackers
+done 2026-12-12 meta-ads-aws-quick-connector
+done 2026-12-12 openai-perplexity-pretraining-limits
+done 2026-12-12 google-search-ranking-hub
+done 2026-12-12 google-generative-ai-controls
+done 2026-12-12 walmart-meta-muse-agent-shopping
+done 2026-12-12 wordpress-market-share-38-percent
+done 2026-12-12 google-business-profile-appeals-form
+done 2026-12-12 chatgpt-ads-reach-frequency-metrics
+done 2026-12-12 personal-intelligence-ai-mode-wallet-drive
+done 2026-12-12 perplexity-time-machine-api
 todo google-crawlers-fetchers-documented
 todo microsoft-advertising-messaging-guidelines-api
 todo claude-artifacts-desktop-apps

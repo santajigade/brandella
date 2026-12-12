@@ -15,77 +15,63 @@ takeaways:
   - "Since April 1, 2026, the Google Ads API blocks campaign changes in accounts with undeclared campaigns."
 image: "/images/covers/eu-political-ads-declaration-google-ads.webp"
 imageAlt: "Google Ads EU political ads declaration reconfirmation prompt"
+updated: "2026-12-12T12:45:00+05:30"
 format: "md"
 ---
 
 Google Ads is asking advertisers to review their EU political ads declaration again. Google Ads specialist Adriaan Dekker [reported on November 20](https://adriaan-dekker.nl/google-ads-now-wants-you-to-reconfirm-your-eu-political-ads-status/) that a prompt now sits in the Notifications panel, and that "this applies even if you already declared that you don't run political ads." Clicking Get started opens a review of the declarations for the account and its campaigns. He credits Vojtěch Audy, via PPC News Feed, with spotting it.
 
-It reaches well beyond political advertisers, because every campaign carries the declaration. Google has not said why it wants a second confirmation, and Dekker notes that "no deadline is mentioned yet."
+Because every campaign carries the declaration, the prompt reaches far beyond political advertisers. Google has not said why it wants a second confirmation, and Dekker notes that "no deadline is mentioned yet." When we checked Google's developer page again on December 12, it still listed no deadline for reconfirming.
 
-The rules behind the prompt are documented. Google's developer page on [support for the European Union Political Ads Regulation](https://developers.google.com/google-ads/api/docs/api-policy/eu-par), last updated on November 20, 2026, opens: "In October 2025, Google stopped serving political advertising in the European Union ahead of a new political ads regulation."
+The rules behind the prompt are documented. Google's developer page on [support for the European Union Political Ads Regulation](https://developers.google.com/google-ads/api/docs/api-policy/eu-par) opens: "In October 2025, Google stopped serving political advertising in the European Union ahead of a new political ads regulation." Google's [political content policy](https://support.google.com/adspolicy/answer/6014595?hl=en) defines political advertising in the EU by reference to EU Regulation 2024/900.
 
 ![EU political ads declaration in Google Ads: key dates](/images/infographics/ig-eu-political-ads-declaration-google-ads-1.webp)
 
-## What the EU political ads declaration does
+## Three answers to the EU political ads declaration, compared
 
-Every campaign carries a self-declaration saying whether it contains EU political ads. Google's [political content policy](https://support.google.com/adspolicy/answer/6014595?hl=en) defines political advertising in the EU by reference to EU Regulation 2024/900.
+Each campaign can be in one of three states, set in the `Campaign.contains_eu_political_advertising` field. The answer you pick changes very different things.
 
-The declaration has real effects on delivery. Google's API documentation says: "Any campaign that has declared EU political ads by setting contains_eu_political_advertising to true will stop serving ads in the EU." For campaigns with no declaration, it says they "will remain unaffected for now."
+### "Contains EU political ads"
 
-In the API, though, a campaign without a declaration already causes problems.
+This is the answer with the biggest effect on delivery. Google's API documentation says: "Any campaign that has declared EU political ads by setting contains_eu_political_advertising to true will stop serving ads in the EU." Only choose it if the campaign really carries political advertising as the EU regulation defines it.
 
-## How the declaration works in the Google Ads API
+### "Does not contain EU political ads"
 
-| Item | What Google's documentation says |
-|---|---|
-| Campaign field | `Campaign.contains_eu_political_advertising` |
-| Values | Contains EU political ads, does not contain them, or unspecified (missing declaration) |
-| Account level | `Customer.contains_eu_political_advertising`, which can be set in the Google Ads UI |
-| New campaigns | Creating a campaign without the field fails; from API v26 it is optional for campaigns that do not positively target the EU |
-| Since April 1, 2026 | If an account has one or more undeclared campaigns, the API fails all campaign management mutate calls |
-| Still works | Reporting, account management and Keyword Planner calls |
+This is the answer most advertisers will give, and the one the new prompt asks many of them to confirm again. The campaign keeps serving as before. In the API it still counts as declared, so it does not add to the account block described below.
 
-The documentation also lists errors such as `MISSING_EU_POLITICAL_ADVERTISING_SELF_DECLARATION`, returned when you change location targeting or schedule an experiment on a campaign without a declaration. To find undeclared campaigns, it gives this query: `select campaign.id from campaign where campaign.missing_eu_political_advertising_declaration = true`.
+### No answer at all
 
-If you run scripts, feeds or third party tools that edit campaigns through the API, one undeclared campaign can block all of them. That is a bigger operational risk than the notification itself.
+A campaign with an unspecified value is where the friction sits. For delivery, Google says such campaigns "will remain unaffected for now." In the API, though, a missing declaration already blocks work. Changing location targeting or scheduling an experiment on that campaign returns `MISSING_EU_POLITICAL_ADVERTISING_SELF_DECLARATION`, and since April 1, 2026, one or more undeclared campaigns in an account make the API fail every campaign management mutate call. Reporting, account management and Keyword Planner calls still work.
 
-## Who should pay attention
+## The interface and the API treat a gap differently
 
-- Advertisers targeting any EU country, since campaigns declared as political stop serving there.
-- Agencies with many accounts. The prompt shows per account, and old or paused campaigns may never have been declared.
-- Teams using the Google Ads API or automation tools, because of the April 2026 block on mutate calls.
-- Accounts that already declared no political ads, since the prompt reportedly applies to them too.
+In the Google Ads interface, an undeclared campaign keeps running and the main sign of trouble is the notification. You can also set the declaration for the whole account there, and the API reads that status from `Customer.contains_eu_political_advertising`.
+
+Through the API, the same gap is much louder. New campaigns need the field, and creating one without it fails. From API v26 the field is optional only for campaigns that do not positively target the EU. Existing campaigns need a declaration before anyone changes their location, proximity or location group targeting.
+
+Google's documentation gives a query to find the campaigns that cause the block: `select campaign.id from campaign where campaign.missing_eu_political_advertising_declaration = true`. Updating only that field on those campaigns is allowed even while the rest of the account is blocked.
+
+If you run scripts, feeds or third party tools that edit campaigns through the API, one undeclared campaign can stop all of them. For most teams that is a bigger risk than the notification.
+
+## Who the prompt reaches
+
+Advertisers targeting any EU country come first, since a campaign declared as political stops serving there. Agencies with many accounts come next: the prompt shows per account, and old or paused campaigns may never have been declared. Teams using the API or automation tools face the April 2026 block on mutate calls. And accounts that already declared no political ads see the prompt too, according to Dekker.
 
 For other recent Google Ads policy changes, see our posts on the [Google Ads sexual content policy examples](/google-ads-sexual-content-policy-examples/) and the [Google Ads AI impersonation ban](/google-ads-ai-impersonation-policy/).
 
-## What advertisers should do now
+## Which EU political ads declaration fits your account
 
 ![What advertisers should do now about the EU political ads declaration](/images/infographics/ig-eu-political-ads-declaration-google-ads-2.webp)
 
-These steps are our recommendations, based on the documentation above.
+The table below is Brandella's reading of Google's documentation, not Google guidance. Start by opening the Notifications panel in each account and clicking Get started on the prompt.
 
-1. Open the Notifications panel in each Google Ads account and click Get started on the EU political ads prompt.
-2. Check the account level declaration and every campaign, including paused ones. Answer truthfully: a "contains" answer stops EU delivery for that campaign.
-3. If you manage accounts through the API, run the `missing_eu_political_advertising_declaration` query and fix every result.
-4. Add the declaration to your campaign creation templates, scripts and tools so new campaigns never launch without it.
-5. Tell clients why the prompt appeared. Most will only need to confirm that they do not run political ads.
-6. If you edit in bulk offline, check how [Google Ads Editor 2.14](/google-ads-editor-2-14-ai-max-retention/) handles the field in your workflow before posting changes.
-7. Keep an eye on Google's notices for a deadline. None has been announced, and we will update this post if one is.
+| Your situation | What to declare or do |
+|---|---|
+| You do not run political ads in the EU | Confirm "does not contain" for the account and every campaign, paused ones included |
+| A campaign carries EU political ads | Declare "contains", knowing it stops serving in the EU |
+| You edit campaigns through the API or tools | Run the missing declaration query and fix every result |
+| You launch campaigns from templates or scripts | Add the field so new campaigns never go live without it |
+| You edit in bulk offline | Check how [Google Ads Editor 2.14](/google-ads-editor-2-14-ai-max-retention/) handles the field before posting changes |
+| You manage client accounts | Tell clients why the prompt appeared; most only need to confirm they run no political ads |
 
-## FAQ about the EU political ads declaration
-
-### Why is Google Ads asking me to declare again?
-
-Google has not explained it. The prompt was reported on November 20, 2026, and applies even to accounts that already declared no political ads.
-
-### Is there a deadline to reconfirm?
-
-None has been mentioned so far. Until one is, reviewing the prompt early is the safer choice.
-
-### What happens if I declare that a campaign contains EU political ads?
-
-Google's documentation says that campaign will stop serving ads in the EU, since Google stopped serving political ads there in October 2025.
-
-### Do undeclared campaigns stop running?
-
-Google says existing campaigns without a declaration remain unaffected for now. In the API, though, one undeclared campaign blocks campaign management changes for the whole account.
+No deadline has been announced. Reviewing the prompt early is the safer choice, and we will update this post if Google sets one.

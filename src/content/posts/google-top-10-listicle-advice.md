@@ -16,41 +16,35 @@ takeaways:
   - "The article asks brands to measure plans by leads or sales, not unproven proxy metrics."
 image: "/images/covers/google-top-10-listicle-advice.webp"
 imageAlt: "Google advice to stop the Top 10 listicle"
+updated: "2026-12-12T12:45:00+05:30"
 format: "md"
 ---
 
 Google's marketing team wants brands to drop the generic top 10 listicle. On November 19, 2026, the Think with Google account on X posted, as [reported by Search Engine Journal](https://www.searchenginejournal.com/google-told-cmos-to-stop-top-10-listicles/598310/): "AI didn't make your brand invisible in Search. Your content did." The post paired "Stop the 'Top 10' listicle" with "start leading with first-hand expertise."
 
-Some SEOs read that as Google taking aim at every list post. The article the post links to is narrower than that. It is a Think with Google piece by Brendon Kraham, VP of Search and Commerce Global Ads Solutions at Google, called [Building brand authority in the Gemini era of Search](https://business.google.com/in/think/search-and-video/brand-authority-generative-ai-search/), published on October 14, 2026.
+Some SEOs read that as Google taking aim at every list post. Follow the link in the post, though, and the advice turns out to be narrower. It leads to a Think with Google piece by Brendon Kraham, VP of Search and Commerce Global Ads Solutions at Google, called [Building brand authority in the Gemini era of Search](https://business.google.com/in/think/search-and-video/brand-authority-generative-ai-search/), published on October 14, 2026.
 
-This matters to content teams and CMOs who have been blaming AI for lost visibility in Search. Google's message is that the content itself is the problem, and the fix is expertise only your brand has.
+For content teams and CMOs who have been blaming AI for lost visibility, the message is blunt: the content is the problem, and the fix is expertise only your brand has.
+
+## An October article for CMOs
+
+Kraham's piece sets out three priorities: follow what he calls the super-empowered consumer, fuel brand authority with unique expertise, and focus on business outcomes.
+
+His starting point is that AI search does not shorten the buying journey. "The reality is the new era of Search doesn't shrink the consumer journey; it expands it," he writes. Google backs this with research it commissioned from Ipsos, the Global Consumer Journeys study from December 2025. It found that people using AI search in their buying process visit 12 touchpoints, nearly 3X more than non-AI journeys, and that 3 in 4 people on Google say AI features help them decide faster and with more confidence.
 
 ![Google Ipsos figures on AI search journeys: 12 touchpoints and 3 in 4 people](/images/infographics/ig-google-top-10-listicle-advice-1.webp)
 
-## What the Think with Google article argues
+The article adds that Google's generative features highlight blogs, videos and forum discussions, especially for product discovery, and that brands should keep websites, apps and product feeds fast and easy to use. "Search visibility has always come down to authority and helpfulness," it says, which lines up with the experience part of [E-E-A-T](/eeat-experience-expertise-authority-trust/) and the [helpful content](/google-helpful-content-system-2025/) approach Google has pushed for years.
 
-Kraham's article is aimed at CMOs and sets out three priorities: follow what he calls the super-empowered consumer, fuel brand authority with unique expertise, and focus on business outcomes.
+## Where the top 10 listicle line came from
 
-His starting point is that AI search does not shorten the buying journey. "The reality is the new era of Search doesn't shrink the consumer journey; it expands it," he writes. Google backs this with Ipsos research it commissioned, the Global Consumer Journeys study from December 2025:
+The phrase that went viral comes from a single example. A running store, Kraham writes, could publish a deep-dive video on why a customer's running shoes collapsed "instead of publishing a generic 'Top 10 Things to Consider.'" He calls that kind of knowledge "your brand advantage."
 
-| Finding | Figure |
-|---|---|
-| Touchpoints for people using AI search in their buying process | 12, nearly 3X more than non-AI journeys |
-| People on Google who say AI features help them decide faster and with more confidence | 3 in 4 |
+So the target is the generic tips post that any site could write, with no experience behind it. Search Engine Journal points out that neither the article nor Google's guide to [optimizing for generative AI features in Search](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) mentions self-promotional "best" lists. Nor does either mention a ranking penalty or a change to Google's systems. This is marketing advice, not a new rule.
 
-The article also says Google's generative features highlight blogs, videos and forum discussions, especially for product discovery, and that brands should keep websites, apps and product feeds fast and easy to use.
+## Two ways to write the same shoe post
 
-## Where the Top 10 listicle comes in
-
-The listicle line comes from one example. A running store, Kraham writes, could publish a deep-dive video on why a customer's running shoes collapsed "instead of publishing a generic 'Top 10 Things to Consider.'" He calls that kind of knowledge "your brand advantage."
-
-So the target is the generic tips post that any site could write, with no experience behind it. Search Engine Journal points out that neither the article nor Google's guide to [optimizing for generative AI features in Search](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) mentions self-promotional "best" lists. A list built on your own testing or customer data is a different thing from ten tips copied from page one.
-
-Elsewhere in the piece: "Search visibility has always come down to authority and helpfulness," the article says, which lines up with the experience part of [E-E-A-T](/eeat-experience-expertise-authority-trust/) and the [helpful content](/google-helpful-content-system-2025/) approach Google has pushed for years.
-
-## Top 10 listicle vs first-hand content
-
-Here is how we read the difference, using the article's own example. This table is Brandella's interpretation, not a Google rule.
+Here is how we read the difference, using the article's own example. The table is Brandella's interpretation, not a Google rule.
 
 | Generic Top 10 listicle | First-hand expertise content |
 |---|---|
@@ -61,35 +55,21 @@ Here is how we read the difference, using the article's own example. This table 
 
 The last row comes straight from the article. Kraham asks brands to keep planning around "real business goals like leads or sales, not unproven proxy metrics."
 
-## What content teams should do now
+A list can still work. Ten items backed by your own testing or customer data is a different thing from ten tips copied from page one.
+
+The Ipsos numbers explain why this matters more now, in our reading. If a buyer passes through 12 touchpoints on the way to a decision, a generic list is one of many near identical pages they meet along the way, and nothing in it ties the advice to your brand. A page built on your own repair cases or test results is the one part of that journey a competitor cannot copy.
+
+## Before you rewrite your list posts
 
 ![Steps to replace generic Top 10 listicles with first-hand content](/images/infographics/ig-google-top-10-listicle-advice-2.webp)
 
-These steps are our recommendations based on the article, not instructions from Google.
+These are our recommendations based on the article, not instructions from Google.
 
-1. List your generic list posts. Pull every "top 10", "best tips" or "things to consider" article and note which ones have no original data, photos, tests or customer examples.
-2. Ask what only you know. For each topic, find the question your sales or support team answers every week, the product failure you have diagnosed, or the result you have measured.
-3. Rebuild the weakest posts around that knowledge. A list format can stay if each item is backed by your own experience. Cut items you cannot support.
-4. Add the formats Google says its AI features highlight. The article names blogs, videos and forum discussions, so a short video or a real customer Q and A can sit next to the text.
-5. Check speed and feeds. The article tells brands to keep websites, apps and product feeds fast and user friendly.
-6. Change the scorecard. Track leads or sales from each rebuilt page, not just rankings or visits.
+- Pull every "top 10", "best tips" or "things to consider" article and mark the ones with no original data, photos, tests or customer examples.
+- For each topic, find what only your team knows: the question sales or support answers every week, the product failure you have diagnosed, the result you have measured.
+- Rebuild the weakest posts around that knowledge. Keep the list format if each item is backed by your own experience, and cut the items you cannot support.
+- Add the formats the article says Google's AI features highlight: blogs, videos and forum discussions. A short video or a real customer Q and A can sit next to the text.
+- Check that your site, app and product feeds are fast and easy to use.
+- Track leads or sales from each rebuilt page, not just rankings or visits.
 
 Our guide to [getting cited in AI Overviews](/ai-overviews-clicks-how-to-get-cited-2026/) and the list of [content writing mistakes](/25-content-writing-mistakes/) cover the page-level details.
-
-## FAQ about the Top 10 listicle advice
-
-### Did Google say list posts will be penalized?
-
-No. The X post and the article give marketing advice. Neither mentions a ranking penalty or a change to Google's systems.
-
-### Who wrote the article behind the post?
-
-Brendon Kraham, VP of Search and Commerce Global Ads Solutions at Google. It was published on Think with Google on October 14, 2026.
-
-### Are all list articles a problem?
-
-The article's example is a generic "Top 10 Things to Consider" post. Search Engine Journal notes that self-promotional "best" lists are not mentioned. A list built on your own experience fits the article's advice better.
-
-### What research does Google cite?
-
-Google-commissioned Ipsos research from December 2025, which found people using AI search visit 12 touchpoints, nearly 3X more than non-AI journeys.
