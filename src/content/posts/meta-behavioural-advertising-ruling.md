@@ -72,7 +72,7 @@ Second, lean on data you collect with clear consent. Server side tracking throug
 
 Third, give broad and contextual approaches a fair test. With [Advantage+ campaigns](/meta-advantage-plus-campaigns/) doing more of the targeting work, strong creative and clean conversion events matter more than tight interest stacks in markets where personal data is restricted.
 
-Finally, keep an eye on Brussels. This ruling follows the EU's [preliminary findings on scam ads under the DSA](/meta-scam-ads-dsa-preliminary-findings/) earlier this month.
+Finally, keep an eye on Brussels. This ruling follows the EU's [preliminary findings on scam ads under the DSA](/meta-scam-ads-dsa-preliminary-findings/) earlier this month. Two days later, ministers also approved a wider [GDPR records exemption for organisations under 1,000 employees](/gdpr-records-exemption-1000-employees/), which still keeps records for large scale monitoring.
 
 ## FAQ about the Meta behavioural advertising ruling
 

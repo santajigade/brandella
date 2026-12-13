@@ -75,7 +75,7 @@ Google has not said exactly when the parameter started returning values on live 
 
 The parameter only labels the click. It does not change how AI Max matches queries, how you are billed or how Smart Bidding works. It also only helps if your landing pages keep URL parameters, so check that redirects do not strip them.
 
-Finally, a match type label is not a search term. You still need the search terms report in Google Ads to see which actual queries the expansions captured. Use the parameter for performance comparison and the search terms report for query level decisions.
+Finally, a match type label is not a search term. You still need the search terms report in Google Ads to see which actual queries the expansions captured. Use the parameter for performance comparison and the search terms report for query level decisions. Inside Google Ads, the [Search insights AI Max breakdown](/search-insights-ai-max-report/) now also splits results by feature.
 
 ## Why this matters for AI Max adoption
 

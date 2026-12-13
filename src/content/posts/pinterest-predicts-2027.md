@@ -65,7 +65,7 @@ Jelly plaid nails lead with saves up 3,570%. A Lofoten yoga retreat is up 1,600%
 
 ## Who the 2027 trends are for
 
-Six of the 21 trends are led by Gen X and Baby Boomers, and a seventh, Plaidstruck, pairs Baby Boomers with Gen Z. Food brands get two of their own, BEANS and Tang It, and travel brands get DetourCore and Apprenticetrips. If you assumed Pinterest trends only speak to young shoppers, this list says otherwise.
+Six of the 21 trends are led by Gen X and Baby Boomers, and a seventh, Plaidstruck, pairs Baby Boomers with Gen Z. Food brands get two of their own, BEANS and Tang It, and travel brands get DetourCore and Apprenticetrips. If you assumed Pinterest trends only speak to young shoppers, this list says otherwise. Younger audiences are still growing there too: Australia's eSafety data on [social media age restrictions](/esafety-social-media-age-restrictions/) shows Pinterest use among 10 to 15 year olds rising from 14.7% to 22.4%.
 
 ## Read the numbers with care
 
