@@ -1,7 +1,8 @@
 ---
-title: "Demand Gen Display Opt-Out Moves to Ad Groups This Week"
+title: "Demand Gen Display Opt-Out Moves to Ad Group Level"
 slug: "demand-gen-display-opt-out"
 date: "2026-12-01T06:40:00+05:30"
+updated: "2026-12-13T22:54:00+05:30"
 author: "santajigade"
 categories: ["paid-media", "google-ads"]
 primaryCategory: "google-ads"
@@ -18,19 +19,39 @@ imageAlt: "Demand Gen display opt-out moving to ad group level"
 format: "md"
 ---
 
-The Demand Gen display opt-out now lives only at ad group level. Google's Ads developer blog post [Display targeting changes in Demand Gen campaigns starting the week of December 1, 2026](https://developers.google.com/ads/blog/posts/2026/11/display-targeting-changes-in-demand-gen), published on November 9, says the campaign level switch that kept Demand Gen off the Google Display Network goes away this week.
+The Demand Gen display opt-out now lives only at ad group level. Google's Ads developer blog post [Display targeting changes in Demand Gen campaigns starting the week of December 1, 2026](https://developers.google.com/ads/blog/posts/2026/11/display-targeting-changes-in-demand-gen), published on November 9, says the campaign level switch that kept Demand Gen off the Google Display Network goes away that week.
 
-The post is written for Google Ads API users. If your Demand Gen campaigns are built or edited through the API, a script, a bid management platform or an in-house tool, a request that still sets the old campaign field to false will start failing. Some ad groups will also be paused as part of the switch.
+The post is written for Google Ads API users. If your Demand Gen campaigns are built or edited through the API, a script, a bid management platform or an in-house tool, a request that still sets the old campaign field to false now fails, and some ad groups are paused as part of the switch. Interface users mostly work this way already.
 
-Most advertisers working in the Google Ads interface already use the ad group controls. Google's help page on the [Google Display Network integration with Demand Gen](https://support.google.com/google-ads/answer/15890515?hl=en) says channel controls arrived at ad group level in March 2025, when "the opt-in setting will move from the campaign level to the ad group level to offer more flexibility."
+The change makes more sense as the latest step in a longer move, so here it is in order.
 
 ![Demand Gen display opt-out before and after the week of December 1, 2026: campaign level field, default value, error and ad group controls](/images/infographics/ig-demand-gen-display-opt-out-1.webp)
 
-## What changes in the Google Ads API
+## How the Demand Gen display opt-out got here
 
-The campaign field is `network_settings.target_content_network`. From the week of December 1, 2026, it defaults to true for newly created Demand Gen campaigns instead of false. If you try to set it to false when you create or update a campaign, the API returns an `OPERATION_NOT_PERMITTED_FOR_CONTEXT` error.
+### March 2025: channel controls reach the ad group
 
-Display is now controlled only through the ad group setting `demand_gen_ad_group_settings.channel_controls.selected_channels.display` and the ad group channel strategies. Until now the campaign level opt-out overrode whatever the ad group said. Google says removing it makes channels look the same in the API, the Google Ads interface and Google Ads Editor.
+Google's help page on the [Google Display Network integration with Demand Gen](https://support.google.com/google-ads/answer/15890515?hl=en) says channel controls arrived at ad group level in March 2025, when "the opt-in setting will move from the campaign level to the ad group level to offer more flexibility." From then on, interface users could choose channels per ad group. In the API, though, the campaign level opt-out still overrode whatever the ad group said.
+
+### June 2026: Display campaigns start moving into Demand Gen
+
+Google's help page [Google Display Ads campaigns have a new home in Demand Gen](https://support.google.com/google-ads/answer/17051545?hl=en) says a migration tool began a phased rollout in June 2026. Campaigns moved with it "will have Google Display Network opted in by default", Display can't be unselected during migration, and migrated campaigns can't be reverted to Google Display Ads campaigns.
+
+<figure class="src-visual"><img src="/images/source/demand-gen-display-opt-out-1.webp" alt="Google timeline for migrating Google Display Ads campaigns into Demand Gen"><figcaption>Image: <a href="https://blog.google/products/ads-commerce/google-display-ads-demand-gen/?hl=en" rel="nofollow noopener" target="_blank">Google</a></figcaption></figure>
+
+### November 9, 2026: Google announces the API change
+
+The developer blog post sets the timing as "the week of December 1, 2026". [PPC Land covered it](https://ppc.land/google-moves-demand-gen-display-opt-out-to-ad-groups-from-december-1/) the same day and noted that Google gave no exact day. When we read the post again on December 12, it still had no update note and no confirmed go live date, so plan as if the change is live.
+
+### Week of December 1, 2026: the campaign field stops working
+
+The campaign field is `network_settings.target_content_network`. It now defaults to true for new Demand Gen campaigns instead of false, and setting it to false on create or update returns an `OPERATION_NOT_PERMITTED_FOR_CONTEXT` error. Display is controlled only through the ad group setting `demand_gen_ad_group_settings.channel_controls.selected_channels.display` and the ad group channel strategies. Google says this makes channels look the same in the API, the Google Ads interface and Google Ads Editor.
+
+### Later, no date: Display campaigns only in Demand Gen
+
+The same help page says that at a later stage, with no date given, new Display campaigns can only be created in Demand Gen, and the remaining eligible Display campaigns will be migrated automatically. At that point the ad group channel setting becomes the main control over where image and video ads appear. Our [Demand Gen campaigns explained](/demand-gen-campaigns-explained/) guide covers the basics if the campaign type is new to you.
+
+## Before and after in the API
 
 | | Before | From the week of December 1, 2026 |
 |---|---|---|
@@ -39,57 +60,37 @@ Display is now controlled only through the ad group setting `demand_gen_ad_group
 | Where Display is controlled | Campaign or ad group | Ad group only |
 | Default serving | Owned and operated inventory | Unchanged, unless an ad group opts in to Display |
 
-Google says default serving stays as it is. Demand Gen campaigns still serve on Google's owned and operated inventory unless an ad group explicitly opts in to Display. Google's [About Demand Gen campaigns](https://support.google.com/google-ads/answer/13695777?hl=en) page lists those surfaces as YouTube (including Shorts), Discover, Gmail and Maps, with the Google Display Network as the extra channel.
+Default serving doesn't change. Demand Gen still serves on Google's owned and operated inventory unless an ad group opts in to Display. Google's [About Demand Gen campaigns](https://support.google.com/google-ads/answer/13695777?hl=en) page lists those surfaces as YouTube (including Shorts), Discover, Gmail and Maps, with the Google Display Network as the extra channel.
 
-## How existing opted out campaigns are converted
+Campaigns that had `target_content_network` set to false are switched to true, and their ad groups are adjusted so nothing starts serving on Display:
 
-Campaigns that currently have `target_content_network` set to false are switched to true, and their ad groups are adjusted so nothing starts serving on Display:
-
-- Where Display was already off at both campaign and ad group level, only the campaign flag changes.
-- Ad groups on the `ALL_CHANNELS` strategy move to `ALL_OWNED_AND_OPERATED_CHANNELS`.
+- Where Display was already off at campaign and ad group level, only the campaign flag changes.
+- Ad groups on `ALL_CHANNELS` move to `ALL_OWNED_AND_OPERATED_CHANNELS`.
 - Ad groups that target Display alongside other channels get `selected_channels.display` set to false.
-- Ad groups that target only Display are set to `PAUSED`, with their channel controls left as they are. Demand Gen ad groups must target at least one channel, which is why Google pauses them rather than switching Display off.
+- Ad groups that target only Display are set to `PAUSED`, with channel controls left as they are, because a Demand Gen ad group must target at least one channel.
 
-Google says none of the backfilled campaigns will change how they serve, because they were already opted out of Display. The one visible change is the paused Display only ad groups, which could confuse a team that finds them later.
+Google says none of these campaigns change how they serve. The visible change is the paused Display only ad groups, which can puzzle a team that finds them later.
 
-## Why the Demand Gen display opt-out matters now
-
-This is part of a larger move. Google's help page [Google Display Ads campaigns have a new home in Demand Gen](https://support.google.com/google-ads/answer/17051545?hl=en) says a migration tool began a phased rollout in June 2026. Later, with no date given, new Display campaigns can only be created in Demand Gen, and the remaining eligible Display campaigns will be migrated automatically.
-
-Campaigns moved with that tool "will have Google Display Network opted in by default", and you cannot unselect it during migration. Migrated campaigns cannot be reverted to Google Display Ads campaigns. With Display and Demand Gen merging, the ad group channel setting becomes the main control over where image and video ads appear. Our [Demand Gen campaigns explained](/demand-gen-campaigns-explained/) guide covers the basics if you are new to the campaign type.
-
-The timeline below is the one Google published for moving Display campaigns into Demand Gen.
-
-<figure class="src-visual"><img src="/images/source/demand-gen-display-opt-out-1.webp" alt="Google timeline for migrating Google Display Ads campaigns into Demand Gen"><figcaption>Image: <a href="https://blog.google/products/ads-commerce/google-display-ads-demand-gen/?hl=en" rel="nofollow noopener" target="_blank">Google</a></figcaption></figure>
-
-## What advertisers should do now
+## Checks for API and tool users
 
 ![Five checks for the Demand Gen display opt-out change: review API payloads, audit campaigns, find paused ad groups, set channels per ad group, check third party tools](/images/infographics/ig-demand-gen-display-opt-out-2.webp)
 
-Google recommends two steps: review campaign creation payloads and automations, and audit existing Demand Gen campaigns. The rest of this list is our own advice.
+Google recommends reviewing campaign creation payloads and automations, and auditing existing Demand Gen campaigns. The rest is our own advice.
 
-1. Search your code and scripts for `target_content_network`. Any Demand Gen create or update call that sends false needs to change before it errors.
-2. Run an audit query on the `ad_group` resource, filtered to `DEMAND_GEN`, that returns the campaign's `target_content_network` value and each ad group's status, channel strategy and selected channels. Google's post describes this query.
-3. List ad groups that are paused this week and were Display only. Decide whether to delete them, move their assets or keep them paused.
-4. Set Display per ad group. To keep an ad group off Display, set `selected_channels.display` to false or use `ALL_OWNED_AND_OPERATED_CHANNELS`.
-5. Ask your tool vendors whether their Demand Gen templates still send the campaign field. Questions for Google go to the Google Advertising and Measurement Community Discord server, which the post names.
+1. Search code and scripts for `target_content_network`. Any Demand Gen create or update call that sends false needs to change.
+2. Run the audit query Google's post describes on the `ad_group` resource, filtered to `DEMAND_GEN`, returning the campaign's `target_content_network` and each ad group's status, channel strategy and selected channels.
+3. List Display only ad groups that were paused, and decide whether to delete them, move their assets or leave them paused.
+4. Keep an ad group off Display by setting `selected_channels.display` to false or using `ALL_OWNED_AND_OPERATED_CHANNELS`.
+5. Ask tool vendors whether their Demand Gen templates still send the campaign field. Questions for Google go to the Google Advertising and Measurement Community Discord server, which the post names.
 
-[PPC Land covered the change](https://ppc.land/google-moves-demand-gen-display-opt-out-to-ad-groups-from-december-1/) on November 9 and noted that Google gives only "the week of December 1" as timing, with no exact day. Plan on it being live any day now. If Display placements are part of your plan, our guide to [Google Display Network targeting](/google-display-network-targeting/) and the round up of the [Demand Gen Drop November 2026](/demand-gen-drop-november-2026/) features are useful next reads.
+If Display placements are part of your plan, our guide to [Google Display Network targeting](/google-display-network-targeting/) and the round up of the [Demand Gen Drop November 2026](/demand-gen-drop-november-2026/) features are useful next reads.
 
 ## FAQ about the Demand Gen display opt-out
 
 ### Will my Demand Gen ads start showing on Display?
 
-Google says no. Default serving stays on owned and operated inventory, and backfilled campaigns keep the same serving because they were already opted out.
+Google says no. Default serving stays on owned and operated inventory, and converted campaigns keep the same serving because they were already opted out.
 
-### Does this change the Google Ads interface?
+### I only use the Google Ads interface. Do I need to do anything?
 
-Google's post is about the API. The help page says ad group channel controls have been in the interface since March 2025, so most interface users already work this way.
-
-### What happens to Display only ad groups?
-
-In campaigns that were opted out of Display at campaign level, ad groups that target only Display are paused, because a Demand Gen ad group must target at least one channel.
-
-### Is there an exact date?
-
-No. Google says the week of December 1, 2026.
+Google's post is about the API. Ad group channel controls have been in the interface since March 2025, but it is still worth looking for paused Display only ad groups in campaigns that used to be opted out.

@@ -2,6 +2,7 @@
 title: "Google Crawlers and Fetchers: 12 More Bots Now Documented"
 slug: "google-crawlers-fetchers-documented"
 date: "2026-11-26T17:40:00+05:30"
+updated: "2026-12-13T22:53:00+05:30"
 author: "santajigade"
 categories: ["seo", "technical-seo"]
 primaryCategory: "technical-seo"
@@ -19,15 +20,21 @@ imageAlt: "Google crawlers and fetchers documentation update"
 format: "md"
 ---
 
-Google has added 12 crawlers and fetchers to its official list of Google crawlers and fetchers. The [special-case crawlers page](https://developers.google.com/crawling/docs/crawlers-fetchers/google-special-case-crawlers) and the [user-triggered fetchers page](https://developers.google.com/crawling/docs/crawlers-fetchers/google-user-triggered-fetchers) both show "last updated 2026-11-23 UTC", and the [crawling documentation changelog](https://developers.google.com/crawling/docs/changelog) records the change.
+Google has added 12 bots to its official list of Google crawlers and fetchers. The [special-case crawlers page](https://developers.google.com/crawling/docs/crawlers-fetchers/google-special-case-crawlers) and the [user-triggered fetchers page](https://developers.google.com/crawling/docs/crawlers-fetchers/google-user-triggered-fetchers) both show "last updated 2026-11-23 UTC", and the [crawling documentation changelog](https://developers.google.com/crawling/docs/changelog) records the change.
 
-None of these bots are new. [PPC Land](https://ppc.land/google-documents-12-existing-bots-that-ignore-robots-txt/), which reported the update first, quotes Google calling them clients that are "not new" and says Google documented them because they are high volume and people had asked about them.
-
-If you run a website, some of these user agents are probably already in your server logs. Until now you couldn't match them to a Google product in Google's own docs, so some got blocked as unknown bots and some got mistaken for Googlebot.
+If you run a website, some of these user agents are probably already in your server logs. Until now you couldn't match them to a Google product in Google's own docs, so some got blocked as unknown bots and some got mistaken for Googlebot. Here are the practical questions, answered from Google's own pages.
 
 ![Google crawlers and fetchers update: 6 special-case crawlers added, 6 user-triggered fetchers added, 1 fetcher moved, pages updated November 23, 2026](/images/infographics/ig-google-crawlers-fetchers-documented-1.webp)
 
-## The six new special-case crawlers
+## Are these Google crawlers and fetchers new, and do they affect rankings?
+
+No. [PPC Land](https://ppc.land/google-documents-12-existing-bots-that-ignore-robots-txt/), which reported the update first, quotes Google calling them clients that are "not new". It says Google documented them because they are high volume and people had asked about them.
+
+The list has kept growing since. On November 27, Google added Google-Lens to the user-triggered fetchers, an existing fetcher that shows up in logs when people submit URLs in Google Lens and Google Search. On December 4 it moved Storebot-Google from the common crawlers page to the special-case list, saying it had been listed in the wrong place. Storebot-Google crawls merchant sites under Google Merchant Center agreements and may ignore robots.txt, so if you verify it by IP or reverse DNS, use special-crawlers.json now. Both changes are in the [same changelog](https://developers.google.com/crawling/docs/changelog).
+
+Google does not say they do. They serve products such as Ads, Analytics, Sheets and PageSpeed Insights, not Google Search indexing. The risk is the other way round: if your WAF blocks pageburst or GoogleImageProxy as unknown bots, ad landing page checks or email images may break.
+
+## Which special-case crawlers were added, and can robots.txt stop them?
 
 Special-case crawlers do one job for one Google product. Google says they "may ignore robots.txt rules and so they operate from a different IP range than the common crawlers." Each of the six new entries says it ignores robots.txt rules.
 
@@ -42,9 +49,11 @@ Special-case crawlers do one job for one Google product. Google says they "may i
 
 pageburst matters most for advertisers. Google says it ignores robots.txt and is also unaffected by crawling preferences. It sends a desktop user agent and a mobile one, and both contain the token "pageburst". AdsBot, AdsBot Mobile Web, Google-Safety and Mediapartners-Google are still on the same page. For background on how Google Ads rates landing pages, see our [Google Ads Quality Score guide](/google-ads-quality-score-explained/).
 
-## The six new user-triggered fetchers
+If you really need to limit one of these bots, robots.txt won't do it. A server or firewall rule will. Our [robots.txt guide](/robots-txt-complete-guide/) explains what the file can and cannot control.
 
-User-triggered fetchers run because a person did something, like opening an email or running a test. Google's rule for the whole group is: "Because the fetch was requested by a user, these fetchers generally ignore robots.txt rules."
+## Which fetchers visit because a person asked?
+
+User-triggered fetchers run because someone did something, like opening an email or running a test. Google's rule for the whole group is: "Because the fetch was requested by a user, these fetchers generally ignore robots.txt rules."
 
 | Fetcher | When it visits your site |
 |---|---|
@@ -57,13 +66,13 @@ User-triggered fetchers run because a person did something, like opening an emai
 
 The PageSpeed Insights entry clears up a common log question. Its mobile and desktop user agents end in "Chrome-Lighthouse", so a burst of those hits usually means somebody, maybe your own team or an agency, has been [testing your Core Web Vitals](/how-to-measure-core-web-vitals-tools-guide/).
 
-## APIs-Google moved lists
+## Why did APIs-Google move, and does my rule still match it?
 
-APIs-Google is no longer on the special-case crawlers page. It now appears with the user-triggered fetchers, where Google says it "delivers webhook push notifications configured by developers in Google Cloud and Google Workspace APIs, such as Pub/Sub push subscriptions and Google Drive resource change notifications." PPC Land also reports that its user agent string was corrected to include a semicolon.
+APIs-Google is no longer on the special-case crawlers page. It now sits with the user-triggered fetchers, where Google says it "delivers webhook push notifications configured by developers in Google Cloud and Google Workspace APIs, such as Pub/Sub push subscriptions and Google Drive resource change notifications."
 
-If you filter logs or firewall rules on the exact old APIs-Google string, check the current one on the user-triggered fetchers page and update your rule.
+Its user agent string also changed. The changelog says a typo was fixed by adding a semicolon after "APIs-Google", and anyone who hardcoded the old value should update it. If your logs or firewall rules match the exact old string, they may have stopped matching.
 
-## How to verify Google crawlers and fetchers in your logs
+## How do I confirm a hit is really from Google?
 
 Don't trust a user agent alone, because anyone can fake one. Google publishes separate IP range files for each group:
 
@@ -72,33 +81,14 @@ Don't trust a user agent alone, because anyone can fake one. Google publishes se
 
 Reverse DNS helps too. Special-case crawlers resolve to hosts like rate-limited-proxy-\*\*\*-\*\*\*-\*\*\*-\*\*\*.google.com. User-triggered fetchers resolve to \*\*\*-\*\*\*-\*\*\*-\*\*\*.gae.googleusercontent.com or google-proxy-\*\*\*-\*\*\*-\*\*\*-\*\*\*.google.com. We covered why a reverse DNS check can be too weak on its own in [our post on verifying Googlebot](/verify-googlebot-reverse-dns-google-cloud/).
 
-## What site owners should do now
+## What should I check in my logs this week?
+
+These are our suggestions, not instructions from Google.
 
 ![Checklist for the Google crawlers and fetchers update: search logs for the new names, label them, check IP ranges, review firewall blocks, update the APIs-Google rule](/images/infographics/ig-google-crawlers-fetchers-documented-2.webp)
 
-These are our recommendations, not instructions from Google.
-
-1. Search the last 30 days of server logs for the 12 names in the tables above. Our [Python log file analysis guide](/python-log-file-analysis-googlebot-crawl-behavior/) shows how to group hits by user agent.
-2. Label each one by product (Ads, Analytics, Workspace, Play, PageSpeed) so your crawl reports stop lumping them in with Googlebot.
-3. Check the source IPs against the matching JSON file before you treat any hit as genuine.
-4. Review your WAF and bot rules. If you block pageburst or GoogleImageProxy as unknown bots, ad landing page checks or email images may break.
-5. Don't try to manage these bots with robots.txt. Google says they ignore it, so use server rules if you really need to limit one. Our [robots.txt guide](/robots-txt-complete-guide/) explains what the file can and cannot control.
-6. Update any rule that matches the old APIs-Google string.
-
-## FAQ about Google crawlers and fetchers
-
-### Are these new Google bots?
-
-No. Google calls them existing clients. The November 23, 2026 update only documents them.
-
-### Can I block pageburst with robots.txt?
-
-No. Google says pageburst ignores robots.txt rules and is unaffected by crawling preferences.
-
-### Do these fetchers affect my rankings?
-
-Google does not say they do. They serve products such as Ads, Analytics, Sheets and PageSpeed Insights, not Google Search indexing.
-
-### Where do I find the IP ranges?
-
-On the special-case crawlers and user-triggered fetchers pages, which link to special-crawlers.json and the three user-triggered JSON files.
+- [ ] Search the last 30 days of server logs for the 12 names in the tables above, plus Google-Lens and Storebot-Google. Our [Python log file analysis guide](/python-log-file-analysis-googlebot-crawl-behavior/) shows how to group hits by user agent.
+- [ ] Label each one by product (Ads, Analytics, Workspace, Play, PageSpeed) so crawl reports stop lumping them in with Googlebot.
+- [ ] Check source IPs against the matching JSON file before you treat a hit as genuine.
+- [ ] Review WAF and bot rules for blocks on pageburst or GoogleImageProxy.
+- [ ] Update any rule that matches the old APIs-Google string, and move Storebot-Google checks to special-crawlers.json.

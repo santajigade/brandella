@@ -62,26 +62,26 @@ done 2026-12-12 google-business-profile-appeals-form
 done 2026-12-12 chatgpt-ads-reach-frequency-metrics
 done 2026-12-12 personal-intelligence-ai-mode-wallet-drive
 done 2026-12-12 perplexity-time-machine-api
-todo google-crawlers-fetchers-documented
-todo microsoft-advertising-messaging-guidelines-api
-todo claude-artifacts-desktop-apps
-todo google-404-guidance-update
-todo promotion-mode-shopping-campaigns
-todo search-console-ai-click-data
-todo book-appointment-goal-healthcare
-todo ucp-checkout-terms-uk-canada-australia
-todo cloudflare-search-for-agents
-todo demand-gen-display-opt-out
-todo google-search-personal-knowledge-agent
-todo meta-dsa-commitments-reporting-appeals
-todo pmax-image-extraction-default
-todo google-ads-featured-actions
-todo ai-mode-checkout-australia-india
-todo google-partners-verification-review
-todo siri-ai-news-publishers
-todo google-ai-optimization-guide-update
-todo gemini-4-live-search-live
-todo youtube-discover-ad-requirements-trimmed
+done 2026-12-13 google-crawlers-fetchers-documented
+done 2026-12-13 microsoft-advertising-messaging-guidelines-api
+done 2026-12-13 claude-artifacts-desktop-apps
+done 2026-12-13 google-404-guidance-update
+done 2026-12-13 promotion-mode-shopping-campaigns
+done 2026-12-13 search-console-ai-click-data
+done 2026-12-13 book-appointment-goal-healthcare
+done 2026-12-13 ucp-checkout-terms-uk-canada-australia
+done 2026-12-13 cloudflare-search-for-agents
+done 2026-12-13 demand-gen-display-opt-out
+done 2026-12-13 google-search-personal-knowledge-agent
+done 2026-12-13 meta-dsa-commitments-reporting-appeals
+done 2026-12-13 pmax-image-extraction-default
+done 2026-12-13 google-ads-featured-actions
+done 2026-12-13 ai-mode-checkout-australia-india
+done 2026-12-13 google-partners-verification-review
+done 2026-12-13 siri-ai-news-publishers
+done 2026-12-13 google-ai-optimization-guide-update
+done 2026-12-13 gemini-4-live-search-live
+done 2026-12-13 youtube-discover-ad-requirements-trimmed
 todo google-ai-search-visibility-tips
 todo meta-28-day-value-optimization
 todo cyber-monday-ai-traffic-2026

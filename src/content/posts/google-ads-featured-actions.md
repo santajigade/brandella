@@ -2,6 +2,7 @@
 title: "Google Ads Featured Actions Add a Call Bar to Landing Pages"
 slug: "google-ads-featured-actions"
 date: "2026-12-02T06:39:00+05:30"
+updated: "2026-12-13T22:54:00+05:30"
 author: "santajigade"
 categories: ["paid-media", "google-ads"]
 primaryCategory: "google-ads"
@@ -19,86 +20,61 @@ imageAlt: "Google Ads featured actions communication bar on a landing page"
 format: "md"
 ---
 
-Google Ads featured actions put a contact bar on top of your own website when someone arrives from your search ad. Google explains the feature in a new help page, [About featured actions](https://support.google.com/google-ads/answer/18952588?hl=en): "Featured actions show a communication bar on your website when visitors arrive from your search ad." Search Engine Roundtable [spotted the document](https://www.seroundtable.com/google-ads-featured-actions-42655.html) on December 1, 2026. The help page itself shows no launch date.
+Google Ads featured actions put a contact bar on top of your own website when someone arrives from your search ad. Google's help page [About featured actions](https://support.google.com/google-ads/answer/18952588?hl=en) puts it this way: "Featured actions show a communication bar on your website when visitors arrive from your search ad." Search Engine Roundtable [spotted the document](https://www.seroundtable.com/google-ads-featured-actions-42655.html) on December 1, 2026. The help page itself shows no launch date.
 
-It works in the Google Search app. When a user taps your ad headline, your landing page opens with a banner at the top showing an action such as "Call", "WhatsApp" or "Request demo". Google picks the action for each visitor.
-
-This matters most for lead generation advertisers. Featured actions are on by default for eligible campaigns, so Google can add a bar to your landing page experience without you building anything. You need to know whether you want it there.
+When a user taps your ad headline in the Google Search app, your landing page opens with a banner at the top showing an action such as "Call", "WhatsApp" or "Request demo". Google picks the action for each visitor. Lead generation advertisers should care most, because the feature is on by default for eligible campaigns.
 
 ![Google Ads featured actions at a glance: a communication bar on your landing page for search ad visitors, no extra fee for taps, on by default for eligible campaigns](/images/infographics/ig-google-ads-featured-actions-1.webp)
 
-## How Google Ads featured actions work
+## Google Ads featured actions in figures
 
-The bar sits over your normal landing page. Your page, offer and form stay the same. The visitor gets one more way to reach you without scrolling to find a phone number or a contact form.
+Here is everything the help page commits to, in one place. Our check of the page on December 9 turned up details our first report left out, including the beta label and the access limit.
 
-Google lists three benefits on the help page:
-
-- More leads, because contact options stay visible on the page.
-- Conversions tracked automatically for leads that come from Google Ads through your website, without adding tag code.
-- Better optimization for customer interactions.
-
-Google says there is no extra fee when visitors tap the banner. You pay only for the original ad click.
-
-## Who is eligible for featured actions
-
-Campaigns qualify automatically. There is no opt in. A campaign is eligible when all three of these are true:
-
-| Condition | What it means |
+| Item | What Google's help page says |
 |---|---|
-| Communication conversion goal | The campaign has at least one biddable communication conversion action, such as phone call leads, leads from messages or submitted lead forms |
-| No website call tracking | The campaign does not use website call tracking through the Google tag |
-| Not opted out | You have not turned featured actions off in account settings |
+| Status | "Currently in beta", and "only available to a limited number of advertisers who optimize for communication leads" |
+| Where it shows | Your landing page, only for visitors who tap your search ad in the Google Search app |
+| Who does not see it | Visitors from organic search, direct traffic and other browsers or apps see your site unchanged |
+| Actions | Call, WhatsApp or Request demo in the banner; the settings list Calls, WhatsApp messages and Lead forms |
+| Labelling | The banner carries the Google "G" logo and a "Sponsored" label |
+| Extra cost per tap | None. You pay only for the original ad click |
+| Default | On for eligible campaigns |
+| Eligibility conditions | 3, all required |
+| Tag code needed for lead tracking | None. Conversions are tracked automatically |
 
-If you already use website call tracking through the Google tag, the campaign is not eligible. Advertisers who rely on that setup will not see the bar on those campaigns.
+The bar sits over your normal landing page. Your page, offer and form stay the same, and the visitor gets one more way to reach you without scrolling for a phone number or a contact form. Google lists three benefits: more leads because contact options stay visible, automatic conversion tracking for leads that come from Google Ads through your website, and better optimization for customer interactions.
 
-## Things to check before you leave it on
+## The three conditions that switch it on
 
-Google presents featured actions as a lead generation boost. Before you accept the default, these are the questions we would ask (our view, not Google's guidance):
+There is no opt in. A campaign qualifies automatically when it has at least one biddable communication conversion action, such as phone call leads, leads from messages or submitted lead forms. It must also not use website call tracking through the Google tag, and you must not have turned featured actions off in account settings.
+
+The call tracking rule is the one most likely to surprise people. If a campaign already uses website call tracking through the Google tag, it is not eligible, so advertisers who rely on that setup will not see the bar on those campaigns. And if the account has no primary communication conversion goal at all, the help page says featured actions will not show, and the Featured actions section does not even appear in Account settings.
+
+## Costs that do not show on the invoice
+
+A tap is free, but the bar is not without cost. These are the questions we would ask before accepting the default (our view, not Google's guidance):
 
 - Can your team answer calls and WhatsApp messages during the hours your ads run? A bar that invites a call nobody picks up can cost you the lead.
-- Does the bar cover anything important at the top of your landing page, such as a headline, an offer or a form? Test it on a phone.
+- Does the bar cover anything important at the top of your landing page, such as a headline, an offer or a form? The Featured actions section in Account settings lets you preview the banner on mobile, so look there first.
 - How will you count these leads? Google tracks them automatically, so compare them with your own CRM or [conversion tracking](/enhanced-conversions-explained-setup-benefits/) setup before you trust the totals.
-- Do your clients or legal team need to approve changes to how the landing page looks? Agencies may need to tell clients that the bar can appear.
+- Do clients or a legal team approve changes to how the landing page looks? With a "Sponsored" label and a Google logo on the page, agencies should tell clients the bar can appear.
 
-If you run lead campaigns on outcome based terms, also read our post on [Google Ads pay-per-lead goals](/google-ads-pay-per-lead-goals-terms/), another recent change for lead campaigns.
+If you run lead campaigns on outcome based terms, read our post on [Google Ads pay-per-lead goals](/google-ads-pay-per-lead-goals-terms/) too. Our [lead generation playbook](/how-to-generate-high-quality-leads-2026/) covers how to judge lead quality, and our [CRO tips](/conversion-rate-optimization/) help if the bar changes how your page converts.
 
-## How to turn off Google Ads featured actions
+## Keep it, limit it or switch it off
 
 ![How to turn off Google Ads featured actions: open Admin, go to Account settings, expand Featured actions and select Off for each action](/images/infographics/ig-google-ads-featured-actions-2.webp)
 
-The help page gives this path:
+To change it, open the Admin menu in Google Ads, go to [Account settings](https://ads.google.com/aw/settings/account), expand "Featured actions" and select "Off" for each action you do not want. The setting is at account level, so check every account you manage. Start by listing which campaigns use a biddable communication conversion action, since those are the ones that may already show the bar.
 
-1. In Google Ads, open the Admin menu.
-2. Go to [Account settings](https://ads.google.com/aw/settings/account).
-3. Expand the "Featured actions" section.
-4. Select "Off" for each featured action you do not want.
+Our suggested decision, action by action:
 
-The setting is at account level, so check it in every account you manage.
+| Your situation | Calls | WhatsApp messages | Lead forms |
+|---|---|---|---|
+| Phones staffed whenever ads run, WhatsApp monitored | Keep on | Keep on | Keep on |
+| Phones staffed in office hours only, no one on WhatsApp | Keep on, and match ad schedule to office hours | Off | Keep on |
+| Leads must go through your own form or CRM first | Off | Off | Test, then compare with CRM |
+| Client or legal sign off needed for page changes | Off until approved | Off until approved | Off until approved |
+| Using website call tracking through the Google tag | Not eligible | Not eligible | Not eligible |
 
-## What advertisers should do now
-
-This is our checklist for lead generation accounts:
-
-- List which campaigns use a biddable communication conversion action. Those are the ones that may already show the bar.
-- Look at a landing page with the bar on a phone, the way a visitor from the Google Search app would see it.
-- Decide action by action. You might keep "Call" on during office hours and switch "WhatsApp" off if nobody monitors it.
-- Watch lead quality after the change and compare it with your usual numbers. Our [lead generation playbook](/how-to-generate-high-quality-leads-2026/) covers how to judge lead quality, and our [CRO tips](/conversion-rate-optimization/) help if the bar changes how your page converts.
-- Write down your decision in your account notes so the next person on the account knows the bar was a choice.
-
-## FAQ about Google Ads featured actions
-
-### Do I pay extra when someone taps the featured action bar?
-
-No. Google says there is no extra fee for taps on the banner. You pay only for the original ad click.
-
-### Are featured actions on by default?
-
-Yes. Google says featured actions are on by default for eligible campaigns.
-
-### Why don't my campaigns show featured actions?
-
-Your campaign may not have a biddable communication conversion action, it may use website call tracking through the Google tag, or the feature may be turned off in account settings.
-
-### Where do featured actions appear?
-
-On your landing page, when a user taps your ad headline in the Google Search app.
+Whatever you pick, compare lead quality with your usual numbers for a few weeks and write the decision in your account notes, so the next person on the account knows the bar was a choice.
