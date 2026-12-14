@@ -20,7 +20,7 @@ imageAlt: "GPT-6.2 Astra and Sol models from OpenAI for marketers"
 format: "md"
 ---
 
-OpenAI has released two new models, GPT-6.2 Astra and GPT-6.2 Sol. In its [launch post](https://openai.com/index/introducing-gpt-6-2-astra-sol/), OpenAI describes Astra as its frontier model for the hardest projects and Sol as the efficient, versatile model for everyday work. Both are available now in ChatGPT, Codex and the API, and [Search Engine Journal](https://www.searchenginejournal.com/openai-gpt-6-2-astra-prompting-guidance/597877/) dated the launch to November 17, 2026.
+OpenAI has released two new models, GPT-6.2 Astra and GPT-6.2 Sol. In its [launch post](https://openai.com/index/introducing-gpt-6-2-astra-sol/), OpenAI describes Astra as its frontier model for the hardest projects and Sol as the efficient, versatile model for everyday work. Both are available now in ChatGPT, Codex and the API, and [Search Engine Journal](https://www.searchenginejournal.com/openai-gpt-6-2-astra-prompting-guidance/597877/) dated the launch to November 17, 2026. Its successor arrived 24 days later: see [GPT-6.3 Astra and its audio, video and 24 hour tasks](/gpt-6-3-astra-marketers/).
 
 For marketing teams the choice between them comes down to three things: what each model is good at, what it costs, and how much of your existing prompting and code has to change. Astra in particular is not just a faster model. OpenAI changed how it prefers to be prompted, so prompts written for older models may now work worse.
 

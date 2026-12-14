@@ -63,7 +63,7 @@ The get started page reports an average improvement of 37 percentage points in a
 
 Code quality affects rankings and conversions. Old JavaScript patterns for menus, tabs and carousels often add weight, delay interaction and break keyboard access. That can show up in [Interaction to Next Paint](/interaction-to-next-paint-inp-explained/) and in [render blocking resources](/render-blocking-resources-css-javascript/).
 
-Native HTML and CSS solutions are usually lighter and more accessible. If an AI agent writes your next landing page, guidance that nudges it toward semantic, native elements is a cheap win. Our guide on [HTML semantic elements](/html-semantic-elements-explained/) explains why that structure also helps search engines.
+Native HTML and CSS solutions are usually lighter and more accessible. If an AI agent writes your next landing page, guidance that nudges it toward semantic, native elements is a cheap win. Chrome's field data shows the need: [only 18.8% of AI-built sites pass Core Web Vitals](/ai-built-sites-core-web-vitals/). Our guide on [HTML semantic elements](/html-semantic-elements-explained/) explains why that structure also helps search engines.
 
 ## How to start using Modern Web Guidance
 
