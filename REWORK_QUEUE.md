@@ -82,26 +82,26 @@ done 2026-12-13 siri-ai-news-publishers
 done 2026-12-13 google-ai-optimization-guide-update
 done 2026-12-13 gemini-4-live-search-live
 done 2026-12-13 youtube-discover-ad-requirements-trimmed
-todo google-ai-search-visibility-tips
-todo meta-28-day-value-optimization
-todo cyber-monday-ai-traffic-2026
-todo robots-txt-error-handling-update
-todo google-shopping-ads-italy-removal
-todo clarity-mcp-ai-visibility
-todo meta-scam-ads-dsa-preliminary-findings
-todo chatgptforce-salesforce-chatgpt-ads
-todo google-crypto-ads-brazil
-todo meta-unlabeled-ai-content-reach
-todo google-discover-ai-slop-signals
-todo structured-data-ai-mode-pipeline
-todo exact-and-phrase-match-ads-ai-overviews
-todo merchant-center-shipping-policy-generator
-todo gemini-omni-1-2-flash-video-for-marketers
-todo google-ads-ai-labels-expand-california-korea-vietnam
-todo google-maps-message-button-business-profile
-todo google-ai-mode-home-services-booking
-todo microsoft-clarity-agentic-analytics
-todo chatgpt-ads-target-cpa-target-cpc
+done 2026-12-14 google-ai-search-visibility-tips
+done 2026-12-14 meta-28-day-value-optimization
+done 2026-12-14 cyber-monday-ai-traffic-2026
+done 2026-12-14 robots-txt-error-handling-update
+done 2026-12-14 google-shopping-ads-italy-removal
+done 2026-12-14 clarity-mcp-ai-visibility
+done 2026-12-14 meta-scam-ads-dsa-preliminary-findings
+done 2026-12-14 chatgptforce-salesforce-chatgpt-ads
+done 2026-12-14 google-crypto-ads-brazil
+done 2026-12-14 meta-unlabeled-ai-content-reach
+done 2026-12-14 google-discover-ai-slop-signals
+done 2026-12-14 structured-data-ai-mode-pipeline
+done 2026-12-14 exact-and-phrase-match-ads-ai-overviews
+done 2026-12-14 merchant-center-shipping-policy-generator
+done 2026-12-14 gemini-omni-1-2-flash-video-for-marketers
+done 2026-12-14 google-ads-ai-labels-expand-california-korea-vietnam
+done 2026-12-14 google-maps-message-button-business-profile
+done 2026-12-14 google-ai-mode-home-services-booking
+done 2026-12-14 microsoft-clarity-agentic-analytics
+done 2026-12-14 chatgpt-ads-target-cpa-target-cpc
 todo perplexity-teammates-ai-agents-for-work
 todo search-console-device-filter-multi-select
 todo google-merchant-center-outage-november-6

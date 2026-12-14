@@ -2,6 +2,7 @@
 title: "ChatGPTforce: Salesforce Data Now Feeds ChatGPT Ads"
 slug: "chatgptforce-salesforce-chatgpt-ads"
 date: "2026-12-04T17:50:00+05:30"
+updated: "2026-12-14T13:05:00+05:30"
 author: "santajigade"
 categories: ["artificial-intelligence"]
 primaryCategory: "artificial-intelligence"
@@ -24,78 +25,61 @@ Here is the announcement image Salesforce published with the news.
 
 <figure class="src-visual"><img src="/images/source/chatgptforce-salesforce-chatgpt-ads-1.webp" alt="Salesforce announcement image for ChatGPTforce with OpenAI"><figcaption>Image: <a href="https://www.salesforce.com/ap/news/press-releases/2026/12/03/salesforce-openai-introduce-chatgptforce-bringing-the-power-of-the-1-ai-crm-to-chatgpt/" rel="nofollow noopener" target="_blank">Salesforce</a></figcaption></figure>
 
-For paid media teams, the news is in the advertising section. Salesforce Data 360 customers can now send online and offline conversion signals, including purchases, to ChatGPT Ads. Audience building from the same customer data is described as coming next.
-
-If you are testing ChatGPT Ads, this is a way to feed it sales data from your CRM, not only events from your website.
+Most of the coverage focused on the plugin and the agents. For paid media teams, the more important line sits in the advertising section: Salesforce Data 360 customers can now send online and offline conversion signals, including purchases, to ChatGPT Ads.
 
 ![ChatGPTforce at a glance: announced December 2, 2026, conversion signals live now, audience building coming next](/images/infographics/ig-chatgptforce-salesforce-chatgpt-ads-1.webp)
 
-## What ChatGPTforce changes for ChatGPT Ads
+## Why ChatGPTforce matters most for ad measurement
 
 Salesforce's wording is direct: "Available today, Data 360 enables marketers to share online and offline conversion signals, including purchases, with OpenAI, helping improve ad targeting and campaign performance." Its availability list adds that "CAPI integration is live today with further capabilities coming soon."
 
 OpenAI's [own announcement](https://openai.com/index/expanding-our-salesforce-partnership/) describes the same feature from the measurement side. Advertisers can use Data 360 "to measure conversions attributed to their ChatGPT Ads by sharing online and offline conversion events, such as purchases."
 
-The offline part is what's new. A deal that closes in your CRM, or a purchase in a store, can be reported back to ChatGPT Ads through Salesforce.
+The offline part is what's new. OpenAI's existing tools, the Measurement Pixel and Conversions API, are covered in our post on [ChatGPT Ads Target CPA and Target CPC](/chatgpt-ads-target-cpa-target-cpc/). ChatGPTforce adds a route for events that never happen on a website: a deal that closes in your CRM, or a purchase in a store, can now be reported back to ChatGPT Ads through Salesforce.
 
-## What is live and what is still coming
+That matters because a conversation in ChatGPT is often far from the sale. Someone may ask about a product, leave, and buy weeks later through a sales rep. Without offline data, that ad looks like it did nothing. In our experience, automated bidding also works better when it learns from real purchases rather than clicks. Neither company has published numbers on what this does for ChatGPT Ads, so treat any uplift claim with care until you have your own test.
 
-| Feature | Status |
-|---|---|
-| Conversion signals from Data 360 to ChatGPT Ads (CAPI) | Live now |
-| Audiences from interests, purchase history and behaviour | Coming next, no date |
-| Salesforce plugin in ChatGPT | Available now (Salesforce), beta (OpenAI) |
-| Tableau plugin in ChatGPT | Available now |
-| MuleSoft MCP Bridge for ChatGPT | Available now |
-| Voice in Slackbot | Rolling out to eligible Slack workspaces in early 2027 |
+Salesforce also frames this as a next step after earlier commerce experiences that let merchants bring product catalogs into ChatGPT. The scale is the reason brands care: the release puts ChatGPT at more than 1.2 billion weekly users.
 
-On audiences, Salesforce says marketers "will be able to use their unified customer data to build audiences based on customer interests, purchase history, and behaviors." Neither company gives a date, regions or pricing for any part of the deal.
+## Reading the fine print
 
-## The Salesforce plugin inside ChatGPT
+### Live now versus coming next
 
-The plugin uses Salesforce's new MCP server to connect to ChatGPT. For marketing teams, OpenAI says it can use Marketing Cloud information to prepare targeted campaigns for review, assess performance and suggest improvements. Sales teams get pipeline reviews, meeting prep and follow-up drafts, and revenue teams can build quotes from Revenue Cloud pricing and send them for approval.
+Only the conversion connection is live. On audiences, Salesforce says marketers "will be able to use their unified customer data to build audiences based on customer interests, purchase history, and behaviors." That is listed as coming next. Neither company gives a date, regions or pricing for any part of the deal.
 
-OpenAI says ChatGPT Business and Enterprise admins decide whether to make the plugin available and whether write actions are allowed. Salesforce applies the connected account's permissions and approvals, and users approve record updates on screen. The [Salesforce plugin page](https://openai.com/business/plugins/salesforce/) adds that availability depends on your plan and workspace settings.
+Elsewhere in the announcement, Salesforce lists the Tableau plugin in ChatGPT and the MuleSoft MCP Bridge for ChatGPT as available now. Voice in Slackbot is rolling out to eligible Slack workspaces in early 2027.
 
-There is a small mismatch. Salesforce calls the plugin "available now," while OpenAI says it is "available in beta in ChatGPT." Treat it as a beta.
+### Beta or available?
 
-## Why this matters for marketers
+There is a small mismatch on the plugin. Salesforce calls the enhanced Salesforce plugin "available now," while OpenAI says it is "available in beta in ChatGPT." Treat it as a beta. The [Salesforce plugin page](https://openai.com/business/plugins/salesforce/) adds that availability depends on your plan and workspace settings.
 
-OpenAI's own measurement tools, the Measurement Pixel and Conversions API, are explained in our post on [ChatGPT Ads Target CPA and Target CPC](/chatgpt-ads-target-cpa-target-cpc/). ChatGPTforce adds a route through Salesforce for brands that already keep customer data there.
+### Unreleased features
 
-In our experience, automated bidding works better when it learns from real purchases rather than clicks. Neither company has published numbers on what this does for ChatGPT Ads.
+Salesforce's legal statement says some features described "are still in development and are unreleased," and that buyers should decide based on "fully released and available features." For ad budgets, that means planning around the conversion link, not around audiences that do not exist yet.
 
-Marc Benioff, Salesforce Chair and CEO, said: "We're thrilled to expand our partnership with OpenAI, bringing together the #1 AI CRM and ChatGPT." Sam Altman, OpenAI CEO, said: "We're excited to bring our models to more Salesforce products."
+## What the plugin does for marketing teams
 
-## What marketers should do now
+The plugin uses Salesforce's new MCP server to connect to ChatGPT. For marketing teams, OpenAI says it can use Marketing Cloud information to prepare targeted campaigns for review, assess performance and suggest improvements. Sales teams get pipeline reviews, meeting prep and follow-up drafts, and revenue teams can build quotes from Revenue Cloud pricing and send them for approval. Salesforce adds hands-free voice, so users can update records and prepare for meetings by speaking.
 
-These steps are Brandella's recommendations, not official guidance.
+The dots agents are the other half. Salesforce describes them as OpenAI's personal AI agents that "keep making progress between conversations." You can ask a dot to monitor key accounts for emerging risks or keep meeting prep current, and in Slack you can add one to a channel and assign it work. "When a decision or approval is needed, it checks in with you," the release says. Salesforce adds that OpenAI's own sales team uses dots to turn customer conversations into documented Salesforce use cases.
+
+OpenAI says ChatGPT Business and Enterprise admins decide whether to make the plugin available and whether write actions are allowed. Salesforce applies the connected account's permissions and approvals, and users approve record updates on screen. That control matters: a plugin that can write to your CRM should be reviewed before a whole team uses it.
+
+Marc Benioff, Salesforce Chair and CEO, said: "We're thrilled to expand our partnership with OpenAI, bringing together the #1 AI CRM and ChatGPT." Sam Altman, OpenAI CEO, said: "We're excited to bring our models to more Salesforce products." New to MCP? Start with [MCP explained for beginners](/mcp-model-context-protocol-explained-beginners/).
+
+## Should you act on ChatGPTforce now?
 
 ![Steps for marketers after ChatGPTforce, from switching on conversion sharing to reviewing plugin permissions](/images/infographics/ig-chatgptforce-salesforce-chatgpt-ads-2.webp)
 
-1. If you use Data 360, ask your Salesforce contact how to switch on the ChatGPT Ads conversion connection for your account.
-2. Decide which offline events count, such as closed deals or in-store purchases, and give each one a clear value.
-3. If you already send events through OpenAI's Pixel or Conversions API, agree on one event name and ID scheme so the same purchase is not counted twice.
-4. Check your consent records. Only send customer data you are allowed to share for advertising.
-5. Start planning audience segments from purchase history now, so you are ready when audience building arrives.
-6. Ask your ChatGPT workspace admin to review the Salesforce plugin and its write permissions before your team uses it.
+Your next move depends on where your data lives and whether you already run ChatGPT Ads. This table is Brandella's recommendation, not official guidance.
 
-Our [first party data guide](/data-privacy-and-first-party-data/) covers the consent side, and [ChatGPT Ads reach and frequency metrics](/chatgpt-ads-reach-frequency-metrics/) shows what you can already report. New to MCP? Start with [MCP explained for beginners](/mcp-model-context-protocol-explained-beginners/).
+| Your situation | What to do now |
+|---|---|
+| You use Data 360 and run ChatGPT Ads | Ask your Salesforce contact to switch on the conversion connection. Decide which offline events count, such as closed deals or in-store purchases, and give each a clear value |
+| You also send events through OpenAI's Pixel or Conversions API | Agree on one event name and ID scheme across both routes so the same purchase is not counted twice |
+| You use Salesforce but not Data 360 | Wait. The announced ChatGPT Ads features run through Data 360 |
+| You plan to target with CRM audiences | Prepare segments from purchase history and check consent, but do not budget for it until audience building has a date |
+| Your team wants the plugin | Ask your ChatGPT workspace admin to review it and its write permissions first, and treat it as a beta |
+| You are in any of the above | Check your consent records and send only customer data you are allowed to share for advertising |
 
-## FAQ about ChatGPTforce
-
-### What is ChatGPTforce?
-
-It is Salesforce's name for its expanded partnership with OpenAI, announced December 2, 2026, which brings Salesforce data and workflows into ChatGPT.
-
-### Can I send offline conversions to ChatGPT Ads?
-
-Yes, through Salesforce Data 360. Salesforce says the conversion API integration is live, including purchases.
-
-### Can I target ChatGPT Ads with Salesforce audiences?
-
-Not yet. Salesforce says audience building from unified customer data is coming next, without a date.
-
-### Is there extra cost?
-
-Neither Salesforce nor OpenAI gives pricing in their announcements.
+Our [first party data guide](/data-privacy-and-first-party-data/) covers the consent side, and [ChatGPT Ads reach and frequency metrics](/chatgpt-ads-reach-frequency-metrics/) shows what you can already report.

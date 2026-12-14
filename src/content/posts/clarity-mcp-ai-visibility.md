@@ -2,6 +2,7 @@
 title: "Clarity MCP AI Visibility: Ask an AI About Your Citations"
 slug: "clarity-mcp-ai-visibility"
 date: "2026-12-04T07:05:00+05:30"
+updated: "2026-12-14T13:05:00+05:30"
 author: "santajigade"
 categories: ["artificial-intelligence"]
 primaryCategory: "artificial-intelligence"
@@ -20,79 +21,50 @@ format: "md"
 
 Microsoft has connected its AI Visibility reports to the Clarity MCP server. In a [Clarity blog post published December 2, 2026](https://clarity.microsoft.com/blog/ai-visibility-clarity-mcp-server/), the team says Clarity MCP AI Visibility lets you query AI citation data, AI crawler activity and Topic Insights from an AI assistant using plain-language questions.
 
+Picture a content lead on a Monday morning. Until now, finding out which pages AI answers cite meant opening Clarity, clicking through the AI Visibility dashboards and copying numbers into a planning doc. With this update, the same person can type "Which AI queries cited my domain most often in the last seven days?" into Claude Desktop or Visual Studio Code and get the answer in the chat where the content plan is being written.
+
+## From dashboard to chat window
+
 MCP, the Model Context Protocol, is the standard that lets tools like Claude Desktop or Visual Studio Code pull data from other services. Clarity [launched its MCP server in June 2025](https://clarity.microsoft.com/blog/introducing-the-microsoft-clarity-mcp-server-a-smarter-way-to-fetch-analytics-with-ai/) so people could ask for metrics such as scroll depth, engagement time and total traffic, filtered by browser, OS, country or device. Now the same connection reaches the reports that show how your site appears in AI answers.
 
-The image below is the one Microsoft used when it launched the Clarity MCP server.
+<figure class="src-visual"><img src="/images/source/clarity-mcp-ai-visibility-1.webp" alt="Microsoft Clarity illustration announcing the Clarity MCP server"><figcaption>The image Microsoft used when it launched the Clarity MCP server. Image: <a href="https://clarity.microsoft.com/blog/introducing-the-microsoft-clarity-mcp-server-a-smarter-way-to-fetch-analytics-with-ai/" rel="nofollow noopener" target="_blank">Microsoft Clarity</a></figcaption></figure>
 
-<figure class="src-visual"><img src="/images/source/clarity-mcp-ai-visibility-1.webp" alt="Microsoft Clarity illustration announcing the Clarity MCP server"><figcaption>Image: <a href="https://clarity.microsoft.com/blog/introducing-the-microsoft-clarity-mcp-server-a-smarter-way-to-fetch-analytics-with-ai/" rel="nofollow noopener" target="_blank">Microsoft Clarity</a></figcaption></figure>
+The sign-in has changed too. Clarity replaced manually generated API tokens with a browser-based OAuth sign-in. From the assistant you can discover projects, switch between them, set a default project and compare across projects "while maintaining your existing project permissions." For an agency that looks after several sites, that means one assistant session can work across all of its Clarity projects.
 
-You can ask which pages AI platforms cite, which crawlers hit errors and what gaps a Topic Insights report suggests, and get the answer in the chat where you plan the fix.
-
-![Clarity MCP AI Visibility: the three data areas you can query](/images/infographics/ig-clarity-mcp-ai-visibility-1.webp)
+If you already use the Clarity MCP server with an API token, Microsoft says you need to update your configuration to use the new sign-in to get the full feature set. Setup notes are in the [Clarity MCP server repository on GitHub](https://github.com/microsoft/clarity-mcp-server).
 
 ## What Clarity MCP AI Visibility can answer
 
-The update covers three areas of Clarity's [AI Visibility](https://clarity.microsoft.com/ai-visibility) feature.
+![Clarity MCP AI Visibility: the three data areas you can query](/images/infographics/ig-clarity-mcp-ai-visibility-1.webp)
 
-| Area | What you can ask for |
-|---|---|
-| AI citations | Citation metrics, most-cited pages, related queries and topics, trends over time |
-| AI crawler activity | Crawler trends, most requested pages, content types, HTTP status codes |
-| Topic Insights | Citation rates, competitive visibility, content strengths and gaps |
+The update covers three areas of Clarity's [AI Visibility](https://clarity.microsoft.com/ai-visibility) feature, and Microsoft's post gives one sample question for each:
+
+- **AI citations.** Citation metrics, most-cited pages, related queries and topics, and trends over time. Sample: "Which AI queries cited my domain most often in the last seven days?"
+- **AI crawler activity.** Crawler trends, most requested pages, content types and HTTP status codes. Sample: "Which AI crawlers requested my site in the last seven days, and which pages returned errors?"
+- **Topic Insights.** Citation rates, competitive visibility, content strengths and gaps. Sample: "What content opportunities does my latest Topic Insights report suggest?"
 
 Clarity also ties crawler data to traffic through "scrape-to-referral insights," which compare how often AI crawlers fetch your pages with the AI-referred visits you get back. With the right project permissions, you can create, regenerate and delete Topic Insights reports through MCP as well.
 
-## Example prompts from Microsoft
+The announcement does not name specific AI platforms or crawlers. It refers to AI platforms and AI crawlers in general, and any MCP-compatible client can connect; Microsoft names Visual Studio Code and Claude Desktop as examples.
 
-Clarity's post gives three sample questions:
+## The data has to exist before the assistant can read it
 
-- "Which AI queries cited my domain most often in the last seven days?"
-- "Which AI crawlers requested my site in the last seven days, and which pages returned errors?"
-- "What content opportunities does my latest Topic Insights report suggest?"
+The MCP server only passes on what your Clarity project already collects, and two of the three areas need setup first.
 
-The first is the one most content teams will start with, because it ties AI citations back to specific pages and queries. The second is the technical SEO question. Pages that return errors to AI crawlers cannot be used in answers built from those fetches. Our guide to [structuring HTML for AI crawlability](/structuring-html-for-ai-crawlability/) covers what to fix once you find them.
+Crawler data comes from Clarity's [AI Bot Activity dashboard](https://clarity.microsoft.com/blog/ai-bot-activity-in-clarity/), which Microsoft says uses "real server-side logs collected through CDN integrations" rather than the Clarity script on your pages. A project admin has to connect a supported CDN (Microsoft names Fastly, Amazon CloudFront and Cloudflare) in the AI Visibility section of Project Settings. WordPress sites on the latest Clarity plugin get it automatically. Microsoft also notes that the feature "does not block bots or manage access directly," so fixing what it finds is still your job.
 
-## What changed in the Clarity MCP setup
+Topic Insights has its own limits. Microsoft's [Topic Insights announcement](https://clarity.microsoft.com/blog/topic-insights-announcement/) from July 2026 says it is in beta, each project gets 10 reports per week, and you need to verify your domain to enable Citations before you can open it. You define representative prompts and topics, and Clarity evaluates AI-generated answers to see which domains and pages they cite. Microsoft says it uses GPT-5.3 with WebIQ as the search grounding layer, and that "Topic Insights is available to everyone in Microsoft Clarity." The same post says AI Visibility features are limited to eligible website categories, so some projects may not see every report.
 
-The update also changes how you connect. Clarity replaced manually generated API tokens with a browser-based OAuth sign-in. You can now discover and switch projects from the assistant and compare across projects "while maintaining your existing project permissions."
+The December post is upfront about accuracy as well. Topic Insights "uses simulations" and gives directional insights. Microsoft says the results are not measurements of all live AI conversations or guarantees of future citations.
 
-For agencies and teams that look after several sites, this means one assistant session can work across all their Clarity projects and compare them.
-
-If you already use the Clarity MCP server with an API token, Microsoft says you need to update your configuration to use the new sign-in to get the full feature set. Full setup notes are in the [Clarity MCP server repository on GitHub](https://github.com/microsoft/clarity-mcp-server).
-
-## How to read the numbers
-
-Clarity is upfront about the limits. Topic Insights "uses simulations" and gives directional insights. Microsoft says the results are not measurements of all live AI conversations or guarantees of future citations.
-
-Our advice: use Topic Insights to find gaps and ideas, and use citation and crawler data to judge results. Pair them with the AI click data Google now shows, which we covered in [Search Console AI clicks for AI Overviews and AI Mode](/search-console-ai-clicks-live/).
-
-## What marketers should do now
-
-These steps follow Microsoft's setup guide plus Brandella's own recommendations.
+## Where to start this week
 
 ![Steps to set up and use Clarity MCP AI Visibility](/images/infographics/ig-clarity-mcp-ai-visibility-2.webp)
 
-1. Install the latest Clarity MCP server in an MCP-compatible client such as Visual Studio Code or Claude Desktop.
-2. Sign in to Microsoft Clarity through the browser-based flow and pick your project. If you used an API token before, update your configuration.
-3. Ask for your most-cited pages and the queries behind them, then compare that list with the pages you want cited.
-4. Ask which AI crawlers hit errors in the last seven days and fix those URLs first. Then compare crawler visits with AI-referred traffic using the scrape-to-referral data to see which crawled pages actually send visitors back.
-5. Run or refresh a Topic Insights report and turn the suggested gaps into a short content brief.
-6. Repeat the same prompts each week so you can spot trends. Our earlier piece on [Clarity agentic analytics](/microsoft-clarity-agentic-analytics/) shows other ways Clarity tracks AI traffic.
+Start with the crawler question, because it is the one with a clear fix. Pages that return errors to AI crawlers cannot be used in answers built from those fetches. Install the latest Clarity MCP server, sign in through the browser, pick your project and ask which AI crawlers hit errors in the last seven days. If the answer comes back empty, check that a CDN is connected before you assume all is well. Our guide to [structuring HTML for AI crawlability](/structuring-html-for-ai-crawlability/) covers what to fix once you have the list.
 
-## FAQ about Clarity MCP AI Visibility
+Next, ask for your most-cited pages and the queries behind them, and put that list next to the pages you actually want cited. The gap between the two is your content brief. The scrape-to-referral data helps here too: a page that crawlers fetch often but that sends few visitors back is worth a second look.
 
-### Which AI assistants work with it?
+Use Topic Insights for ideas, not as a scoreboard. With 10 reports a week per project, spend them on the topics that matter most to revenue, and judge results with citation and crawler data instead. Pair those with the AI click data Google now shows, which we covered in [Search Console AI clicks for AI Overviews and AI Mode](/search-console-ai-clicks-live/).
 
-Any MCP-compatible client. Microsoft names Visual Studio Code and Claude Desktop as examples.
-
-### Do I still need an API token?
-
-No. The new version uses a browser-based sign-in. Existing token users should update their configuration to get the full feature set.
-
-### Are Topic Insights results exact?
-
-No. Microsoft says Topic Insights uses simulations and gives directional insights, not a measure of every live AI conversation.
-
-### Which AI platforms does it cover?
-
-The announcement does not name specific platforms or crawlers. It refers to AI platforms and AI crawlers in general.
+Finally, save your prompts and run the same ones every week, so the answers become a trend line rather than a one-off snapshot. Our earlier piece on [Clarity agentic analytics](/microsoft-clarity-agentic-analytics/) shows other ways Clarity tracks AI traffic. This advice is Brandella's own, built on Microsoft's setup guide.

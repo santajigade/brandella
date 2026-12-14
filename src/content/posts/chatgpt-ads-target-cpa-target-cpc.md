@@ -2,6 +2,7 @@
 title: "ChatGPT Ads Target CPA and Target CPC: What Changes November 9"
 slug: "chatgpt-ads-target-cpa-target-cpc"
 date: "2026-11-08T09:45:00+05:30"
+updated: "2026-12-14T12:50:00+05:30"
 author: "santajigade"
 categories: ["paid-media", "ppc-strategy"]
 primaryCategory: "ppc-strategy"
@@ -19,15 +20,25 @@ imageAlt: "ChatGPT Ads Target CPA and Target CPC bidding change"
 format: "md"
 ---
 
-ChatGPT Ads Target CPA and Target CPC bidding arrive in OpenAI's Ads Manager on Monday, November 9, 2026. According to an email OpenAI sent to advertisers, first reported by [Search Engine Roundtable](https://www.seroundtable.com/openai-updates-chatgpt-ads-bidding-options-42470.html), the two new cost targets will replace the older Max Bid and Max CPC options, which retire on January 1, 2027.
+ChatGPT Ads Target CPA and Target CPC bidding arrive in OpenAI's Ads Manager on Monday, November 9, 2026. According to an email OpenAI sent to advertisers, first reported by [Search Engine Roundtable](https://www.seroundtable.com/openai-updates-chatgpt-ads-bidding-options-42470.html), the two cost targets replace the older Max Bid and Max CPC options, which retire on January 1, 2027.
 
-The change affects every advertiser running conversion or click campaigns in ChatGPT. Existing campaigns are not switched off on November 9, but they will need to move to the new strategies before the old ones are retired.
+Every advertiser running conversion or click campaigns in ChatGPT is affected. Nothing is switched off on November 9, but existing campaigns have to move to the new strategies before the old ones are retired. The deeper change is in what the number you type means: Max Bid and Max CPC were caps, and the new options are averages the system aims for, so a single auction can cost more or less than your figure.
 
-This is a meaningful shift in how you control cost. Max Bid and Max CPC were caps on what you would pay. The new options are averages that the system aims for, which means individual auctions can cost more or less than the number you enter.
+## The timeline OpenAI gave advertisers
 
-## What OpenAI is changing in ChatGPT Ads bidding
+OpenAI's email said that "starting Monday, November 9, you can optionally choose a cost target in Ads Manager." From that day, new conversion campaigns get Target CPA and new click campaigns get Target CPC. Between November 9 and December 31, 2026, old and new options exist side by side, and existing Max Bid and Max CPC campaigns keep running until you switch them. On January 1, 2027, Max Bid and Max CPC are retired.
 
-Based on the advertiser email as reported by Search Engine Roundtable, there are three changes. OpenAI's wording was that "starting Monday, November 9, you can optionally choose a cost target in Ads Manager."
+The automatic option also gets a new name. What was called Maximize results becomes Intelligent bidding, which adjusts bids and delivery for you in the same way as before.
+
+## What OpenAI's help page adds
+
+OpenAI's help article on [bidding strategies and how pricing works in ChatGPT Ads](https://help.openai.com/en/articles/20001634) fills in details the email left out. It describes Target CPA and Target CPC as "an average-cost goal that guides the system's auction bids", not a fixed price or a cap. It also says Intelligent bidding was formerly Maximize Results (Autobid) and works toward your outcome within your budget without a cost target.
+
+On pricing, the page says auctions decide which eligible ads show and that "the final winning auction bid sets the price you pay", for every strategy, including legacy Max Bid and Max CPC campaigns. It separates the bidding goal from the billing event: a conversion optimized campaign can be charged by clicks or by impressions, depending on its billing setting.
+
+Two more points are useful. A target does not change your real cost on its own: OpenAI's example is a campaign that spent $400 for 10 purchases, a $40 CPA, where a $20 target does not halve that cost. And where audience bid multipliers are available, they adjust the base target for a segment, so a $50 target with a 1.2 multiplier becomes a $60 target for that audience.
+
+## Why is a ChatGPT Ads Target CPA not a cap?
 
 | Campaign type | Old option | New option | What the new option does |
 |---|---|---|---|
@@ -35,55 +46,28 @@ Based on the advertiser email as reported by Search Engine Roundtable, there are
 | Click campaigns | Max CPC | Target CPC | You set an average cost per click; single auctions can go above or below it |
 | Automatic bidding | Maximize results | Intelligent bidding | Same automatic bid and delivery adjustment under a new name |
 
-New conversion campaigns get Target CPA and new click campaigns get Target CPC. Existing Max Bid and Max CPC campaigns keep running until you switch them, up to the January 1, 2027 retirement date.
+If you have run Google Ads, the model will feel familiar. Google's own [Target CPA documentation](https://support.google.com/google-ads/answer/6268632?hl=en) says plainly that "some conversions may cost more than your target and some may cost less", because the system aims for an average, not a ceiling. Target CPC in ChatGPT Ads works the same way. Advertisers who used Max CPC as a hard safety limit lose that limit, and that is the biggest practical change.
 
-## Key dates for advertisers
+The risk also runs the other way. OpenAI warned advertisers that overly restrictive targets or weak conversion signals can limit delivery and leave budget unspent, and its help page adds that a target well below recent performance may restrict delivery. A target set too low does not save money; it can simply stop your ads from showing. We covered the same tension in Google Ads when Google changed its rules for advertisers [beating their Target CPA](/google-ads-bidding-change-target-cpa/), and much of that thinking carries over.
 
-| Date | What happens |
-|---|---|
-| November 9, 2026 | Target CPA and Target CPC become available in Ads Manager |
-| November 9 to December 31, 2026 | Old and new options exist side by side; existing campaigns keep running |
-| January 1, 2027 | Max Bid and Max CPC are retired |
+In our view, the move gives OpenAI's system more room to find conversions and gives advertisers less direct control over single auctions. It brings ChatGPT Ads closer to the model Google Ads advertisers already know.
 
-OpenAI also publishes a help article on [bidding strategies and how pricing works in ChatGPT Ads](https://help.openai.com/en/articles/20001634-bidding-strategies-and-how-pricing-works-in-chatgpt-ads). We could not load it during this run, so check it in your own account before you make changes, in case details differ by market.
+## The conversion data underneath
 
-## Why ChatGPT Ads Target CPA is not the same as a cap
+### Which events can train the bidding
 
-If you have run Google Ads, this model will feel familiar. Google's own [Target CPA documentation](https://support.google.com/google-ads/answer/6268632?hl=en) says plainly that "some conversions may cost more than your target and some may cost less", because the system aims for an average, not a ceiling.
+Target CPA is only as good as the conversion data behind it. OpenAI's developer guide to [ChatGPT Ads conversion tracking](https://developers.openai.com/ads/conversion-tracking) says only standard events, such as `order_created` for purchases or `lead_created` for leads, can drive conversion optimization. Custom events like `quote_requested` can be tracked, but they will not train the bidding. If your key action is a custom event today, fix that before anything else.
 
-The same logic applies to Target CPC in ChatGPT Ads. Unlike Max CPC, which capped each bid, the new option lets the system bid above or below your target in individual auctions. For advertisers who used Max CPC as a hard safety limit, that is the biggest practical change.
+### Pixel, server or both
 
-There is also a delivery risk on the other side. OpenAI warned advertisers that overly restrictive targets or weak conversion signals can limit delivery and leave budget unspent. A target set too low does not save money; it can simply stop your ads from showing.
+The same guide describes two channels. The Measurement Pixel runs in the browser, the Conversions API runs on your server, and you can use both if you send the same event name and event ID through each, so one action is not counted twice. OpenAI's email asked advertisers to confirm that the Pixel or Conversions API sends the selected event to the linked data source, and to use Event Quality Score warnings to find gaps. The help page goes further: setup alone is not enough, and you should check that real events are actually arriving.
 
-We covered how this model works in Google Ads when Google changed its rules for advertisers [beating their Target CPA](/google-ads-bidding-change-target-cpa/). Much of that thinking carries over.
+## How we would make the switch
 
-## Conversion tracking matters more now
+This is Brandella's advice, based on OpenAI's guidance rather than official OpenAI steps.
 
-Target CPA only works as well as the conversion data behind it. OpenAI's advice in the email was to confirm that your Pixel or Conversions API sends the selected event to the linked data source, and to use Event Quality Score warnings to find and fix gaps.
+Start with an inventory: list every campaign by bid type so you know exactly what uses Max Bid or Max CPC and must move before January 1, 2027. Then set targets from what you actually paid, not from the cap you used to enter. OpenAI recommends basing them on recent actual CPA or CPC over a consistent period, with allowance for conversion reporting delay, so a few weeks of real numbers is a sensible base.
 
-OpenAI's developer guide to [ChatGPT Ads conversion tracking](https://developers.openai.com/ads/conversion-tracking) explains the two options. The Measurement Pixel runs in the browser, the Conversions API runs on your server, and you can use both if you send the same event name and event ID through each channel so the same action is not counted twice.
+Before switching any conversion campaign, confirm its event is a standard one, that it fires through the Pixel or Conversions API, that event IDs match if you use both, and that Event Quality Score warnings are cleared. Move one campaign first, watch delivery and cost for a week or two, then migrate the rest. If spend drops sharply after a switch, the target is probably too tight, so loosen it in small steps.
 
-The guide also says only standard events, such as `order_created` for purchases or `lead_created` for leads, can drive conversion optimization. Custom events like `quote_requested` can be tracked, but they will not train the bidding. If your key action is set up as a custom event today, that is the first thing to fix.
-
-## What advertisers should do now
-
-Here is the checklist we suggest. These are Brandella's recommendations based on OpenAI's guidance, not official OpenAI steps.
-
-1. **List every campaign by bid type.** Mark which ones use Max Bid and which use Max CPC, so you know exactly what must move before January 1, 2027.
-2. **Pull recent actual CPA and CPC.** OpenAI recommends basing targets on recent actual results. Use the last few weeks of real numbers, not the cap you used to enter.
-3. **Check your conversion event.** Confirm it is a standard event, that it fires on the Pixel or Conversions API, and that it is linked to the right data source.
-4. **Fix Event Quality Score warnings.** Work through them before switching a conversion campaign to Target CPA.
-5. **Set up deduplication if you use both channels.** Match the event ID between the Pixel and the server event.
-6. **Move one campaign first.** Switch a single campaign on or after November 9, watch delivery and cost for a week or two, then migrate the rest.
-7. **Watch for underspend.** If spend drops sharply after the switch, your target is probably too tight. Loosen it in small steps.
-8. **Do not leave it to the last week of December.** Migrating early gives the system time to learn before the old options disappear.
-
-If you report ChatGPT Ads alongside other channels, add average CPA and CPC against target to your [paid media reporting dashboard](/paid-media-reporting-dashboard/) so you can spot drift quickly.
-
-## How this fits the wider ChatGPT Ads picture
-
-Moving from bid caps to cost targets brings ChatGPT Ads closer to the Target CPA model Google Ads advertisers already know, with the system adjusting bids auction by auction. In our view it gives OpenAI's system more room to find conversions, and gives advertisers less direct control over single auctions.
-
-If you are still deciding how much budget ChatGPT deserves compared with search, our comparison of [ChatGPT Ads vs Google Search Ads](/chatgpt-ads-vs-google-search-ads/) covers the strategic side. For accounts that already optimize toward revenue, our guide to [value based bidding](/value-based-bidding-google-ads-explained/) explains why clean conversion data is the foundation for any target based strategy.
-
-The short version: check your tracking this week, set realistic targets from real data, and start moving campaigns from November 9 rather than waiting for January.
+Do not leave the migration to the last week of December, when the system would have little time to learn before the old options disappear. If you report ChatGPT Ads alongside other channels, add average CPA and CPC against target to your [paid media reporting dashboard](/paid-media-reporting-dashboard/) so drift shows up early. For the budget question, our comparison of [ChatGPT Ads vs Google Search Ads](/chatgpt-ads-vs-google-search-ads/) covers the strategic side, and our guide to [value based bidding](/value-based-bidding-google-ads-explained/) explains why clean conversion data underpins any target based strategy.
