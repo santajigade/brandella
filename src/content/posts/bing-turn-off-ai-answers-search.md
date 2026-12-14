@@ -62,7 +62,7 @@ For most sites Bing sends less traffic than Google, but in our view it is still 
 
 This is the user side of choice. Microsoft has also been working on the publisher side. In an October 30, 2026 post, [Your content, your choice](https://blogs.bing.com/search/2026/10/your-content-your-choice-clearer-preferences-for-training-and-grounding/), Bing explained new separate preferences for AI training and AI grounding.
 
-According to that post, training can be blocked site wide in robots.txt or per page with a meta tag or X-Robots-Tag header, while grounding is set at page level with Allow, DisallowExtended or Disallow. Bing says the new preferences take effect from February 1, 2027 as it crawls, and sites have until March 1, 2027 to publish them. If you have not reviewed those settings yet, this is a good week to do it alongside your [robots.txt setup](/robots-txt-complete-guide/).
+According to that post, training can be blocked site wide in robots.txt or per page with a meta tag or X-Robots-Tag header, while grounding is set at page level with Allow, DisallowExtended or Disallow. Bing says the new preferences take effect from February 1, 2027 as it crawls, and sites have until March 1, 2027 to publish them. If you have not reviewed those settings yet, this is a good week to do it alongside your [robots.txt setup](/robots-txt-complete-guide/). Our guide to [Bing AI grounding preferences](/bing-ai-grounding-preferences/) walks through each date.
 
 ## What SEO teams should do now
 

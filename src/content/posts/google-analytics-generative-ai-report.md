@@ -53,7 +53,7 @@ The rule is narrow. "If you import customer key events offline that cannot be as
 
 This matters most to lead generation teams that upload CRM outcomes, such as closed deals or qualified leads, back into Analytics. Until now those events could blur the line between real online channels and data with no session behind it. If you see a new row called unassigned imported in your acquisition reports this month, that is where it came from, and it is not a tracking fault.
 
-We could not open Google's help page that defines the channel in full, so treat the quoted entry as the official description for now.
+We could not open Google's help page that defines the channel in full, so treat the quoted entry as the official description for now. Google has since added [multi-source event deduplication](/ga4-multi-source-event-deduplication/), which explains how those imported purchases are matched.
 
 ## Putting the new report to work
 

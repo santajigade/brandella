@@ -24,7 +24,7 @@ AI Mode checkout is no longer described as US only. Google's help page [Make pur
 
 Search Engine Roundtable [noticed the edit](https://www.seroundtable.com/google-ai-mode-checkout-us-australia-india-42654.html) on December 1, 2026 and says the same sentence used to read "eligible U.S. retailers". Google has not posted an announcement, and the help page shows no date. Treat it as a documentation change that points to a wider rollout, not a launch with a fixed start date. When we checked the page again on December 11, the wording was the same.
 
-For online stores in India and Australia, the buy step can now happen inside Google's AI answer instead of on your product page, while the merchant still owns the order.
+For online stores in India and Australia, the buy step can now happen inside Google's AI answer instead of on your product page, while the merchant still owns the order. On the ads side, Indian marketplaces such as Blinkit and Myntra are also live on [commerce media reporting in Google Ads](/google-ads-commerce-media-reporting/).
 
 ![AI Mode checkout at a glance: eligible retailers in the US, Australia and India, Google Pay with Wallet details, merchant handles shipping and returns, account linking in the US and India only](/images/infographics/ig-ai-mode-checkout-australia-india-1.webp)
 
