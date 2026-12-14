@@ -1,7 +1,7 @@
 ---
 title: "Commerce Media Reporting in Google Ads: What Retailers See"
 slug: "google-ads-commerce-media-reporting"
-date: "2026-12-14T07:50:00+05:30"
+date: "2026-12-14T06:45:00+05:30"
 author: "santajigade"
 categories: ["paid-media", "google-ads"]
 primaryCategory: "google-ads"

@@ -1,7 +1,7 @@
 ---
 title: "Bing AI Grounding Preferences: Key Dates From December 15"
 slug: "bing-ai-grounding-preferences"
-date: "2026-12-14T08:20:00+05:30"
+date: "2026-12-14T06:55:00+05:30"
 author: "santajigade"
 categories: ["seo", "technical-seo"]
 primaryCategory: "technical-seo"

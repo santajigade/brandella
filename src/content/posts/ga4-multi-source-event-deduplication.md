@@ -1,7 +1,7 @@
 ---
 title: "Multi-Source Event Deduplication Arrives in Google Analytics"
 slug: "ga4-multi-source-event-deduplication"
-date: "2026-12-14T08:05:00+05:30"
+date: "2026-12-14T06:50:00+05:30"
 author: "santajigade"
 categories: ["paid-media", "paid-media-analytics"]
 primaryCategory: "paid-media-analytics"
