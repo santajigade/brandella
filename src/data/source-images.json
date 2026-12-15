@@ -293,5 +293,15 @@
     "url": "https://blog.cloudflare.com/_image?href=https%3A%2F%2Fblog.cloudflare.com%2F_emdash%2Fapi%2Fmedia%2Ffile%2F01M9BARVP2HVCVV9ZY2C63P502.png&w=715&h=433&f=webp&fit=cover&position=center",
     "credit": "Cloudflare",
     "page": "https://blog.cloudflare.com/ai-discovery/"
+  },
+  "/images/source/src-gemini-agent-rollout-1.webp": {
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/ss_gel-4_copy.width-1300.png",
+    "credit": "Google",
+    "page": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/"
+  },
+  "/images/source/src-openai-skydive-chatgpt-mac-1.webp": {
+    "url": "https://images.ctfassets.net/kftzwdyauwt9/kelmdpx32kKDJ1PzZTPnX/9521875fc7cd549bdc03e5a3707488ec/meet-skydive-filmstrip-desktop-light.png",
+    "credit": "OpenAI",
+    "page": "https://openai.com/index/meet-skydive/"
   }
 }

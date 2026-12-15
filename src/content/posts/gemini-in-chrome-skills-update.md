@@ -20,7 +20,7 @@ format: "md"
 
 Gemini in Chrome skills just got three upgrades. In a [December 10 post on Google's blog](https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/), Chrome product manager Hafsah Ismail said skills can now hold reference files, can be built by chatting with Gemini, and can be applied automatically when they fit the page you are on.
 
-A skill is a saved set of instructions that Gemini runs inside the browser, on the page you are viewing and any tabs you select. Google says that "since we launched skills in Gemini in Chrome, people have created millions of them." The updates are rolling out on Chrome desktop in all regions and languages where Gemini in Chrome is supported.
+A skill is a saved set of instructions that Gemini runs inside the browser, on the page you are viewing and any tabs you select. Google says that "since we launched skills in Gemini in Chrome, people have created millions of them." The updates are rolling out on Chrome desktop in all regions and languages where Gemini in Chrome is supported. Background tasks outside the browser are the job of Google's separate [Gemini agent](/gemini-agent-rollout/) in the Gemini app.
 
 ## What changed on December 10
 

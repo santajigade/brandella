@@ -50,7 +50,7 @@ For brands this is useful competitive research. Raw views on a huge channel tell
 
 The [Ask Studio help page](https://support.google.com/youtube/answer/16291691) says most creators worldwide can now use the assistant on desktop and in the YouTube Studio mobile app on Android and iPhone. It helps with video ideas, channel insights, performance analysis, titles and thumbnails, and can comment on scripts and on draft, private or unlisted videos.
 
-The other change is images. You can attach up to 10 per prompt, which makes it easy to upload two or three thumbnail options and ask which is stronger. Treat the answer as a hunch to test with real viewers, not a verdict.
+The other change is images. You can attach up to 10 per prompt, which makes it easy to upload two or three thumbnail options and ask which is stronger. Treat the answer as a hunch to test with real viewers, not a verdict. Since December you can run that test with [YouTube dynamic thumbnails](/youtube-dynamic-thumbnails/).
 
 Not everyone gets it. Official Artist Channels, Made for Kids channels and creators under 18 cannot use Ask Studio, and if you do not see the icon, you do not have access yet.
 
