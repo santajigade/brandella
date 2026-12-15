@@ -50,7 +50,7 @@ This card is not live for everyone yet. Google says it is "rolling out over the 
 
 ## Social, video and property groups
 
-Platform properties arrived in Search Console in July 2026. Verified Instagram, TikTok, X and YouTube properties now get the same generative AI reports with clicks, impressions and CTR across Search results and Discover.
+Platform properties arrived in Search Console in July 2026. Verified Instagram, TikTok, X and YouTube properties now get the same generative AI reports with clicks, impressions and CTR across Search results and Discover. For how often Google's AI answers cite YouTube in the first place, see our look at [YouTube citations in Google AI answers](/youtube-citations-google-ai-answers/).
 
 Search Console will also group your verified web and platform properties that belong to the same brand into a property group at the top of the property selector. The group overview shows total clicks and impressions across Search results, Discover and Google News, plus a combined view of AI feature performance with each property's share. Groups are created only when you have at least two related verified properties, one of them a platform property, and they are rolling out gradually.
 

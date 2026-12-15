@@ -63,7 +63,7 @@ The asset step works the same way as for Demand Gen ads, so teams already automa
 
 ## Still to come: general availability
 
-Google's post gives no date for general availability. It says API v5 "remains in public beta, we might still make breaking changes to it", and that changes will be announced on its blog and in the release notes. Until v5 is generally available, those two pages are worth a weekly look.
+Google's post gives no date for general availability. It says API v5 "remains in public beta, we might still make breaking changes to it", and that changes will be announced on its blog and in the release notes. Until v5 is generally available, those two pages are worth a weekly look. Update: Google moved v5 to [general availability on December 11, 2026](/dv360-api-v5-general-availability/).
 
 The safe reading is to build on v5 only where you can fix a script quickly. Production jobs that cannot break should stay on v4 for now, and Google's [v4 to v5 migration guide](https://developers.google.com/display-video/api/v5-migration-guide) is the place to plan the move. Google has not said that responsive ads under Programmatic Non-Guaranteed or instant deal line items will be added later, so do not plan around it.
 
