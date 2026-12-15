@@ -1,7 +1,7 @@
 ---
 title: "OpenAI Skydive: ChatGPT Now Operates Your Mac in Real Time"
 slug: "openai-skydive-chatgpt-mac"
-date: "2026-12-15T18:45:00+05:30"
+date: "2026-12-15T17:42:00+05:30"
 author: "santajigade"
 categories: ["artificial-intelligence"]
 primaryCategory: "artificial-intelligence"

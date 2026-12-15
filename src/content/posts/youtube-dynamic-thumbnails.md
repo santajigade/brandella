@@ -1,7 +1,7 @@
 ---
 title: "YouTube Dynamic Thumbnails: How the 3 Image Setup Works"
 slug: "youtube-dynamic-thumbnails"
-date: "2026-12-15T18:50:00+05:30"
+date: "2026-12-15T17:44:00+05:30"
 author: "santajigade"
 categories: ["social"]
 primaryCategory: "social"

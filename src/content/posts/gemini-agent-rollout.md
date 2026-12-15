@@ -1,7 +1,7 @@
 ---
 title: "Gemini Agent Rolls Out: What It Means for Brands and Sites"
 slug: "gemini-agent-rollout"
-date: "2026-12-15T18:40:00+05:30"
+date: "2026-12-15T17:40:00+05:30"
 author: "santajigade"
 categories: ["artificial-intelligence"]
 primaryCategory: "artificial-intelligence"
