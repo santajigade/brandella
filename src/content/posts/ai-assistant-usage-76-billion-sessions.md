@@ -45,7 +45,7 @@ Growth did not run in a straight line. Graphite says usage plateaued from July t
 
 ChatGPT still dominates, with sessions up 24% year over year, and no competitor has more than 10% share. The growth, though, is now spread across more names.
 
-- **Claude:** sessions up 1,901% worldwide year over year, and 26% of worldwide growth.
+- **Claude:** sessions up 1,901% worldwide year over year, and 26% of worldwide growth. Anthropic released [Claude Fable 5.2](/claude-fable-5-2-marketers/) on November 9, 2026, the same day as the report.
 - **Gemini:** up 182% worldwide year over year, now third by share.
 - **Grok:** up 123% year over year, but down 24% from its March 2026 peak of 1.82 billion sessions to 1.38 billion in September.
 - **Perplexity:** down 27% year over year, and down 38% from its October 2025 peak.

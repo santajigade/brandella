@@ -1,12 +1,12 @@
 ---
-title: "Build Your Own XML Sitemap Generator in PHP"
+title: "XML Sitemap Generator in PHP: 4 Working Scripts (2026)"
 slug: "build-xml-sitemap-generator-php"
 date: "2026-07-31T09:53:02"
 updated: "2026-08-09T08:40:06"
 author: "santajigade"
 categories: ["seo", "technical-seo"]
 primaryCategory: "seo"
-description: "Build a working PHP sitemap generator in four versions array-based, directory scanner, database-driven, and sitemap-index for 50,000+ URLs."
+description: "Build an XML sitemap generator in PHP with 4 working scripts: array based, directory scanner, database driven and a sitemap index for 50,000+ URLs."
 focusKeyword: "sitemap generator"
 takeaways:
   - "A PHP sitemap generator collects URLs from an array, a directory scan or a database query and outputs XML following the sitemaps.org protocol."

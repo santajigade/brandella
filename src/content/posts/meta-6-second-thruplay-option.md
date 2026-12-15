@@ -1,12 +1,12 @@
 ---
-title: "6-Second ThruPlay Option Spotted in Meta Ads Manager"
+title: "6-Second ThruPlay in Meta Ads: What Changed and How to Test"
 slug: "meta-6-second-thruplay-option"
 date: "2026-11-17T07:25:00+05:30"
 author: "santajigade"
 categories: ["paid-media", "meta-ads"]
 primaryCategory: "meta-ads"
 tags: ["Meta Ads", "ThruPlay", "video ads", "Reels ads"]
-description: "Meta Ads Manager now offers a 6-second ThruPlay option next to the 15-second default. What changed, who should test it and how to compare results fairly."
+description: "The 6-second ThruPlay option in Meta Ads Manager counts a view at 6 seconds, not 15. See what changed, who should test it and how to compare costs fairly."
 focusKeyword: "6-second thruplay"
 takeaways:
   - "Meta Ads Manager now lets advertisers count a ThruPlay at 6 seconds instead of only the 15-second default."

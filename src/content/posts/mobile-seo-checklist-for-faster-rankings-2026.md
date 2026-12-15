@@ -1,13 +1,13 @@
 ---
-title: "Mobile SEO Checklist 2026: 9 Steps for Faster Rankings"
+title: "Mobile SEO Checklist 2026: 9 Steps, Tools and Pass Marks"
 slug: "mobile-seo-checklist-for-faster-rankings-2026"
 date: "2026-08-07T14:31:14"
-updated: "2026-12-07T08:45:52+05:30"
+updated: "2026-12-15T12:00:00+05:30"
 author: "santajigade"
 categories: ["mobile-seo", "seo"]
 primaryCategory: "mobile-seo"
 tags: ["mobile SEO", "mobile-first indexing", "Core Web Vitals", "technical SEO"]
-description: "A mobile SEO checklist for 2026: viewport, crawl access, content parity, Core Web Vitals, tap targets, pop-ups and how to test now Google's mobile test is gone."
+description: "Mobile SEO checklist for 2026 in 9 steps: viewport, crawl access, content parity, Core Web Vitals on mobile, tap targets, pop-ups and free tools to test."
 focusKeyword: "Mobile SEO Checklist"
 takeaways:
   - "Google now crawls and indexes sites with Googlebot Smartphone only, so the mobile version of each page is the one that ranks."
@@ -262,6 +262,10 @@ Use Lighthouse in Chrome, PageSpeed Insights and the URL Inspection tool in Sear
 ### What is a good mobile page speed score?
 
 Focus on Core Web Vitals rather than the overall score: LCP of 2.5 seconds or less, INP of 200 milliseconds or less and CLS of 0.1 or less, met by at least 75 percent of page views. The thresholds are the same for mobile and desktop.
+
+### How do I see Core Web Vitals for mobile only?
+
+Open the Core Web Vitals report in Search Console. Google's [Core Web Vitals report help](https://support.google.com/webmasters/answer/9205520?hl=en) says it breaks the data down by device, Mobile or Desktop, using real user data from the Chrome UX Report. Each URL group takes the status of its slowest metric, and groups without enough data are left out.
 
 ### Is mobile SEO different from desktop SEO?
 

@@ -111,7 +111,7 @@ Independent coverage is one of the clearest trust signals a brand can have. Hard
 
 Many AI answers end the search without a click. That worries marketers, but visibility still counts. If AI tools keep naming your brand as a trusted source, people remember it and search for it later.
 
-Search Engine Land cites Kevin Indig's research showing brand search volume correlates strongly with visibility in AI chatbot answers. Wix reports that Protein Works reached number one in a Men's Health "best of 2025" listicle and saw a 78% month on month rise in brand and product searches, a 320% increase in affiliate traffic and a 386% revenue uplift.
+Search Engine Land cites Kevin Indig's research showing brand search volume correlates strongly with visibility in AI chatbot answers. Wix reports that Protein Works reached number one in a Men's Health "best of 2025" listicle and saw a 78% month on month rise in brand and product searches, a 320% increase in affiliate traffic and a 386% revenue uplift. Being named in a respected list is earned coverage, which is very different from the generic [top 10 listicle Google warns brands about](/google-top-10-listicle-advice/).
 
 ## Which PR assets get cited most
 

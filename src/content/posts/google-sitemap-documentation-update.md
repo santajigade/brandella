@@ -69,4 +69,4 @@ These are Brandella recommendations based on the ported guidance, not new Google
 4. In the Search Console Page indexing report, open URLs marked as blocked by robots.txt and test where each one redirects.
 5. On multilingual sites, remove pages created only to target the unaccented spelling of a word your audience normally writes with accents.
 
-Most sites will find nothing to fix. The ones that do usually have a custom sitemap script or an old redirect map nobody has looked at since a migration, and both are quick to correct once you know the rule.
+Most sites will find nothing to fix. The ones that do usually have a custom sitemap script or an old redirect map nobody has looked at since a migration, and both are quick to correct once you know the rule. If you would rather rebuild the script, our [XML sitemap generator in PHP](/build-xml-sitemap-generator-php/) guide has four working versions.

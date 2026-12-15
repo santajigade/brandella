@@ -21,7 +21,7 @@ format: "md"
 
 Google has added a short note to its Google Ads AI impersonation rules that every advertiser using AI creative should read. The [Unacceptable business practices policy](https://support.google.com/adspolicy/answer/15938071?hl=en) now says: "Ads that impersonate public figures using AI aren't allowed, even if they disclose that they were generated or edited using AI."
 
-[Search Engine Roundtable reported the change](https://www.seroundtable.com/google-ads-disallows-impersonate-public-figures-ai-42512.html) on November 12, 2026, and quoted Google saying the update "does not change the enforcement of the policy." In other words, this is a clarification of a rule that already existed, not a new ban.
+[Search Engine Roundtable reported the change](https://www.seroundtable.com/google-ads-disallows-impersonate-public-figures-ai-42512.html) on November 12, 2026, and quoted Google saying the update "does not change the enforcement of the policy." In other words, this is a clarification of a rule that already existed, not a new ban. The [Google Ads sexual content policy](/google-ads-sexual-content-policy-examples/) got the same kind of update on November 16, with new examples and no change in enforcement.
 
 It still matters. AI labels on ads are spreading fast, and some advertisers may assume that a clear "made with AI" disclosure makes a synthetic celebrity endorsement acceptable. Google is saying plainly that it does not.
 

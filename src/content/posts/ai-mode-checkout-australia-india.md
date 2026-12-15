@@ -48,7 +48,7 @@ Google launched the [Universal Commerce Protocol](https://blog.google/products/a
 
 <figure class="src-visual"><img src="/images/source/ai-mode-checkout-australia-india-1.webp" alt="Google graphic with logos of major companies supporting the Universal Commerce Protocol"><figcaption>Image: <a href="https://blog.google/products/ads-commerce/agentic-commerce-ai-tools-protocol-retailers-platforms/" rel="nofollow noopener" target="_blank">Google</a></figcaption></figure>
 
-In February, Google's [2026 ads and commerce outlook](https://blog.google/products/ads-commerce/digital-advertising-commerce-2026/) said UCP powered checkout was rolling out for US shoppers buying from Etsy and Wayfair, with Shopify, Target and Walmart coming soon. Last week we covered the [UCP checkout terms](/ucp-checkout-terms-uk-canada-australia/) adding the UK, Canada and Australia. The help page edit follows the same direction, and it is the first official text we have seen that names India.
+In February, Google's [2026 ads and commerce outlook](https://blog.google/products/ads-commerce/digital-advertising-commerce-2026/) said UCP powered checkout was rolling out for US shoppers buying from Etsy and Wayfair, with Shopify, Target and Walmart coming soon. On November 20, 2026 Target also became a grocery partner in [Google Connected Apps](/google-connected-apps-target-experian-hr-block/) in Search and the Gemini app. Last week we covered the [UCP checkout terms](/ucp-checkout-terms-uk-canada-australia/) adding the UK, Canada and Australia. The help page edit follows the same direction, and it is the first official text we have seen that names India.
 
 ## What does Google still not say?
 

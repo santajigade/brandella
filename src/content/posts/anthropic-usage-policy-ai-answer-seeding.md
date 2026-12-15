@@ -1,12 +1,12 @@
 ---
-title: "Anthropic Usage Policy Names AI Answer Seeding: What It Means"
+title: "Anthropic Usage Policy 2026: The AI Answer Seeding Rule"
 slug: "anthropic-usage-policy-ai-answer-seeding"
 date: "2026-11-14T18:10:00+05:30"
 author: "santajigade"
 categories: ["artificial-intelligence"]
 primaryCategory: "artificial-intelligence"
 tags: ["Anthropic", "Claude", "usage policy", "AI search", "GEO"]
-description: "The Anthropic usage policy now in force bans using Claude to seed fake sources for AI answers. What the rule says and how marketers should adjust."
+description: "The Anthropic usage policy in force since November 12, 2026 bars using Claude to seed AI answers with fake sources. The rule and what marketers should do."
 focusKeyword: "anthropic usage policy"
 takeaways:
   - "Anthropic's updated usage policy, published on October 8, took effect on November 12, 2026, and applies to Claude through the apps or the API."

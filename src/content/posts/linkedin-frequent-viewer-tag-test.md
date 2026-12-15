@@ -1,12 +1,12 @@
 ---
-title: "LinkedIn Frequent Viewer Tag: Test Shows Repeat Profile Visitors"
+title: "LinkedIn Frequent Viewer Tag Explained: What the Test Shows"
 slug: "linkedin-frequent-viewer-tag-test"
 date: "2026-11-15T07:10:00+05:30"
 author: "santajigade"
 categories: ["social"]
 primaryCategory: "social"
 tags: ["LinkedIn", "LinkedIn Premium", "social selling", "B2B"]
-description: "The LinkedIn Frequent Viewer tag test marks people who keep visiting your profile. What we know, what is unconfirmed and how B2B marketers can use it."
+description: "LinkedIn Frequent Viewer tag explained: the test marks people who keep visiting your profile. What is confirmed, what is not and how B2B teams can use it."
 focusKeyword: "linkedin frequent viewer"
 takeaways:
   - "LinkedIn is testing a Frequent Viewer tag that marks people who viewed your profile more than once, shown to some Premium subscribers."

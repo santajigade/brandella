@@ -1,12 +1,12 @@
 ---
-title: "Google Ads Sexual Content Policy: New Examples Explained"
+title: "Google Ads Sexual Content Policy: Allowed vs Not Allowed"
 slug: "google-ads-sexual-content-policy-examples"
 date: "2026-11-21T22:03:00+05:30"
 author: "santajigade"
 categories: ["paid-media", "google-ads"]
 primaryCategory: "google-ads"
 tags: ["Google Ads policy", "sexual content policy", "ad disapprovals", "lingerie ads", "sexual wellness ads"]
-description: "The Google Ads sexual content policy adds new restricted and allowed examples, with enforcement unchanged. What lingerie and wellness brands should check."
+description: "Google Ads sexual content policy update: clearer allowed and restricted examples, enforcement unchanged. See both tiers and what lingerie brands should check."
 focusKeyword: "google ads sexual content policy"
 takeaways:
   - "Google updated its Sexual content policy article on November 16, 2026 with more examples and clearer wording."

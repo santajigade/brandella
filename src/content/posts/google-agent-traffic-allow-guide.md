@@ -53,7 +53,7 @@ The most useful part of the guide is its troubleshooting list. These are the cas
 1. **Rule priority.** The allow rule must run before broad blocks on cloud or data center networks, managed bot rules or "AI agent" category blocks.
 2. **Interactive challenges.** CAPTCHAs and JavaScript challenges must be skipped for verified requests, including widgets that only appear after a search or form submit.
 3. **Actions and APIs.** The exception must cover more than the homepage. Search, filters, product pages, add to cart, booking and the XHR, GraphQL or api endpoints behind them all need it.
-4. **Shared IP rate limits.** Google notes that "concurrent requests from multiple users share the same egress pool," so per IP limits can throttle many real users at once.
+4. **Shared IP rate limits.** Google notes that "concurrent requests from multiple users share the same egress pool," so per IP limits can throttle many real users at once. If you run your own limiter, our [PHP rate limiting](/php-rate-limiting/) guide shows how to key limits by user or API key instead of IP.
 5. **IP range updates.** Rules based on IPs must stay in sync with user-triggered-agents.json.
 6. **Proxy headers.** Load balancers and proxies must pass along the client IP, the User-Agent header and any signature headers.
 

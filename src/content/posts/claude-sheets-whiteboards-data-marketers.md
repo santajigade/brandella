@@ -21,7 +21,7 @@ format: "md"
 
 Claude Sheets, Claude Whiteboards and Claude Data are three new workspace tools Anthropic launched on November 10, 2026. Sheets and Whiteboards arrive in beta, while Claude Data is the new name for Claude Dashboards, which is now generally available.
 
-Anthropic set out the details in [Claude Whiteboards, Claude Sheets, and Claude Data](https://claude.com/resources/articles/sheets-whiteboards-data), saying the tools are "available today on all paid plans" on web, desktop and mobile. The launch pushes Claude further toward being a place where marketing work gets built rather than just drafted.
+Anthropic set out the details in [Claude Whiteboards, Claude Sheets, and Claude Data](https://claude.com/resources/articles/sheets-whiteboards-data), saying the tools are "available today on all paid plans" on web, desktop and mobile. The launch pushes Claude further toward being a place where marketing work gets built rather than just drafted. Content made with these tools still falls under the [Anthropic usage policy](/anthropic-usage-policy-ai-answer-seeding/), including its rule on seeding AI answers.
 
 For marketing teams, the interesting part is not that an AI can make a spreadsheet. It is that planning boards, tracker sheets and live metric dashboards can now sit in the same place as the chat that produced them, with tracked changes and sharing.
 

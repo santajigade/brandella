@@ -1,12 +1,12 @@
 ---
-title: "Google November 2026 Core Update Is Rolling Out: What to Check"
+title: "Google November 2026 Core Update: Rollout Facts and Checks"
 slug: "google-november-2026-core-update"
 date: "2026-11-11T07:00:00+05:30"
 author: "santajigade"
 categories: ["seo", "technical-seo"]
 primaryCategory: "technical-seo"
 tags: ["Google core update", "November 2026 core update", "Google Search", "rankings"]
-description: "The Google November 2026 core update began on November 10 and may take up to 2 weeks. What Google confirmed, past rollout times and what to check."
+description: "The Google November 2026 core update began November 10 for all languages. Rollout timing, how it compares with earlier 2026 updates and what to check."
 focusKeyword: "google november 2026 core update"
 takeaways:
   - "The Google November 2026 core update started rolling out on November 10, 2026, and applies globally and to all languages."

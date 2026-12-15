@@ -1,12 +1,12 @@
 ---
-title: "Google Connected Apps Add Target, Experian and H&R Block"
+title: "Google Connected Apps Explained: Target, Experian, H&R Block"
 slug: "google-connected-apps-target-experian-hr-block"
 date: "2026-11-22T17:55:00+05:30"
 author: "ankush-guleria"
 categories: ["digital-marketing"]
 primaryCategory: "digital-marketing"
 tags: ["Google Connected Apps", "AI Mode", "Gemini app", "Universal Commerce Protocol", "agentic commerce"]
-description: "Google Connected Apps now let US users order groceries from Target and Albertsons, check credit with Experian and estimate taxes with H&R Block in Search."
+description: "Google Connected Apps let US users order Target groceries, check credit with Experian and estimate taxes with H&R Block in Search. Why brands should care."
 focusKeyword: "google connected apps"
 takeaways:
   - "On November 20, 2026 Google added new Connected Apps to Search and the Gemini app in the US."

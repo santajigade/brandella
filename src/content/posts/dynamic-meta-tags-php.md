@@ -1,12 +1,12 @@
 ---
-title: "How to Create Dynamic Meta Tags in PHP: A Security-First Guide"
+title: "PHP Dynamic Meta Tags: Secure Code Examples for 2026"
 slug: "dynamic-meta-tags-php"
 date: "2026-08-23T15:17:45"
 updated: "2026-08-24T02:55:28"
 author: "santajigade"
 categories: ["development", "php"]
 primaryCategory: "php"
-description: "Dynamic meta tags in PHP: real PDO code, htmlspecialchars() XSS prevention, safe multi-byte truncation, and Open Graph tags done correctly."
+description: "Dynamic meta tags in PHP with real code: PDO for titles and descriptions, htmlspecialchars() XSS escaping, Open Graph tags and safe UTF-8 truncation."
 focusKeyword: "Dynamic Meta Tags"
 takeaways:
   - "Dynamic meta tags in PHP should fetch page data before any HTML output, use a fallback when data is missing, and escape every value."

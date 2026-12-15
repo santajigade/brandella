@@ -1,12 +1,12 @@
 ---
-title: "PHP PDO Prepared Statements: Complete Guide With Examples"
+title: "PHP PDO Prepared Statements: Tested Examples (2026)"
 slug: "php-pdo-prepared-statements"
 date: "2026-08-26T11:10:34"
 updated: "2026-12-07T08:55:00+05:30"
 author: "santajigade"
 categories: ["development", "php"]
 primaryCategory: "development"
-description: "PHP PDO prepared statements explained with tested code: SELECT, INSERT, IN, LIKE and LIMIT, bindParam vs bindValue, transactions and a live SQL injection test."
+description: "PHP PDO prepared statements with tested code: SELECT, INSERT, IN, LIKE and LIMIT, bindParam vs bindValue, transactions and a live SQL injection test."
 focusKeyword: "php pdo prepared statements"
 takeaways:
   - "A prepared statement sends the SQL template first and the values later, so user input is treated as data and never runs as SQL."

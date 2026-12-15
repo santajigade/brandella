@@ -1,12 +1,12 @@
 ---
-title: "JavaScript Live Search Filter: 7 Steps to Build One From Scratch"
+title: "JavaScript Live Search Filter: 7 Steps With Full Code"
 slug: "javascript-live-search-filter-7-steps-to-build-one-from-scratch"
 date: "2026-08-30T01:16:17"
 updated: "2026-08-30T01:18:03"
 author: "santajigade"
 categories: ["development", "javascript"]
 primaryCategory: "development"
-description: "Build a real javascript live search filter with debounced matching and text highlighting, proven with real keystroke-by-keystroke browser output."
+description: "Build a JavaScript live search filter in 7 steps: a core filter function, debounced input, match highlighting and empty states, with working code to copy."
 focusKeyword: "javascript live search filter"
 takeaways:
   - "A live search filter compares typed text against each item using a case insensitive substring check with Array.prototype.filter."

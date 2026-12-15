@@ -1,5 +1,5 @@
 ---
-title: "PHP Rate Limiting: Redis, APCu and Login Code Examples"
+title: "PHP Rate Limiting: 4 Methods With Tested Code (2026)"
 slug: "php-rate-limiting"
 date: "2026-08-26T09:36:08"
 updated: "2026-12-07T08:55:00+05:30"
@@ -7,7 +7,7 @@ author: "santajigade"
 categories: ["development", "php"]
 primaryCategory: "development"
 tags: ["PHP", "rate limiting", "Redis", "API security"]
-description: "PHP rate limiting with tested code: APCu, Redis fixed window, token bucket and sliding window, 429 headers, login limits, Laravel, Symfony and Nginx."
+description: "PHP rate limiting explained with tested code for APCu, Redis fixed window, token bucket and sliding window, plus 429 headers, login limits and Nginx."
 focusKeyword: "php rate limiting"
 takeaways:
   - "Keep counters in Redis and run the check and update in one Lua script, so every PHP server shares the same count and no race slips through."

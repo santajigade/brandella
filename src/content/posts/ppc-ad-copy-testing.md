@@ -47,7 +47,7 @@ Google Ads gives you several places to look at ad copy performance. Only some of
 | Ad variations | Campaigns > Experiments > Ad variations | Controlled control vs variant comparison with significance marks | Yes |
 | Custom experiment | Campaigns > Experiments | Tests bigger changes such as bidding, match types or landing pages | Yes |
 
-The [Experiments page](https://support.google.com/google-ads/answer/10682377?hl=en) (formerly drafts and experiments) also lists AI Max experiments, Performance Max experiments, Demand Gen experiments and video experiments. For search ad text, ad variations are the tool you want.
+The [Experiments page](https://support.google.com/google-ads/answer/10682377?hl=en) (formerly drafts and experiments) also lists AI Max experiments, Performance Max experiments, Demand Gen experiments and video experiments. For search ad text, ad variations are the tool you want. If you are still choosing between campaign types, our [Search vs Performance Max](/search-campaign-vs-performance-max/) comparison explains when each one fits.
 
 ![Comparison of the Google Ads asset level report and an ad variations experiment for PPC ad copy testing](/images/infographics/ig-ppc-ad-copy-testing-2.webp)
 

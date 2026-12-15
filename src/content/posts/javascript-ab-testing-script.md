@@ -25,7 +25,7 @@ format: "md"
 
 A javascript ab testing script splits visitors into a control group and a variant group, keeps each person in the same group on every visit, and records which group converts better. You can build one in about 40 lines: a stored visitor ID, a hash that turns the ID into a bucket, a data attribute that shows the right version, and a dataLayer event for GA4.
 
-We ran every JavaScript example below in Node.js 22 before publishing, and the outputs shown are what it printed. After the script itself, we cover flicker, Google's SEO rules, sample size and how to tell whether a winner is real.
+We ran every JavaScript example below in Node.js 22 before publishing, and the outputs shown are what it printed. After the script itself, we cover flicker, Google's SEO rules, sample size and how to tell whether a winner is real. Our [JavaScript live search filter](/javascript-live-search-filter-7-steps-to-build-one-from-scratch/) tutorial follows the same approach, with real keystroke by keystroke output.
 
 If you are new to testing in general, our [conversion rate optimization guide](/conversion-rate-optimization/) explains where A/B tests fit in a wider CRO plan.
 
@@ -274,7 +274,7 @@ Flicker is the flash of the original page before the script swaps in the variant
 Chrome's guide to [flicker free client side A/B testing](https://developer.chrome.com/docs/modern-web-guidance/guides/performance/flicker-free-client-side-ab-testing) gives clear advice:
 
 - Put the experiment script in the `<head>` with `blocking="render"`, and keep its execution under 100 ms.
-- Apply variants with a data attribute on `<html>` and CSS keyed to it, rather than direct DOM edits.
+- Apply variants with a data attribute on `<html>` and CSS keyed to it, rather than direct DOM edits. Our guide to [HTML data attributes](/html-data-attributes-explained/) covers the naming rules and CSS selectors.
 - Don't use `blocking="render"` on analytics or other scripts that change nothing visual.
 - Prefer server side testing where you can, because it removes flicker entirely.
 

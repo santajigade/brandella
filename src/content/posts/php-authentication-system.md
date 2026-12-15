@@ -1,5 +1,5 @@
 ---
-title: "PHP Authentication System: Secure Login Guide for 2026"
+title: "PHP Authentication System: Secure Login in 8 Steps (2026)"
 slug: "php-authentication-system"
 date: "2026-08-26T11:12:01"
 updated: "2026-12-07T08:53:37+05:30"
@@ -7,7 +7,7 @@ author: "santajigade"
 categories: ["development", "php"]
 primaryCategory: "development"
 tags: ["PHP", "authentication", "login system", "web security"]
-description: "Build a secure PHP authentication system with password_hash, prepared statements, session regeneration, CSRF tokens, remember me and logout."
+description: "Build a PHP authentication system in 8 steps: password_hash, prepared statements, session regeneration, CSRF tokens, timeouts, remember me and logout."
 focusKeyword: "php authentication system"
 takeaways:
   - "Store passwords with password_hash() in a 255 character column and keep password_needs_rehash() in the login so old hashes upgrade, since PHP 8.4 raised the bcrypt cost to 12."

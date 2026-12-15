@@ -52,7 +52,7 @@ Search Engine Journal reported that 16 flaws is more than any other SEO plugin h
 
 ### December 8: version 1.0.284 adds another security fix
 
-The [changelog on WordPress.org](https://wordpress.org/plugins/seo-by-rank-math/) lists version 1.0.284 on December 8, 2026. Along with two bug fixes, one for Table of Contents anchor links and one for wrong canonical URLs with Polylang, it says the plugin's security was strengthened and credits Patchstack for reporting the issue responsibly. The changelog gives no further details, so this is one more reason to stay on the latest release.
+The [changelog on WordPress.org](https://wordpress.org/plugins/seo-by-rank-math/) lists version 1.0.284 on December 8, 2026. Along with two bug fixes, one for Table of Contents anchor links and one for wrong canonical URLs with Polylang, it says the plugin's security was strengthened and credits Patchstack for reporting the issue responsibly. The changelog gives no further details, so this is one more reason to stay on the latest release. If you would rather not rely on a plugin for this, you can [generate a table of contents from headings](/auto-generate-table-of-contents-headings/) with a short JavaScript snippet.
 
 ## The flaws that put sites most at risk
 

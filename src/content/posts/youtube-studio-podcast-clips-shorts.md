@@ -77,7 +77,7 @@ These are Brandella recommendations for using the tool well:
 3. **Use AI suggestions as a shortlist.** Review each suggested moment and keep only ones that make sense without the rest of the episode.
 4. **Make two or three Shorts per episode.** Lead each with a clear claim or question in the first seconds.
 5. **Keep Shorts public.** Private, unlisted or made for kids Shorts lose the automatic related video link.
-6. **Track the source video.** Compare views on the full episode before and after you publish Shorts from it.
+6. **Track the source video.** Compare views on the full episode before and after you publish Shorts from it, using the [YT Studio new analytics](/youtube-studio-insights-replaces-analytics/) section, now called Insights.
 
 Keep your podcast playlist for full episodes only, and put Shorts in their own playlist if you want to group them.
 

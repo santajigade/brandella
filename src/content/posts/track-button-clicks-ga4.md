@@ -33,7 +33,7 @@ Only some of them. GA4's [Enhanced Measurement](https://support.google.com/analy
 
 It also records `file_download` when someone clicks a link to a file with a common extension, and `form_start` and `form_submit` for form interactions. Our guide to [GA4 Enhanced Measurement](/ga4-enhanced-measurement-explained/) explains each of these events.
 
-Anything else gets nothing. An "Add to Cart" button, a "Request a quote" button that opens a modal, or a tab that toggles content on the same page never leaves your domain and never downloads a file, so GA4 does not see it.
+Anything else gets nothing. An "Add to Cart" button, a "Request a quote" button that opens a modal, or a tab that toggles content on the same page never leaves your domain and never downloads a file, so GA4 does not see it. For store buttons, Google also documents recommended [GA4 ecommerce events](/ga4-ecommerce-events-examples/) such as `add_to_cart`, which fill the Monetization reports.
 
 | Click type | Tracked automatically? | GA4 event |
 |---|---|---|

@@ -60,7 +60,7 @@ Because Carbon also spends more tokens on reasoning, the cost per task can rise 
 
 Google is also previewing a `/swarm` command in Google Antigravity. One prompt becomes a coordinated team of agents you can track in real time. Carbon takes the roles that need the deepest reasoning, such as planning and checking, while lighter models handle parallel work.
 
-For marketing operations, that points to one brief driving several agents at once: research, drafting, checking and reporting. If you are new to the idea, our explainer on [what an AI agent is](/what-is-an-ai-agent/) is a good start.
+For marketing operations, that points to one brief driving several agents at once: research, drafting, checking and reporting. If you are new to the idea, our explainer on [what an AI agent is](/what-is-an-ai-agent/) is a good start. If those agents also write web pages for you, [Google Modern Web Guidance 1.0](/modern-web-guidance-ai-coding-agents/) steers coding agents toward modern HTML and CSS.
 
 ![Five steps for marketers testing Gemini 4 Carbon](/images/infographics/ig-gemini-4-carbon-ai-mode-marketers-2.webp)
 

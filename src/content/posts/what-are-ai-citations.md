@@ -1,5 +1,5 @@
 ---
-title: "What Are AI Citations? How They Are Changing SEO and Digital Authority"
+title: "What Are AI Citations? Meaning and Why They Matter for SEO"
 slug: "what-are-ai-citations"
 date: "2026-03-13T11:35:30"
 updated: "2026-08-09T08:41:01"
@@ -7,7 +7,7 @@ author: "santajigade"
 categories: ["seo", "technical-seo"]
 primaryCategory: "seo"
 tags: ["AI Citations", "AI Search Optimization", "AI SEO Strategy", "Generative AI Search"]
-description: "AI Citations are transforming how authority is surfaced in ChatGPT, Gemini, and AI search engines. Learn what AI Citations are and how to optimize for them in 2026."
+description: "AI citations meaning: the links, brand mentions and attributed insights ChatGPT, Gemini and AI search show, why they matter for SEO and how to earn them."
 focusKeyword: "AI Citations"
 takeaways:
   - "AI citations are references to brands or websites inside AI generated answers, appearing as links, brand mentions or attributed insights."

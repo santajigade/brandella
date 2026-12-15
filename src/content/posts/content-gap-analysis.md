@@ -116,7 +116,7 @@ Even filtered, this list is raw material. Nothing in it tells you whether the in
 
 Ranking in Google no longer guarantees you show up in AI answers. Semrush cites its own study finding that nearly 90% of pages ChatGPT cited were outside Google's top 20 organic results for related queries.
 
-Semrush splits AI gaps into two kinds. A mention gap is when an AI answer names competitors but not you. A citation gap is when it links to competitors but not you. You can check both manually: write 10 to 20 prompts your buyers would ask, run them in ChatGPT, Perplexity and Google AI Mode, and log which brands and URLs appear. Semrush's AI Visibility Toolkit automates this through a Topic Opportunities tab.
+Semrush splits AI gaps into two kinds. A mention gap is when an AI answer names competitors but not you. A citation gap is when it links to competitors but not you. You can check both manually: write 10 to 20 prompts your buyers would ask (our guide to [prompt engineering for marketing](/prompt-engineering-marketing-professionals/) helps you phrase them), run them in ChatGPT, Perplexity and Google AI Mode, and log which brands and URLs appear. Semrush's AI Visibility Toolkit automates this through a Topic Opportunities tab.
 
 For pages you already have, check whether they are easy to extract. Semrush recommends one H1, clear H2 and H3 headings, and a direct answer under each subheading. Our guide to [getting cited in AI Overviews](/ai-overviews-clicks-how-to-get-cited-2026/) covers the formatting side in more depth.
 

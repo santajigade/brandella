@@ -1,5 +1,5 @@
 ---
-title: "YouTube Co-Views Now Count in Public Views: What Changes"
+title: "YouTube Co-Views: Why Views Now Include Co-Views in 2026"
 slug: "youtube-co-views-public-view-counts"
 date: "2026-11-17T17:55:00+05:30"
 updated: "2026-12-10T12:55:00+05:30"
@@ -7,7 +7,7 @@ author: "santajigade"
 categories: ["social"]
 primaryCategory: "social"
 tags: ["YouTube", "co-views", "connected TV", "video metrics", "creators"]
-description: "YouTube co-views from TV screens now count in public view counts. What co-views are, what changes for creators and which metric to use in reports."
+description: "YouTube co-views from TV screens now count in public views since November 2026. Which metrics include co-views and which number to use in reports."
 focusKeyword: "youtube co-views"
 takeaways:
   - "From November 2026, YouTube public view counts include estimated co-views from people watching together on TV screens."

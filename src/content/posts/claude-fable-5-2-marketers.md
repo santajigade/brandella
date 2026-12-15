@@ -1,12 +1,12 @@
 ---
-title: "Claude Fable 5.2: What Anthropic's New Model Means for Marketers"
+title: "Claude Fable 5.2 for Marketers: Price, Speed and Best Uses"
 slug: "claude-fable-5-2-marketers"
 date: "2026-11-11T18:05:00+05:30"
 author: "santajigade"
 categories: ["artificial-intelligence"]
 primaryCategory: "artificial-intelligence"
 tags: ["Claude", "Anthropic", "Claude Fable 5.2", "AI models", "AI agents"]
-description: "Claude Fable 5.2 launched November 9 with faster output and new pricing. What changed, what it costs and which marketing tasks it suits best."
+description: "Claude Fable 5.2 launched November 9, 2026 with $8 and $40 per million token pricing and up to 30% faster output. Costs and the marketing tasks it suits."
 focusKeyword: "claude fable 5.2"
 takeaways:
   - "Anthropic released Claude Fable 5.2 on November 9, 2026 alongside Claude Mythos 5.2, which is limited to vetted organizations."

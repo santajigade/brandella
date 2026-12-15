@@ -138,7 +138,7 @@ Here is a practical setup for an online store. The same flow works for Leads and
 3. **Set the campaign budget and bid strategy.** Keep Advantage+ campaign budget on. Start with no cap unless you have a firm cost or ROAS target from past data.
 4. **Build the audience.** Set location, minimum age and language. Add your exclusions (recent buyers, employees, opted out contacts) as custom audience exclusions under controls. Add any suggestions you like, such as a lookalike or an interest.
 5. **Leave placements on Advantage+.** Use account level exclusions for brand safety instead of ad set edits.
-6. **Add varied creative.** Upload different angles: a product image, a lifestyle image, a short video, a demo. Each ad set can hold up to 50 ads.
+6. **Add varied creative.** Upload different angles: a product image, a lifestyle image, a short video, a demo. Each ad set can hold up to 50 ads. For video view campaigns, see how the [6-second ThruPlay option](/meta-6-second-thruplay-option/) changes what counts as a view.
 7. **Review Advantage+ creative enhancements.** Turn on the ones that fit your brand and switch off any you would not approve by hand.
 8. **Check the status before you publish.** If the campaign no longer shows Advantage+ on, one of the three settings has changed. Decide whether that was on purpose.
 

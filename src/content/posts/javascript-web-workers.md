@@ -1,12 +1,12 @@
 ---
-title: "JavaScript Web Workers Explained: 7 Real Steps to Offload Heavy Tasks"
+title: "JavaScript Web Workers Explained with Real Examples"
 slug: "javascript-web-workers"
 date: "2026-08-27T12:14:25"
 updated: "2026-08-27T12:14:42"
 author: "santajigade"
 categories: ["development", "javascript"]
 primaryCategory: "development"
-description: "JavaScript web workers explained with real browser proof: offload heavy computation off the main thread and keep pages responsive."
+description: "JavaScript web workers explained with real examples: move heavy work off the main thread, send messages, avoid common mistakes and keep pages responsive."
 focusKeyword: "javascript web workers"
 takeaways:
   - "Heavy synchronous work on the main thread freezes the page, and the real test saw zero heartbeat ticks during 803ms of work."

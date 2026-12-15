@@ -138,7 +138,7 @@ If your design depended on the older behavior, you can opt back in:
 
 Google indexes and ranks the mobile version of your pages. Its [mobile first indexing guide](https://developers.google.com/search/mobile-sites/faq) says the mobile version is crawled with the smartphone agent, recommends responsive design as the easiest setup to maintain, and adds that only content shown on the mobile site is used for indexing.
 
-None of the Google pages we read lists the viewport tag as a ranking factor on its own. The effect is indirect: without it, Googlebot Smartphone and your visitors both get a 980 pixel desktop layout squeezed onto a phone, with tiny text, sideways scrolling and links packed too close together. For the wider picture, see our guide to [mobile first indexing](/mobile-first-indexing-explained/) and our list of [mobile UX best practices for SEO](/mobile-ux-best-practices-for-seo/).
+None of the Google pages we read lists the viewport tag as a ranking factor on its own. The effect is indirect: without it, Googlebot Smartphone and your visitors both get a 980 pixel desktop layout squeezed onto a phone, with tiny text, sideways scrolling and links packed too close together. For the wider picture, see our guide to [mobile first indexing](/mobile-first-indexing-explained/) and our list of [mobile UX best practices for SEO](/mobile-ux-best-practices-for-seo/). Our [mobile SEO checklist](/mobile-seo-checklist-for-faster-rankings-2026/) puts the viewport tag alongside the other eight checks.
 
 ### What changed for testing in 2026
 
@@ -173,7 +173,7 @@ If a layout seems to need zoom blocked, the fix belongs in the CSS, not in the v
 
 ## Where to add the meta viewport tag
 
-The tag belongs in the shared template that builds your `<head>`, not in individual posts. On a CMS that is the theme's header or base layout; on a static site generator it is the base layout file. Add it once there and every page gets it.
+The tag belongs in the shared template that builds your `<head>`, not in individual posts. On a CMS that is the theme's header or base layout; on a static site generator it is the base layout file. Add it once there and every page gets it. On a PHP site the same template can also print [PHP meta tags](/dynamic-meta-tags-php/) that change per page, such as the title and description.
 
 Then check the final rendered HTML, not just the template. Themes, plugins, page builders and tag managers can each inject their own copy. DebugBear also found a real airline site where JavaScript rewrote a correct tag to `width=480` after the page loaded, so the static HTML passed while the live page failed Lighthouse.
 
@@ -218,7 +218,7 @@ The practical rules from web.dev, W3Schools and digital.gov:
 - Avoid large fixed width elements. digital.gov gives the example of an image with `style="width:600px;"`, which gets cut off on narrower screens.
 - Give images `max-width: 100%` so they shrink to fit their container without growing past their real size, and set `width` and `height` attributes so the browser reserves space before they load.
 - Use relative widths such as `width: 100%` rather than large absolute widths.
-- Use CSS media queries to style small and large screens differently.
+- Use CSS media queries to style small and large screens differently. For components that sit in columns of different widths, [CSS container queries](/css-container-queries-explained/) respond to the parent's size instead.
 
 ```css
 img, video { max-width: 100%; height: auto; }

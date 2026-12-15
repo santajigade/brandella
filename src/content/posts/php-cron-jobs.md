@@ -1,12 +1,12 @@
 ---
-title: "PHP Cron Jobs: Schedule Background Tasks in 5 Reliable Steps"
+title: "PHP Cron Jobs: 5 Steps to Reliable Scheduled Tasks (2026)"
 slug: "php-cron-jobs"
 date: "2026-08-26T11:09:02"
 updated: "2026-08-26T11:09:21"
 author: "santajigade"
 categories: ["development", "php"]
 primaryCategory: "development"
-description: "PHP cron jobs fail silently more often than they should. Learn to lock against overlap, log every run, and alert automatically when a task fails."
+description: "PHP cron jobs explained: write a working crontab entry, stop overlapping runs with a file lock, log every run and get alerts when a scheduled task fails."
 focusKeyword: "php cron jobs"
 takeaways:
   - "Cron provides almost no shell environment, so every path in a crontab entry should be absolute."

@@ -1,12 +1,12 @@
 ---
-title: "Personal Agent Protocol 1.0: Poppy Goes Live on Shopify"
+title: "Poppy 1.0: Personal Agent Protocol Now Live on Shopify"
 slug: "personal-agent-protocol-poppy-1-0"
 date: "2026-11-16T07:40:00+05:30"
 author: "santajigade"
 categories: ["artificial-intelligence"]
 primaryCategory: "artificial-intelligence"
 tags: ["AI agents", "Personal Agent Protocol", "Sierra", "Meta Muse", "Shopify", "agentic commerce"]
-description: "Personal Agent Protocol 1.0 (Poppy) is live on every Shopify store and in Meta's Muse agent. What it does, who backs it and what brands should do now."
+description: "Poppy 1.0, Sierra's Personal Agent Protocol, is live on every Shopify store and in Meta's Muse agent. What it does, who backs it and what brands should do."
 focusKeyword: "personal agent protocol"
 takeaways:
   - "Sierra released Personal Agent Protocol (Poppy) 1.0 on November 13, 2026, a standard for personal AI agents to deal with companies."

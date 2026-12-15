@@ -1,5 +1,5 @@
 ---
-title: "Google Merchant Center Outage on November 6: What to Check Now"
+title: "Google Merchant Center Outage on Nov 6: Recap and Checklist"
 slug: "google-merchant-center-outage-november-6"
 date: "2026-11-08T17:45:00+05:30"
 updated: "2026-12-15T12:47:00+05:30"
@@ -7,7 +7,7 @@ author: "santajigade"
 categories: ["paid-media", "google-ads"]
 primaryCategory: "google-ads"
 tags: ["Google Merchant Center", "Shopping ads", "Merchant API", "product feeds"]
-description: "The Google Merchant Center outage on November 6 hit Merchant API and feeds for 8.5 hours. What happened and a checklist to confirm your products are fine."
+description: "The Google Merchant Center outage on November 6, 2026 hit Merchant API and feeds for 8.5 hours. Full timeline, product data checks and Ads report tips."
 focusKeyword: "google merchant center outage"
 takeaways:
   - "A Google Merchant Center outage on November 6, 2026 affected Merchant Center, the Merchant API and Feeds from 04:30 UTC to 13:00 UTC."

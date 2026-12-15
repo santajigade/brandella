@@ -1,5 +1,5 @@
 ---
-title: "Core Web Vitals for Single Page Applications: 2026 Guide"
+title: "Core Web Vitals for Single Page Applications: 5 Fixes"
 slug: "core-web-vitals-for-single-page-applications"
 date: "2026-10-01T05:06:34"
 updated: "2026-12-07T08:46:00+05:30"
@@ -7,7 +7,7 @@ author: "santajigade"
 categories: ["core-web-vitals"]
 primaryCategory: "core-web-vitals"
 tags: ["Core Web Vitals", "single page application", "soft navigations", "INP", "LCP"]
-description: "Core Web Vitals for single page applications in 2026: how Chrome 151 soft navigations change LCP, INP and CLS, how to measure each route and fix slow ones."
+description: "Core Web Vitals for single page applications explained: how Chrome soft navigations score LCP, INP and CLS per route, how to measure them and 5 fixes."
 focusKeyword: "core web vitals for single page applications"
 takeaways:
   - "Chrome 151 measures SPA route changes as soft navigations, and CrUX has published experimental soft navigation metrics since October 2026."

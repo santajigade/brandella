@@ -20,7 +20,7 @@ format: "md"
 
 UCP checkout on YouTube Ads is now rolling out to general availability in the US. In a [Google blog post](https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/) dated December 10, 2026, Ashish Gupta, VP and GM of Merchant Shopping, said viewers can buy a product from a YouTube ad on their phone or on a connected TV and pay with Google Pay, without opening a new tab or typing in their card details again.
 
-The checkout runs on the Universal Commerce Protocol (UCP), the open standard Google already uses for purchases in the Gemini app, AI Mode and organic product listings on Search. Google says "hundreds of thousands of brands" are already active on UCP across Google. This update takes that checkout into paid YouTube video and adds new ways for smaller stores to sign up.
+The checkout runs on the Universal Commerce Protocol (UCP), the open standard Google already uses for purchases in the Gemini app, AI Mode and organic product listings on Search. Google says "hundreds of thousands of brands" are already active on UCP across Google. This update takes that checkout into paid YouTube video and adds new ways for smaller stores to sign up. Sierra's [Personal Agent Protocol, Poppy 1.0](/personal-agent-protocol-poppy-1-0/), also builds on UCP.
 
 If you sell products and run YouTube campaigns in the US, the sale can now close inside the ad.
 

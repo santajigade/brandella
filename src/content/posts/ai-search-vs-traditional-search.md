@@ -42,7 +42,7 @@ Most of them use retrieval augmented generation. The system first pulls relevant
 
 This retrieval step is what separates AI search from a plain chatbot. A model on its own only knows its training data up to a cutoff date, while an AI search engine fetches current pages at the moment you ask.
 
-Conductor draws a useful line between two kinds of visibility here. A **mention** is when an answer names your brand without a link. A **citation** is a clickable link to a page the AI used as a source.
+Conductor draws a useful line between two kinds of visibility here. A **mention** is when an answer names your brand without a link. A **citation** is a clickable link to a page the AI used as a source. Our explainer on [AI citations meaning](/what-are-ai-citations/) covers how they work in more detail.
 
 ## How Google's AI search works on top of classic search
 

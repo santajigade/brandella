@@ -1,12 +1,12 @@
 ---
-title: "PHP File Upload Security: Block Malicious Files in 5 Steps"
+title: "PHP File Upload Security: 8 Steps to Block Malicious Files"
 slug: "php-file-upload-security"
 date: "2026-08-26T11:06:02"
 updated: "2026-08-26T11:06:25"
 author: "santajigade"
 categories: ["development", "php"]
 primaryCategory: "development"
-description: "PHP file upload security means verifying real file content, not just the extension. Learn to block disguised scripts, scan for malware, and store uploads safely."
+description: "PHP file upload security in 8 steps: check real file content with finfo, scan with ClamAV, rename files, store them outside the web root and set limits."
 focusKeyword: "php file upload security"
 takeaways:
   - "Checking only the file extension is not enough, because a PHP script renamed to end in .jpg passes that check easily."

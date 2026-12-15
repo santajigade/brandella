@@ -1,5 +1,5 @@
 ---
-title: "GA4 Ecommerce Events: All 14 Events With Code Examples"
+title: "GA4 Ecommerce Events: All 14 With gtag and GTM Examples"
 slug: "ga4-ecommerce-events-examples"
 date: "2026-09-01T04:37:11"
 updated: "2026-12-07T08:48:57+05:30"
@@ -7,7 +7,7 @@ author: "santajigade"
 categories: ["development", "javascript"]
 primaryCategory: "development"
 tags: ["GA4", "ecommerce tracking", "Google Tag Manager", "dataLayer"]
-description: "GA4 ecommerce events explained with gtag and GTM dataLayer code for all 14 events, plus the value, currency and ecommerce: null rules that break revenue."
+description: "GA4 ecommerce events with copy ready gtag and GTM dataLayer code for all 14 events, plus the value, currency and ecommerce null rules that fix revenue."
 focusKeyword: "GA4 ecommerce events"
 takeaways:
   - "GA4 has 14 recommended ecommerce events, from view_item_list to refund, and they are not sent automatically."

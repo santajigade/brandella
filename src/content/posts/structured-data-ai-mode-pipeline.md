@@ -27,7 +27,7 @@ The presenter was not named in the coverage. These are event slides, so read the
 
 ## Why Google calls the live JSON-LD idea a myth
 
-The popular theory goes like this: when someone asks AI Mode a question, the system opens your page, reads the JSON-LD and lifts facts straight from it. If that were true, any markup change would show up in answers right away, and markup written only for AI would be worth adding.
+The popular theory goes like this: when someone asks [Google AI Mode](/what-is-google-ai-mode/) a question, the system opens your page, reads the JSON-LD and lifts facts straight from it. If that were true, any markup change would show up in answers right away, and markup written only for AI would be worth adding.
 
 The slides say otherwise. Your JSON-LD still counts, but it goes through indexing first, long before anyone asks a question. One slide put the reason plainly: "probabilistic text extraction alone fails at web scale." Structured data saves Google from guessing facts out of text, and it does that work when the page is processed, not at query time.
 

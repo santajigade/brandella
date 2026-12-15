@@ -1,5 +1,5 @@
 ---
-title: "CSS Container Queries Explained: Syntax, Units and Examples"
+title: "CSS Container Queries Explained: Syntax and 2026 Examples"
 slug: "css-container-queries-explained"
 date: "2026-08-30T01:38:49"
 updated: "2026-12-07T08:49:00+05:30"
@@ -7,7 +7,7 @@ author: "santajigade"
 categories: ["development", "html_css"]
 primaryCategory: "development"
 tags: ["CSS", "container queries", "responsive design"]
-description: "CSS container queries explained: syntax, cqi units, style and scroll-state queries, 2026 browser support, working examples and the mistakes to avoid."
+description: "CSS container queries explained with working examples: @container syntax, cqi units, style and scroll-state queries, 2026 browser support and mistakes."
 focusKeyword: "css container queries"
 takeaways:
   - "Container queries style a component by the width of its parent box, not the browser window. Set container-type on a wrapper, then write @container rules."

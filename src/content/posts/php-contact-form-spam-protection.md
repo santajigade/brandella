@@ -57,7 +57,7 @@ Here is what each layer stops and what it costs a real visitor. The cheap, invis
 
 ## Step 1: Build the HTML form
 
-Every protection lives in PHP, so the form itself stays simple. Save it as `form.php` rather than `.html`, because it needs a session to create the CSRF token and record when the page was loaded.
+Every protection lives in PHP, so the form itself stays simple. Save it as `form.php` rather than `.html`, because it needs a session to create the CSRF token and record when the page was loaded. The same session and CSRF pattern protects the login form in a full [PHP authentication system](/php-authentication-system/).
 
 ```php
 <?php
@@ -199,7 +199,7 @@ function is_rate_limited(string $ip, int $max = 5, int $window = 3600): bool
 
 The original version of this guide read and wrote the file without a lock. Two requests arriving at the same moment could both read the old list and both get through. `flock()` makes each request wait its turn, so a burst of parallel posts is counted correctly. In our test, the sixth and seventh calls from the same address within the hour returned `true`.
 
-Rate limiting has a known gap. Akismet notes that it fails against spam spread across many IP addresses, which is exactly what the CAPTCHA layer handles. If you need limits on more than a contact form, our guide to [PHP rate limiting](/php-rate-limiting/) covers sliding windows and Redis.
+Rate limiting has a known gap. Akismet notes that it fails against spam spread across many IP addresses, which is exactly what the CAPTCHA layer handles. If you need limits on more than a contact form, our guide to [PHP rate limiting](/php-rate-limiting/) covers sliding windows and Redis. To clear out old rate limit files, schedule a cleanup script with [PHP cron jobs](/php-cron-jobs/).
 
 Behind Cloudflare or another proxy, `$_SERVER['REMOTE_ADDR']` is the proxy's address, not the visitor's. Read the real IP from the header your proxy documents, and only trust that header when the request really came through the proxy.
 
@@ -234,7 +234,7 @@ if ($name === '' || $email === false || mb_strlen($message) < 10) {
 
 A few details here matter more than they look. The `is_string()` check stops a bot from sending `name[]=x` to turn a field into an array and trigger warnings. Removing `\r` and `\n` from single line fields blocks email header injection, where an attacker hides an extra `Bcc:` line inside the name or email field. In testing, `"Bob\r\nBcc: x@y.z"` came out as one harmless line. The length caps match the `maxlength` values in the form.
 
-Notice that the message is not HTML escaped at this point. The email goes out as plain text, so escaping now would turn quotes into `&quot;` in your inbox. Escape when you output data into HTML, not when you receive it. Our longer guide to [validating and sanitizing user input in PHP forms](/validating-and-sanitizing-user-input-in-php-forms/) explains that rule in detail.
+Notice that the message is not HTML escaped at this point. The email goes out as plain text, so escaping now would turn quotes into `&quot;` in your inbox. Escape when you output data into HTML, not when you receive it. Our longer guide to [validating and sanitizing user input in PHP forms](/validating-and-sanitizing-user-input-in-php-forms/) explains that rule in detail. If your form also accepts attachments, follow our [PHP file upload security](/php-file-upload-security/) steps, because a file field needs its real content checked, not just its name.
 
 ### Add a simple content filter
 
@@ -513,7 +513,7 @@ No. It stops simple bots that fill every field, but advanced bots can detect hid
 
 ### Does a PHP contact form with spam protection need a database?
 
-No. The rate limit in this guide uses one small file per IP address in the system temp folder, and the CSRF token and time trap use the PHP session. That is enough for small and medium sites.
+No. The rate limit in this guide uses one small file per IP address in the system temp folder, and the CSRF token and time trap use the PHP session. That is enough for small and medium sites. If you later save each message in MySQL, insert it with [PHP PDO prepared statements](/php-pdo-prepared-statements/) so form input is never run as SQL.
 
 ### Will reCAPTCHA v3 show a checkbox to visitors?
 

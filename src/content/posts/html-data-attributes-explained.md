@@ -1,5 +1,5 @@
 ---
-title: "HTML Data Attributes Explained: dataset, CSS and Examples"
+title: "HTML Data Attributes Explained with Examples and Checklist"
 slug: "html-data-attributes-explained"
 date: "2026-08-30T04:30:57"
 updated: "2026-12-07T08:45:58+05:30"
@@ -7,7 +7,7 @@ author: "santajigade"
 categories: ["development", "html"]
 primaryCategory: "html"
 tags: ["HTML", "JavaScript", "CSS", "data attributes", "dataset"]
-description: "HTML data attributes explained with examples: naming rules, reading and writing with dataset, CSS selectors and typed attr(), SEO and common mistakes."
+description: "HTML data attributes explained with code examples: naming rules, reading and writing values with dataset, CSS selectors, typed attr(), SEO and mistakes."
 focusKeyword: "html data attributes"
 takeaways:
   - "HTML data attributes are custom attributes starting with data- that hold values for your own JavaScript and CSS, never shown on the page."

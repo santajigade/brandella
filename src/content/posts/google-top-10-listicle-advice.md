@@ -1,12 +1,12 @@
 ---
-title: "Top 10 Listicle Warning From Google: What It Really Means"
+title: "Google on the Top 10 Listicle: What It Means for Brands"
 slug: "google-top-10-listicle-advice"
 date: "2026-11-23T17:46:00+05:30"
 author: "santajigade"
 categories: ["content"]
 primaryCategory: "content"
 tags: ["Think with Google", "listicles", "brand authority", "AI search", "first-hand expertise"]
-description: "Google told brands to stop the Top 10 listicle and lead with first-hand expertise. What the post and the article behind it say, and how to fix generic content."
+description: "Google's top 10 listicle advice explained: what the Think with Google post said, the CMO article behind it and how to replace generic lists with expertise."
 focusKeyword: "top 10 listicle"
 takeaways:
   - "On November 19, 2026, Think with Google posted that AI did not make brands invisible in Search, their content did."
