@@ -102,26 +102,26 @@ done 2026-12-14 google-maps-message-button-business-profile
 done 2026-12-14 google-ai-mode-home-services-booking
 done 2026-12-14 microsoft-clarity-agentic-analytics
 done 2026-12-14 chatgpt-ads-target-cpa-target-cpc
-todo perplexity-teammates-ai-agents-for-work
-todo search-console-device-filter-multi-select
-todo google-merchant-center-outage-november-6
-todo verify-googlebot-reverse-dns-google-cloud
-todo amazon-ads-ftc-lawsuit-auction-surcharges
-todo gemini-business-profile-workspace-accounts
-todo 301-vs-302-redirects-google-ranking-signals
-todo tripadvisor-seo-headwinds-2027
-todo google-ads-creative-drop-2-holiday-ai-tools
-todo ziff-davis-google-referrals-down-37-percent
-todo ai-assistant-usage-76-billion-sessions
-todo google-aggregator-unit-things-to-do-eea
-todo uk-news-publishers-google-visibility-2026
-todo google-ads-language-targeting-removed-search
-todo linkedin-profile-relevance-feed-llm
-todo google-holiday-100-2026-trends-marketers
-todo businesses-in-chatgpt-business-hub-agents
-todo gemini-4-carbon-ai-mode-marketers
-todo google-ads-pay-per-lead-goals-terms
-todo google-ai-mode-ads-multiturn-expansion
+done 2026-12-15 perplexity-teammates-ai-agents-for-work
+done 2026-12-15 search-console-device-filter-multi-select
+done 2026-12-15 google-merchant-center-outage-november-6
+done 2026-12-15 verify-googlebot-reverse-dns-google-cloud
+done 2026-12-15 amazon-ads-ftc-lawsuit-auction-surcharges
+done 2026-12-15 gemini-business-profile-workspace-accounts
+done 2026-12-15 301-vs-302-redirects-google-ranking-signals
+done 2026-12-15 tripadvisor-seo-headwinds-2027
+done 2026-12-15 google-ads-creative-drop-2-holiday-ai-tools
+done 2026-12-15 ziff-davis-google-referrals-down-37-percent
+done 2026-12-15 ai-assistant-usage-76-billion-sessions
+done 2026-12-15 google-aggregator-unit-things-to-do-eea
+done 2026-12-15 uk-news-publishers-google-visibility-2026
+done 2026-12-15 google-ads-language-targeting-removed-search
+done 2026-12-15 linkedin-profile-relevance-feed-llm
+done 2026-12-15 google-holiday-100-2026-trends-marketers
+done 2026-12-15 businesses-in-chatgpt-business-hub-agents
+done 2026-12-15 gemini-4-carbon-ai-mode-marketers
+done 2026-12-15 google-ads-pay-per-lead-goals-terms
+done 2026-12-15 google-ai-mode-ads-multiturn-expansion
 todo meta-commercial-terms-paused-crawling
 todo claude-fable-5-2-marketers
 todo chatgpt-visual-ads-image-generation

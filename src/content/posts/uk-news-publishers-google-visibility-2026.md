@@ -2,6 +2,7 @@
 title: "UK News Publishers Google Visibility Fell in 2026: Sistrix Data"
 slug: "uk-news-publishers-google-visibility-2026"
 date: "2026-11-10T17:55:00+05:30"
+updated: "2026-12-15T12:48:00+05:30"
 author: "santajigade"
 categories: ["seo", "technical-seo"]
 primaryCategory: "technical-seo"
@@ -19,17 +20,23 @@ imageAlt: "UK news publishers Google visibility down in 2026 Sistrix data"
 format: "md"
 ---
 
-UK news publishers Google visibility dropped for most of the country's biggest news brands over the past year. According to [Press Gazette's analysis of Sistrix data](https://pressgazette.co.uk/media-audience-and-business-data/most-major-uk-news-publishers-saw-google-search-visibility-fall-in-2026/), published on November 10, 2026, more than two thirds of the largest UK news websites saw their organic visibility fall between October 2025 and October 2026.
+UK news publishers Google visibility fell for most of the country's biggest news brands over the past year. [Press Gazette's analysis of Sistrix data](https://pressgazette.co.uk/media-audience-and-business-data/most-major-uk-news-publishers-saw-google-search-visibility-fall-in-2026/), published on November 10, 2026, found that more than two thirds of the largest UK news websites lost organic visibility between October 2025 and October 2026.
 
-The losers include household names such as BBC News and the Daily Mail. A few sites went the other way, most notably Substack, which roughly doubled its score. The shift matters well beyond news, because it shows how a domain change and a broader push for variety in results can reshape who wins in Google.
-
-Below we break down the numbers, explain what the Sistrix score actually measures, and give a practical checklist any site owner can use to spot the same patterns early.
+BBC News and the Daily Mail are among the losers. Substack went the other way and roughly doubled its score. The numbers matter beyond news, because they show two different forces at work: a domain change at one publisher, and a broader shift toward more varied results that hit several big brands at once.
 
 ![UK news publishers Google visibility in Sistrix: BBC News 41.8 to 20.35, NYT 58.09 to 38.23, Substack 13.48 to 27.94](/images/infographics/ig-uk-news-publishers-google-visibility-2026-1.webp)
 
-## UK news publishers Google visibility: what Sistrix shows
+## Read the Sistrix score as rankings, not traffic
 
-Press Gazette compared Sistrix Visibility Index scores from October 21, 2026 with the same point a year earlier (Substack's starting point is October 20, 2025). Here are the figures the article reported.
+The Visibility Index is not a traffic number. Sistrix explains in its [Visibility Index guide](https://www.sistrix.com/blog/sistrix-visibility-index/) that it tracks a large keyword set, records the top 100 results for each keyword, and weights each ranking by expected click rate for the position and by search volume. The sum becomes the score.
+
+Press Gazette adds that the index counts only organic results. It leaves out Top Stories boxes, AI Overviews and the Discover feed, which are major traffic sources for news brands. A falling score therefore means fewer and lower organic rankings across the tracked keywords, not necessarily the same percentage loss in visits.
+
+That shapes how to use the data below. Treat any third party visibility score as a trend line, and confirm it against your own [Search Console Performance report](/search-console-performance-report/) before you change strategy.
+
+## UK news publishers Google visibility, brand by brand
+
+Press Gazette compared Sistrix scores from October 21, 2026 with the same point a year earlier (Substack's starting point is October 20, 2025).
 
 | Site | A year earlier | October 2026 |
 |---|---|---|
@@ -41,49 +48,40 @@ Press Gazette compared Sistrix Visibility Index scores from October 21, 2026 wit
 | Money Saving Expert | 81.82 | 94.14 |
 | The Times | 12.58 | 17.78 |
 
-BBC News lost more than half its score. The Guardian dropped too, but it still has by far the highest score in the table. Money Saving Expert and The Times are among the brands that grew.
+### The general news brands that fell
 
-## What the Sistrix Visibility Index measures
+BBC News lost more than half its score. The New York Times dropped by about a third. The Guardian fell too, but it still has by far the highest score in the table, so its loss is small relative to its size.
 
-The Visibility Index is not a traffic number. Sistrix explains in its [Visibility Index guide](https://www.sistrix.com/blog/sistrix-visibility-index/) that it tracks a large keyword set, records the top 100 results for each keyword, and weights each ranking by expected click rate for the position and by search volume. The sum becomes the score.
+### The specialists and platforms that grew
 
-Press Gazette adds that the index only counts organic results. It excludes Top Stories boxes, AI Overviews and the Discover feed, which are major traffic sources for news brands. So a falling score means fewer and lower organic rankings across the tracked keywords, not necessarily the same percentage loss in visits.
+Money Saving Expert and The Times both grew, and Substack more than doubled. Money Saving Expert is a clear specialist brand, and Substack is a platform of individual writers, which matters for the explanation Barry Adams gives further down.
 
-Our view: treat any third party visibility score as a trend line. Confirm it against your own [Search Console Performance report](/search-console-performance-report/) before you change strategy.
-
-## Why the Daily Mail drop is a domain migration story
+## The Daily Mail drop is mostly a domain move
 
 The Daily Mail figure compares two different domains: dailymail.co.uk a year ago and dailymail.com now. SEO consultant Barry Adams of Polemic Digital told Press Gazette that "A domain name change is the most disruptive migration for any news publisher."
 
-Google's own [site move guide](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes) is clear that some disruption is expected. It says to "Expect temporary fluctuation in site ranking during the move," recommends server side permanent redirects, and says to keep redirects "generally at least 1 year." It also asks site owners to submit Change of Address requests for all verified variants of the old domain.
+### What Google's site move guide expects
 
-If you are planning any domain change, our guide on [301 vs 302 redirects](/301-vs-302-redirects-google-ranking-signals/) explains which redirect type to use and why.
+Google's [site move guide](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes) is clear that some disruption is normal. It says to "Expect temporary fluctuation in site ranking during the move," recommends server side permanent redirects, and says to keep redirects "generally at least 1 year." It also asks site owners to submit Change of Address requests for all verified variants of the old domain.
 
-## Big brands down, smaller sites up
+So the Daily Mail number says more about the cost of a migration than about the brand's standing. If you are planning any domain change, our guide on [301 vs 302 redirects](/301-vs-302-redirects-google-ranking-signals/) explains which redirect type to use and why.
+
+## Why smaller voices are taking ground
 
 For the drops at large news brands, Adams told Press Gazette they are "likely due to Google's focus on greater diversity in its results." He added: "Since search is now a zero-sum game, small sites winning means big sites lose."
 
-On Substack's rise, Adams said: "A key advantage Substack has is that it's a self-curated platform where unique, quality content from authentic creators gains more traction." Those are his views, not a Google statement. Still, the table supports the general idea: brands with a clear specialist focus, such as Money Saving Expert, grew while larger general news brands slipped.
+On Substack, Adams said: "A key advantage Substack has is that it's a self-curated platform where unique, quality content from authentic creators gains more traction." Those are his views, not a Google statement, but the table fits them: specialist brands such as Money Saving Expert grew while larger general news brands slipped.
 
-This fits with what other publishers are saying. Ziff Davis recently told investors its Google referrals fell about 37% in Q3, which we covered in [Ziff Davis Google referrals fell 37%](/ziff-davis-google-referrals-down-37-percent/).
+Other publishers report similar pressure. Ziff Davis told investors its Google referrals fell about 37% in Q3, which we covered in [Ziff Davis Google referrals fell 37%](/ziff-davis-google-referrals-down-37-percent/). The shared lesson is that scale alone no longer protects rankings; distinctive, expert content does more of the work.
 
-## How to check if your site is losing visibility the same way
+## Which lesson applies to your site
 
-You do not need to be a national newspaper to use these lessons. This is Brandella's recommended checklist, not official Google guidance.
+You do not need to run a national newspaper to see the same patterns. Start in Search Console: compare the last 3 months of clicks and impressions with the same 3 months a year ago, since slow declines hide in short date ranges. Then match what you find to a row below. This is Brandella's guidance, not official Google advice.
 
-![Six step checklist to check whether your site is losing Google visibility, from Search Console trends to redirect audits](/images/infographics/ig-uk-news-publishers-google-visibility-2026-2.webp)
-
-1. **Compare 12 months, not 4 weeks.** In Search Console, compare clicks and impressions for the last 3 months against the same 3 months a year ago. Slow declines hide in short date ranges.
-2. **Split by page type.** Filter by folders such as /news/, /guides/ or /product/. A drop that sits in one section usually has a specific cause.
-3. **Check which queries you lost.** Sort queries by click change. If you lost broad, generic queries but kept branded ones, you may be competing against more varied results, not suffering a technical fault.
-4. **Audit redirects after any migration.** Crawl your old URLs and confirm every one returns a single 301 to the right new page, with no chains or loops.
-5. **Look at who replaced you.** Search your top lost queries and note which sites now rank. If smaller specialist sites took your spot, study what first hand detail they offer that your page does not.
-6. **Strengthen experience signals.** Add author bylines with real credentials, original data and first hand testing, as explained in our guide to [EEAT](/eeat-experience-expertise-authority-trust/).
-
-## What site owners should take from this
-
-The headline is not that news SEO is broken. It is that scale alone no longer guarantees rankings. Brands with distinctive, expert content, such as Money Saving Expert, grew while larger general brands slipped.
-
-Two practical rules stand out. First, a domain change carries real risk, so plan it with Google's site move steps and give it time. Second, if bigger competitors are losing ground to smaller voices, that is a chance for focused sites to win with depth and genuine expertise.
-
-Keep watching your own data monthly. If your visibility falls on generic topics while niche, expert pages hold up, that is the same shift Sistrix is picking up at national scale.
+| What your data shows | Likely cause | What to do first |
+|---|---|---|
+| Drop began right after a domain or URL change | Migration loss | Crawl old URLs and confirm each returns a single 301 to the right new page, with no chains or loops. Keep redirects at least a year |
+| Drop sits in one folder, such as /news/ or /guides/ | A section specific issue | Filter the Performance report by that folder and compare its queries and pages with the rest of the site |
+| Lost broad, generic queries but kept branded ones | More varied results, as at the big UK brands | Search your top lost queries and note who now ranks. If smaller specialist sites replaced you, study what first hand detail they offer |
+| Generic pages fell while niche, expert pages held up | The same shift Sistrix shows at national scale | Put effort into depth on your core topics, with real author bylines, original data and first hand testing, as in our guide to [EEAT](/eeat-experience-expertise-authority-trust/) |
+| Third party score fell but your clicks did not | The tool's keyword set differs from your real traffic | Keep watching monthly, and do not change strategy on the score alone |

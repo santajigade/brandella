@@ -2,6 +2,7 @@
 title: "Perplexity Teammates: Always On AI Agents for Work Explained"
 slug: "perplexity-teammates-ai-agents-for-work"
 date: "2026-11-08T09:50:00+05:30"
+updated: "2026-12-15T12:47:00+05:30"
 author: "santajigade"
 categories: ["artificial-intelligence"]
 primaryCategory: "artificial-intelligence"
@@ -19,21 +20,27 @@ imageAlt: "Perplexity Teammates AI agents for ongoing work"
 format: "md"
 ---
 
-Perplexity Teammates are a new kind of AI agent built to take ownership of ongoing work instead of answering one prompt at a time. Perplexity announced them in a [blog post dated November 4, 2026](https://www.perplexity.ai/hub/blog/teammates-are-agents-for-complex-ongoing-work), describing personal agents that plan and coordinate projects, adjust when priorities change and bring finished work back for review.
+Perplexity Teammates are AI agents built to own ongoing work instead of answering one prompt at a time. Perplexity announced them in a [blog post dated November 4, 2026](https://www.perplexity.ai/hub/blog/teammates-are-agents-for-complex-ongoing-work), describing personal agents that plan and coordinate projects, adjust when priorities change and bring finished work back for review.
 
-Access is limited to Perplexity Max subscribers for now, on the web first, with iOS listed as coming soon. [Engadget reported](https://www.engadget.com/2308870/perplexity-teammates-ai-agents-for-ongoing-work/) that Max costs $200 a month or $2,000 a year.
+The first use case Perplexity lists is aimed at marketers: a Teammate that manages social posts, email, ads and SEO, watches performance and competitor promotions, and drafts fixes when results slip. That is a direct pitch at the day to day work of small marketing teams, so here are the questions those teams are likely to ask.
 
-For marketers, the interesting part is the first use case Perplexity lists: a marketing Teammate that manages social posts, email, ads and SEO, watches performance and competitor promotions, and drafts fixes when results slip. That is a direct pitch at the day to day work of small marketing teams.
+## What are Perplexity Teammates, and how are they different from Computer?
 
-## What Perplexity Teammates actually are
+Teammates build on Perplexity Computer, which Perplexity introduced in February 2026 as a general purpose digital worker that uses the same software tools a person would. The difference is time. A Computer session handles a task; a Teammate keeps owning a stream of work across many runs. [Dataconomy](https://dataconomy.com/2026/11/06/perplexity-launches-always-on-ai-agents-for-work/) notes that Teammates can run different jobs at the same time in a shared workspace.
 
-Teammates build on Perplexity Computer, which Perplexity introduced in February 2026 as a general purpose digital worker that uses the same software tools a person would. [Dataconomy](https://dataconomy.com/2026/11/06/perplexity-launches-always-on-ai-agents-for-work/) notes that Teammates can run different jobs at the same time in a shared workspace. The difference from a regular Computer session is time. A Computer session handles a task; a Teammate is meant to keep owning a stream of work across many runs.
+Perplexity says a Teammate can coordinate Computer sessions and even other Teammates. In its words, "Teammates represent a new way of working with AI." If the idea is new to you, our plain English guide to [what an AI agent is](/what-is-an-ai-agent/) covers the basics.
 
-Perplexity says a Teammate can coordinate Computer sessions and even other Teammates. In its words, "Teammates represent a new way of working with AI." If you are new to the idea, our plain English guide to [what an AI agent is](/what-is-an-ai-agent/) covers the basics.
+Marketing is only the first of four example roles. In the marketing version, the Teammate also monitors competitor promotions and suggests price responses. The other three are sales (spotting opportunities in inquiries and stalled conversations, preparing outreach and following up), customer support (summarizing daily complaints and drafting replies) and operations (tracking deadlines, vendors and paperwork, and chasing missing items 72 hours before a deadline).
 
-## Key features of Perplexity Teammates
+## Who can use them, and what does it cost?
 
-Here is what Perplexity's announcement says each Teammate gets.
+Only Perplexity Max subscribers. At launch, access was on the web first, with iOS listed as coming soon. [Engadget reported](https://www.engadget.com/2308870/perplexity-teammates-ai-agents-for-ongoing-work/) that Max costs $200 a month or $2,000 a year.
+
+Perplexity does not state regional availability or any usage limits, and it said access and features would expand "in the coming weeks." Setup on the web takes a few steps: select Teammates, give it a name, connect tools, describe the work and when it should act, then assign it to a Project with a first task.
+
+## What does a Teammate work with, and where do you keep control?
+
+This is what Perplexity's announcement says each Teammate gets.
 
 | Feature | What Perplexity says it does |
 |---|---|
@@ -46,38 +53,20 @@ Here is what Perplexity's announcement says each Teammate gets.
 | Collaboration | Can be added to Slack channels, take tasks from colleagues and hand work to other Teammates |
 | Security | Inherits Computer's tool and Project permissions; saved credentials are encrypted |
 
-You can also review completed work, take over the agent's desktop or redirect it in the middle of a task. That human handover point matters, because it is how you keep control of anything that touches customers or budgets.
+You can also review completed work, take over the agent's desktop or redirect it in the middle of a task. That handover point is how you keep control of anything that touches customers or budgets.
 
-## Use cases Perplexity highlights
+Accuracy is the other open question. Any agent that drafts ad changes or customer replies can make mistakes, and Perplexity's design leans on approval requests for that reason. Plan for review time rather than assuming the work arrives ready to publish.
 
-Perplexity lists four example roles. Marketing is the first: managing social posts, email, ads and SEO, monitoring results and competitor promotions, drafting fixes and suggesting price responses.
+## Should your marketing team try Perplexity Teammates?
 
-The other three are sales (spotting opportunities in inquiries and stalled conversations, preparing outreach and following up), customer support (summarizing daily complaints and drafting replies) and operations (tracking deadlines, vendors and paperwork, and chasing missing items 72 hours before a deadline).
+Only on a small scale for now. What follows is Brandella's suggestion for doing it safely, not official Perplexity guidance.
 
-Setup, according to Perplexity, takes a few steps on the web: select Teammates, give it a name, connect tools, describe the work and when it should act, then assign it to a Project with a first task.
+Start with one narrow, repeatable job that spends no money: a weekly competitor promotion summary, a daily digest of customer complaints or a weekly report on top landing pages. Write the brief as you would for a new hire, with the goal, the sources to check, the format you want and when to act. Vague briefs produce vague work.
 
-## What is still unclear
+Connect only the tools that job needs, and for GitHub pick specific repositories rather than all of them. Keep approvals on for social posts, emails, ad edits and price changes. Give feedback on the first few outputs so the Teammate learns your rules, then check that later work actually reflects it.
 
-The announcement leaves some gaps. Perplexity does not state regional availability or any usage limits for Teammates, and it says access and features will expand "in the coming weeks." Treat early results as a preview of a product that is still changing.
+Judge the test on time saved. Track how long you spend reviewing and fixing its output; if that takes as long as doing the job yourself, the use case is not ready. If you already run other automations, compare it with our list of [AI automation workflows](/ai-automation-workflows-every-business/) and decide whether a Teammate replaces one or just adds another tool to manage.
 
-There is also the question of accuracy. Any agent that drafts ad changes or customer replies can make mistakes, and Perplexity's design leans on approval requests for that reason. Plan for review time rather than assuming the work arrives ready to publish.
+Even if you never buy it, Teammates matter for your website. Agents that browse on a user's behalf are becoming a real audience, and Microsoft recently launched reporting for that traffic, covered in our piece on [Microsoft Clarity agentic analytics](/microsoft-clarity-agentic-analytics/). Teammates come at it from the other side: businesses using agents to research markets, check competitors and gather information. If agents are reading your pages, clear structure and accurate facts matter more. Our guides on [how Perplexity finds and ranks sources](/how-perplexity-ai-finds-ranks-sources/) and [how AI agents are changing digital marketing](/ai-agents-transforming-digital-marketing/) explain what helps.
 
-## What marketers should do now
-
-These steps are Brandella's suggestions for testing Perplexity Teammates safely, not official Perplexity guidance.
-
-1. **Pick one narrow, repeatable job.** Good first tests are a weekly competitor promotion summary, a daily digest of customer complaints or a weekly report on top landing pages. Avoid anything that spends money on day one.
-2. **Write the brief like you would for a new hire.** State the goal, the sources it should check, the format you want and when it should act. Vague briefs produce vague work.
-3. **Limit connector access.** Connect only the tools the job needs. For GitHub, choose specific repositories rather than all of them.
-4. **Keep approvals on for anything public.** Social posts, emails, ad edits and price changes should all go through an approval request before they go live.
-5. **Use memory deliberately.** Give feedback on the first few outputs so the Teammate learns your rules, then check that later work actually reflects that feedback.
-6. **Measure time saved, not just output.** Track how long you spend reviewing and fixing its work. If review takes as long as doing the job yourself, the use case is not ready.
-7. **Compare against what you already run.** If you use other automations, see our list of [AI automation workflows](/ai-automation-workflows-every-business/) and decide whether a Teammate replaces one or just adds another tool to manage.
-
-## Why Perplexity Teammates matter for search and AI visibility
-
-Agents that browse on a user's behalf are becoming a real audience for websites. Microsoft recently launched reporting for exactly this kind of traffic, which we covered in our piece on [Microsoft Clarity agentic analytics](/microsoft-clarity-agentic-analytics/).
-
-Perplexity Teammates add to that trend from the other side: businesses using agents to research markets, check competitors and gather information. If agents are reading your pages, clear structure and accurate facts matter more. Our guides on [how Perplexity finds and ranks sources](/how-perplexity-ai-finds-ranks-sources/) and on [how AI agents are changing digital marketing](/ai-agents-transforming-digital-marketing/) explain what helps.
-
-For now, Perplexity Teammates are a paid, early product worth testing on low risk tasks. Start small, keep a human approving anything public, and judge it on hours saved.
+For now this is a paid, early product that reached the Mac within its first two weeks, and Perplexity has said access and features will keep expanding. Treat what you see today as a preview, and revisit the decision once the feature list settles.

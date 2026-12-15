@@ -2,6 +2,7 @@
 title: "LinkedIn Profile Relevance: How the Feed Now Matches Your Posts"
 slug: "linkedin-profile-relevance-feed-llm"
 date: "2026-11-10T18:05:00+05:30"
+updated: "2026-12-15T12:48:00+05:30"
 author: "santajigade"
 categories: ["social"]
 primaryCategory: "social"
@@ -19,34 +20,19 @@ imageAlt: "LinkedIn Profile Relevance feed model matching posts to members"
 format: "md"
 ---
 
-LinkedIn Profile Relevance is a new part of the LinkedIn feed that decides which posts from people outside your network you get to see. LinkedIn's engineering team described the system in a post titled [Profile Relevance: Boosting Feed Relevance with LLMs at LinkedIn](https://www.linkedin.com/blog/engineering/feed/profile-relevance-boosting-feed-relevance-with-llms-at-linkedin), which [Social Media Today covered on November 9, 2026](https://www.socialmediatoday.com/news/linkedin-explains-its-improved-content-recommendation-system/874206/).
+LinkedIn Profile Relevance is the part of the LinkedIn feed that decides which posts from people outside your network you see. LinkedIn's engineering team described it in [Profile Relevance: Boosting Feed Relevance with LLMs at LinkedIn](https://www.linkedin.com/blog/engineering/feed/profile-relevance-boosting-feed-relevance-with-llms-at-linkedin), which [Social Media Today covered on November 9, 2026](https://www.socialmediatoday.com/news/linkedin-explains-its-improved-content-recommendation-system/874206/).
 
-In short, LinkedIn uses large language models to read a member's profile and a post, then scores how well the two fit. For creators, brands and B2B marketers, that changes what helps a post travel beyond its first circle of connections.
-
-This post explains how the model works, the results LinkedIn reported, and what you can change in your profile and content today.
+The idea is simple: large language models read a member's profile and a post, then score how well the two fit. For creators, brands and B2B marketers, that changes what helps a post travel beyond its first circle of connections.
 
 ![LinkedIn Profile Relevance online results: Feed Updates Viewed up 0.54%, viral rate up 0.94%, hide rate down 18.8%, cold start viral engagement up 17.7%](/images/infographics/ig-linkedin-profile-relevance-feed-llm-1.webp)
 
-## How LinkedIn Profile Relevance works
+## What is LinkedIn Profile Relevance?
 
-According to a [daily.dev summary of the engineering post](https://daily.dev/posts/profile-relevance-boosting-feed-relevance-with-llms-at-linkedin-b6ds0bn0d), Profile Relevance is a retrieval system that uses LLM generated embeddings to match members with posts from outside their network. It builds an embedding from a member's public profile, including headline, skills, and work and education history, and compares it with post embeddings.
+A [daily.dev summary of the engineering post](https://daily.dev/posts/profile-relevance-boosting-feed-relevance-with-llms-at-linkedin-b6ds0bn0d) describes Profile Relevance as a retrieval system that uses LLM generated embeddings to match members with posts from outside their network. It builds an embedding from a member's public profile, including headline, skills, and work and education history, and compares it with post embeddings.
 
-Social Media Today, citing LinkedIn engineer Shiyong Lin, says the system condenses each member's profile and posting history into a summary of likely interests. It then "evaluates how well each post matches a member's professional context" across topic, location, job title, company, industry, seniority and education.
+Social Media Today, citing LinkedIn engineer Shiyong Lin, says the system condenses each member's profile and posting history into a summary of likely interests. It then "evaluates how well each post matches a member's professional context" across topic, location, job title, company, industry, seniority and education. The feed is no longer only asking whether a post is popular. It asks whether this post fits this professional.
 
-So the feed is not only asking whether a post is popular. It is asking whether this post fits this professional.
-
-## Two ways LinkedIn reads a post
-
-The daily.dev summary describes two approaches LinkedIn tested:
-
-| Approach | How it works | Trade off |
-|---|---|---|
-| Rewrite | A large generative model condenses the post and extracts topics before embedding | Cheaper, but loses some context |
-| Non Rewrite | A retrieval optimised embedding model reads the raw text | Keeps richer context |
-
-LinkedIn also found that the Rewrite approach lost geographic signal, and that appending country names recovered it. For anyone targeting a specific market, that is a useful detail: location is part of how relevance is judged.
-
-## The results LinkedIn reported
+LinkedIn tested two ways of reading a post. In the Rewrite approach, a large generative model condenses the post and extracts topics before embedding, which is cheaper but loses some context. In the Non Rewrite approach, a retrieval optimised embedding model reads the raw text and keeps richer context. LinkedIn also found that Rewrite lost geographic signal, and that appending country names brought it back, so location is part of how relevance is judged.
 
 Social Media Today reports these results from LinkedIn's online experiments:
 
@@ -55,33 +41,22 @@ Social Media Today reports these results from LinkedIn's online experiments:
 - Hide rate fell by 18.8%.
 - For cold start members with little activity, viral engagement rose 17.7% and daily active users rose 1.8%.
 
-The biggest number is the drop in hide rate. People were far less likely to hide posts they were shown, which suggests the matches felt more relevant. LinkedIn says the change should also help creators reach relevant audiences beyond their immediate networks.
-
-The chart below shows the size of each change LinkedIn reported.
-
 <figure class="src-visual"><img src="/images/charts/chart-linkedin-profile-relevance-feed-llm-1.webp" alt="Bar chart of LinkedIn Profile Relevance test results, with hide rate down 18.8% and cold start viral engagement up 17.7%"><figcaption>Chart: Brandella Journal, data from LinkedIn Engineering via <a href="https://www.socialmediatoday.com/news/linkedin-explains-its-improved-content-recommendation-system/874206/" rel="nofollow noopener" target="_blank">Social Media Today</a></figcaption></figure>
 
-## What LinkedIn Profile Relevance means for B2B marketers
+The drop in hide rate is the standout. People were far less likely to hide the posts they were shown, which suggests the matches felt more relevant. Social Media Today reads the results the same way, as a more relevant and less noisy feed. LinkedIn says the change should also help creators reach relevant audiences beyond their immediate networks.
 
-If the feed compares posts with member profiles, then clarity about who a post is for matters more than ever. A vague, general post gives the model little to match. A post that clearly speaks to, say, finance leaders in India gives it topic, role, seniority and location signals all at once.
+The cold start numbers deserve attention too. These are members with little activity history, the people a feed usually knows least about. Our reading: for them, profile data may be one of the few signals the feed has, which would fit a lift in their engagement far larger than the overall averages.
 
-Your own profile matters too. The same system reads the profiles of the people who might see your post, so posting consistently on one professional theme helps LinkedIn understand which audience you serve. This builds on LinkedIn's earlier move to [LLM based feed ranking](https://www.netinfluencer.com/linkedin-deploys-llm-based-feed-ranking-system-to-surface-content-beyond-members-networks) reported in March 2026, and on why LinkedIn is so often cited in AI answers, which we covered in [LinkedIn AI search citations](/linkedin-ai-search-citations/).
+Keep the limits in mind. According to Social Media Today, LinkedIn checked the matches by hand before building the system, but the coverage gives no test sizes or timeframes for the online experiments, and it does not say how often member summaries are updated. Treat the percentages as LinkedIn's reported results, not a benchmark for your own account.
 
-## What to do now on LinkedIn
+This builds on LinkedIn's earlier move to [LLM based feed ranking](https://www.netinfluencer.com/linkedin-deploys-llm-based-feed-ranking-system-to-surface-content-beyond-members-networks), reported in March 2026. It also helps explain why LinkedIn is cited so often in AI answers, which we covered in [LinkedIn AI search citations](/linkedin-ai-search-citations/).
 
-These steps are Brandella's recommendations based on how LinkedIn describes the system. LinkedIn has not published a posting guide for Profile Relevance.
+## Writing for a feed that reads your profile
 
-![Six steps to adapt your LinkedIn content to the Profile Relevance feed model](/images/infographics/ig-linkedin-profile-relevance-feed-llm-2.webp)
+LinkedIn has described experiment results, not a fixed rule set, and it has not published a posting guide for Profile Relevance. What follows is Brandella's advice based on how LinkedIn describes the system, so expect it to need adjusting as the system changes.
 
-1. **Name your audience in the first lines.** Say plainly who the post is for, such as "for SaaS marketers" or "for HR heads in Bengaluru", so the topic and role are easy to read.
-2. **Stick to one professional theme.** Post repeatedly on a clear area of expertise instead of jumping between topics. Our [LinkedIn marketing strategy guide](/linkedin-marketing-strategy/) covers how to choose content pillars.
-3. **Mention location when it matters.** LinkedIn found geography was part of relevance, so name the city or country when your offer is local.
-4. **Update headlines and skills.** Make sure your profile, and your team's profiles, describe the work you do in plain terms. The model reads headline, skills and work history.
-5. **Optimise the company page too.** Apply the same clarity to your page description and posts, using our tips on [growing a LinkedIn company page](/grow-your-linkedin-company-page/).
-6. **Track reach beyond your network.** Compare impressions from followers and non followers each month, along with the metrics in our list of [social media KPIs](/social-media-kpis-every-marketer-should-track/).
+If the feed compares posts with member profiles, then being clear about who a post is for matters more than ever. A vague, general post gives the model little to match. Say who the post is for in the first lines, such as "for SaaS marketers" or "for HR heads in Bengaluru". A post that clearly speaks to, say, finance leaders in India gives the model topic, role, seniority and location signals at once. Name the city or country whenever your offer is local, since LinkedIn found geography was part of relevance.
 
-## Worth watching
+Your own profile matters as much as the post. The model reads headline, skills and work history, so make sure your profile, and your team's, describe the work you do in plain terms. Posting repeatedly on one area of expertise, rather than jumping between topics, helps LinkedIn understand which audience you serve. Our [LinkedIn marketing strategy guide](/linkedin-marketing-strategy/) covers how to choose content pillars, and the same clarity applies to your company page description and posts, as in our tips on [growing a LinkedIn company page](/grow-your-linkedin-company-page/).
 
-LinkedIn has described the results of experiments, not a fixed rule set, so expect the system to keep changing. The direction is clear though: relevance to a professional's context is now a core part of how posts get distributed.
-
-For brands, that rewards focus. Pick the audience you want to reach, write in a way that makes that audience obvious, and keep your profiles aligned with the topics you post about.
+Finally, check whether it works. Each month, compare impressions from followers with impressions from non followers, alongside the metrics in our list of [social media KPIs](/social-media-kpis-every-marketer-should-track/). Growth in non follower reach is the clearest sign that your posts are being matched to the professionals you want to reach.
