@@ -1,7 +1,7 @@
 ---
 title: "AI Max Updates: New Filters and a Final URL Suffix Banner"
 slug: "ai-max-updates-filters-final-url-suffix"
-date: "2026-12-16T18:40:00+05:30"
+date: "2026-12-16T17:40:00+05:30"
 author: "santajigade"
 categories: ["paid-media", "google-ads"]
 primaryCategory: "google-ads"

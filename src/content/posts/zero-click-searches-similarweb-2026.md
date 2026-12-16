@@ -1,7 +1,7 @@
 ---
 title: "Zero-Click Searches Reach About 65% in the US: Similarweb"
 slug: "zero-click-searches-similarweb-2026"
-date: "2026-12-16T18:50:00+05:30"
+date: "2026-12-16T17:42:00+05:30"
 author: "santajigade"
 categories: ["seo"]
 primaryCategory: "seo"
