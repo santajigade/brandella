@@ -22,7 +22,7 @@ Google Search profiles look like they are opening up well beyond North America a
 
 The reports come from individual users. Clara Soteras said she claimed one in Spain, and Gagan Ghotra said profiles showed up on Australian, Singapore and Dubai Gmail accounts. If you publish content or run a brand with a real social following, it is worth checking whether you can claim yours.
 
-Google says claiming one can create or update a knowledge panel, and that people who follow you are more likely to see your content in Discover.
+Google says claiming one can create or update a knowledge panel, and that people who follow you are more likely to see your content in Discover. Profile owners can now also check clicks and impressions with [Search profile insights](/search-profile-insights-google/).
 
 ![Google Search profiles at launch compared with the November 2026 reports](/images/infographics/ig-google-search-profiles-global-rollout-1.webp)
 

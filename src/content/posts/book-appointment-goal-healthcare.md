@@ -21,7 +21,7 @@ format: "md"
 
 Google Ads does not allow healthcare campaigns to use the Book Appointment goal. The rule sits at the bottom of Google's help page [About the Book Appointment conversion goal](https://support.google.com/google-ads/answer/17199940?hl=en): "Google Ads doesn't allow appointment booking links or goals for healthcare campaigns. While healthcare advertisers might find the appointment booking goal option in their account, they shouldn't select or use it."
 
-[PPC Land reported the restriction](https://ppc.land/google-ads-bans-healthcare-campaigns-from-its-appointment-booking-goal/) on November 29, 2026. Google's page carries no date, so we can't say when the wording was added or whether accounts are being checked against it. When we read the page again on December 13, the wording was the same, still with no date and no definition of a healthcare campaign.
+[PPC Land reported the restriction](https://ppc.land/google-ads-bans-healthcare-campaigns-from-its-appointment-booking-goal/) on November 29, 2026. Google's page carries no date, so we can't say when the wording was added or whether accounts are being checked against it. When we read the page again on December 13, the wording was the same, still with no date and no definition of a healthcare campaign. Google is also clarifying its wider [Google Ads healthcare policy in January 2027](/google-ads-healthcare-policy-january-2027/).
 
 ![Book Appointment goal at a glance: 3 ways to track bookings, Book, Schedule and Reserve buttons, 60 second call example, not allowed for healthcare campaigns](/images/infographics/ig-book-appointment-goal-healthcare-1.webp)
 

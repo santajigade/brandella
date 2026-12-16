@@ -60,7 +60,7 @@ When Muse arrived in the UK, [ITV reported](https://www.itv.com/news/2026-11-24/
 
 The CMA says it is minded to act "as a matter of urgency." If it imposes interim measures, Meta would have to offer the same terms and conditions that were previously in place and let other AI agents operate on WhatsApp while the investigation continues.
 
-That has not happened yet. The Competition Act lets the CMA impose interim measures when temporary action is needed to prevent significant damage or to protect the public interest, but it must first seek Meta's representations. The CMA says it will consider those and look at evidence from affected third parties before deciding. The case page lists only one date so far, the opening on December 9, and the CMA has not published a timetable for the decision.
+That has not happened yet. The Competition Act lets the CMA impose interim measures when temporary action is needed to prevent significant damage or to protect the public interest, but it must first seek Meta's representations. The CMA says it will consider those and look at evidence from affected third parties before deciding. The case page lists only one date so far, the opening on December 9, and the CMA has not published a timetable for the decision. It went on to impose [CMA interim measures on Meta](/cma-interim-measures-meta-whatsapp/) on December 14.
 
 The European precedent suggests what the remedy could look like. PPC Land reports that the Commission's June order required Meta to restore access on the terms that applied before October 15, 2025.
 
