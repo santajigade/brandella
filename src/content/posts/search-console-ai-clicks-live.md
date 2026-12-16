@@ -38,7 +38,7 @@ The generative AI performance reports for Search results (which include AI Overv
 | Social and video properties | No generative AI report | Generative AI reports for verified Instagram, TikTok, X and YouTube properties |
 | Several properties for one brand | Checked one by one | Property groups with a combined overview, rolling out gradually |
 
-Google also shared two figures. "Nearly a third of the clicks from Search AI features take people to a site they haven't visited from Search in the past year." And "among sites that get daily impressions in our Search AI features, 50% see a higher click-through rate from those features than from Search overall." These are Google's figures across sites, not a benchmark for yours.
+Google also shared two figures. "Nearly a third of the clicks from Search AI features take people to a site they haven't visited from Search in the past year." And "among sites that get daily impressions in our Search AI features, 50% see a higher click-through rate from those features than from Search overall." These are Google's figures across sites, not a benchmark for yours. For the wider picture, Similarweb's later report on [zero-click searches](/zero-click-searches-similarweb-2026/) found that about 65% of US searches end without a click to any website.
 
 ## AI query groups and impression share
 

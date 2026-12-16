@@ -74,7 +74,7 @@ This shows how Google's own headlines and descriptions do on queries you already
 
 ### Any bucket with final URL expansion
 
-These show what happens when Google picks the landing page. A low conversion rate here usually means clicks are going to blog posts, support pages or category pages that don't convert. URL inclusions sit at ad group level and URL exclusions at campaign level, so you can steer the feature instead of turning it off.
+These show what happens when Google picks the landing page. A low conversion rate here usually means clicks are going to blog posts, support pages or category pages that don't convert. URL inclusions sit at ad group level and URL exclusions at campaign level, so you can steer the feature instead of turning it off. Google's [newer AI Max updates](/ai-max-updates-filters-final-url-suffix/) also make those expanded pages easier to audit from the Search terms report.
 
 To get the same split outside the interface, the ValueTrack approach in our post on the [search term matchtype parameter for AI Max](/search-term-matchtype-valuetrack-ai-max/) lets you tag AI Max clicks in your own analytics. The [Google Ads Editor 2.14 release](/google-ads-editor-2-14-ai-max-retention/) is also relevant, because it changed AI Max's default setting.
 
