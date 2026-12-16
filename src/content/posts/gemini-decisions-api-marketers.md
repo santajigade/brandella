@@ -2,6 +2,7 @@
 title: "Gemini Decisions API: Fast, Cheap AI Choices for Marketers"
 slug: "gemini-decisions-api-marketers"
 date: "2026-11-13T18:05:00+05:30"
+updated: "2026-12-16T12:43:00+05:30"
 author: "santajigade"
 categories: ["artificial-intelligence"]
 primaryCategory: "artificial-intelligence"
@@ -19,29 +20,23 @@ imageAlt: "Gemini Decisions API for marketing teams"
 format: "md"
 ---
 
-Google has launched the Gemini Decisions API, a new endpoint built for one job: making quick, structured decisions about content. It runs on a new model called Gemini Decision 1, announced on November 11, 2026 in a [Google blog post](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/) by Min Choi and Felix Yu of Google DeepMind.
+The Gemini Decisions API is easiest to judge by its numbers. Google launched it on November 11, 2026 in a [Google blog post](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/) by Min Choi and Felix Yu of Google DeepMind, running on a new model called Gemini Decision 1 that does one job: quick, structured decisions about content.
 
-Instead of writing long text, the model answers yes or no questions, picks from a list of options, or scores an input on a rubric. Each answer comes with a confidence score. That makes it a good fit for the boring but important checks that sit inside marketing workflows: tagging, routing, moderation and quality control.
-
-For marketing teams with developers or no code automation, the pricing is the headline. Google lists $0.10 per million input tokens and no charge for output tokens.
+It does not write text. It answers yes or no, picks from a list or scores against a rubric, with a confidence score on every answer. For marketing teams, that maps onto the dull checks inside every workflow: tagging, routing, moderation and quality control.
 
 ![Gemini Decisions API key numbers: price, questions per request, context and latency](/images/infographics/ig-gemini-decisions-api-marketers-1.webp)
 
-## What the Gemini Decisions API does
+## Three answer types and a confidence score
 
-Google describes it as a closed set decision endpoint in the Gemini API. One request can mix three question types:
+Google calls it a closed set decision endpoint in the Gemini API. One request can mix three question types. A yes or no question returns the probability that a condition holds, such as "does this image show a product?" A multiple choice question picks from 2 to 255 options and returns a probability for each. A score question grades the input against an ordered rubric that starts at 0 and returns a weighted score.
 
-- **Yes or no.** The model estimates the probability that a condition holds, for example "does this image show a product?"
-- **Multiple choice.** It picks from 2 to 255 options and returns probabilities for every option.
-- **Score.** It grades the input against an ordered rubric that starts at 0 and returns a weighted score.
-
-Every answer includes a confidence value from 0 to 1. Google says this lets your code send unclear cases to a fallback model or a human reviewer instead of trusting every result.
-
-Here is how Google illustrated a decision on an image, with a spill detected and a suggested next action.
+Every answer carries a confidence value from 0 to 1. Google says that lets your code send unclear cases to a fallback model or a human reviewer instead of trusting every result.
 
 <figure class="src-visual"><img src="/images/source/gemini-decisions-api-marketers-1.webp" alt="Gemini Decisions API example detecting a spill in an image and returning the next action wipe_with_cloth"><figcaption>Image: <a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/" rel="nofollow noopener" target="_blank">Google</a></figcaption></figure>
 
-## Gemini Decision 1 limits, speed and pricing
+Google's own illustration, above, shows a decision on an image: a spill detected and a suggested next action.
+
+## Gemini Decisions API pricing, limits and speed in figures
 
 These are the figures from Google's announcement:
 
@@ -55,41 +50,40 @@ These are the figures from Google's announcement:
 | Output price | $0, output tokens are not billed |
 | Free option | A no cost tier in Google AI Studio for prototyping |
 
-The shared input is billed once per request, no matter how many questions you ask about it. Google also says there are no thinking token charges and no separate fees for audio transcription or OCR. It claims the model is "nearly 5x cheaper" than Gemini 3.5 Flash-Lite across its benchmark suite.
+The pricing rule that matters most is that the shared input is billed once per request, however many questions you ask about it. Google also says there are no thinking token charges and no separate fees for audio transcription or OCR.
 
-On quality, Google says Gemini Decision 1 "leads across the suite" on its benchmarks for routing, reasoning, ranking and multimodal tasks. Those are Google's own tests. [SiliconANGLE's report](https://siliconangle.com/2026/11/11/google-enters-the-decision-model-market-with-gemini-decisions-api/) notes that Google compared it with OpenAI's Decisions API and Jev, so you should run your own tests before switching.
+Some simple arithmetic from those figures, ours rather than Google's: 1,000 product descriptions of about 1,000 tokens each come to 1 million input tokens, or $0.10. Ask 20 questions about each description in the same request and the bill stays at $0.10, because output is free and the input is counted once. Real token counts depend on your content, so check them on a sample first.
 
-The benchmark table Google published is shown below.
+## How far to trust the benchmark claims
+
+Google says the model is "nearly 5x cheaper" than Gemini 3.5 Flash-Lite across its benchmark suite, and that Gemini Decision 1 "leads across the suite" on routing, reasoning, ranking and multimodal tasks.
 
 <figure class="src-visual"><img src="/images/source/gemini-decisions-api-marketers-2.webp" alt="Google benchmark table comparing the Gemini Decisions API with other APIs"><figcaption>Image: <a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/" rel="nofollow noopener" target="_blank">Google</a></figcaption></figure>
 
-## Where marketers can use it
+These are Google's own tests. [SiliconANGLE's report](https://siliconangle.com/2026/11/11/google-enters-the-decision-model-market-with-gemini-decisions-api/) notes that Google compared it with OpenAI's Decisions API and Jev, which is a reason to run your own comparison before switching, not to skip one.
 
-Google's examples include model routing in Gemini Notebook, emoji picking in a Labs app and a safety layer for tools in Google Search. For marketing, the same idea applies to any task where the answer is a label, not a paragraph. These are Brandella's suggestions:
+## Marketing jobs where the answer is a label
 
-- **Ad creative checks.** Ask "does this image show the logo?", "is the text over 20% of the frame?" and "which brand guideline does this break?" in one call.
-- **Lead and comment triage.** Classify form messages or social comments as sales, support, spam or complaint, and send low confidence cases to a person.
-- **Content quality scoring.** Score drafts against a rubric for tone, reading level or topic match before an editor sees them.
-- **Prompt routing.** Decide whether a request needs a cheap model or a stronger one, the same pattern Google describes for Gemini Notebook.
-- **Feed and catalogue tagging.** Pick a category for each product image or description from a fixed list.
+Google's examples include model routing in Gemini Notebook, emoji picking in a Labs app and a safety layer for tools in Google Search. The same idea fits any marketing task where the output is a label rather than a paragraph. These are Brandella's suggestions.
 
-If you are new to how these systems work, our explainer on [large language models](/large-language-models-explained/) and our guide to [AI agents](/what-is-an-ai-agent/) give useful background.
+Ad creative checks can ask "does this image show the logo?", "is the text over 20% of the frame?" and "which brand guideline does this break?" in a single call. Lead and comment triage can sort form messages or social comments into sales, support, spam or complaint, with low confidence cases going to a person. Drafts can be scored against a rubric for tone, reading level or topic match before an editor sees them. Requests can be routed to a cheap model or a stronger one, the pattern Google describes for Gemini Notebook. And product images or descriptions can each get a category from a fixed list.
 
-## How to try the Gemini Decisions API now
+If these systems are new to you, our explainers on [large language models](/large-language-models-explained/) and [AI agents](/what-is-an-ai-agent/) give useful background.
+
+## Where you can use it today
+
+Google says the model is available through the Gemini API in Google AI Studio, with integrations rolling out for tools such as OpenRouter, LangChain and Vercel, and support coming soon to Gemini in Google Cloud. One of those is already live: [Vercel's changelog](https://vercel.com/changelog/gemini-decision-1-now-available-on-ai-gateway) says Gemini Decision 1 is available on its AI Gateway under the model ID `google/gemini-decision-1`, with PDF, audio and video inputs working through AI SDK 7 and text and image inputs on its other APIs.
+
+The code example in Google's post uses `v1beta`, so expect changes.
+
+## Before you plug it into a workflow
 
 ![Steps to test the Gemini Decisions API on a marketing workflow](/images/infographics/ig-gemini-decisions-api-marketers-2.webp)
 
-These steps are Brandella's recommendations:
-
-1. **Pick one narrow task.** Choose a repeat job with clear labels, such as tagging 500 support emails or checking ad images for a logo.
-2. **Start in AI Studio.** Google offers a free tier and a playground, linked from the [Decisions API documentation](https://aistudio.google.com/docs/decisions-api).
-3. **Write tight options.** Keep choices short and mutually exclusive. Vague labels give vague answers, the same rule that applies to [prompt engineering](/prompt-engineering-marketing-professionals/).
-4. **Set a confidence threshold.** Decide what score is safe to auto approve, and send the rest to a human queue.
-5. **Compare with your current setup.** Run the same sample through your existing model or manual process and compare accuracy, speed and cost.
-6. **Plan integration.** Google says the model is available in the Gemini API and AI Studio, with integrations rolling out for tools such as OpenRouter, LangChain and Vercel, and Google Cloud support coming soon.
-
-## Things to watch before you rely on it
-
-The API is in `v1beta`, according to the code example in Google's post, so expect changes. Keep a human in the loop for decisions that affect customers, ad approvals or legal claims. A confidence score helps, but it is not a guarantee.
-
-Also check what data you send. If inputs include customer messages or personal data, review your privacy rules and Google's terms before running them through any external API.
+- Pick one narrow, repeat task with clear labels, such as tagging 500 support emails or checking ad images for a logo.
+- Prototype in the free AI Studio tier, starting from the [Decisions API documentation](https://aistudio.google.com/docs/decisions-api).
+- Keep options short and mutually exclusive; vague labels give vague answers, as with any [prompt engineering](/prompt-engineering-marketing-professionals/).
+- Set a confidence threshold for auto approval and send everything below it to a human queue.
+- Run the same sample through your current model or manual process and compare accuracy, speed and cost.
+- Keep a human in the loop for decisions that affect customers, ad approvals or legal claims; a confidence score is not a guarantee.
+- If inputs include customer messages or personal data, review your privacy rules and Google's terms before sending them to any external API.

@@ -2,6 +2,7 @@
 title: "LinkedIn CTV Ads Expand to the UK: B2B Targeting on TV"
 slug: "linkedin-ctv-ads-uk-expansion"
 date: "2026-11-13T18:25:00+05:30"
+updated: "2026-12-16T12:43:00+05:30"
 author: "santajigade"
 categories: ["paid-media", "linkedin-ads"]
 primaryCategory: "linkedin-ads"
@@ -19,27 +20,39 @@ imageAlt: "LinkedIn CTV Ads expand to the UK"
 format: "md"
 ---
 
-LinkedIn CTV Ads are now available in the UK. LinkedIn announced the expansion on November 12, 2026 in a [LinkedIn press release](https://news.linkedin.com/2026/linkedin-expands-ctv-ads-to-the-uk), saying advertisers can now reach UK viewers on connected TVs using its professional audience data.
+LinkedIn CTV Ads are now available in the UK. LinkedIn announced the expansion on November 12, 2026 in a [LinkedIn press release](https://news.linkedin.com/2026/linkedin-expands-ctv-ads-to-the-uk), saying advertisers can reach UK viewers on connected TVs using its professional audience data.
 
-That makes the UK the third market after the US and Canada. According to the release, CTV Ads are "available for global customers to target buyers in the US, Canada, and UK", so a company based anywhere can now target UK professionals on the big screen.
-
-For B2B marketers, this is the main appeal. Most TV buys target households or demographics. LinkedIn lets you pick viewers by job role, industry and seniority, the same targeting you already use in Campaign Manager.
+Most TV buys target households or demographics. LinkedIn lets you pick viewers by job role, industry and seniority, the same targeting you already use in Campaign Manager, and that is the whole appeal for B2B marketers. The UK is the third market after the US and Canada, and the product has reached it in steps.
 
 ![LinkedIn CTV Ads UK launch: key numbers from LinkedIn](/images/infographics/ig-linkedin-ctv-ads-uk-expansion-1.webp)
 
-## What launched in the UK
+## How LinkedIn CTV Ads reached the UK
 
-The release names LG, Paramount+ and Titan OS as premium publishers and TV platforms for the UK. LG Ad Solutions supplies inventory on LG Channels, its free streaming service on LG Smart TVs, and Titan OS powers TV brands including Philips, Sharp and JVC, according to the announcement.
+### 2025: campaigns in the US and Canada
 
-LinkedIn explains the process in three steps: you choose an audience in Campaign Manager, LinkedIn matches it with eligible viewers streaming ad supported TV on participating publishers, and you measure results in LinkedIn alongside your other campaigns.
+LinkedIn's results claims come from this period. It says people who saw a brand's CTV Ad first cost 30% less to turn into sales leads, based on 2025 US and Canada campaign data.
 
-LinkedIn frames the launch around video. The release cites its own finding that 81% of global B2B CMOs say video helps accelerate sales cycles and drive impact across the funnel. Digiday adds that video advertising on LinkedIn is up 25% year over year, although LinkedIn did not say how much of that comes from CTV.
+### May 7, 2026: programmatic buying through Amazon DSP
 
-Milka Privodanova, VP of International Customers at LinkedIn Marketing Solutions, said: "B2B audiences don't stop being professionals when they switch on the TV."
+LinkedIn [expanded programmatic buying for CTV Ads through Amazon DSP](https://news.linkedin.com/2026/how-linkedin-is-expanding-programmatic-ctv-buying-for-b2b-market), with Microsoft Monetize supplying the streaming inventory and the same job title, industry and seniority targeting. That announcement said the option was "currently available to customers for US targeting." It is the only buying route outside Campaign Manager we could confirm, and it did not cover the UK.
 
-## How LinkedIn CTV Ads work
+### November 12, 2026: the UK goes live
 
-[PPC Land's breakdown](https://ppc.land/linkedin-takes-job-role-tv-ad-targeting-to-the-uk-its-third-market/), which reviewed LinkedIn's product documentation, lists the main setup details:
+The UK release names LG, Paramount+ and Titan OS as premium publishers and TV platforms. LG Ad Solutions supplies inventory on LG Channels, its free streaming service on LG Smart TVs, and Titan OS powers TV brands including Philips, Sharp and JVC. According to the release, CTV Ads are "available for global customers to target buyers in the US, Canada, and UK", so a company based anywhere can now reach UK professionals on the big screen.
+
+LinkedIn describes the process in three steps: you choose an audience in Campaign Manager, LinkedIn matches it with eligible viewers streaming ad supported TV on participating publishers, and you measure results in LinkedIn alongside your other campaigns.
+
+The launch leans on video. LinkedIn cites its own finding that 81% of global B2B CMOs say video helps accelerate sales cycles and drive impact across the funnel. Digiday adds that video advertising on LinkedIn is up 25% year over year, although LinkedIn did not say how much of that comes from CTV.
+
+"B2B audiences don't stop being professionals when they switch on the TV," said Milka Privodanova, VP of International Customers at LinkedIn Marketing Solutions.
+
+### Launch day: the help page lagged
+
+[PPC Land](https://ppc.land/linkedin-takes-job-role-tv-ad-targeting-to-the-uk-its-third-market/) noticed that on launch day LinkedIn's help page still listed only the US and Canada. If the UK does not show in your account, that may be why, and your LinkedIn rep is the person to ask.
+
+## Setting up a UK campaign
+
+PPC Land reviewed LinkedIn's product documentation and lists the main setup details:
 
 | Item | Detail |
 |---|---|
@@ -50,39 +63,22 @@ Milka Privodanova, VP of International Customers at LinkedIn Marketing Solutions
 | Setup | A "Connected TV Only" toggle at ad set level in Campaign Manager |
 | Markets | US, Canada and now the UK |
 
-For brand safety and measurement, PPC Land lists curated publishers, block and allow lists, custom DoubleVerify profiles on request, iSpot reach reporting and LinkedIn Brand Lift studies. Ask which of these apply to UK campaigns, because the documentation does not always say.
+For brand safety and measurement, PPC Land lists curated publishers, block and allow lists, custom DoubleVerify profiles on request, iSpot reach reporting and LinkedIn Brand Lift studies. The documentation does not always say which of these apply to UK campaigns, so ask before you plan around them.
 
-PPC Land also notes that on launch day LinkedIn's help page still listed only the US and Canada. If you do not see the UK in your account yet, that may be why.
+## What the Cisco numbers show, and what they leave out
 
-## The results LinkedIn is claiming
-
-LinkedIn shared an early adopter case. Cisco reached 52% more midmarket accounts than with In-Feed Video Ads alone, and saw 141% higher Lead Gen Form completion among people who had seen its CTV Ads. LinkedIn also says people who saw a brand's CTV Ad first cost 30% less to turn into sales leads, based on 2025 US and Canada campaign data.
-
-The chart below puts these LinkedIn figures side by side.
+LinkedIn's early adopter case is Cisco. It reached 52% more midmarket accounts than with In-Feed Video Ads alone, and saw 141% higher Lead Gen Form completion among people who had seen its CTV Ads.
 
 <figure class="src-visual"><img src="/images/charts/chart-linkedin-ctv-ads-uk-expansion-1.webp" alt="Bar chart of results LinkedIn reports for CTV Ads: 141% higher form completion, 52% more accounts reached, 30% lower lead cost"><figcaption>Chart: Brandella Journal, data from <a href="https://ppc.land/linkedin-takes-job-role-tv-ad-targeting-to-the-uk-its-third-market/" rel="nofollow noopener" target="_blank">LinkedIn via PPC Land</a></figcaption></figure>
 
 These are LinkedIn's own numbers, not independent research. [Digiday's report](https://digiday.com/marketing/linkedin-brings-its-b2b-ad-targeting-to-u-k-connected-tvs/) quotes agency leaders who want more clarity on how LinkedIn matches members to shared household TVs, and who found pricing higher than other direct CTV options in the US.
 
-## Is LinkedIn CTV right for your brand?
-
-TV is an awareness channel first. It suits B2B brands with longer sales cycles, larger deal sizes and a defined account list. If you already run [account based campaigns on LinkedIn](/linkedin-ads-targeting/), CTV gives you another way to reach the same buying committee.
-
-It is a weaker fit for small budgets or for teams that judge everything on last click leads. Because the objective is brand awareness, plan to measure impact through lift studies and follow up campaigns, not direct conversions. Our guide on [attribution models](/attribution-models-explained-digital-marketers/) explains why last click will undervalue it.
-
-## What B2B advertisers should do now
+Cisco's form lift was measured among people who had first seen its TV ad, which points to the model to copy: TV first, then a follow up in the feed. TV is an awareness channel first, and it suits B2B brands with longer sales cycles, larger deals and a defined account list. If you already run [account based campaigns on LinkedIn](/linkedin-ads-targeting/), CTV is another way to reach the same buying committee. It is a weaker fit for small budgets or teams that judge everything on last click leads, which will undervalue it, as our guide on [attribution models](/attribution-models-explained-digital-marketers/) explains.
 
 ![Steps to test LinkedIn CTV Ads in the UK](/images/infographics/ig-linkedin-ctv-ads-uk-expansion-2.webp)
 
-These steps are Brandella's recommendations:
+Our advice for a first test: start with the job roles and seniority levels from your best performing [LinkedIn campaigns](/linkedin-marketing-strategy/), not a broad industry list. Make creative for a TV watched from the sofa, with the brand early, one message and a short URL. Agree brand lift or conversion lift tests with LinkedIn before launch so you have a baseline, plan a feed follow up for the same accounts, and benchmark the CPM against other CTV options before you scale.
 
-1. **Check availability.** Open Campaign Manager and look for the Connected TV Only toggle with UK targeting. Ask your LinkedIn rep if it is missing.
-2. **Start with a tight audience.** Use the job roles and seniority levels from your best performing [LinkedIn campaigns](/linkedin-marketing-strategy/), not a broad industry list.
-3. **Make TV ready creative.** People watch on a TV screen from the sofa, so show the brand early, keep one clear message and use a short, memorable URL.
-4. **Plan a follow up.** Retarget the same accounts in the feed after the TV flight. That is how Cisco measured its Lead Gen Form lift.
-5. **Set up lift measurement.** Agree brand lift or conversion lift tests with LinkedIn before launch, so you have a baseline.
-6. **Compare costs.** Benchmark the CPM against other CTV options before you scale.
+## Outlook for 2027 budgets
 
-## What to watch next
-
-LinkedIn has not published UK pricing or minimum spend in the release. It is also not yet clear which buying routes, such as DSPs, cover UK audiences. If you are planning Q1 budgets, ask your account team for these details in writing before you commit.
+LinkedIn has not published UK pricing or minimum spend. The only programmatic route we could confirm, Amazon DSP, was announced for US targeting, so UK buyers should assume Campaign Manager is the way in until LinkedIn says otherwise. If you are setting Q1 budgets, get pricing, minimums and the UK measurement options from your account team in writing before you commit.

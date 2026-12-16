@@ -2,6 +2,7 @@
 title: "Search Term Matchtype ValueTrack: Separate AI Max Clicks Now"
 slug: "search-term-matchtype-valuetrack-ai-max"
 date: "2026-11-12T18:05:00+05:30"
+updated: "2026-12-16T12:43:00+05:30"
 author: "santajigade"
 categories: ["paid-media", "google-ads"]
 primaryCategory: "google-ads"
@@ -19,19 +20,25 @@ imageAlt: "Search term matchtype ValueTrack parameter separating AI Max clicks i
 format: "md"
 ---
 
-Google Ads has added a new search term matchtype ValueTrack parameter, written as {search_term_matchtype}, that finally lets advertisers tell AI Max broad expansion clicks apart from normal keyword clicks in their own analytics. Until now, those expansion clicks looked identical to standard keyword traffic in a tracking URL.
+Google Ads has a new search term matchtype ValueTrack parameter, {search_term_matchtype}, and it fills a real gap. Until now, in a tracking URL, an AI Max broad expansion click looked exactly like a normal keyword click.
 
-The parameter now appears in Google's help page on [setting up tracking with ValueTrack parameters](https://support.google.com/google-ads/answer/6305348?hl=en). Google describes it as "the match type of the search term that triggered your ad", returning "e" for exact, "p" for phrase, "b" for broad, or "a" for AI Max broad expansions and keywordless matches. Google has not published a dated announcement for it.
+Google's help page on [setting up tracking with ValueTrack parameters](https://support.google.com/google-ads/answer/6305348?hl=en) describes it as "the match type of the search term that triggered your ad". It returns "e" for exact, "p" for phrase, "b" for broad, or "a" for AI Max broad expansions and keywordless matches. There is no dated announcement. [Relevant Audience](https://www.relevantaudience.com/google-ads-en/google-ads-search-term-matchtype-valuetrack-ai-max/) spotted the addition on November 12, 2026, and noted that archived copies of the help page from October 28 listed only three parameters in the AI Max section, so it arrived after that date.
 
-If you run AI Max for Search campaigns and judge performance in GA4, a CRM or a BI tool rather than only inside Google Ads, this is the most useful tracking change of the month. It gives you a way to measure what AI Max adds on top of your keywords.
+If you judge AI Max in GA4, a CRM or a BI tool rather than only inside Google Ads, this gives you a way to measure what AI Max adds on top of your keywords.
 
 ![Search term matchtype ValueTrack values by traffic type](/images/infographics/ig-search-term-matchtype-valuetrack-ai-max-1.webp)
 
-## What the search term matchtype ValueTrack parameter returns
+## The blind spot in {matchtype}
 
-The key difference is between the keyword and the search term. The older {matchtype} parameter reports the match type of the keyword that triggered the ad. For an AI Max broad expansion, the keyword is still one of your own, so {matchtype} returns e, p or b just like a normal click.
+[AI Max for Search campaigns](https://support.google.com/google-ads/answer/15910366?hl=en) bundles several features: search term matching that goes beyond your keywords, keywordless targeting based on your assets and site, text customization of headlines and descriptions, and final URL expansion.
 
-The new parameter reports how the search term itself was matched. For a broad expansion it returns "a", which is the signal advertisers have been missing. [Relevant Audience](https://www.relevantaudience.com/google-ads-en/google-ads-search-term-matchtype-valuetrack-ai-max/) mapped the values in a table on November 12, 2026, and noted that archived copies of Google's help page from October 28 listed only three parameters in the AI Max section, so the new one was added after that date.
+The older {matchtype} parameter reports the match type of the keyword, not the search. For a broad expansion the keyword is still one of yours, so {matchtype} returns e, p or b, the same as a normal click. Keywordless clicks were never the problem: {matchtype} returns "a" and {targetid} starts with kwl-. Broad expansions carried your keyword ID and keyword text, so they blended into traffic you had chosen yourself.
+
+That left one simple question without an answer outside Google Ads: are the extra queries AI Max finds for my keywords as good as the ones I picked?
+
+## Search term matchtype ValueTrack values for each traffic type
+
+Relevant Audience mapped Google's help content into four traffic types. This is the data you will see in your URLs.
 
 | Traffic type | {matchtype} | {search_term_matchtype} | {targetid} | {keyword} |
 | --- | --- | --- | --- | --- |
@@ -40,43 +47,39 @@ The new parameter reports how the search term itself was matched. For a broad ex
 | AI Max keywordless expansion | a | a | kwl-3500001 or kwl- plus URL rule ID | Empty |
 | AI Max keywordless URL rule | a | a | kwl- plus URL rule criterion ID | Empty |
 
-## Why AI Max traffic was hard to isolate before
+Read the table by column. The second row is the one that matters: it is the only row where the two match type parameters disagree. So when {matchtype} is e, p or b and {search_term_matchtype} is "a", the click is an AI Max broad expansion on one of your keywords. When both show e, p or b, it is standard keyword traffic. When {matchtype} itself is "a", it is keywordless traffic, and {targetid} tells you whether it came from the default keywordless setup or a URL rule.
 
-[AI Max for Search campaigns](https://support.google.com/google-ads/answer/15910366?hl=en) combines several features: improved search term matching that goes beyond your keywords, keywordless targeting based on your assets and site, text customization of headlines and descriptions, and final URL expansion.
+Three parameters together, {matchtype}, {search_term_matchtype} and {targetid}, are enough to sort every click into one of those four rows.
 
-Keywordless clicks were already easy to spot, because {matchtype} returns "a" and {targetid} starts with kwl-. Broad expansions on your existing keywords were the blind spot. They carried your keyword ID and your keyword text, so in analytics they blended into the traffic you had chosen yourself.
-
-That made one simple question hard to answer: are the extra queries AI Max finds for my keywords as good as the ones I picked? The new parameter makes that question answerable outside Google Ads.
-
-## How to read the combinations
-
-Based on the table in Google's help content as mapped by Relevant Audience, the logic is:
-
-- **{matchtype} is e, p or b and {search_term_matchtype} is a:** AI Max broad expansion on one of your keywords.
-- **{matchtype} is e, p or b and {search_term_matchtype} is not a:** standard keyword traffic.
-- **{matchtype} is a:** AI Max keywordless traffic. Check {targetid} to see whether it came from the default keywordless setup or a URL rule.
-
-## What advertisers should do now
+## Getting the data into your reports
 
 ![Steps to start tracking AI Max clicks with ValueTrack](/images/infographics/ig-search-term-matchtype-valuetrack-ai-max-2.webp)
 
-The steps below are Brandella recommendations. Test any tracking template change on one campaign before rolling it out across the account.
+This is our recommended setup. Test any tracking template change on one campaign before rolling it out across the account.
 
-1. **Add the parameter to your tracking template.** At account or campaign level, append it as a custom URL parameter, for example `{lpurl}?utm_source=google&utm_medium=cpc&mt={matchtype}&stmt={search_term_matchtype}&tid={targetid}`. Keep your existing [UTM parameters](/utm-parameters-explained/) intact.
-2. **Use the Test button.** Google Ads lets you test a tracking template. Confirm the final URL loads and the parameters appear.
-3. **Capture it in analytics.** In GA4, register stmt and mt as event scoped custom dimensions so you can report on them. If you use Google Tag Manager, read them from the page URL with a URL variable. Our guide to [GA4 custom event tracking with GTM](/ga4-custom-event-tracking-google-tag-manager/) walks through the setup.
-4. **Pass it to your CRM.** Store the values in hidden form fields so leads carry their match type into your sales data. This is where the real answer on lead quality lives.
-5. **Build a three way report.** Compare standard keyword, AI Max broad expansion and AI Max keywordless traffic on conversion rate, cost per lead and, where you have it, revenue.
-6. **Act on the numbers.** If expansion traffic converts poorly, tighten with [negative keywords](/google-ads-negative-keywords/) and brand controls. If it performs well, you have evidence to keep AI Max on.
+Append the parameter at account or campaign level as a custom URL parameter, for example `{lpurl}?utm_source=google&utm_medium=cpc&mt={matchtype}&stmt={search_term_matchtype}&tid={targetid}`, and keep your existing [UTM parameters](/utm-parameters-explained/) intact. Use the Test button in Google Ads to confirm the final URL loads and the parameters appear.
 
-## Limits to keep in mind
+In GA4, register stmt and mt as event scoped custom dimensions so you can report on them. With Google Tag Manager, read them from the page URL with a URL variable; our guide to [GA4 custom event tracking with GTM](/ga4-custom-event-tracking-google-tag-manager/) walks through the setup. Then store the values in hidden form fields so leads carry their match type into your CRM. That is where the real answer on lead quality lives.
 
-Google has not said exactly when the parameter started returning values on live clicks, and Relevant Audience notes the same gap. Check a few days of data before drawing conclusions.
+With the data flowing, build one three way report: standard keyword, AI Max broad expansion and AI Max keywordless traffic, compared on conversion rate, cost per lead and, where you have it, revenue. A [paid media reporting dashboard](/paid-media-reporting-dashboard/) is a natural home for it.
 
-The parameter only labels the click. It does not change how AI Max matches queries, how you are billed or how Smart Bidding works. It also only helps if your landing pages keep URL parameters, so check that redirects do not strip them.
+## What the numbers will not tell you
 
-Finally, a match type label is not a search term. You still need the search terms report in Google Ads to see which actual queries the expansions captured. Use the parameter for performance comparison and the search terms report for query level decisions. Inside Google Ads, the [Search insights AI Max breakdown](/search-insights-ai-max-report/) now also splits results by feature.
+Google has not said when the parameter started returning values on live clicks, and Relevant Audience notes the same gap. Check a few days of data before you draw conclusions.
 
-## Why this matters for AI Max adoption
+The parameter only labels the click. It does not change how AI Max matches queries, how you are billed or how Smart Bidding works. It also depends on your landing pages keeping URL parameters, so redirects that strip them will leave you with blanks.
 
-Many advertisers have held back on AI Max because they could not prove what it adds. Google has now handed them a cleaner measuring stick. Over the next few weeks, the accounts that set this up early will be the ones that can show, with their own data, whether the extra reach is worth it. For a broader look at structuring reports like this, see our [paid media reporting dashboard](/paid-media-reporting-dashboard/) guide.
+A match type label is not a search term either. You still need the search terms report in Google Ads to see which actual queries the expansions captured. Inside Google Ads, the [Search insights AI Max breakdown](/search-insights-ai-max-report/) now also splits results by feature.
+
+## Decision table: acting on the three way comparison
+
+Many advertisers held back on AI Max because they could not prove what it adds. Once you have a few weeks of labelled clicks, use the table below to turn the comparison into a decision. These are Brandella recommendations, not Google guidance.
+
+| What your data shows | What to do |
+| --- | --- |
+| Fewer than a few days of labelled clicks | Wait. Google has not said when values started, so early numbers can mislead |
+| stmt or mt arrive empty on landing pages | Check redirects for stripped URL parameters before reading any results |
+| Broad expansion (mt e, p or b, stmt a) converts worse than standard keywords | Tighten with [negative keywords](/google-ads-negative-keywords/) and brand controls, then review the search terms report |
+| Broad expansion converts as well as or better than standard keywords | Keep AI Max on; you now have your own evidence for it |
+| Keywordless traffic (mt a) behaves differently from broad expansion | Split it by {targetid} to separate the default keywordless setup from URL rules |
+| You need to know which queries to block or add | Use the search terms report; the parameter labels match type, not the query |

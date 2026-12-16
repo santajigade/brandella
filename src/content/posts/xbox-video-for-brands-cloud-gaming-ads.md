@@ -2,6 +2,7 @@
 title: "Xbox Video for Brands: Cloud Gaming Ads Marketers Can Use"
 slug: "xbox-video-for-brands-cloud-gaming-ads"
 date: "2026-11-13T06:46:00+05:30"
+updated: "2026-12-16T12:43:00+05:30"
 author: "ankush-guleria"
 categories: ["digital-marketing"]
 primaryCategory: "digital-marketing"
@@ -19,40 +20,31 @@ imageAlt: "Xbox Video for Brands cloud gaming video ads"
 format: "md"
 ---
 
-Microsoft has introduced Xbox Video for Brands, a premium video ad product tied to ad-supported cloud gaming. The [official Microsoft Advertising post](https://about.ads.microsoft.com/en/blog/post/november-2026/xbox-video-for-brands-a-new-way-to-get-closer-to-play), dated November 12, 2026 and written by Meredith Barrett of Xbox Media Solutions, describes it as a new way for brands to reach players before they start a game.
-
-The deal for players is simple. Eligible players can stream cloud games without a Game Pass subscription if they watch ads first. Microsoft says a three minute pre-roll ad pod unlocks a 30 minute gameplay session.
-
-For marketers, this is a new full screen video placement in a setting where people have chosen to watch ads in exchange for something they want. Here is how it works, who it suits and what Microsoft has not shared yet.
+Xbox Video for Brands is Microsoft's new premium video ad product, and it only makes sense once you know how it got here. It sits on top of ad-supported cloud gaming, a free way to play that Xbox has been testing since the summer. The [official Microsoft Advertising post](https://about.ads.microsoft.com/en/blog/post/november-2026/xbox-video-for-brands-a-new-way-to-get-closer-to-play), dated November 12, 2026 and written by Meredith Barrett of Xbox Media Solutions, calls it a new way for brands to reach players before they start a game.
 
 ![Xbox Video for Brands key facts: three minute ad pod, 30 minute session, 16:9 non-skippable video](/images/infographics/ig-xbox-video-for-brands-cloud-gaming-ads-1.webp)
 
-## How Xbox Video for Brands works
+## From an Insider test to Xbox Video for Brands
 
-Players see full screen video before a cloud gaming session starts. Ads run before the session and while the cloud game is loading, and Microsoft says active gameplay is not interrupted.
+The story starts in July. When ad-supported cloud gaming was tested with Xbox Insiders, [Digital Trends reported](https://www.digitaltrends.com/gaming/you-can-now-play-xbox-games-for-free-if-you-dont-mind-watching-ads/) sessions of up to one hour after a short ad, limited to selected games players already own.
 
-The player side has changed since the first test. When ad-supported cloud gaming was tested with Xbox Insiders in July, [Digital Trends reported](https://www.digitaltrends.com/gaming/you-can-now-play-xbox-games-for-free-if-you-dont-mind-watching-ads/) sessions of up to one hour after a short ad, limited to selected games players already own. The new brand facing post describes the three minute pod and 30 minute session instead.
+By November the deal had changed shape. Microsoft's brand facing post says eligible players can stream cloud games without a Game Pass subscription if they watch ads first, and that a three minute pre-roll ad pod unlocks a 30 minute gameplay session.
 
-The format will feel familiar to anyone who buys connected TV or online video. Microsoft lists 16:9 video ads in multiple durations, running across supported screens, and the ads are non-skippable.
+That is the inventory brands are now being offered: full screen video, watched by people who chose to sit through ads in exchange for play time they want.
 
-| Detail | What Microsoft says |
-|---|---|
-| Placement | Before cloud gaming sessions and during cloud loading |
-| Value exchange | A three minute ad pod unlocks 30 minutes of play |
-| Creative format | 16:9 video in multiple durations |
-| Skippable? | No |
-| During gameplay | No ads, gameplay is not interrupted |
-| How to buy | Contact Xbox Media Solutions through the form on the post |
+## What a brand actually buys
 
-## Who Microsoft built it for
+The ads run before a cloud gaming session and while the game is loading. Microsoft says active gameplay is not interrupted, so there is no mid game break to plan around.
 
-The post names three groups. The first is marketers already spending on premium video and CTV, who can extend existing video creative into gaming. The second is brands already advertising with Xbox. The third is marketers who are new to gaming and want an entry point with a format they already know.
+The format will look familiar to anyone who buys connected TV or online video. Microsoft lists 16:9 video ads in multiple durations, running across supported screens, and they are non-skippable. The only buying route the post mentions is a contact form for Xbox Media Solutions.
 
-That first group is the important one. If you already have 16:9 TV or online video assets, you may not need new creative to test this. You need a plan for how the message lands with a gaming audience that is waiting to play.
+Microsoft names three groups it built this for. The first is marketers already spending on premium video and CTV, who can extend existing creative into gaming. The second is brands already advertising with Xbox. The third is marketers new to gaming who want an entry point in a format they know.
 
-## Xbox's five principles for the ads
+The first group is the one to watch. If you already run 16:9 TV or online video, you may not need new creative to test this. What you do need is a sense of how your message lands with someone who is waiting to play.
 
-Microsoft also published five principles for how ads should behave on Xbox. They are worth reading because they hint at how creative may be judged.
+## The rules Xbox wrote for its own ads
+
+Microsoft also published five principles for how ads should behave on Xbox:
 
 1. Start with the player, and make sure ads create value.
 2. Do not interrupt gameplay.
@@ -60,37 +52,30 @@ Microsoft also published five principles for how ads should behave on Xbox. They
 4. Be clear about what is advertising.
 5. Make ads fit what players expect on each platform.
 
-The third and fifth points matter most for creative teams. Low quality or out of place ads are likely to stand out more in a premium, full screen setting than in a busy feed.
+The third and fifth hint at how creative may be judged. In a premium, full screen slot, a low quality or out of place ad is likely to stand out more than it would in a busy feed.
 
-## What is still unknown
+## What the announcement leaves out
 
-The post is an introduction, not a full spec sheet. Several details that media buyers usually need are not in it.
+The post is an introduction, not a spec sheet, and several things media buyers usually need are missing:
 
 - **Markets.** No countries or regions are listed.
-- **Buying.** The post does not say whether inventory is available programmatically or through the Microsoft Advertising Platform. The only route mentioned is a contact form.
-- **Measurement.** No metrics, verification partners or reporting details are given.
-- **Pricing and results.** No prices, minimum spend or performance numbers are shared.
-- **Durations.** "Multiple durations" is stated, but the exact lengths are not.
+- **Buying.** It does not say whether inventory is available programmatically or through the Microsoft Advertising Platform.
+- **Measurement.** No metrics, verification partners or reporting details.
+- **Pricing and results.** No prices, minimum spend or performance numbers.
+- **Durations.** "Multiple durations" is stated, but not the exact lengths.
 
-Until Microsoft shares more, treat any budget plans as early tests, and watch the [Microsoft Advertising blog](https://about.ads.microsoft.com/en/blog?lang=en-us) for follow up details. Ask your Microsoft or Xbox contact for these details in writing before committing spend.
+So the interesting part, whether a chosen ad break earns more attention than one that interrupts something already in progress, is still untested from the outside. Microsoft has not published results, and each brand will have to find out for itself. The [Microsoft Advertising blog](https://about.ads.microsoft.com/en/blog?lang=en-us) is where follow up details are likely to appear.
 
-## What marketers should do now
-
-These steps are Brandella's recommendations, not official Microsoft guidance.
+## Where to start if you want to test it
 
 ![Checklist to prepare a test of Xbox Video for Brands](/images/infographics/ig-xbox-video-for-brands-cloud-gaming-ads-2.webp)
 
-1. **Check your video library.** List the 16:9 assets you already run on CTV or online video. Those are your starting point.
-2. **Edit for a captive, non-skippable view.** Put the brand and the key message early, keep it clear and make sure the ad still works without sound, in case players are not listening closely. Our list of [creative video marketing ideas](/7-creative-video-marketing-ideas/) can help with fresh angles.
-3. **Decide what success means.** Without published metrics, define your own goal first, such as brand lift, site visits or search volume for your brand. Our explainer on [marketing attribution models](/attribution-models-explained-digital-marketers/) is useful when a channel does not report conversions directly.
-4. **Ask the right questions.** Before you sign, ask for markets, exact durations, buying routes, measurement and frequency rules.
-5. **Prepare tracking on your site.** If the test should drive visits, set up clean landing pages and behaviour tracking. Tools like [Microsoft Clarity](/microsoft-clarity-agentic-analytics/) can show what visitors do after they arrive.
-6. **Keep the test small.** Start with one campaign and a fixed budget, then compare results against your usual video channels.
+Gaming has long been hard for brands to buy without gaming specific creative, and this product lowers that barrier by accepting the same 16:9 video many brands already make. What follows is Brandella's advice, not official Microsoft guidance.
 
-## Why this matters for video budgets
+Start with your video library. List the 16:9 assets you already run on CTV or online video, because those are your starting point. Then edit them for a captive, non-skippable view: put the brand and key message early, keep it clear, and make sure the ad still works without sound in case players are not listening closely. If you want fresh angles, our list of [creative video marketing ideas](/7-creative-video-marketing-ideas/) is a good place to look.
 
-Gaming has long been hard to buy for brands without gaming specific creative. Xbox Video for Brands lowers that barrier by accepting the same 16:9 video many brands already produce.
+Decide what success means before you talk to anyone, since Microsoft has not published metrics. Brand lift, site visits or search volume for your brand are all reasonable goals, and our explainer on [marketing attribution models](/attribution-models-explained-digital-marketers/) helps when a channel does not report conversions directly. If the test should drive visits, set up clean landing pages and behaviour tracking; [Microsoft Clarity](/microsoft-clarity-agentic-analytics/) can show what people do after they arrive.
 
-The value exchange model is also worth watching. Players choose to watch in return for free play time, which is different from an ad that interrupts something already in progress. Whether that leads to stronger attention is something each brand will need to test, because Microsoft has not published results yet.
+When you do contact Xbox Media Solutions, ask in writing for markets, exact durations, buying routes, measurement and frequency rules before committing spend. Then keep the first test small: one campaign, a fixed budget, and a comparison against your usual video channels.
 
-If your audience overlaps with gamers and you already run CTV, this is a reasonable channel to ask about now and test once the buying details are clear.
+If your audience overlaps with gamers and you already run CTV, it is worth asking about now and testing once those buying details are clear.

@@ -2,6 +2,7 @@
 title: "Facebook Your Algorithm: How Meta Ranks Interests People Choose"
 slug: "facebook-your-algorithm-ranking-explained"
 date: "2026-11-12T18:15:00+05:30"
+updated: "2026-12-16T12:43:00+05:30"
 author: "santajigade"
 categories: ["social"]
 primaryCategory: "social"
@@ -19,37 +20,33 @@ imageAlt: "Facebook Your Algorithm interest controls shaping Feed and Reels rank
 format: "md"
 ---
 
-Facebook Your Algorithm lets people type the topics they want more or less of, and Meta has now explained in detail how those choices flow into Feed and Reels ranking. The explanation came in an Engineering at Meta post published on November 10, 2026, about a month after the feature launched.
+Facebook Your Algorithm lets people type the topics they want more or less of, and Meta has now explained how those choices flow into Feed and Reels ranking. The explanation came in an Engineering at Meta post on November 10, 2026, about a month after the feature launched.
 
-The post, [Your Algorithm: Giving People More Ways to Personalize Facebook Recommendations](https://engineering.fb.com/2026/11/10/ml-applications/your-algorithm-giving-people-more-ways-to-personalize-facebook-recommendations/), is written by eight Meta engineers. It covers how interests are retrieved, boosted, balanced and filtered, and where large language models fit in. [Social Media Today](https://www.socialmediatoday.com/news/meta-publishes-explainer-on-your-algorithm-controls/874460/) highlighted it on November 11.
-
-For brands, publishers and creators on Facebook, this is rare insight into how a user's stated preference beats or blends with engagement signals. It also shows how fast a user can now remove your topic, or your page, from their feed.
+The post, [Your Algorithm: Giving People More Ways to Personalize Facebook Recommendations](https://engineering.fb.com/2026/11/10/ml-applications/your-algorithm-giving-people-more-ways-to-personalize-facebook-recommendations/), is written by eight Meta engineers. [Social Media Today](https://www.socialmediatoday.com/news/meta-publishes-explainer-on-your-algorithm-controls/874460/) highlighted it on November 11. For brands, publishers and creators, it is a rare look at how a stated preference blends with engagement signals, and at how fast a user can now remove your topic, or your page, from their feed. We have organised it around the questions marketers ask most.
 
 ![Facebook Your Algorithm: what happens when people add or remove interests](/images/infographics/ig-facebook-your-algorithm-ranking-explained-1.webp)
 
-## What Facebook Your Algorithm is
+## What is Facebook Your Algorithm?
 
-Meta introduced the tools on [October 13, 2026](https://about.fb.com/news/2026/10/introducing-your-algorithm-facebook/), describing them as "a dedicated space to tell us exactly what you're into." People reach it from the three dot menu on any post.
+Meta introduced the tools on [October 13, 2026](https://about.fb.com/news/2026/10/introducing-your-algorithm-facebook/), calling them "a dedicated space to tell us exactly what you're into." People open it from the three dot menu on any post.
 
-According to the engineering post, the page has three parts:
+The engineering post describes three parts. A Lately summary gives a one sentence description of what the person has been watching recently. An Interested in list comes prefilled with interests Meta inferred from past activity. A Not interested in list holds topics the person marked as uninteresting, or content they hid or X'd out.
 
-- **Lately summary:** a one sentence description of what the person has been watching recently.
-- **Interested in:** a list prefilled with interests Meta inferred from past activity.
-- **Not interested in:** topics the person marked as uninteresting, or content they have hidden or X'd out.
+People can add interests in plain language, move them between lists or remove them, and changes apply to both Feed and Reels. Meta says the page and the ranking system read from the same preference store, so what people see on the page is what ranking actually uses.
 
-People can add interests in plain language, move them between lists or remove them. Changes apply to both Feed and Reels. Meta says the page and the ranking system read from the same preference store, so what people see on the page is what ranking actually uses.
-
-## How chosen interests change ranking
+## How does an added interest reach someone's feed?
 
 Each interest a person adds drives four retrieval sources. Two find matching content directly, through search and clusters of related topics. Two extend reach through the content graph and similarity between items. Candidates that pass a relevance check against the interest then get a boost in late stage ranking.
 
-The diagram below, from the same post, shows where these preferences act in the content ranking funnel.
+This diagram from the same post shows where the preferences act in the ranking funnel.
 
 <figure class="src-visual"><img src="/images/source/facebook-your-algorithm-ranking-explained-2.webp" alt="Meta diagram of where Your Algorithm preferences act in the Facebook ranking funnel"><figcaption>Image: <a href="https://engineering.fb.com/2026/11/10/ml-applications/your-algorithm-giving-people-more-ways-to-personalize-facebook-recommendations/" rel="nofollow noopener" target="_blank">Meta</a></figcaption></figure>
 
-New interests get extra weight for a limited time so people notice the change. After that, Meta relies on how people actually engage with that content.
+## Can one new interest take over the feed?
 
-Balance is a stated goal. The system spaces out recommendations for the same interest and caps each interest's daily contribution. The post puts it this way: "A new interest should show up, not take over."
+No, and Meta designed it that way. New interests get extra weight for a limited time so people notice the change. After that, ranking goes back to how people actually engage with that content. The system also spaces out recommendations for the same interest and caps each interest's daily contribution. In the post's words: "A new interest should show up, not take over."
+
+Here is how each signal is handled, according to Meta.
 
 | Signal | What Meta says happens |
 | --- | --- |
@@ -60,31 +57,30 @@ Balance is a stated goal. The system spaces out recommendations for the same int
 | Request to see less of a creator | That creator's content is filtered out directly |
 | Request for less AI or suggestive content | Handled by separate quality demotion signals |
 
-## How Not interested in works
+## What happens when someone picks Not interested in?
 
-Removal is stricter than addition. Meta filters at several stages: an embedding comparison removes candidates too close to the listed topic, demotion rules push down near matches, and after ranking a fine tuned LLM reranker reviews the final list. On the device, cached content that matches the topic is dropped before it is shown.
+Removal is stricter than addition. Meta filters at several stages. An embedding comparison removes candidates too close to the listed topic, demotion rules push down near matches, and after ranking a fine tuned LLM reranker reviews the final list. On the device, cached content that matches the topic is dropped before it is shown.
 
-Requests about quality, such as seeing less AI generated or sexually suggestive content, are handled by dedicated demotion signals rather than topic matching. Social Media Today notes Meta's point that this can reduce AI generated content in feeds but will not eliminate it. When a person names a specific creator, that creator's content is filtered out directly.
+Requests about quality, such as seeing less AI generated or sexually suggestive content, use dedicated demotion signals rather than topic matching. Social Media Today notes Meta's point that this can reduce AI generated content in feeds but will not eliminate it. When a person names a specific creator, that creator's content is filtered out directly.
 
-## Where LLMs fit in
+## Where do large language models come in?
 
-Meta uses LLMs at four points. One turns interest signals into readable topic names and writes the Lately summary. A smaller model checks that each phrase a person adds is a coherent topic, spots duplicates and maps it to a clean name. A fine tuned model reranks results to remove recently excluded topics. Another LLM acts as a judge to grade outputs during evaluation. The post shares no figures on adoption or engagement impact.
+At four points. One LLM turns interest signals into readable topic names and writes the Lately summary. A smaller model checks that each phrase a person adds is a coherent topic, spots duplicates and maps it to a clean name. A fine tuned model reranks results to remove recently excluded topics. Another LLM acts as a judge that grades outputs during evaluation.
 
-## What brands and creators should do now
+What the post does not include is just as useful to know: it shares no figures on adoption or on engagement impact.
+
+## How should brands and creators adjust to Facebook Your Algorithm?
 
 ![What brands and creators should do now about Facebook Your Algorithm](/images/infographics/ig-facebook-your-algorithm-ranking-explained-2.webp)
 
-These steps are Brandella recommendations based on Meta's description, not official Meta advice.
+Our reading of Meta's description, not official Meta advice, comes down to a few habits.
 
-1. **Make your topic obvious.** Interests are matched by topic, so posts with a clear, consistent subject are easier to retrieve for people who chose that interest. Mixed, vague posts are harder to match.
-2. **Earn the second look.** The boost for a new interest is temporary. After that, engagement decides. Content that gets saves, shares and comments will keep its place.
-3. **Avoid being the reason someone opts out.** Repetitive or low quality posting can lead people to add your topic or your page to Not interested in, and Meta filters those requests at several stages.
-4. **Label AI content honestly.** Meta handles requests for less AI content through quality demotion. Do not rely on unlabelled AI images to carry your reach.
-5. **Watch reach by format.** Changes apply to both Feed and Reels, so compare organic reach on each and review your [social media KPIs](/social-media-kpis-every-marketer-should-track/) monthly.
-6. **Keep paid separate in your analysis.** The post is about organic recommendations. For paid reach, keep your [Meta Advantage Plus setup](/meta-advantage-plus-campaigns/) and creative testing on their own track.
+Make your topic obvious. Interests are matched by topic, so posts with a clear, consistent subject are easier to retrieve for people who chose that interest, and mixed, vague posts are harder to match.
 
-## What this means for Facebook marketing
+Earn the second look. The boost for a new interest is temporary, and engagement decides after that, so content that gets saves, shares and comments keeps its place.
 
-The direction is clear: people get more direct control, and Meta is building ranking around what they say they want, not only what they click. That rewards brands with a clear niche and loyal followers, and it punishes accounts that rely on reach from people who never asked for them.
+Do not give people a reason to opt out. Repetitive or low quality posting can lead people to add your topic or your page to Not interested in, and Meta filters those requests at several stages. In the same spirit, label AI content honestly rather than relying on unlabelled AI images to carry reach, since requests for less AI content feed quality demotion.
 
-If you are reviewing your plan for next year, our look at [Facebook marketing in 2026](/facebook-marketing-2026-whats-working/) covers the basics that still work. Add one new question to that plan: would someone who typed your topic into Your Algorithm be glad they saw your post?
+Watch reach by format. Changes apply to both Feed and Reels, so compare organic reach on each and review your [social media KPIs](/social-media-kpis-every-marketer-should-track/) monthly. The post covers organic recommendations only, so keep your [Meta Advantage Plus setup](/meta-advantage-plus-campaigns/) and paid creative testing on their own track.
+
+The direction is clear. People get more direct control, and Meta is building ranking around what they say they want, not only what they click. That favours brands with a clear niche and loyal followers. If you are planning next year, our look at [Facebook marketing in 2026](/facebook-marketing-2026-whats-working/) covers the basics that still work, with one question to add: would someone who typed your topic into Your Algorithm be glad they saw your post?

@@ -2,6 +2,7 @@
 title: "Google Ads AI Impersonation Ban: An AI Label Will Not Save Ads"
 slug: "google-ads-ai-impersonation-policy"
 date: "2026-11-13T06:42:00+05:30"
+updated: "2026-12-16T12:43:00+05:30"
 author: "santajigade"
 categories: ["paid-media", "google-ads"]
 primaryCategory: "google-ads"
@@ -21,58 +22,51 @@ format: "md"
 
 Google has added a short note to its Google Ads AI impersonation rules that every advertiser using AI creative should read. The [Unacceptable business practices policy](https://support.google.com/adspolicy/answer/15938071?hl=en) now says: "Ads that impersonate public figures using AI aren't allowed, even if they disclose that they were generated or edited using AI."
 
-[Search Engine Roundtable reported the change](https://www.seroundtable.com/google-ads-disallows-impersonate-public-figures-ai-42512.html) on November 12, 2026, and quoted Google saying the update "does not change the enforcement of the policy." In other words, this is a clarification of a rule that already existed, not a new ban. The [Google Ads sexual content policy](/google-ads-sexual-content-policy-examples/) got the same kind of update on November 16, with new examples and no change in enforcement.
-
-It still matters. AI labels on ads are spreading fast, and some advertisers may assume that a clear "made with AI" disclosure makes a synthetic celebrity endorsement acceptable. Google is saying plainly that it does not.
+The ban itself is not new. Google calls the note a clarification, and it closes off one assumption: that a clear "made with AI" disclosure makes a synthetic celebrity endorsement acceptable. It does not. Here is how the rule got here, and what happens to an account that breaks it.
 
 ![Google Ads AI impersonation rule: what changed, what did not, and the penalty for a violation](/images/infographics/ig-google-ads-ai-impersonation-policy-1.webp)
 
-## What the Google Ads AI impersonation note says
+## Before November 12: impersonation was already banned
 
-The policy page defines public figure impersonation as "pretending to be a public figure or making it seem like you have a connection to one when you don't." Google gives a clear example of what is not allowed: "Using AI-generated videos of popular YouTubers to mislead people into thinking they endorse a 'Get rich quick' scheme."
+The Unacceptable business practices policy already covered public figure impersonation, which it defines as "pretending to be a public figure or making it seem like you have a connection to one when you don't." Its example of what is not allowed is specific: "Using AI-generated videos of popular YouTubers to mislead people into thinking they endorse a 'Get rich quick' scheme."
 
-The new note closes a possible loophole. A disclosure tells people that an image, voice or video was made with AI. It does not tell them that the real person never agreed to promote the product. Google treats the fake endorsement itself as the problem.
+The policy sits inside the wider [Google Ads policies](https://support.google.com/adspolicy/answer/6008942), which group rules into prohibited content, prohibited practices, restricted content and editorial standards.
 
-| Question | Answer from the policy page |
-|---|---|
-| Is AI impersonation of public figures allowed? | No |
-| Does an AI disclosure make it acceptable? | No, "even if they disclose" |
-| Has enforcement changed? | No, Google calls it a clarification |
-| What is the best practice? | Get consent from the public figure and be able to prove it |
+Meanwhile, Google had been adding AI disclosure labels to ads in more places, which we covered when [Google Ads AI labels expanded to California, South Korea and Vietnam](/google-ads-ai-labels-expand-california-korea-vietnam/). That left room for a mistaken reading: if the ad says it was made with AI, perhaps a synthetic endorsement is fine.
 
-## Why the penalty is so serious
+## November 12, 2026: the Google Ads AI impersonation note
 
-This is not a policy where an ad simply gets disapproved. Unacceptable business practices violations are "considered egregious," according to the policy page. The wider [Google Ads policies](https://support.google.com/adspolicy/answer/6008942) overview groups rules into prohibited content, prohibited practices, restricted content and editorial standards.
+[Search Engine Roundtable reported the change](https://www.seroundtable.com/google-ads-disallows-impersonate-public-figures-ai-42512.html) on November 12, 2026, and quoted Google saying the update "does not change the enforcement of the policy."
 
-Google says that if it finds a violation, "your Google Ads accounts will be suspended," and that the suspension happens "upon detection and without prior warning." The page adds that you "will not be allowed to advertise with Google Ads again," and that accounts are reinstated only "in compelling circumstances."
+The note separates two things. A disclosure tells people that an image, voice or video was made with AI. It does not tell them whether the real person agreed to promote the product. Google treats the fake endorsement as the problem, whatever the label says.
 
-That makes this one of the highest risk policies for any brand experimenting with AI video or voice. One careless test can cost the whole account, and not just one campaign.
+So think of labels and impersonation as two separate checks. The label rule asks whether you told people AI was used. The impersonation rule asks whether you used someone's identity without consent. Passing the first does nothing for the second. Google's stated best practice is to have consent from any public figure you feature, "and that you can prove it."
 
-## How this fits with AI labels on ads
+## November 16: a matching clarification
 
-Google has been adding AI disclosure labels to ads in more places, which we covered when [Google Ads AI labels expanded to California, South Korea and Vietnam](/google-ads-ai-labels-expand-california-korea-vietnam/). Labels are about transparency. This note makes clear they are not a permission slip.
+Four days later, the [Google Ads sexual content policy](/google-ads-sexual-content-policy-examples/) got the same kind of update: new examples, with no change in enforcement. In both cases Google clarified an existing rule rather than changing how it is enforced.
 
-Think of the two rules as separate checks. The label rule asks whether you told people that AI was used. The impersonation rule asks whether you used someone's identity without consent. Passing the first check does nothing for the second.
+## After detection: what a violation sets in motion
 
-The same logic applies to AI tools inside Google Ads. Features like the ones in [Creative Drop 2](/google-ads-creative-drop-2-holiday-ai-tools/) and outside video models such as [Gemini Omni](/gemini-omni-1-2-flash-video-for-marketers/) make it easy to generate realistic people. Responsibility for who appears in the final ad still sits with the advertiser.
+This is not a policy where an ad simply gets disapproved. Unacceptable business practices violations are "considered egregious," according to the policy page, and the sequence is short.
 
-## What advertisers should do now
+On detection, Google says "your Google Ads accounts will be suspended," and that this happens "upon detection and without prior warning." From then on, you "will not be allowed to advertise with Google Ads again." Reinstatement is possible only "in compelling circumstances."
 
-These steps are Brandella's recommendations based on the policy text. They are not an official Google checklist.
+That makes this one of the highest risk policies for any brand experimenting with AI video or voice. One careless test can cost the whole account, not just one campaign.
+
+The tools make the mistake easy. Features like those in [Creative Drop 2](/google-ads-creative-drop-2-holiday-ai-tools/) and outside video models such as [Gemini Omni](/gemini-omni-1-2-flash-video-for-marketers/) make it easy to generate realistic people, yet responsibility for who appears in the final ad stays with the advertiser. Our explainer on the [Google Ads terms of service](/google-ads-terms-of-service-2026/) covers how that liability works.
+
+In our view, advertisers selling investment, income or similar high risk offers should be the most careful, since Google's own example, a "Get rich quick" scheme using fake YouTuber endorsements, describes exactly that pattern. Brands that work with real creators under proper agreements are fine. The note does not ban AI, and it does not ban public figures in ads. It bans using AI to fake their involvement.
+
+## Pre-launch checklist for AI creative
+
+These are Brandella's recommendations based on the policy text, not an official Google checklist. Because suspension comes without warning, run them before an asset is reviewed, not after.
 
 ![Checklist to audit Google Ads creative for AI impersonation risk](/images/infographics/ig-google-ads-ai-impersonation-policy-2.webp)
 
-1. **Audit live and paused creative.** Look at every video, image and audio asset in Search, Demand Gen, Performance Max and YouTube campaigns. Flag any asset that shows or sounds like a real, recognizable person.
-2. **Check AI generated faces and voices.** A generated face that happens to look like a celebrity, or a cloned voice that sounds like a known presenter, can read as impersonation. Replace anything close.
-3. **Collect written consent.** Google's best practice is to have consent from any public figure "and that you can prove it." Store signed agreements where your ads team can find them quickly.
-4. **Brief agencies and freelancers.** Many violations start with outside creative. Add a clause to briefs that bans AI likenesses of real people unless you hold consent.
-5. **Review landing pages too.** A fake endorsement on the destination page creates the same risk as one in the ad. Check testimonials, quotes and video embeds.
-6. **Read your terms.** Our explainer on the [Google Ads terms of service](/google-ads-terms-of-service-2026/) covers how liability for ad content sits with the advertiser.
-
-## Who should worry most
-
-Google's own example is a "Get rich quick" scheme using fake YouTuber endorsements. In our view, advertisers selling investment, income or similar high risk offers should be the most careful, since that is exactly the pattern the policy describes.
-
-Brands that work with real creators and hold proper agreements are fine. The note does not ban AI, and it does not ban public figures in ads. It bans using AI to fake their involvement.
-
-If you are unsure about a specific asset, pause it before it is reviewed rather than after. With a suspension that comes without warning, prevention is the only safe strategy.
+- Audit live and paused video, image and audio assets in Search, Demand Gen, Performance Max and YouTube campaigns, and flag anything that shows or sounds like a real, recognizable person.
+- Replace AI generated faces that happen to look like a celebrity, and cloned voices that sound like a known presenter.
+- Keep signed consent from every public figure you feature, stored where your ads team can find it quickly.
+- Add a clause to agency and freelancer briefs that bans AI likenesses of real people unless you hold consent, since many violations start with outside creative.
+- Check landing pages too: testimonials, quotes and video embeds carry the same risk as the ad.
+- If you are unsure about an asset, pause it.

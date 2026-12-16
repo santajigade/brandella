@@ -122,26 +122,26 @@ done 2026-12-15 businesses-in-chatgpt-business-hub-agents
 done 2026-12-15 gemini-4-carbon-ai-mode-marketers
 done 2026-12-15 google-ads-pay-per-lead-goals-terms
 done 2026-12-15 google-ai-mode-ads-multiturn-expansion
-todo meta-commercial-terms-paused-crawling
-todo claude-fable-5-2-marketers
-todo chatgpt-visual-ads-image-generation
-todo crawled-currently-not-indexed-site-quality
-todo bing-turn-off-ai-answers-search
-todo search-term-matchtype-valuetrack-ai-max
-todo reddit-reviews-ai-product-pages
-todo facebook-your-algorithm-ranking-explained
-todo gemini-4-hydrogen-google-search-seo
-todo google-ads-ai-impersonation-policy
-todo google-ads-editor-2-14-ai-max-retention
-todo xbox-video-for-brands-cloud-gaming-ads
-todo identify-google-search-traffic-referer
-todo google-ads-invalid-traffic-overview-card
-todo gemini-decisions-api-marketers
-todo ai-web-development-mistakes-chrome-top-10
-todo linkedin-ctv-ads-uk-expansion
-todo search-console-generative-ai-report-bug
-todo hubspot-ceo-brian-halligan-returns
-todo anthropic-usage-policy-ai-answer-seeding
+done 2026-12-16 meta-commercial-terms-paused-crawling
+done 2026-12-16 claude-fable-5-2-marketers
+done 2026-12-16 chatgpt-visual-ads-image-generation
+done 2026-12-16 crawled-currently-not-indexed-site-quality
+done 2026-12-16 bing-turn-off-ai-answers-search
+done 2026-12-16 search-term-matchtype-valuetrack-ai-max
+done 2026-12-16 reddit-reviews-ai-product-pages
+done 2026-12-16 facebook-your-algorithm-ranking-explained
+done 2026-12-16 gemini-4-hydrogen-google-search-seo
+done 2026-12-16 google-ads-ai-impersonation-policy
+done 2026-12-16 google-ads-editor-2-14-ai-max-retention
+done 2026-12-16 xbox-video-for-brands-cloud-gaming-ads
+done 2026-12-16 identify-google-search-traffic-referer
+done 2026-12-16 google-ads-invalid-traffic-overview-card
+done 2026-12-16 gemini-decisions-api-marketers
+done 2026-12-16 ai-web-development-mistakes-chrome-top-10
+done 2026-12-16 linkedin-ctv-ads-uk-expansion
+done 2026-12-16 search-console-generative-ai-report-bug
+done 2026-12-16 hubspot-ceo-brian-halligan-returns
+done 2026-12-16 anthropic-usage-policy-ai-answer-seeding
 todo united-airlines-ai-agents-ban
 todo microsoft-advertising-interface-update
 todo merchant-center-promotion-titles-no-dates
