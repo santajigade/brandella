@@ -33,7 +33,7 @@ Second, there is now a reach cost for skipping the label. AI content itself is s
 
 ## Which posts need an AI label?
 
-Meta's test is simple: "if someone could reasonably mistake AI-generated content for a real photo, video, or audio recording, it needs a label." A product shot made with an image generator, a fake lifestyle photo or a realistic AI portrait of a "customer" all fall in scope.
+Meta's test is simple: "if someone could reasonably mistake AI-generated content for a real photo, video, or audio recording, it needs a label." A product shot made with an image generator, a fake lifestyle photo or a realistic AI portrait of a "customer" all fall in scope. That includes clips made with Meta's own tools, such as [Muse Video 2 and Muse Image 2](/muse-video-2-muse-image-2/).
 
 | Content type | Label needed? |
 |---|---|

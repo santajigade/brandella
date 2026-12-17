@@ -33,7 +33,7 @@ Google's dashboard entry describes the update as focusing on "multiple improveme
 
 So pages that answer detailed, multi part questions are in scope, which fits how people now phrase conversational searches. The personalization change affects people who have personalization turned on, and Google has not said how much results will vary from person to person.
 
-Google adds that "our guidance about general core updates applies," so there is no special fix for this one. Google has not published a Search Central blog post about it, and the dashboard entry is the only official source so far. Expect the start date to appear there first.
+Google adds that "our guidance about general core updates applies," so there is no special fix for this one. Google has not published a Search Central blog post about it, and the dashboard entry is the only official source so far. Expect the start date to appear there first. Google has since preannounced the [January 2027 core update](/google-january-2027-core-update/), which focuses on freshness.
 
 ## Why Google is announcing it early
 
