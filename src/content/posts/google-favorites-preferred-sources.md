@@ -2,6 +2,7 @@
 title: "Google Favorites Replaces Preferred Sources and Follows"
 slug: "google-favorites-preferred-sources"
 date: "2026-12-02T06:39:00+05:30"
+updated: "2026-12-17T12:45:00+05:30"
 author: "santajigade"
 categories: ["seo", "on-page-seo"]
 primaryCategory: "on-page-seo"
@@ -13,74 +14,66 @@ takeaways:
   - "Existing Preferred Sources picks and Discover follows become Favorites automatically."
   - "A favorited site can show a Favorite badge in Top Stories and is more likely to appear as a supporting link in AI Mode and AI Overviews."
   - "Google says Preferred Sources use grew more than 7x this year and people are 2x more likely to click those sites."
-  - "Publishers with Preferred Sources buttons or links should switch the wording to Add to favorites."
+  - "Existing JavaScript buttons switch to the Add to favorites label on their own; custom images and deeplinks with Preferred Sources wording need updating."
 image: "/images/covers/google-favorites-preferred-sources.webp"
 imageAlt: "Google Favorites feature combining Preferred Sources and Discover follows"
 format: "md"
 ---
 
-Google Favorites is now the single way for people to pick the sites they want to see more of in Google Search and Discover. Google announced it on December 1, 2026 in [Build your audience and measure performance with new Search updates](https://blog.google/products-and-platforms/products/search/discovery-updates-insights/), a post by Mrinalini Loew, General Manager of the Google Search Ecosystem. It combines "Preferred Sources in Search and Follows in Discover into one simple feature."
+Google Favorites is now the one way for people to pick the sites they want to see more of in Google Search and Discover. Google announced it on December 1, 2026 in [Build your audience and measure performance with new Search updates](https://blog.google/products-and-platforms/products/search/discovery-updates-insights/), a post by Mrinalini Loew, General Manager of the Google Search Ecosystem. It combines "Preferred Sources in Search and Follows in Discover into one simple feature."
 
-Anyone who already chose a preferred source or followed a site in Discover keeps that choice. Google says those selections "will automatically become Favorites." When someone favorites a publisher or creator, it now counts in Top Stories, in AI features in Search and in Discover.
-
-If you run a news site, a blog or a creator brand, this changes how you ask readers to follow you on Google. The old "Preferred Sources" wording on your buttons is now out of date, and one reader action reaches more places than it used to.
+Nobody has to start over. Google says existing selections "will automatically become Favorites," so a reader who picked your site as a preferred source or followed you in Discover is already counted. For publishers, the real change is that one reader action now reaches Top Stories, AI features in Search and Discover at once.
 
 ![Google Favorites before and after: Preferred Sources in Search and Follows in Discover now merge into one Favorites feature that works across Top Stories, AI Mode, AI Overviews and Discover](/images/infographics/ig-google-favorites-preferred-sources-1.webp)
 
-## What Google Favorites changes
+## Two features that did nearly the same job
 
-Until now, two separate features did nearly the same job. Preferred Sources let people mark sites they wanted to see more of in Top Stories. Follows in Discover let them follow a publisher or creator inside the Discover feed. Favorites replaces both with one choice that applies across Search and Discover.
+Before December 1, a reader who liked your site had two separate ways to say so. Preferred Sources lived in Search: people marked sites they wanted to see more of in Top Stories. Follows lived in Discover: people followed a publisher or creator inside the Discover feed.
 
-| | Before December 1, 2026 | With Google Favorites |
-|---|---|---|
-| Search | Preferred Sources | Favorites |
-| Discover | Follows | Favorites |
-| Existing selections | Kept in each feature | Converted to Favorites automatically |
-| Where a pick counts | One surface per feature | Top Stories, AI features in Search and Discover |
-| Publisher button text | Preferred Sources branding | "Add to favorites" |
+Each choice stayed on its own surface. A reader could prefer you in Search without following you in Discover, and the reverse. Publishers who promoted Preferred Sources were asking for one signal in one place.
 
-Google also shared two numbers. Use of Preferred Sources "has grown more than 7x this year," and people are "2x more likely to click through to these sites." Those are Google's figures for the old feature, not results for Favorites yet.
+## Google Favorites vs Preferred Sources, side by side
 
-The chart below puts those two figures side by side.
+Favorites keeps what both features did and joins them. Here is how the old setup compares with the new one.
+
+| | Preferred Sources | Follows | Google Favorites |
+|---|---|---|---|
+| Lived in | Search | Discover | Search and Discover |
+| Where the choice counted | Top Stories | The Discover feed | Top Stories, AI features in Search and Discover |
+| Existing selections | Become Favorites automatically | Become Favorites automatically | Includes both |
+| Wording on publisher buttons | "Preferred Sources" | Not covered in Google's post | "Add to favorites" |
+
+Google also shared two numbers. Use of Preferred Sources "has grown more than 7x this year," and people are "2x more likely to click through to these sites." Those are figures for the old feature, not results for Favorites yet.
 
 <figure class="src-visual"><img src="/images/charts/chart-google-favorites-preferred-sources-1.webp" alt="Bar chart of Google figures: Preferred Sources use grew more than 7x this year and people are 2x more likely to click these sites"><figcaption>Chart: Brandella Journal, data from <a href="https://blog.google/products-and-platforms/products/search/discovery-updates-insights" rel="nofollow noopener" target="_blank">Google</a></figcaption></figure>
 
-## Where favorited sites show up
+## Where a favorite counts now
 
-Google's new publisher guide, [Help your readers find your site through favorites in Google Search](https://developers.google.com/search/docs/appearance/favorites), explains where the choice has an effect. In Top Stories, a favorited site gets a "Favorite" badge. In AI Mode and AI Overviews, a favorited site is "more likely to appear as a supporting link, highlighted with a 'Favorite' badge."
+Google's publisher guide, [Help your readers find your site through favorites in Google Search](https://developers.google.com/search/docs/appearance/favorites), spells out the effect. In Top Stories, a favorited site gets a "Favorite" badge. In AI Mode and AI Overviews, it is "more likely to appear as a supporting link, highlighted with a 'Favorite' badge." More likely is not always, so favorites help your odds of being cited without promising it. Our post on [how Google AI Mode decides which websites to cite](/how-google-ai-mode-decides-cite-websites/) covers the other factors.
 
-Availability is wide. Favorites in Top Stories is available globally in all languages where Google Search is available. In AI Mode and AI Overviews it works in all languages and locales where those features exist. To be eligible in AI features, your site has to be included in the Search generative AI features data in Search Console, which we covered in our post on [Search Console AI click data](/search-console-ai-click-data/).
+Favorites in Top Stories work globally in every language Google Search supports. In AI Mode and AI Overviews they work wherever those features exist, but only if your site is included in the Search generative AI features data in Search Console, which we covered in our post on [Search Console AI click data](/search-console-ai-click-data/).
 
-There is one structural limit. Only domain level and subdomain level sites can be favorited. Google's example: `https://www.example.com/` and `https://code.example.com/` are eligible, but `https://www.example.com/blog` is not. If your publication lives in a subfolder of a bigger brand site, readers will be favoriting the whole domain.
+Only domain level and subdomain level sites can be favorited. Google's example: `https://www.example.com/` and `https://code.example.com/` are eligible, but `https://www.example.com/blog` is not. If your publication lives in a subfolder of a bigger brand site, readers will be favoriting the whole domain.
 
-## How publishers can add the Google Favorites button
+## The Favorites button after Google's December 4 update
 
-Google gives three ways to ask readers to add your site. All are optional; the guide says "It's not required to do them to appear as a favorite."
+Google's guide was last updated on December 4, 2026, two days after we first covered it, and the button code now uses a new attribute. All three options are optional; the guide says "It's not required to do them to appear as a favorite."
 
-1. The standard JavaScript button, which Google recommends. Add the `publisher.js` script from `news.google.com/swg/js/v1/` and a `div` with the `google-add-preferred-source-btn` attribute. You can set `data-theme` to light or dark and `data-lang` to force a language.
-2. Advanced JavaScript with your own design: import `preferredSource` from `publisher.mjs`, call `preferredSource.init()` and then `addPreferredSource()` when a reader clicks your own button.
-3. A deeplink with no JavaScript: link to `https://www.google.com/preferences/favorites?q=example.com`, replacing the domain with yours. Google offers a zip of button images for this.
+1. The standard JavaScript button, which Google recommends. Add the `publisher.js` script from `https://news.google.com/swg/js/v1/` and a `div` with the new `google-favorites-btn` attribute. You can set `data-theme` (for example dark) and `data-lang` to force a language.
+2. Advanced JavaScript with your own design: import `preferredSource` from `publisher.mjs`, call `preferredSource.init()` and then `preferredSource.addPreferredSource()` when a reader clicks your own button.
+3. A deeplink with no JavaScript: link to `https://www.google.com/preferences/favorites?q=example.com`, replacing the domain with yours, as a text or image link.
 
-Google also says: "If you have a custom design asset or deeplink implementation with 'Preferred Sources' branding, update your implementation to use the 'Add to favorites' text." The code names still say "preferred source", so existing script setups keep working; it is the visible wording that has to change.
+If you already added the button with the older `google-add-preferred-source-btn` attribute, the updated guide says it keeps working and shows the new "Add to favorites" label automatically, so no code change is needed. Custom work is different. Google says: "If you have a custom design asset or deeplink implementation with 'Preferred Sources' branding, update your implementation to use the 'Add to favorites' text."
 
-## Search profiles go worldwide in the same update
+The same December 1 announcement also confirmed that Search profiles are rolling out worldwide, which we follow in our [Google Search profiles timeline](/google-search-profiles-global-rollout/). Google's Search Central post [How to be heard within the AI search conversation](https://developers.google.com/search/blog/2026/12/the-ai-search-conversation), published the same day, repeats the Favorites figures and says the SEO guidance Google has given over the years still applies to AI Overviews and AI Mode.
 
-The same announcement says Search profiles are rolling out worldwide. Eligible creators and publishers anywhere can now claim their profile at `profile.google.com/claim`. Earlier feedback came from the US, Canada, India and Brazil. We wrote about early sightings outside the US in [Google Search profiles spotted outside the US](/google-search-profiles-global-rollout/).
-
-Google's Search Central post [How to be heard within the AI search conversation](https://developers.google.com/search/blog/2026/12/the-ai-search-conversation), published the same day, connects the two. It repeats the Favorites figures and says the SEO guidance Google has given over the years still applies to AI Overviews and AI Mode.
-
-## What publishers should do now
+## What to update on your site
 
 ![Google Favorites checklist for publishers: check eligibility, replace Preferred Sources wording, add the button or deeplink, claim your Search profile and watch Search Console](/images/infographics/ig-google-favorites-preferred-sources-2.webp)
 
-This is our checklist for news sites, blogs and creators, based on Google's guide:
+Start by checking your domain in the favorites tool at `google.com/preferences/favorites`. Then search your templates, newsletters, image buttons and social bios for "Preferred Sources" and change the visible wording to "Add to favorites". A standard script button needs nothing; a custom one does.
 
-- Check that your domain is eligible with the favorites tool at `google.com/preferences/favorites`.
-- Search your templates, newsletters and social bios for "Preferred Sources" and change the wording to "Add to favorites".
-- If you have no button yet, add the standard JavaScript button to article pages or link to the deeplink from your newsletter and social posts.
-- Claim your Search profile if you are an eligible creator or publisher.
-- Confirm your site appears in the Search Console generative AI reports, since that is the eligibility rule for favorites in AI features.
-- Keep publishing people first content. Our guide to [E-E-A-T](/eeat-experience-expertise-authority-trust/) covers the trust signals Google looks for.
+If you have no button yet, the standard JavaScript button on article pages is the least work, and the deeplink suits newsletters and social posts. Confirm your site appears in the Search Console generative AI reports, because that decides whether favorites count in AI features, and claim your Search profile if you are eligible. None of this replaces useful, people first content, and our guide to [E-E-A-T](/eeat-experience-expertise-authority-trust/) covers the trust signals Google looks for.
 
 ## FAQ about Google Favorites
 
@@ -88,14 +81,6 @@ This is our checklist for news sites, blogs and creators, based on Google's guid
 
 No. Google says existing Preferred Sources selections and Discover follows automatically become Favorites.
 
-### Do I need to add a button to be favorited?
+### Do I have to change my existing Preferred Sources button code?
 
-No. Google's guide says the button and deeplink are optional. Your site can still be favorited without them.
-
-### Can a section of my site be favorited on its own?
-
-Only if it is a subdomain. A subfolder such as `/blog` is not eligible; the whole domain is favorited instead.
-
-### Does a favorite guarantee my site appears in AI Overviews?
-
-No. Google says a favorited site is "more likely" to appear as a supporting link in AI Mode and AI Overviews, not that it always will.
+Not if you use Google's standard script with the `google-add-preferred-source-btn` attribute. Google's updated guide says it keeps working and shows the new label. Custom images and deeplinks with Preferred Sources wording should be changed by hand.

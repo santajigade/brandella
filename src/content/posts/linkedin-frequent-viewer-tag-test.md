@@ -2,6 +2,7 @@
 title: "LinkedIn Frequent Viewer Tag Explained: What the Test Shows"
 slug: "linkedin-frequent-viewer-tag-test"
 date: "2026-11-15T07:10:00+05:30"
+updated: "2026-12-17T12:45:00+05:30"
 author: "santajigade"
 categories: ["social"]
 primaryCategory: "social"
@@ -19,62 +20,40 @@ imageAlt: "LinkedIn Frequent Viewer tag test on profile views"
 format: "md"
 ---
 
-The LinkedIn Frequent Viewer tag is a new test in the "Who viewed your profile" list. The tag marks people who have looked at your profile more than once, and it is showing for some Premium subscribers. LinkedIn confirmed the test to [WIRED](https://www.wired.com/story/linkedin-is-testing-a-feature-that-lets-you-see-your-profile-stalkers/), which reported it on November 11, 2026, and [Social Media Today](https://www.socialmediatoday.com/news/linkedin-tests-frequent-viewer-feature/874463/) covered it the same day.
+The LinkedIn Frequent Viewer tag is a new test in the "Who viewed your profile" list. It marks people who have looked at your profile more than once, and some Premium subscribers are seeing it. LinkedIn confirmed the test to [WIRED](https://www.wired.com/story/linkedin-is-testing-a-feature-that-lets-you-see-your-profile-stalkers/), which reported it on November 11, 2026, and [Social Media Today](https://www.socialmediatoday.com/news/linkedin-tests-frequent-viewer-feature/874463/) covered it the same day.
 
-For B2B marketers, founders and sales teams, a repeat profile visit is one of the clearest interest signals LinkedIn shows. Someone who comes back to your profile three times in a week is more likely to be weighing a call, a hire or a deal than someone who scrolled past once.
-
-It is a test, though, and many of the details are still unknown. Here is what has been reported, what is not confirmed, and how to use the signal without crossing into creepy territory.
+For B2B marketers, founders and sales teams, a repeat profile visit is one of the clearest interest signals LinkedIn shows. Someone who comes back to your profile three times in a week is more likely to be weighing a call, a hire or a deal than someone who scrolled past once. It is still a test, though, and LinkedIn has left a lot unexplained.
 
 ![LinkedIn Frequent Viewer test: what is confirmed and what is still unknown](/images/infographics/ig-linkedin-frequent-viewer-tag-test-1.webp)
 
-## What the LinkedIn Frequent Viewer tag shows
+## What the LinkedIn Frequent Viewer tag shows, and what nobody knows yet
 
 Based on WIRED's reporting as summarised by [PPC Land](https://ppc.land/linkedin-tests-a-label-for-the-profile-visitors-who-keep-coming-back/), the tag appears next to people who have repeatedly viewed a member's profile. Viewing your posts or seeing you in search results does not trigger it, so it reflects actual profile visits.
 
-The two reports describe it slightly differently. WIRED describes a tag, while Social Media Today describes a visit count per profile. Until LinkedIn publishes help documentation, it is not clear which version users will see, or whether both are being tested.
+The two first reports do not describe quite the same thing. WIRED talks about a tag, while Social Media Today describes a visit count for each profile. A tag only tells you someone came back, while a count would show how often. Until LinkedIn publishes help documentation, we cannot say which version users will get, or whether both are being tested.
 
-## What LinkedIn has not confirmed
+What is confirmed is short: the test is live, LinkedIn says so, and only some Premium subscribers have it. According to PPC Land, LinkedIn has not said how many visits earn the tag, over what time window, in which markets or at what scale the test runs, or whether it will show up in Sales Navigator.
 
-LinkedIn confirmed the test but, according to PPC Land, has not disclosed several key details:
+One early user has already put it to work. PPC Land reports that Krista Mollion, founder of Unignorable Brands, first noticed the tag in October 2026. She sorts her frequent viewers into friends, people likely to pitch her, and possible sales or recruiting leads, and says this has led to useful conversations.
 
-| Question | Status |
-|---|---|
-| Is the test live? | Yes, confirmed by LinkedIn to WIRED |
-| Who sees it? | Some Premium subscribers, not all |
-| How many visits trigger the tag? | Not disclosed |
-| Over what time window? | Not disclosed |
-| Which markets and how big is the test? | Not disclosed |
-| Does it appear in Sales Navigator? | Not disclosed |
+## The privacy catch
 
-PPC Land reports that Krista Mollion, founder of Unignorable Brands, first noticed the tag in October 2026. She sorts her frequent viewers into friends, people likely to pitch her, and possible sales or recruiting leads, and says this has led to useful conversations.
+The tag only applies to visitors LinkedIn already shows you. Members can view profiles in public, semi private or private mode, and PPC Land notes that private mode also turns off the viewer feature for the visitor. Anyone who browses privately will not appear in your list, frequent or not.
 
-## Privacy: who can be seen and who cannot
+Critics say the tag could expose unwanted watchers, such as a former partner or a former boss. PPC Land also points out that the test comes after a May 2026 GDPR complaint by the privacy group noyb to the Austrian data protection authority about LinkedIn charging for profile visitor data.
 
-The tag only applies to visitors LinkedIn already shows you. LinkedIn members can choose to view profiles in public, semi-private or private mode, and PPC Land notes that private mode turns off the viewer feature for the visitor themselves. So people who browse privately will not appear, frequent or not.
+The same logic works in reverse. If you prospect on LinkedIn, assume your own repeat visits may become more visible, and pick public or private browsing based on what you are comfortable with other people seeing.
 
-Critics have pointed out that the tag could reveal unwanted watchers, such as a former partner or a former boss. PPC Land also notes the test comes after a May 2026 GDPR complaint by the privacy group noyb to the Austrian data protection authority about LinkedIn charging for profile visitor data.
-
-If you prospect on LinkedIn yourself, assume your repeat visits may become more visible. Decide whether you browse in public or private mode based on what you are comfortable with.
-
-## How B2B marketers can use repeat profile visits
+## How to use repeat profile visits without being creepy
 
 ![Steps for B2B marketers to use LinkedIn Frequent Viewer signals](/images/infographics/ig-linkedin-frequent-viewer-tag-test-2.webp)
 
-These are Brandella recommendations, not LinkedIn guidance. Whether or not you have the tag yet, the approach works with the normal profile viewer list too.
+What follows is our advice, not LinkedIn guidance, and it works with the normal profile viewer list whether or not you have the tag yet.
 
-1. **Check your profile viewers weekly.** Look for names that appear more than once, and note their company and role. A repeat visitor from a target account is worth a closer look.
-2. **Sort before you reach out.** Split repeat viewers into groups such as prospects, partners, recruiters, peers and people likely to pitch you. Only the first two usually need action.
-3. **Warm up before you message.** Engage with their recent posts or company page first. A comment that adds value is a softer start than a cold message.
-4. **Never open with "I saw you viewing my profile."** It puts people on the defensive. Lead with something useful that matches their role instead.
-5. **Make the visit worth it.** Repeat visitors are reading your headline, About section and featured posts. Keep them clear and current, as covered in our [LinkedIn marketing strategy guide](/linkedin-marketing-strategy/).
-6. **Track outcomes.** Log which repeat viewers turned into calls or deals so you know whether the signal is worth your time.
+Check your viewers once a week and note the names that turn up more than once, with their company and role. A repeat visitor from a target account deserves a closer look. Before you reach out, sort them the way Mollion does: prospects, partners, recruiters, peers and people likely to pitch you. Usually only prospects and partners need any action; recruiters, peers and people pitching you can wait.
 
-## Why profile signals matter more now
+When someone is worth contacting, warm up first. Engage with their recent posts or their company page, because a comment that adds something is a softer start than a cold message. And never open with "I saw you viewing my profile." It puts people on the defensive. Lead with something useful for their role instead.
 
-LinkedIn has been changing how profiles and posts are matched. Its feed now uses your profile to judge relevance, which we explained in [LinkedIn profile relevance](/linkedin-profile-relevance-feed-llm/). A stronger profile helps you appear to the right people, and a repeat viewer signal helps you see which of them are paying attention.
+Remember what repeat visitors are actually reading: your headline, About section and featured posts. Keep them clear and current, as covered in our [LinkedIn marketing strategy guide](/linkedin-marketing-strategy/). This matters more now that LinkedIn's feed uses your profile to judge relevance, which we explained in [LinkedIn profile relevance](/linkedin-profile-relevance-feed-llm/). A stronger profile helps you reach the right people, and a repeat viewer signal shows you which of them are paying attention. If several frequent viewers come from the same organisation, point them to useful content on your [LinkedIn company page](/grow-your-linkedin-company-page/) and keep the message consistent across the team.
 
-Company pages matter too. If your team gets frequent viewers from the same organisation, send them to useful content on your [LinkedIn company page](/grow-your-linkedin-company-page/) and keep the message consistent.
-
-## What to watch next
-
-Because this is a test, the tag could change, expand to more Premium members or disappear. Watch for an official LinkedIn help page that explains the visit threshold, time window and markets. Until then, treat the Frequent Viewer tag as a helpful hint for outreach timing, not a lead score you can rely on.
+Keep a simple log of which repeat viewers turned into calls or deals, so you can tell after a few weeks whether the signal is worth your time. Because this is a test, the tag could change, reach more Premium members or vanish. Watch for an official LinkedIn help page that spells out the visit threshold, time window and markets. Until then, treat a Frequent Viewer tag as a hint about outreach timing, not a lead score.

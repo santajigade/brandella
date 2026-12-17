@@ -142,16 +142,16 @@ done 2026-12-16 linkedin-ctv-ads-uk-expansion
 done 2026-12-16 search-console-generative-ai-report-bug
 done 2026-12-16 hubspot-ceo-brian-halligan-returns
 done 2026-12-16 anthropic-usage-policy-ai-answer-seeding
-todo united-airlines-ai-agents-ban
-todo microsoft-advertising-interface-update
-todo merchant-center-promotion-titles-no-dates
-todo youtube-studio-podcast-clips-shorts
-todo reddit-traffic-down-13-percent-ai-overviews
-todo chatgpt-wallet-ai-agent-purchases
-todo ai-chatbots-fake-shopping-sites-study
-todo linkedin-frequent-viewer-tag-test
-todo google-agent-traffic-allow-guide
-todo gootloader-seo-poisoning-fbi-wordpress
-todo google-search-profiles-global-rollout
-todo google-favorites-preferred-sources
-todo smart-bidding-low-volume-lead-gen
+done 2026-12-17 united-airlines-ai-agents-ban
+done 2026-12-17 microsoft-advertising-interface-update
+done 2026-12-17 merchant-center-promotion-titles-no-dates
+done 2026-12-17 youtube-studio-podcast-clips-shorts
+done 2026-12-17 reddit-traffic-down-13-percent-ai-overviews
+done 2026-12-17 chatgpt-wallet-ai-agent-purchases
+done 2026-12-17 ai-chatbots-fake-shopping-sites-study
+done 2026-12-17 linkedin-frequent-viewer-tag-test
+done 2026-12-17 google-agent-traffic-allow-guide
+done 2026-12-17 gootloader-seo-poisoning-fbi-wordpress
+done 2026-12-17 google-search-profiles-global-rollout
+done 2026-12-17 google-favorites-preferred-sources
+done 2026-12-17 smart-bidding-low-volume-lead-gen
