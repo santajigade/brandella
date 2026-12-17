@@ -28,8 +28,6 @@ Google has not published a help page for the automation yet, so the details belo
 
 The wording inside Merchant Center, as [Search Engine Roundtable quoted it](https://www.seroundtable.com/google-merchant-center-auto-short-titles-feature-42771.html) on December 16, reads: "Google can automatically add short titles to help improve your performance on visual surfaces like YouTube and Discover, where longer titles often get cut off." The notice adds that "these apply exclusively to visual formats and will not impact your titles on Search or Product Listing Ads."
 
-<figure class="src-visual"><img src="/images/source/src-merchant-center-automated-short-titles-1.webp" alt="Google example of a product short title shown on a mobile screen"><figcaption>Google's example of a short title on a visual ad placement. Image: <a href="https://support.google.com/merchants/answer/11551083" rel="nofollow noopener" target="_blank">Google Merchant Center Help</a></figcaption></figure>
-
 Google also attached a performance claim to the notice: "Short titles increase clicks by 5.5% on average." That figure comes from Google and has no published method, so treat it as a promise to test rather than a result to bank. Search Engine Land made the same point, noting that more clicks do not necessarily mean more conversions or revenue.
 
 According to Search Engine Land, merchants can enable or disable the automation at any time. Neither trade report says whether it is on by default, which countries have it, or where exactly the switch sits, and Google has not said either.
@@ -60,7 +58,9 @@ Google will disapprove a product whose short title breaks the minimum requiremen
 - No promotional text. Price, sale price, sale dates, shipping, delivery dates and your company name are not allowed.
 - Use your own brand only if you actually make the product; otherwise use the manufacturer's brand.
 
-Google's own examples show how short is short. A product titled "Original Google shoes, mens, size 8, blue and orange" gets the short title "Running shoes". A skater dress sold in several sizes and colours keeps one short title across all its variants: "Sleeveless Polka Dot Skater Dress".
+Google's own examples show how short is short. A product titled "Original Google shoes, mens, size 8, blue and orange" gets the short title "Running shoes". A skater dress listed as "Sleeveless Polka Dot Skater Dress, Small, Black" keeps one short title across all its size and colour variants: "Sleeveless Polka Dot Skater Dress". The chart below counts the characters in both examples.
+
+<figure class="src-visual"><img src="/images/charts/chart-merchant-center-automated-short-titles-1.webp" alt="Bar chart comparing character counts of Google's full and short title examples with its 40 and 65 character guidance"><figcaption>Chart: Brandella Journal, data from <a href="https://support.google.com/merchants/answer/11551083" rel="nofollow noopener" target="_blank">Google Merchant Center Help</a></figcaption></figure>
 
 ## Should you switch automated short titles on?
 
