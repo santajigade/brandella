@@ -49,7 +49,7 @@ Special-case crawlers do one job for one Google product. Google says they "may i
 
 pageburst matters most for advertisers. Google says it ignores robots.txt and is also unaffected by crawling preferences. It sends a desktop user agent and a mobile one, and both contain the token "pageburst". AdsBot, AdsBot Mobile Web, Google-Safety and Mediapartners-Google are still on the same page. For background on how Google Ads rates landing pages, see our [Google Ads Quality Score guide](/google-ads-quality-score-explained/).
 
-If you really need to limit one of these bots, robots.txt won't do it. A server or firewall rule will. Our [robots.txt guide](/robots-txt-complete-guide/) explains what the file can and cannot control.
+If you really need to limit one of these bots, robots.txt won't do it. A server or firewall rule will. Google is also only one of many operators in your logs: [Cloudflare Radar 2026 data](/cloudflare-radar-2026-bots/) puts its share of verified bot requests at 26% in November. Our [robots.txt guide](/robots-txt-complete-guide/) explains what the file can and cannot control.
 
 ## Which fetchers visit because a person asked?
 

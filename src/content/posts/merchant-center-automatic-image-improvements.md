@@ -54,7 +54,7 @@ Google's [help page on automatic image improvements](https://support.google.com/
 
 The page says the tool "strictly preserves your product's original appearance" and does not generate new scenes or creative elements. Merchant Center only swaps in an improved image if it meets the requirements without lowering visual quality, and each one is checked before it is published. If not, your original stays. If you want backgrounds removed or new scenes, Google points you to the free Product Studio instead.
 
-This is different from the generative image tools in Performance Max. If your team has already dealt with [PMax image extraction turning on by default](/pmax-image-extraction-default/), this one is narrower. It edits only the product image you supplied and only to make it pass Google's checks.
+Titles are getting similar treatment, with [automated short titles](/merchant-center-automated-short-titles/) now offered for YouTube and Discover placements. This is different from the generative image tools in Performance Max. If your team has already dealt with [PMax image extraction turning on by default](/pmax-image-extraction-default/), this one is narrower. It edits only the product image you supplied and only to make it pass Google's checks.
 
 ## Where the tool will not save you
 

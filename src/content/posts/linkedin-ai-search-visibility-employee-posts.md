@@ -37,7 +37,7 @@ Follower count matters less than you might expect. The report found that 51% of 
 
 Yanik frames it a little differently. According to Social Media Today's summary, he says AI models reward credibility, and LinkedIn ties each post to a verified identity. He reports that accounts with more than 10,000 followers and company pages make up 65% of LinkedIn citations in AI chatbot responses, while users under 10,000 followers account for 35%.
 
-He also says C-suite and VP level articles earn higher citation rates per article than non executive content. His plan has three parts: pick three or four themes to own, encourage credible employees to post consistently on them, and partner with one or two creators whose audience overlaps with your buyers.
+He also says C-suite and VP level articles earn higher citation rates per article than non executive content. LinkedIn now sells tools to track that executive content in its [Premium Company Page Plus and Pro tiers](/linkedin-premium-company-page-plus-pro/). His plan has three parts: pick three or four themes to own, encourage credible employees to post consistently on them, and partner with one or two creators whose audience overlaps with your buyers.
 
 Those two readings sit slightly at odds, so read them together: big audiences help, but they are not a requirement. Social Media Today also adds a fair caveat. LinkedIn does not explain how each AI tool chooses sources, so these findings are correlations, not proof of cause, and the advice naturally encourages more activity on LinkedIn.
 
