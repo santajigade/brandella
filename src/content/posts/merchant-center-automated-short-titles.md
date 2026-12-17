@@ -1,7 +1,7 @@
 ---
 title: "Automated Short Titles Arrive in Google Merchant Center"
 slug: "merchant-center-automated-short-titles"
-date: "2026-12-17T18:30:00+05:30"
+date: "2026-12-17T17:41:00+05:30"
 author: "santajigade"
 categories: ["paid-media", "google-ads"]
 primaryCategory: "google-ads"

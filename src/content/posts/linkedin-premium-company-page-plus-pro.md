@@ -1,7 +1,7 @@
 ---
 title: "Premium Company Page Plus and Pro: LinkedIn's New Tiers"
 slug: "linkedin-premium-company-page-plus-pro"
-date: "2026-12-17T18:40:00+05:30"
+date: "2026-12-17T17:42:00+05:30"
 author: "santajigade"
 categories: ["social"]
 primaryCategory: "social"

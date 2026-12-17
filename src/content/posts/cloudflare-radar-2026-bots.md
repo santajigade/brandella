@@ -1,7 +1,7 @@
 ---
 title: "Cloudflare Radar 2026: Bots Now Send 60% of HTML Requests"
 slug: "cloudflare-radar-2026-bots"
-date: "2026-12-17T18:20:00+05:30"
+date: "2026-12-17T17:40:00+05:30"
 author: "santajigade"
 categories: ["seo", "technical-seo"]
 primaryCategory: "technical-seo"
