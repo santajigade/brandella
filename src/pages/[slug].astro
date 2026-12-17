@@ -35,7 +35,9 @@ if (kind === 'post') {
   const imageFile = (p.data.image ?? '').split('/').pop()?.replace(/\.[a-z]+$/i, '') ?? '';
   const imageBase = imageFile.replace(/-\d+x\d+$/, '').replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   // Hide the hero only when the body already shows the same image file or a sized or renamed copy of it (not when a heading id or link merely contains the name)
-  const showHero = !!p.data.image && !(imageBase && new RegExp(`/${imageBase}[^"'\\s)]*\\.(webp|jpe?g|png|gif|avif)`, 'i').test(html.slice(0, 4000)));
+  // Generated covers (/images/covers/) count as shown only when that exact file is in the body: source images and charts share the slug in their names (`/images/source/<slug>-1.webp`) and must not hide the cover
+  const isCover = (p.data.image ?? '').startsWith('/images/covers/');
+  const showHero = !!p.data.image && !(isCover ? html.includes(p.data.image) : imageBase && new RegExp(`/${imageBase}[^"'\\s)]*\\.(webp|jpe?g|png|gif|avif)`, 'i').test(html.slice(0, 4000)));
   const crumbs = [
     ...(top.slug !== cat.slug ? [{ name: top.name, url: catUrl(top.slug) }] : []),
     { name: cat.name, url: catUrl(cat.slug) },
