@@ -1,7 +1,7 @@
 ---
 title: "Google January 2027 Core Update: Freshness Comes Into Focus"
 slug: "google-january-2027-core-update"
-date: "2026-12-17T07:40:00+05:30"
+date: "2026-12-17T06:44:00+05:30"
 author: "santajigade"
 categories: ["seo", "on-page-seo"]
 primaryCategory: "on-page-seo"

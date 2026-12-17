@@ -1,7 +1,7 @@
 ---
 title: "Muse Video 2 and Muse Image 2: What Meta Gives Marketers"
 slug: "muse-video-2-muse-image-2"
-date: "2026-12-17T07:55:00+05:30"
+date: "2026-12-17T06:46:00+05:30"
 author: "santajigade"
 categories: ["social", "meta-ads"]
 primaryCategory: "meta-ads"
