@@ -80,7 +80,7 @@ Google has only said it is scheduled for release in December 2026. No exact date
 
 ### Is the December 2026 core update live now?
 
-No. It was preannounced on November 24, 2026. Watch the Search Status Dashboard for the start entry.
+No. It was preannounced on November 24, 2026. Watch the Search Status Dashboard for the start entry. Update: it started on December 2 and finished on December 18; see [how to read your data now the December 2026 core update is complete](/december-2026-core-update-complete/).
 
 ### What does the update focus on?
 
