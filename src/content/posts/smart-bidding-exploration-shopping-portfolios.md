@@ -30,7 +30,7 @@ The email gives the same worked example Google uses in its help pages. A portfol
 
 <figure class="src-visual"><img src="/images/charts/chart-smart-bidding-exploration-shopping-portfolios-1.webp" alt="Bar chart of Google example: 200% portfolio target ROAS becomes an effective 180% with a 10% tolerance"><figcaption>Chart: Brandella Journal, data from <a href="https://support.google.com/google-ads/answer/18743168?hl=en" rel="nofollow noopener" target="_blank">Google Ads Help</a></figcaption></figure>
 
-Google warns that this may change traffic, costs and conversions for the affected Shopping campaigns, and that their ROAS may come in below the portfolio target. Shopping campaigns on standard bid strategies, set at the campaign level, are not affected.
+Google warns that this may change traffic, costs and conversions for the affected Shopping campaigns, and that their ROAS may come in below the portfolio target. Shopping campaigns on standard bid strategies, set at the campaign level, are not affected. If you want to opt out, the email gives two routes before January 18: move the Shopping campaigns to a different bid strategy, or disable exploration in the portfolio settings.
 
 This is a reversal of the current rule. Google's [setup page](https://support.google.com/google-ads/answer/16294612?hl=en) still says portfolio level exploration is "strictly applicable to Search campaigns", and the [how it works page](https://support.google.com/google-ads/answer/18743168?hl=en) says moving a Shopping or Performance Max campaign into a portfolio automatically switches exploration off for it. Both pages may change once the new rule is live. The reports of the email only mention Shopping campaigns, not Performance Max.
 
@@ -48,7 +48,7 @@ You choose a ROAS tolerance between 5% and 30%. Google expects actual ROAS to la
 
 Exploration works in Search, Shopping and Performance Max campaigns, with or without a Merchant Center feed. A Performance Max campaign without a feed only explores on Search traffic, and one with a feed uses a single toggle for both Search and Shopping traffic. It is not available with Maximize conversion value, and it pauses if a campaign becomes limited by budget. It works with shared budgets and with portfolios at manager account level, and turning it on for a portfolio applies it to every campaign in that portfolio, which is why the January change has a wide reach.
 
-For standard Shopping and retail Performance Max with a feed, Google says exploration is not compatible with Search Ads 360 and has to be managed directly in Google Ads.
+Google's how it works page also says exploration is compatible with AI Max for Search and Shopping campaigns. For standard Shopping and retail Performance Max with a feed, Google says exploration is not compatible with Search Ads 360 and has to be managed directly in Google Ads.
 
 ### What Google tells you not to do
 
