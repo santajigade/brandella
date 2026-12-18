@@ -48,7 +48,7 @@ Product manager Charles Boyd has three tips. Import a brand guidelines PDF so th
 
 ### Gemini Omni 1.2 video
 
-Google describes Gemini Omni 1.2 as an updated video generation model from Google DeepMind, available through multimodal video creation in Asset Studio, with stronger consistency and faster creation at scale. It produces horizontal, vertical and square videos for YouTube and Google campaigns.
+Google describes Gemini Omni 1.2 as an updated video generation model from Google DeepMind, available through multimodal video creation in Asset Studio, with stronger consistency and faster creation at scale. It produces horizontal, vertical and square videos for YouTube and Google campaigns. The next edition, [Google Ads Creative Drop 3](/google-ads-creative-drop-3-multi-format/), turns to multi-format ads for 2027.
 
 We covered the model in our post on [Gemini Omni 1.2 Flash and 15 second AI video](/gemini-omni-1-2-flash-video-for-marketers/). The new piece is the testing advice from product manager Max Hagler: run an A/B test comparing two different visual hooks in the first three seconds, using both vertical and horizontal versions.
 

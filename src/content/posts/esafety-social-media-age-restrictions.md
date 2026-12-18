@@ -64,7 +64,7 @@ Enforcement is still early. PPC Land reports that on the same day eSafety issued
 
 ## What social media age restrictions mean for social teams
 
-eSafety says it "remains too early to assess whether the policy's intended long-term outcomes will be realised", so treat this as an early read. Still, a few practical points follow from the numbers. This is our advice, not eSafety's.
+eSafety says it "remains too early to assess whether the policy's intended long-term outcomes will be realised", so treat this as an early read. Still, a few practical points follow from the numbers. This is our advice, not eSafety's. For a US case on AI features and under 13s, see the [$1 billion Google COPPA settlement over Gemini](/google-coppa-settlement-gemini/).
 
 | If your brand... | Then... |
 |---|---|

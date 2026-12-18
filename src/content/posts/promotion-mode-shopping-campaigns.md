@@ -42,7 +42,7 @@ To set it up, open the campaign's Settings, go to "Budget and bidding optimizati
 
 ## The fine print before a sale
 
-The bidding rules are strict. Promotion Mode is "Supported only for campaigns utilizing Target ROAS (tROAS) bidding," and the strategy has to be set at campaign level. Portfolio bid strategies, shared budgets and campaigns that have run prior experiments are not supported. The extra daily budget works only with average daily budgets; with a campaign total budget, you raise the total by hand.
+The bidding rules are strict. Promotion Mode is "Supported only for campaigns utilizing Target ROAS (tROAS) bidding," and the strategy has to be set at campaign level. Portfolio bid strategies, shared budgets and campaigns that have run prior experiments are not supported. Portfolios are changing in other ways too: from January 18, 2027, [Smart Bidding Exploration settings in portfolios also apply to Shopping campaigns](/smart-bidding-exploration-shopping-portfolios/). The extra daily budget works only with average daily budgets; with a campaign total budget, you raise the total by hand.
 
 Timing has its own rules. New campaigns should be built at least 48 hours before the promotion starts. For existing ones, Google says: "Ensure your campaign has run for at least one full conversion cycle using a daily budget before applying Promotion Mode." Google also asks you to keep some budget flexibility, because Smart Bidding Exploration may stop working if the campaign becomes limited by budget. Our post on the [Google Ads budget pacing update](/google-ads-budget-pacing-update-2026/) explains how daily budgets are spent across a month.
 

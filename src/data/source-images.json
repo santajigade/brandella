@@ -313,5 +313,15 @@
     "url": "https://delivery-p143253-e1476319.adobeaemcloud.com/adobe/assets/urn:aaid:aem:9cc1928c-3ce3-45bb-b08a-7507512df723/as/premium-company-page-body-1.jpg?width=640&preferwebp=true",
     "credit": "LinkedIn",
     "page": "https://news.linkedin.com/2026/your-leaders-are-part-of-your-brand-now-you-can-measure-their-impact-with-the-expansion-of-premium-company-page"
+  },
+  "/images/source/src-smart-bidding-exploration-shopping-portfolios-1.webp": {
+    "url": "https://storage.googleapis.com/support-kms-prod/BR8LFZw7mIfKvxxT1zuXM05wTPAZzdp7mVEU",
+    "credit": "Google Ads Help",
+    "page": "https://support.google.com/google-ads/answer/16294612?hl=en"
+  },
+  "/images/source/src-google-ads-creative-drop-3-multi-format-1.webp": {
+    "url": "https://www.gstatic.com/marketing-cms/assets/images/ads/af/b2/01019d4c42a296c90cd64a239b13/cd3-3x2-card-05.webp",
+    "credit": "Google",
+    "page": "https://business.google.com/us/accelerate/announcements/multi-format-ads-on-google-youtube-creative-drop-3/"
   }
 }
