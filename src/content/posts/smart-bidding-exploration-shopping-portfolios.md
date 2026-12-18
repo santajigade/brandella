@@ -26,11 +26,11 @@ Google announced the change by email to advertisers. [PPC News Feed reported it 
 
 The change only reaches accounts that already have at least one portfolio bid strategy using Smart Bidding Exploration. If a Shopping campaign in that portfolio has been bidding to the plain portfolio target, from January 18 it will bid to the lowered target that the tolerance creates.
 
-The email gives the same worked example Google uses in its help pages. A portfolio with a 200% target ROAS and a 10% tolerance has an effective target of 180%. After January 18 that 180% applies to both the Search and the Shopping campaigns in the portfolio.
+The email gives the same worked example Google uses in its help pages. A portfolio with a 200% target ROAS and a 10% tolerance has an effective target of 180%. After January 18 that 180% applies to both the Search and the Shopping campaigns in the portfolio. The chart below shows the example.
+
+<figure class="src-visual"><img src="/images/charts/chart-smart-bidding-exploration-shopping-portfolios-1.webp" alt="Bar chart of Google example: 200% portfolio target ROAS becomes an effective 180% with a 10% tolerance"><figcaption>Chart: Brandella Journal, data from <a href="https://support.google.com/google-ads/answer/18743168?hl=en" rel="nofollow noopener" target="_blank">Google Ads Help</a></figcaption></figure>
 
 Google warns that this may change traffic, costs and conversions for the affected Shopping campaigns, and that their ROAS may come in below the portfolio target. Shopping campaigns on standard bid strategies, set at the campaign level, are not affected.
-
-<figure class="src-visual"><img src="/images/source/src-smart-bidding-exploration-shopping-portfolios-1.webp" alt="Google Ads portfolio bid strategy settings with the Smart Bidding Exploration option"><figcaption>Exploration is switched on in the portfolio bid strategy settings, which is where the January 18 change takes effect. Image: <a href="https://support.google.com/google-ads/answer/16294612?hl=en" rel="nofollow noopener" target="_blank">Google Ads Help</a></figcaption></figure>
 
 This is a reversal of the current rule. Google's [setup page](https://support.google.com/google-ads/answer/16294612?hl=en) still says portfolio level exploration is "strictly applicable to Search campaigns", and the [how it works page](https://support.google.com/google-ads/answer/18743168?hl=en) says moving a Shopping or Performance Max campaign into a portfolio automatically switches exploration off for it. Both pages may change once the new rule is live. The reports of the email only mention Shopping campaigns, not Performance Max.
 
