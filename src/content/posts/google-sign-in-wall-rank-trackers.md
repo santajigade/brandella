@@ -30,7 +30,7 @@ The page carries the heading "Sign in to continue" and the line "Sign in to veri
 
 Nozzle says the wall was first reported on August 2, 2026, when it only showed after someone paged past the first few results. On November 16, Brodie Clark of SERPalerts saw it on his first search in an incognito window. The next day Google's Rajan Patel replied to Clark that he did not believe it was meant to appear on the first page of results, but that Google "may be testing something here." That quote comes from Nozzle's embed of his post, as X could not be opened for this article.
 
-Also on November 17, at 14:10 UTC, SerpApi opened a status incident for slower responses and lower success on its Google APIs, Nozzle notes.
+Also on November 17, at 14:10 UTC, SerpApi opened a status incident for slower responses and lower success on its Google APIs, Nozzle notes. (A month later, Google [dropped its SerpApi lawsuit](/google-serpapi-lawsuit-dropped/).)
 
 ## November 18: ten hours of missing results
 

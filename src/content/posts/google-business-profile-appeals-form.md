@@ -69,4 +69,4 @@ Our checklist, built on Google's rules:
 - Do not open a new profile for the same business.
 - Save the case ID with your evidence. If the appeal is denied, you will want both ready for the additional review route, along with any new documents.
 
-Once the profile is back, keep reviews within the rules as shown in our post on [how to get more Google reviews](/how-to-get-more-google-reviews/), and go over your basics with our [Google Business Profile guide for beginners](/google-my-business-profile-complete-guide-beginners/).
+Once the profile is back, keep reviews within the rules as shown in our post on [how to get more Google reviews](/how-to-get-more-google-reviews/), and go over your basics with our [Google Business Profile guide for beginners](/google-my-business-profile-complete-guide-beginners/). If you use a review tool, note that review data for an unverified location comes back empty in the new [Business Profile Reviews API](/business-profile-reviews-api-v1alpha/).
