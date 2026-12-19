@@ -26,7 +26,7 @@ Late or not, Close Friends Stories and Highlights move TikTok toward the kind of
 
 ## Close Friends Stories and Highlights
 
-<figure class="src-visual"><img src="/images/source/src-tiktok-close-friends-stories-1.webp" alt="TikTok newsroom image for its holiday Tips and Tricks guide to new features"><figcaption>TikTok's December 17 Tips and Tricks guide introduced Close Friends Stories and Highlights. Image: <a href="https://newsroom.tiktok.com/tips-tricks-your-guide-to-a-little-extra-holiday-magic-on-tiktok?lang=en" rel="nofollow noopener" target="_blank">TikTok</a></figcaption></figure>
+<figure class="src-visual"><img src="/images/source/src-tiktok-close-friends-stories-1.webp" alt="Green TikTok logo pattern artwork from the newsroom post on holiday features"><figcaption>TikTok's December 17 Tips and Tricks guide introduced Close Friends Stories and Highlights. Image: <a href="https://newsroom.tiktok.com/tips-tricks-your-guide-to-a-little-extra-holiday-magic-on-tiktok?lang=en" rel="nofollow noopener" target="_blank">TikTok</a></figcaption></figure>
 
 ### How Close Friends works
 
