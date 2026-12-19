@@ -54,7 +54,7 @@ Walmart says more apps and agents will follow, and TechCrunch reports it plans t
 
 We have covered similar moves: [ChatGPT Wallet](/chatgpt-wallet-ai-agent-purchases/) lets agents pay, [Personal Agent Protocol 1.0](/personal-agent-protocol-poppy-1-0/) brought an agent to Shopify stores, and the [United Airlines AI agents ban](/united-airlines-ai-agents-ban/) showed a brand choosing the opposite path.
 
-Some things are still missing. The announcement says nothing about sponsored products or paid placement in Muse, and as [ContentGrip](https://www.contentgrip.com/walmart-muse-agent-gateway/) points out, Walmart has not released transaction volume, conversion performance or an attribution method for the launch.
+Some things are still missing. The announcement says nothing about sponsored products or paid placement in Muse, and as [ContentGrip](https://www.contentgrip.com/walmart-muse-agent-gateway/) points out, Walmart has not released transaction volume, conversion performance or an attribution method for the launch. Its next move on Meta was [Walmart Creator for Advertisers](/walmart-creator-for-advertisers/), which runs creator content as paid Meta and TikTok ads.
 
 ## What Walmart sellers can do before the next agent arrives
 

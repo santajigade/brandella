@@ -54,7 +54,7 @@ If you sell on these platforms, the retailer side is moving fast too. Google's h
 
 ## Linking a brand to a retailer
 
-A brand only appears once its account is linked and a campaign is live. Google's [account linking guide](https://support.google.com/google-ads/answer/17033586?hl=en) says the brand should expect two linking requests from the commerce partner, one for Google Ads and one for Merchant Center, both approved under Tools, then Data Manager.
+A brand only appears once its account is linked and a campaign is live. Google's [account linking guide](https://support.google.com/google-ads/answer/17033586?hl=en) says the brand should expect two linking requests from the commerce partner, one for Google Ads and one for Merchant Center, both approved under Tools, then Data Manager. From January 18, 2027, campaigns that use a retailer's shared audiences also fall under Google's standalone [Commerce Audiences policy](/commerce-audiences-policy-google-ads/).
 
 Someone with admin access to the relevant Google Ads and Merchant Center accounts has to send and accept the requests. Manager accounts (MCC) can't be linked to a marketplace. Accepting creates new conversion actions, such as a purchase reported by the partner, and it does not give the retailer direct access to the brand's Google Ads account.
 

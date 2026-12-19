@@ -147,7 +147,7 @@ Video length is less settled than most guides admit:
 
 The practical answer: make the video as long as it can hold attention. A product demo might need 25 seconds; a how-to may earn 90. Videos can be up to 10 minutes recorded in the app and up to 60 minutes uploaded, according to Buffer.
 
-Formats that suit businesses include product demos, before and after clips, behind the scenes, day in the life, customer questions answered on video, and Duets or Stitches. Our list of [creative video marketing ideas](/7-creative-video-marketing-ideas/) has more. Two more details matter:
+Formats that suit businesses include product demos, before and after clips, behind the scenes, day in the life, customer questions answered on video, and Duets or Stitches. For content meant for a smaller group, Stories now have [Close Friends lists and Highlights](/tiktok-close-friends-stories/). Our list of [creative video marketing ideas](/7-creative-video-marketing-ideas/) has more. Two more details matter:
 
 - **Captions on.** TikTok recommends auto generated captions, and with more than 30% of users watching on mute, text on screen carries the message.
 - **Carousels count.** Buffer found videos get 18% more views than text posts and 7% more than photos or carousels, so carousels are a fair second format. They allow up to 35 images.
