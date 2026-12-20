@@ -61,7 +61,7 @@ The setting of whoever is using the agent. OpenAI says use for training follows 
 
 ![What marketers should do now with ChatGPT Space](/images/infographics/ig-chatgpt-space-plus-users-2.webp)
 
-For a content brief, a campaign plan or a monthly report, it can be. The document lives as a page that teammates comment on and that refreshes from connected tools. Pages can sit inside other pages, so settle on a naming system early before the structure grows.
+For a content brief, a campaign plan or a monthly report, it can be. The document lives as a page that teammates comment on and that refreshes from connected tools. Pages can sit inside other pages, so settle on a naming system early before the structure grows. OpenAI's [ChatGPT for Marketing plugin](/chatgpt-for-marketing-plugin/) now builds a brand identity inside a marketing Space.
 
 Google and Perplexity have similar tools. Gemini can already turn sources into pages, as we covered in [Gemini Notebook interactive sites](/gemini-notebook-interactive-sites/), and Perplexity offers always on agents for work through [Perplexity Teammates](/perplexity-teammates-ai-agents-for-work/). Our write up of the [SparkToro study of how Americans use ChatGPT](/how-americans-use-chatgpt-sparktoro-study/) shows how much everyday work already runs through ChatGPT, and if you plan to sell AI help to clients, our guide to [GPT-6.2 Astra and Sol](/gpt-6-2-astra-sol-marketers/) covers the models behind this work.
 
