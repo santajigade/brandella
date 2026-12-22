@@ -80,7 +80,7 @@ To get the same split outside the interface, the ValueTrack approach in our post
 
 ## What the report still cannot tell you
 
-The buckets describe traffic, not cause. A conversion in the "search term matching only" row might have happened anyway through another keyword, another campaign or organic search. Search Engine Land makes the same point: the reporting does not on its own establish incrementality, so controlled experiments are still needed.
+The buckets describe traffic, not cause. A conversion in the "search term matching only" row might have happened anyway through another keyword, another campaign or organic search. Search Engine Land makes the same point: the reporting does not on its own establish incrementality, so controlled experiments are still needed. At the channel level, a marketing mix model is another way to estimate incremental impact, as our [Meridian time-varying media effects explainer](/meridian-time-varying-media-effects/) shows.
 
 Budget skews the picture too. Google's own page warns that "AI Max won't be effective if campaigns are limited by budget", and a capped campaign will show squeezed AI buckets for reasons unrelated to quality.
 

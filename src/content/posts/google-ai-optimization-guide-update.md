@@ -57,7 +57,7 @@ For UK users, Google now adds `googsrc=ai-uk` to links clicked inside generative
 
 ## What did not change
 
-The mythbusting section was not softened. On AI text files such as [llms.txt](/llms-txt-explained/), the guide says: "You don't need to create new machine readable files, AI text files, markup, or Markdown to appear in Google Search." Keeping those files for other services is fine, but they neither help nor hurt in Google Search.
+The mythbusting section was not softened. On AI text files such as [llms.txt](/llms-txt-explained/), the guide says: "You don't need to create new machine readable files, AI text files, markup, or Markdown to appear in Google Search." Keeping those files for other services is fine, but they neither help nor hurt in Google Search. A Google Cloud blog post that later urged sites to publish llms.txt was [pulled by Google](/google-cloud-llms-txt-post-pulled/).
 
 On chunking: "There's no requirement to break your content into tiny pieces for AI to better understand it." The section also lists rewriting content for AI, chasing inauthentic mentions and overfocusing on structured data. The next steps section tells site owners to "continue prioritizing foundational SEO best practices over "AEO/GEO hacks"", and elsewhere the guide says optimizing for generative AI search "is optimizing for the search experience, and thus still SEO."
 

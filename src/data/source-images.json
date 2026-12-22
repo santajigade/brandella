@@ -333,5 +333,10 @@
     "url": "https://images.ctfassets.net/kftzwdyauwt9/F3z6m5mVqvte3AVFRqB6a/642857bbda70b98be29a1530eec25f75/chatgpt-for-marketing-research-desktop.png?w=3840&q=90&fm=webp",
     "credit": "OpenAI",
     "page": "https://openai.com/index/market-beyond-your-means/"
+  },
+  "/images/source/meridian-time-varying-media-effects-1.webp": {
+    "url": "https://developers.google.com/static/meridian/images/roi-by-interval.png",
+    "credit": "Google",
+    "page": "https://developers.google.com/meridian/docs/advanced-modeling/time-varying-results-and-optimization"
   }
 }
