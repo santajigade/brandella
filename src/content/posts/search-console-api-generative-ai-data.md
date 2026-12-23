@@ -80,7 +80,7 @@ This also means the new `brandedClassification` filter Google added earlier this
 
 ## Putting the new data to work
 
-For most sites the first job is plumbing. If you already pull Search Console data with code, as in our guide to [Search Console data pulls with Python](/google-search-console-data-pulls-with-python/), add a second call per property with `scope` set to `generativeAi` and store the result in its own table. Keep it separate from your normal performance data so an AI impression is never counted twice.
+For most sites the first job is plumbing. If you already pull Search Console data with code, as in our guide to [Search Console data pulls with Python](/google-search-console-data-pulls-with-python/), add a second call per property with `scope` set to `generativeAi` and store the result in its own table. Keep it separate from your normal performance data so an AI impression is never counted twice. If you would rather ask an AI assistant than write code, see what we know about the [undocumented Search Console MCP server](/search-console-mcp-server/).
 
 Next, backfill. Because history only goes back to May 18, 2026, pull everything from that date now and keep a daily or weekly job running, so you have a clean baseline for 2027 planning.
 

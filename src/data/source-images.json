@@ -338,5 +338,10 @@
     "url": "https://developers.google.com/static/meridian/images/roi-by-interval.png",
     "credit": "Google",
     "page": "https://developers.google.com/meridian/docs/advanced-modeling/time-varying-results-and-optimization"
+  },
+  "/images/source/chatgpt-ads-sensitive-topics-policy-1.webp": {
+    "url": "https://images.ctfassets.net/j22is2dtoxu1/45gBDlpsPyrcBXyq6KoPOD/c8f39c602ea719d7ad9f14e774dd1aa4/97cc3e77-9a02-4ef4-bd75-d347531609b4.png?q=80&fm=webp&w=1205",
+    "credit": "OpenAI",
+    "page": "https://help.openai.com/en/articles/20001047-ads-and-privacy-controls-in-chatgpt"
   }
 }
