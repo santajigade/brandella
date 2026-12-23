@@ -41,7 +41,7 @@ Kaurra also pointed out what is missing: "these terms don't explain lead prices,
 
 ## How does pay-per-lead billing work in Performance Max?
 
-Google's help pages give the confirmed details. A lead is a contact made directly through your ad. Google says "you are only charged for valid, qualified phone leads that meet minimum call duration requirements." There is no keyword targeting.
+Google's help pages give the confirmed details. A lead is a contact made directly through your ad. Google says "you are only charged for valid, qualified phone leads that meet minimum call duration requirements." There is no keyword targeting, and Google is only [exploring PMax pay-per-lead negative keywords](/pmax-pay-per-lead-negative-keywords/) for now.
 
 | Area | Pay-per-lead goals in Performance Max |
 |---|---|
