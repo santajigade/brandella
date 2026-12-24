@@ -31,7 +31,7 @@ Google lists four things advertisers can do:
 3. **Evaluate your brand presence across paid and organic.** This one is in beta. It lets you "measure unique reach overlap, see your total view mix across YouTube, and track brand perception." Public [views now include co-views](/youtube-co-views-public-view-counts/) from TV screens, so keep that in mind when you compare view totals over time.
 4. **Understand your core audiences.** Google says this goes "beyond basic demographics" to viewer interests, personas and what people watch on YouTube.
 
-[PPC Land reports](https://ppc.land/google-turns-insights-finder-into-youtube-insights-for-advertisers/) that the product page splits the tool into Audience, Trends, Creators and Content tabs. It also notes that Google does not explain how brand perception is scored.
+[PPC Land reports](https://ppc.land/google-turns-insights-finder-into-youtube-insights-for-advertisers/) that the product page splits the tool into Audience, Trends, Creators and Content tabs. It also notes that Google does not explain how brand perception is scored. For a harder number after an ad view, some advertisers can now report [new branded searches](/new-branded-searches-google-ads/) for YouTube and Demand Gen campaigns.
 
 ## How is it different from Insights Finder?
 

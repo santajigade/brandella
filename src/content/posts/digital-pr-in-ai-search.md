@@ -25,7 +25,7 @@ format: "md"
 
 Digital PR in AI search means earning coverage, mentions and citations on trusted third party sites so that AI answers on Google AI Overviews, ChatGPT, Gemini, Claude and Perplexity pick your brand up when people ask about your field. It matters because these tools build their answers mostly from what other people publish about you, not from what you say about yourself.
 
-In [Muck Rack's May 2026 study](https://www.globenewswire.com/news-release/2026/05/07/3290268/0/en/generativ) of more than 25 million cited links, 84% of citations in ChatGPT, Claude and Gemini answers came from earned media. Paid and advertorial content made up 0.3%.
+In [Muck Rack's May 2026 study](https://www.globenewswire.com/news-release/2026/05/07/3290268/0/en/generativ) of more than 25 million cited links, 84% of citations in ChatGPT, Claude and Gemini answers came from earned media. Paid and advertorial content made up 0.3%. Some publishers are now [selling AI visibility](/selling-ai-visibility-site-reputation/) through sponsored content anyway.
 
 This guide covers how AI search picks its sources, which PR assets get cited, a step by step plan, how to measure the results and the mistakes to avoid.
 
