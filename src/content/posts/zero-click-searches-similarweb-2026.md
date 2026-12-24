@@ -65,7 +65,7 @@ If 65% sounds lower than numbers you have seen this year, it is. In June 2026, [
 
 SparkToro warned that its 2024 and 2026 figures are "apples and oranges" because the data providers differ. It also said zero-click behaviour in the Google app, which it left out, is likely higher. With different periods, scopes and definitions, the two reports cannot be stitched into one trend line. Read them as two estimates in the same range: roughly two in three US searches now end without a click to a website.
 
-SparkToro also found that only 0.34% of searches moved into AI Mode from January to April 2026. SparkToro named AI Overviews as the more likely driver, and Similarweb noted that AI Overviews appeared in more results.
+SparkToro also found that only 0.34% of searches moved into AI Mode from January to April 2026. SparkToro named AI Overviews as the more likely driver, and Similarweb noted that AI Overviews appeared in more results. Hiring tells a calmer story: US [SEO job postings](/seo-job-postings-revelio-2026/) are about level with 2023, though more titles now mention AEO or GEO.
 
 ## What to change in SEO reporting
 

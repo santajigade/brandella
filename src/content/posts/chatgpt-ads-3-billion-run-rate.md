@@ -53,7 +53,7 @@ If you have seen a confident projection for ChatGPT Ads revenue, check where it 
 | Axios in April, cited by The Next Web | $2.5 billion in ad revenue in 2026, $100 billion by 2030 |
 | Investor projections, cited by exchange4media | $11 billion in 2027, $25 billion in 2028, $53 billion in 2029, possibly above $100 billion in 2030 |
 
-OpenAI has not published either set itself. They are useful as a sign of ambition, not as a planning input.
+OpenAI has not published either set itself. They are useful as a sign of ambition, not as a planning input. Similarweb's data on [how many ChatGPT advertisers stay after their first month](/chatgpt-advertisers-similarweb-181k/) is a more grounded check.
 
 ## Sizing a ChatGPT Ads test for 2027
 

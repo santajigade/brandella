@@ -70,7 +70,7 @@ One more date affects v4 and v5 alike. Category targeting options now carry an e
 
 Not yet. Google asks developers to migrate "at your earliest convenience" and has not given a date. Based on v1 to v3, our reading is that you will get a deprecation notice first and then about six months before sunset. That is a pattern, not a promise.
 
-Waiting has a cost. New features such as lookalike audiences and responsive YouTube ad management are only in v5.
+Waiting has a cost. New features such as lookalike audiences and responsive YouTube ad management are only in v5. The API also matters because Google plans to require its permission for [AI agents in DV360](/ai-agents-dv360-google-permission/) that work in the web interface.
 
 ## Who should move first
 
