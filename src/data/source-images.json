@@ -363,5 +363,15 @@
     "url": "https://www.gstatic.com/marketing-cms/assets/images/ads/34/96/6543d1744518aa91a47ad1ad57bf/abs.webp=n-w800-h607-fcrop64=1,00000000ffffffff",
     "credit": "Google",
     "page": "https://business.google.com/us/accelerate/announcements/attributed-branded-searches/"
+  },
+  "/images/source/remove-google-ai-generated-assets-bulk-1.webp": {
+    "url": "https://storage.googleapis.com/support-kms-prod/zjJaVYzbaMN4hgn0jMKxKim6PO2V4eKLTOLo",
+    "credit": "Google",
+    "page": "https://support.google.com/google-ads/answer/16470459?hl=en"
+  },
+  "/images/source/merchant-center-agencies-ai-insights-1.webp": {
+    "url": "https://www.gstatic.com/marketing-cms/assets/images/ads/55/a7/208f9ad14031a76922385a418e7a/image1.webp=n-w800-h1529-fcrop64=1,00000000ffffffff",
+    "credit": "Google",
+    "page": "https://business.google.com/us/accelerate/announcements/ai-performance-insights/"
   }
 }

@@ -70,7 +70,7 @@ This bucket comes closest to showing whether AI Max finds new demand. If its cos
 
 ### Text customization only
 
-This shows how Google's own headlines and descriptions do on queries you already matched. A weak result is a reason to tighten text guidelines or switch the feature off at campaign level, while keeping search term matching on. The help page notes that pinned responsive search ad assets are not respected when final URL expansion is on, so check this bucket against your pinning plan.
+This shows how Google's own headlines and descriptions do on queries you already matched. A weak result is a reason to tighten text guidelines or switch the feature off at campaign level, while keeping search term matching on. To clear out the text Google has already written, see how to [remove Google AI-generated assets in bulk](/remove-google-ai-generated-assets-bulk/). The help page notes that pinned responsive search ad assets are not respected when final URL expansion is on, so check this bucket against your pinning plan.
 
 ### Any bucket with final URL expansion
 

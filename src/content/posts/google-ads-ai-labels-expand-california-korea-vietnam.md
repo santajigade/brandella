@@ -57,7 +57,7 @@ Google's Merchant Center product data help page uses matching wording, saying AI
 
 ## Where Google Ads AI labels stand in December
 
-When we checked the Google Ads help page again in December 2026, it still listed the same six locations and still gave no date for when labels began showing in the three new ones. Treat the help page as the current rule, and check it again before each new campaign launch in a labeled region.
+When we checked the Google Ads help page again in December 2026, it still listed the same six locations and still gave no date for when labels began showing in the three new ones. Treat the help page as the current rule, and check it again before each new campaign launch in a labeled region. Google has since added two more places, covered in our post on [AI label overlays in Türkiye and Pennsylvania](/google-ads-ai-labels-turkiye-pennsylvania/).
 
 The page also still says that using the setting does not guarantee compliance with any specific law, and it recommends getting legal advice.
 
