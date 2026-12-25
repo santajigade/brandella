@@ -35,6 +35,11 @@ const schema = [{
   url: absolute(Astro.url.pathname), isPartOf: { '@id': `${SITE.url}/#website` },
 }];
 const [first, ...rest] = items;
+// "Start here": the most read evergreen guides in this category, so the page is a useful hub, not just a date list
+const all = inCategory(await getPosts(), slug);
+const starters = page === 1 && count > 8
+  ? [...all].filter((p) => p.data.format === 'html' || p.data.kind === 'guide').sort((a, b) => b.data.views - a.data.views).slice(0, 5)
+  : [];
 ---
 <Base title={title} description={page > 1 ? `Page ${page} of ${cat.name} articles. ${cat.description}` : cat.description} schema={schema}>
   <div class="container">
@@ -55,6 +60,17 @@ const [first, ...rest] = items;
   <section class="container layout">
     <div class="main-col">
       {!items.length && <p class="empty">New {cat.name} articles are on the way. Meanwhile, explore <a href={catUrl(cat.parent ?? 'seo')}>{parent ? parent.name : 'SEO'}</a>.</p>}
+      {starters.length >= 3 && (
+        <section class="start-here" aria-labelledby="start-here-h">
+          <h2 id="start-here-h">Start here: our most read {cat.name} guides</h2>
+          <ol>
+            {starters.map((p) => (
+              <li><a href={`/${p.data.slug}/`}>{p.data.title}</a>{p.data.description && <span>{p.data.description}</span>}</li>
+            ))}
+          </ol>
+          <h2 class="latest-h">Latest {cat.name} articles</h2>
+        </section>
+      )}
       {page === 1 && first ? <Card post={first} variant="lead" eager /> : null}
       <div class="grid grid-3">
         {(page === 1 ? rest : items).map((p, i) => <Card post={p} eager={page > 1 && i < 3} />)}

@@ -24,6 +24,10 @@ Astro static site that replaced the WordPress install in November 2026. Owner: S
 ## Daily news
 - Scheduled runs publish news posts by following `DAILY_NEWS.md` (Markdown posts, `format: md`, covers from `scripts/make_cover.py`, checks with `scripts/check_post.py`, structure rotation with `scripts/check_structure.py`, duplicate checks with `scripts/list_posts.py`). News posts need 1,000 to 1,300 words (Santaji, 2026-12-09).
 
+## Index rescue (from 2026-12-25)
+- After the December 2026 core update about 100 posts went to "Crawled, currently not indexed". RESCUE_QUEUE.md lists them; a daily scheduled task handles 10 a day following INDEX_RESCUE.md (merge thin news into stronger posts with 301s in the manual redirects block, or rebuild into real guides). News is cut to 2 posts a day (1 per run) so thin pages stop piling up.
+- Category pages show a "Start here" list of the 5 most read guides; old `/tag/` URLs return 410.
+
 ## Real visuals in articles
 - Every news article has at least 1 real visual (DAILY_NEWS.md 5c): charts redrawn from source numbers with `scripts/make_chart.py` (`public/images/charts/chart-<slug>-N.webp`), official company images listed in `src/data/source-images.json` and downloaded by the deploy workflow (`scripts/fetch_source_images.py`, commits them back with [skip ci]; a figure whose image failed is dropped at build), or embedded official X or LinkedIn posts. Always in a `<figure class="src-visual">` with a credit figcaption.
 

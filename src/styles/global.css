@@ -350,3 +350,12 @@ ins.adsbygoogle[data-ad-status="unfilled"] { display: none !important; }
 .post-body figure.src-visual img { border: 1px solid var(--line); border-radius: 8px; }
 .post-body figure.src-visual iframe { max-width: 100%; border: 1px solid var(--line); border-radius: 8px; }
 .post-body figure.src-visual .twitter-tweet { margin: 0 auto !important; }
+
+/* Category hub: "Start here" list of the most read guides */
+.start-here { margin: 0 0 22px; }
+.start-here h2 { font-size: 1.2rem; margin: 0 0 10px; }
+.start-here ol { margin: 0 0 22px; padding-left: 1.3em; }
+.start-here li { margin: 0 0 10px; line-height: 1.4; }
+.start-here li a { font-weight: 700; }
+.start-here li span { display: block; color: var(--muted, #666); font-size: .92rem; }
+.start-here .latest-h { margin-top: 6px; }

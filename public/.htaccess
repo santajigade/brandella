@@ -22,6 +22,9 @@ ErrorDocument 404 /404.html
   RewriteCond %{HTTP_HOST} ^www\. [NC]
   RewriteRule ^(.*)$ https://brandella.in/$1 [R=301,L,NE]
 
+  # Old WordPress tag pages and their feeds: tags were not migrated, so tell Google they are gone for good (410)
+  RewriteRule ^tag/ - [G,L]
+
   # Old WordPress feeds
   RewriteRule ^feed/?$ /rss.xml [R=301,L]
   RewriteRule ^comments/feed/?$ /rss.xml [R=301,L]
@@ -37,8 +40,7 @@ ErrorDocument 404 /404.html
   RewriteRule ^wp-admin(/.*)?$ / [R=301,L]
   RewriteRule ^(wp-login\.php|xmlrpc\.php|wp-signup\.php)$ / [R=301,L]
 
-  # Tags were not migrated, theme demo pages removed
-  RewriteRule ^tag/ / [R=301,L]
+  # Theme demo pages removed (tags: see the 410 rule above)
   RewriteRule ^category/uncategorized/?(.*)$ / [R=301,L]
   RewriteRule ^(sample-page|home|coming-soon|elementor-[0-9]+)/?$ / [R=301,L]
   RewriteRule ^author/admin/?(.*)$ /author/santajigade/$1 [R=301,L]
