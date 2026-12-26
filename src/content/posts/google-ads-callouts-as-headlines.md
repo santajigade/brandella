@@ -1,7 +1,7 @@
 ---
 title: "Google Ads Callouts as Headlines: Help Pages Now Allow It"
 slug: "google-ads-callouts-as-headlines"
-date: "2026-12-26T18:10:00+05:30"
+date: "2026-12-26T17:40:00+05:30"
 author: "santajigade"
 categories: ["paid-media", "google-ads"]
 primaryCategory: "google-ads"
