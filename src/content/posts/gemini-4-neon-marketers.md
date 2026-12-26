@@ -34,7 +34,7 @@ Developers get it through the Gemini API on the paid tier in Google AI Studio an
 
 On Google's enterprise agent platform, the [Google Cloud developer guide](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/guides/gemini-4-neon) gives the exact limit behind that 1 million figure: 1,048,576 tokens shared between input and output, with a default output of 65,536 tokens. The four thinking levels are LOW, MEDIUM, HIGH (the default) and XHIGH.
 
-One place Neon does not turn up, at least officially, is search. Google's announcement does not mention AI Mode or Google Search, so there is no confirmation that Neon powers search results. We covered the search side separately for [Gemini 4 Hydrogen in Google Search](/gemini-4-hydrogen-google-search-seo/) and [Gemini 4 Carbon in AI Mode](/gemini-4-carbon-ai-mode-marketers/).
+One place Neon does not turn up, at least officially, is search. Google's announcement does not mention AI Mode or Google Search, so there is no confirmation that Neon powers search results. We covered the search side separately for [Gemini Hydrogen and Helium in Google Search](/gemini-helium-ai-mode-marketers/) and [Gemini 4 Carbon in AI Mode](/gemini-4-carbon-ai-mode-marketers/).
 
 ## The price that makes Gemini 4 Neon worth a look
 

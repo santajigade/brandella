@@ -72,7 +72,7 @@ These steps are Brandella recommendations, not Google guidance.
 6. Rename Amerilink to Open Audiences in any saved reports, filters or dashboards.
 7. Set default business names and logos at advertiser level since Google now requires them on every YouTube line item.
 
-If you are building a reporting view for these changes, our [paid media reporting dashboard](/paid-media-reporting-dashboard/) guide covers the metrics to track. For recent DV360 news, see [DV360 brand partner access](/dv360-brand-partner-access-shared-codes/) and [DV360 API v5 for responsive YouTube ads](/dv360-api-v5-responsive-youtube-ads/). For audience basics on the Google Ads side, read about [Google Display Network targeting](/google-display-network-targeting/).
+If you are building a reporting view for these changes, our [paid media reporting dashboard](/paid-media-reporting-dashboard/) guide covers the metrics to track. For recent DV360 news, see [DV360 brand partner access](/dv360-brand-partner-access-shared-codes/) and [DV360 API v5 for responsive YouTube ads](/dv360-api-v5-general-availability/). For audience basics on the Google Ads side, read about [Google Display Network targeting](/google-display-network-targeting/).
 
 ## FAQ about the Google Marketing Platform November drop
 

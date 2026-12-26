@@ -8,11 +8,13 @@ primaryCategory: "display-advertising"
 tags: ["Display & Video 360", "DV360 API", "API migration", "YouTube ads", "Customer Match"]
 description: "DV360 API v5 general availability arrived on December 11, 2026. The breaking changes from v4, what is new, and how ad ops teams should plan the move."
 focusKeyword: "dv360 api v5 general availability"
+updated: "2026-12-26T13:30:00+05:30"
 takeaways:
   - "Google moved Display & Video 360 API v5 out of beta on December 11, 2026 and now recommends it over v4."
   - "v5 removes Customer Match audience management; Google points teams to the Data Manager API instead."
   - "Deal and auction package IDs change in v5, so stored inventory IDs need remapping."
   - "No v4 sunset date has been published yet; past versions were sunset about six months after deprecation."
+  - "v5 can build responsive YouTube ads for four line item types, but line items and ad groups still come from the DV360 interface or SDF."
 image: "/images/covers/dv360-api-v5-general-availability.webp"
 imageAlt: "DV360 API v5 general availability"
 format: "md"
@@ -26,7 +28,7 @@ Developers, trading desks and agencies that run DV360 through scripts or their o
 
 The v5 beta opened on October 22, 2026. The [beta announcement](https://developers.google.com/ads/blog/posts/2026/10/announcing-beta-launch-of-display-video) listed YouTube exclusion targeting, Digital Out of Home insertion orders, new inventory source handling, reworked audience targeting for Demand Gen and YouTube ad groups, and the removal of Customer Match management.
 
-On November 12, Google added create, update and delete support for responsive YouTube ads. We covered that update in our post on [DV360 API v5 and responsive YouTube ads](/dv360-api-v5-responsive-youtube-ads/). The [release notes](https://developers.google.com/display-video/api/release-notes) for December 11 now read: "Display & Video 360 API v5 is now in general availability."
+On November 12, a [Google Ads developer blog post](https://developers.google.com/ads/blog/posts/2026/11/manage-responsive-youtube-ads-with-display) added create, update and delete support for responsive YouTube ads (details [below](#responsive-youtube-ads-in-v5)). The [release notes](https://developers.google.com/display-video/api/release-notes) for December 11 now read: "Display & Video 360 API v5 is now in general availability."
 
 Google's blog post says v4 "will be deprecated and sunset in the coming months." But the [deprecation schedule](https://developers.google.com/display-video/api/deprecations) gives no deprecation or sunset date for v4 yet. It does show how earlier versions were retired, which is the best guide to how much time you will have.
 
@@ -58,13 +60,32 @@ relatedVideoIds is now relatedVideos. trackingUrl is now split into trackingUrl 
 
 v5 also lets ad ops teams do things v4 could not:
 
-- Create, update and delete responsive YouTube ads (video performance ads) for eligible non-reservation line items, covering in-stream, Shorts and in-feed formats depending on the line item.
+- Create, update and delete responsive YouTube ads (video performance ads), covered in the next section.
 - Full management of advertiser level YouTube video and channel exclusions, which were read only in v4.
 - Create Digital Out of Home insertion orders with the OUT_OF_HOME type.
 - Create and list lookalike audiences, then target them in Demand Gen and YouTube ad groups or add them to display, video and audio line items.
 - A containsSyntheticMedia field on ad group ads, and creative assignments on ad groups.
 
 One more date affects v4 and v5 alike. Category targeting options now carry an exclusionStatus field, and from February 23, 2027 only categories marked CATEGORY_EXCLUSION_STATUS_ALLOWED can be excluded. The schedule also lists business name and logo values as required for YouTube responsive ads from January 2027. If you have similar brand rules for Google Ads, our note on [YouTube and Discover ad requirements](/youtube-discover-ad-requirements-trimmed/) is a useful comparison.
+
+## Responsive YouTube ads in v5
+
+Google describes video performance ads as "responsive YouTube ads that can be served across multiple ad formats": in-stream (bumper, skippable and non skippable), Shorts and in-feed. Support covers eligible non-reservation line items, and which formats serve depends on the line item subtype and its ad format controls. They are `AdGroupAd` resources that use the `videoPerformanceAd` field, managed through the `advertisers.adGroupAds` service.
+
+| Covered by the API | Not covered |
+| --- | --- |
+| Efficient reach line items | Single format YouTube ads |
+| Non-skippable reach line items | Responsive ads under YouTube Programmatic Non-Guaranteed line items |
+| Target frequency line items | Responsive ads under Guaranteed instant deal line items |
+| Video views line items | Creating line items, ad groups and targeting |
+
+The API handles the ad layer only. YouTube line items, ad groups and their targeting are still created and updated in the DV360 interface or through Structured Data Files (SDF). The November post sets out three steps:
+
+1. Upload Line Item and Ad Group SDFs to create the YouTube line items and ad groups.
+2. Create or fetch assets with `advertisers.adAssets`: `bulkCreate` for previously uploaded YouTube videos, `upload` for new images.
+3. Call `advertisers.adGroupAds.create` to make the ad.
+
+If most of your YouTube spend runs through Programmatic Non-Guaranteed or instant deals, this part of v5 will not help you yet.
 
 ## Is there a deadline for leaving v4?
 

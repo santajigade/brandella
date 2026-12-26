@@ -118,6 +118,10 @@ ErrorDocument 404 /404.html
   RewriteRule ^how\-ai\-is\-transforming\-digital\-marketing/?$ /artificial-intelligence-transforming-digital-marketing/ [R=301,L]
   # 2026-11-17 merged into migrate-from-http-to-https (same topic)
   RewriteRule ^https\-migration\-seo\-impact/?$ /migrate-from-http-to-https/ [R=301,L]
+  # 2026-12 index rescue merges
+  RewriteRule ^aggregator\-feature\-ai\-mode/?$ /google-aggregator-unit-things-to-do-eea/ [R=301,L]
+  RewriteRule ^dv360\-api\-v5\-responsive\-youtube\-ads/?$ /dv360-api-v5-general-availability/ [R=301,L]
+  RewriteRule ^gemini\-4\-hydrogen\-google\-search\-seo/?$ /gemini-helium-ai-mode-marketers/ [R=301,L]
   # END manual redirects
 
   # Push alerts: the only PHP file allowed to run

@@ -74,7 +74,7 @@ These are Brandella's recommendations. Google has not published guidance for adv
 
 - Ask Search Live, on a phone, the spoken questions your customers ask. Note which brands and links appear in the visual answers.
 - Local businesses: check that Google Business Profile hours, categories and photos are complete. Local results are one of the visual types Google names.
-- Ecommerce: keep product feeds and on-page specs clean and consistent, so comparison answers have accurate data. Our post on [Gemini 4 Hydrogen in Google Search](/gemini-4-hydrogen-google-search-seo/) covers the same basics.
+- Ecommerce: keep product feeds and on-page specs clean and consistent, so comparison answers have accurate data. Our post on [Gemini Hydrogen and Helium in Google Search](/gemini-helium-ai-mode-marketers/) covers the same basics.
 - Watch [Search Console AI clicks](/search-console-ai-clicks-live/) for AI Mode. Google has not said whether Search Live visits count there, so treat a change as a lead to check, not proof.
 - Voice agent builders: test Gemini 4 Live in Google AI Studio before moving production traffic, and compare it with the [Gemini 4 Neon](/gemini-4-neon-marketers/) text model for cost and task fit.
 - Multilingual teams: try Live Translate in Meet calls with overseas clients before relying on it.

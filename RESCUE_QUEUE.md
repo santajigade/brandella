@@ -2,16 +2,16 @@
 
 Posts Google reported as "Crawled, currently not indexed" (Search Console export, 2026-12-25). One line per post: `todo <type> <slug>`, then `merged <YYYY-MM-DD> <slug> -> <target>`, `upgraded <YYYY-MM-DD> <slug>` or `skip <YYYY-MM-DD> <slug> <reason>`. Follow INDEX_RESCUE.md. News first (merge candidates), then old BX html posts, then guides.
 
-todo news aggregator-feature-ai-mode
-todo news ai-chatbots-fake-shopping-sites-study
-todo news ai-in-ppc-should-advertisers-be-worried
-todo news ask-admob-gemini-agent-skills
-todo news b2b-thought-leadership-report-2026-ai
-todo news dv360-api-v5-responsive-youtube-ads
-todo news gemini-4-hydrogen-google-search-seo
-todo news global-privacy-control-adsense-louisiana-vermont
-todo news google-ads-ai-impersonation-policy
-todo news google-ads-invalid-traffic-overview-card
+merged 2026-12-26 aggregator-feature-ai-mode -> google-aggregator-unit-things-to-do-eea
+upgraded 2026-12-26 ai-chatbots-fake-shopping-sites-study
+skip 2026-12-26 ai-in-ppc-should-advertisers-be-worried already a 2,200 word guide refreshed 2026-11-20, needs a full guide rebuild, recheck in January
+skip 2026-12-26 ask-admob-gemini-agent-skills no official follow-up yet (Ask AdMob testing not started), recheck in January
+upgraded 2026-12-26 b2b-thought-leadership-report-2026-ai
+merged 2026-12-26 dv360-api-v5-responsive-youtube-ads -> dv360-api-v5-general-availability
+merged 2026-12-26 gemini-4-hydrogen-google-search-seo -> gemini-helium-ai-mode-marketers
+upgraded 2026-12-26 global-privacy-control-adsense-louisiana-vermont
+upgraded 2026-12-26 google-ads-ai-impersonation-policy
+upgraded 2026-12-26 google-ads-invalid-traffic-overview-card
 todo news google-agent-traffic-allow-guide
 todo news google-aggregator-unit-things-to-do-eea
 todo news google-coppa-settlement-gemini
