@@ -166,7 +166,7 @@ Pinning forces a headline or description into a set position. Google's RSA help 
 
 Testers use pinning anyway, on purpose. Adalysis points out that 15 headlines and 4 descriptions give "over 50,000 combinations," so at 10,000 impressions a month an unpinned RSA against RSA test would take "over 41 years" to reach significance. Pinning cuts combinations and gives you more data per combination. Search Engine Journal found that pinning a single piece of text to a position had the biggest negative effect on CTR, CPC and CPA. If you pin, use at least two variations per position.
 
-If you must pin, Google suggests pinning only 1 or 2 essential headlines, or several unique versions in the same position.
+If you must pin, Google suggests pinning only 1 or 2 essential headlines, or several unique versions in the same position. Pinning all three headline positions is also one of the two ways Google gives to stop [callouts serving as headlines](/google-ads-callouts-as-headlines/).
 
 ## What to test in your ad copy
 
