@@ -2,6 +2,7 @@
 title: "Internet Licensing Collective: Yahoo Scout to Pay Publishers"
 slug: "internet-licensing-collective-yahoo-scout"
 date: "2026-11-14T07:35:00+05:30"
+updated: "2026-12-27T13:05:00+05:30"
 author: "santajigade"
 categories: ["artificial-intelligence"]
 primaryCategory: "artificial-intelligence"
@@ -58,11 +59,19 @@ The terms for joining are friendly to publishers. Here is the summary from the r
 
 The non-exclusive part is important. A large publisher with a direct AI deal does not have to choose between that deal and the collective. A small publisher that could never negotiate alone gets a seat at the table.
 
+## How joining the Internet Licensing Collective works
+
+The ILC's [page for publishers](https://internetcollective.org/publishers) sets out four steps. You create a free account, publish RSL declarations that say which content on your sites is available under the ILC license, AI companies license it and "track when your content is used," and you earn ongoing revenue with reports on how licensed AI products use your work. The ILC says this needs "no custom uploads or integrations."
+
+In the portal you pick three things: what to include, who can license it (individual AI companies or every participating licensee) and for which uses. The uses listed are training, inference, retrieval, grounding, agents and AI overviews. The page adds that "no publisher is included in a specific license unless they opt in."
+
+[Digiday's interview with co-founder Doug Leeds](https://digiday.com/media/yahoo-becomes-first-licensee-of-spotify-like-collective-ai-content-licensing-model/) fills in how the money is split. The ILC runs a "segmented royalty pool," one per AI company, so publishers only share in revenue from AI products that actually use their content. The allocation rules weigh how content is used (grounding, retrieval or display in an answer) and whether the publisher is credited or cited, though Leeds did not share the exact formula. For now, Digiday notes, the only licensee publishers can choose is Yahoo.
+
 ## Why Yahoo Scout signed first
 
 Yahoo was already a supporter of RSL, so it is a natural first customer. "AI answers are only as good as the sources behind them," said Eric Feng, SVP and GM of Yahoo Research Group. We looked at how Scout fits into Yahoo Search in our post on [Yahoo Scout and Pivot Search](/yahoo-scout-pivot-search-seo/).
 
-For marketers, one buyer is a start, not a market. The big test is whether larger AI platforms join. Until they do, the money flowing through the ILC will be limited by how much one AI answer engine uses and pays for.
+For marketers, one buyer is a start, not a market. Leeds told Digiday the ILC is in talks with "some" of the major AI companies but would not name them, and he declined to say how much Yahoo pays. The big test is whether larger AI platforms join. Until they do, the money flowing through the ILC will be limited by how much one AI answer engine uses and pays for.
 
 ## The bigger numbers, and how to read them
 

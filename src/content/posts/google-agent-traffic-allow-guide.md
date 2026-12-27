@@ -2,7 +2,7 @@
 title: "Google-Agent Traffic: Google Guide to Allowing AI Agents"
 slug: "google-agent-traffic-allow-guide"
 date: "2026-11-18T06:50:00+05:30"
-updated: "2026-12-17T12:45:00+05:30"
+updated: "2026-12-27T13:00:00+05:30"
 author: "santajigade"
 categories: ["seo", "technical-seo"]
 primaryCategory: "technical-seo"
@@ -40,6 +40,28 @@ The first is the User-Agent header, which contains the token Google-Agent. The C
 The third is a Web Bot Auth signature. Signed requests carry a Signature-Agent header for agent.bot.goog and use RFC 9421 HTTP Message Signatures, as described on Google's separate [Web Bot Auth page](https://developers.google.com/crawling/docs/crawlers-fetchers/web-bot-auth). Google calls this experimental, and only a subset of requests are signed, so IP checks still carry the weight. A user agent string alone is never enough, since anyone can fake it.
 
 We covered the same weakness for Googlebot when Google warned that [cloud VMs can pass weak verification checks](/verify-googlebot-reverse-dns-google-cloud/). The lesson carries over: verify by network data, not by a name in a header.
+
+## What Google-Agent looks like in your logs
+
+Google's [user-triggered fetchers page](https://developers.google.com/crawling/docs/crawlers-fetchers/google-user-triggered-fetchers) lists the exact strings, which helps when you search server or CDN logs. Google-Agent was added to the docs on March 20, 2026, according to the [crawling changelog](https://developers.google.com/crawling/docs/changelog), which said it would roll out "over the next few weeks." Google says it "is used by agents hosted on Google infrastructure to navigate the web and perform actions upon user request." It comes in a mobile and a desktop form:
+
+```text
+Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/W.X.Y.Z Mobile Safari/537.36 (compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)
+
+Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko; compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent) Chrome/W.X.Y.Z Safari/537.36
+```
+
+`W.X.Y.Z` stands for the Chrome version, which changes. A log filter on `Google-Agent` catches both forms.
+
+Google publishes three IP files for user-triggered traffic, and only one of them belongs to Google-Agent:
+
+| File | Used for |
+|---|---|
+| `user-triggered-agents.json` | Google-Agent |
+| `user-triggered-fetchers.json` | Other user-triggered fetchers |
+| `user-triggered-fetchers-google.json` | Other user-triggered fetchers |
+
+All three sit under `https://developers.google.com/static/crawling/ipranges/`. If you check reverse DNS as well, the same page says user-triggered fetchers on Google-owned addresses resolve to hostnames ending in `gae.googleusercontent.com`, and those on user-owned addresses to `google-proxy-...google.com` names. Google's [verification guide](https://developers.google.com/crawling/docs/crawlers-fetchers/verify-google-requests) covers the full check. A rule that allows the whole fetcher list instead of `user-triggered-agents.json` lets in more traffic than you meant to.
 
 ## In what order should your rule check requests?
 

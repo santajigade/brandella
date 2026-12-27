@@ -12,16 +12,16 @@ merged 2026-12-26 gemini-4-hydrogen-google-search-seo -> gemini-helium-ai-mode-m
 upgraded 2026-12-26 global-privacy-control-adsense-louisiana-vermont
 upgraded 2026-12-26 google-ads-ai-impersonation-policy
 upgraded 2026-12-26 google-ads-invalid-traffic-overview-card
-todo news google-agent-traffic-allow-guide
-todo news google-aggregator-unit-things-to-do-eea
-todo news google-coppa-settlement-gemini
-todo news google-merchant-center-outage-november-6
-todo news google-november-2026-core-update
-todo news google-serpapi-lawsuit-dropped
-todo news google-tag-upgraded-tag-manager-container
-todo news internet-licensing-collective-yahoo-scout
-todo news linkedin-ai-search-visibility-employee-posts
-todo news linkedin-frequent-viewer-tag-test
+upgraded 2026-12-27 google-agent-traffic-allow-guide
+skip 2026-12-27 google-aggregator-unit-things-to-do-eea rebuilt 2026-12-26 as a merge target, recheck in January
+skip 2026-12-27 google-coppa-settlement-gemini published 2026-12-18, court has not entered the order yet, recheck in January
+skip 2026-12-27 google-merchant-center-outage-november-6 one off incident, no related post to merge into and no new official facts, recheck in January
+upgraded 2026-12-27 google-november-2026-core-update
+skip 2026-12-27 google-serpapi-lawsuit-dropped published 2026-12-19, already covers the latest facts, recheck in January
+skip 2026-12-27 google-tag-upgraded-tag-manager-container no official follow-up (help page unchanged), GTM beginner guide is a weaker html post, recheck in January
+upgraded 2026-12-27 internet-licensing-collective-yahoo-scout
+skip 2026-12-27 linkedin-ai-search-visibility-employee-posts overlaps html post linkedin-ai-search-citations (not in queue), decide both together, recheck in January
+skip 2026-12-27 linkedin-frequent-viewer-tag-test no official LinkedIn follow-up (help pages not reachable), recheck in January
 todo news linkedin-premium-company-page-plus-pro
 todo news meta-scam-ads-dsa-preliminary-findings
 todo news microsoft-advertising-interface-update
