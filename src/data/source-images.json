@@ -368,5 +368,10 @@
     "url": "https://storage.googleapis.com/support-kms-prod/D0nPG4Zm4KQMoHM7NvDOgiXXY56TBklZYftZ",
     "credit": "Google",
     "page": "https://support.google.com/google-ads/answer/6079510?hl=en"
+  },
+  "/images/source/chatgpt-search-ranking-openai-1.webp": {
+    "url": "https://images.ctfassets.net/kftzwdyauwt9/1lzvjTVvojn23RPUeYr51u/9e11ca889ec10a05e5601919b98c54d2/Sources_Sidebar.png?w=3840&q=90&fm=webp",
+    "credit": "OpenAI",
+    "page": "https://openai.com/index/introducing-chatgpt-search/"
   }
 }
