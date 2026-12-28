@@ -2,6 +2,7 @@
 title: "UCP Checkout on YouTube Ads: Buy Without Leaving the Ad"
 slug: "ucp-checkout-youtube-ads"
 date: "2026-12-11T06:40:00+05:30"
+updated: "2026-12-28T13:30:00+05:30"
 author: "santajigade"
 categories: ["paid-media", "google-ads"]
 primaryCategory: "google-ads"
@@ -30,7 +31,7 @@ If you sell products and run YouTube campaigns in the US, the sale can now close
 
 Google's wording is short: "UCP-powered checkout on YouTube Ads in living rooms and on mobile is rolling out to general availability in the U.S." [TechCrunch](https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/) reports that this follows a testing period and that users can buy an item they see in an ad "in just a few steps."
 
-The checkout works inside two campaign types, Demand Gen and Performance Max, whether you buy them in Google Ads or in Display & Video 360. Nothing in the post says you need a new campaign type. If you already run either one with a product feed, this is an extension of what you have.
+The checkout works inside two campaign types, Demand Gen and Performance Max, whether you buy them in Google Ads or in Display & Video 360. No new campaign type is mentioned.
 
 The same day, Google's [December Demand Gen Drop](https://blog.google/products/ads-commerce/demand-gen-drop-december-2026/) listed Shoppable CTV and Demand Gen in Commerce Media Suite as ways to "shorten the path from discovery to purchase." We covered the rest of that release, including the new budget guidance, in our post on the [Demand Gen guidance panel](/demand-gen-guidance-panel-budgets/). If Demand Gen is new to you, start with our [Demand Gen campaigns explainer](/demand-gen-campaigns-explained/).
 
@@ -72,12 +73,32 @@ The help page describes the path for a direct setup. Meet the requirements on th
 
 Two details are easy to miss. Only listings that use the `native_commerce(checkout_eligibility)` product attribute "will display the 'Buy' button." And if your payment provider isn't integrated with the Google Pay API, it can onboard through Google's developer program; processing payments directly without a provider needs encryption setup and PCI compliance documents.
 
-Country rules also differ. The help page says it applies to products eligible in the US, Canada and Australia, and that checkout is "available for select merchants at this time." The YouTube Ads rollout itself is US only. Our earlier post on [UCP checkout terms for the UK, Canada and Australia](/ucp-checkout-terms-uk-canada-australia/) tracks where each country stands.
+Merchants who build directly also get onboarding access in Merchant Center with a sandbox, where they can test cart transfer and native checkout before going live, according to Google's [onboarding page](https://support.google.com/merchants/answer/16992327?hl=en). The page asks for the technical work from the developer guide to be done "before you begin onboarding". The [UCP developer guide](https://developers.google.com/merchant/ucp) also says UCP is expanding into new industries, starting with lodging and food.
+
+## Where UCP checkout applies, country by country
+
+The YouTube Ads rollout itself is US only. For the wider UCP checkout, Google's own pages do not tell one story about countries yet. The Merchant Center page titled [Universal Commerce Protocol Checkout Terms of Service (US, Canada, Australia, and United Kingdom)](https://support.google.com/merchants/answer/17515932?hl=en) says: "This Terms of Service applies to the United States, Canada, Australia, and United Kingdom." The other help pages are narrower, when we last checked on December 13, 2026.
+
+| Google page | US | Canada | Australia | UK |
+|---|---|---|---|---|
+| Checkout Terms of Service | Covered | Covered | Covered | Covered |
+| About UCP (eligibility) | Yes | Yes | Yes | Not mentioned |
+| Onboarding page | Rolling out gradually | Next year | Next year | Not mentioned |
+
+The onboarding page says: "The Merchant Center integration is gradually rolling out in the U.S., with Australia and Canada to follow next year." The About page says checkout is "available for select merchants at this time." So the UK sits in the legal terms but in no rollout statement we could find. The terms give no effective date, so check the linked Checkout Addendum for fees, refunds and tax with whoever handles your contracts.
+
+| If you sell in | What to do now |
+|---|---|
+| United States | Follow the direct setup steps above, starting with a small product set |
+| Canada or Australia | Shopify is opening it to eligible stores; others plan the attribute and payment setup and watch the onboarding page |
+| United Kingdom | Read the Addendum and wait for an official rollout note before you build anything |
+
+Google's help pages also name India for checkout in AI Mode, which we covered in [AI Mode checkout for Australia and India retailers](/ai-mode-checkout-australia-india/).
 
 ## Will viewers actually buy inside an ad?
 
 That part is still open. TechCrunch points to a CNBC report from December 3 that found people use AI to search and track prices but "don't want to use agents just yet" for payments, and to Adyen's figure that AI agents made up under 0.5% of online retail transactions over Black Friday and Cyber Monday.
 
-A YouTube ad with a Buy button is less of a leap than handing a purchase to an agent, because the viewer still taps to pay. Google hasn't published conversion data for the format yet, so treat early campaigns as a test. Our advice: start with products that sell well on impulse and have clean feed data, compare them against the same products with the standard site checkout, and watch returns and customer service load as closely as sales.
+A YouTube ad with a Buy button is less of a leap than handing a purchase to an agent, because the viewer still taps to pay. Google hasn't published conversion data for the format yet, so treat early campaigns as a test. Our advice: start with impulse products that have clean feed data, compare them with the standard site checkout, and watch returns as closely as sales.
 
 Google says more features, categories and agentic experiences are coming, "including Tasks in Gemini." Payment by agent is moving in the same direction elsewhere too, as our look at [ChatGPT Wallet and agent purchases](/chatgpt-wallet-ai-agent-purchases/) shows. For now, the practical step is getting your feed and the checkout eligibility attribute right.

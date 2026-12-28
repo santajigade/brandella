@@ -22,16 +22,16 @@ skip 2026-12-27 google-tag-upgraded-tag-manager-container no official follow-up 
 upgraded 2026-12-27 internet-licensing-collective-yahoo-scout
 skip 2026-12-27 linkedin-ai-search-visibility-employee-posts overlaps html post linkedin-ai-search-citations (not in queue), decide both together, recheck in January
 skip 2026-12-27 linkedin-frequent-viewer-tag-test no official LinkedIn follow-up (help pages not reachable), recheck in January
-todo news linkedin-premium-company-page-plus-pro
-todo news meta-scam-ads-dsa-preliminary-findings
-todo news microsoft-advertising-interface-update
-todo news microsoft-discover-feed-ads
-todo news muse-video-2-muse-image-2
-todo news openai-perplexity-pretraining-limits
-todo news reddit-traffic-down-13-percent-ai-overviews
-todo news siri-ai-news-publishers
-todo news ucp-checkout-terms-uk-canada-australia
-todo news video-advertising-forecast-2031
+skip 2026-12-28 linkedin-premium-company-page-plus-pro published 2026-12-17, unique topic, no official follow-up yet, recheck in January
+merged 2026-12-28 meta-scam-ads-dsa-preliminary-findings -> meta-dsa-commitments-reporting-appeals
+skip 2026-12-28 microsoft-advertising-interface-update no merge target and Microsoft's December newsletter was not reachable, recheck in January
+skip 2026-12-28 microsoft-discover-feed-ads December newsletter on eligible campaigns not reachable (LinkedIn refused), recheck in January
+skip 2026-12-28 muse-video-2-muse-image-2 published 2026-12-17, no official follow-up (Advantage+ link still announced only), recheck in January
+skip 2026-12-28 openai-perplexity-pretraining-limits unique topic, no official follow-up from OpenAI, recheck in January
+skip 2026-12-28 reddit-traffic-down-13-percent-ai-overviews no new official data until Reddit Q4 results, recheck in February
+skip 2026-12-28 siri-ai-news-publishers no official Apple follow-up since 2026-11-30, recheck in January
+merged 2026-12-28 ucp-checkout-terms-uk-canada-australia -> ucp-checkout-youtube-ads
+skip 2026-12-28 video-advertising-forecast-2031 no official Omdia release found (trade coverage only), recheck in January
 todo html 10-best-ai-courses-for-beginners-in-2026
 todo html 25-content-writing-mistakes
 todo html 25-seo-best-practices-in-2026-to-boost-rankings
