@@ -32,16 +32,16 @@ skip 2026-12-28 reddit-traffic-down-13-percent-ai-overviews no new official data
 skip 2026-12-28 siri-ai-news-publishers no official Apple follow-up since 2026-11-30, recheck in January
 merged 2026-12-28 ucp-checkout-terms-uk-canada-australia -> ucp-checkout-youtube-ads
 skip 2026-12-28 video-advertising-forecast-2031 no official Omdia release found (trade coverage only), recheck in January
-todo html 10-best-ai-courses-for-beginners-in-2026
-todo html 25-content-writing-mistakes
-todo html 25-seo-best-practices-in-2026-to-boost-rankings
-todo html 3-ai-search-strategies-2026
-todo html 6-tips-how-to-build-articles
-todo html 7-creative-video-marketing-ideas
-todo html ai-friendly-website-chatgpt-gemini-claude-perplexity
-todo html ai-influencer-marketing-at-scale
-todo html ai-search-ranking-factors-what-matters
-todo html bing-webmaster-tools-complete-guide
+upgraded 2026-12-29 10-best-ai-courses-for-beginners-in-2026
+upgraded 2026-12-29 25-content-writing-mistakes
+merged 2026-12-29 25-seo-best-practices-in-2026-to-boost-rankings -> 10-seo-best-practices-2026
+merged 2026-12-29 3-ai-search-strategies-2026 -> how-to-increase-ai-search-citations
+merged 2026-12-29 6-tips-how-to-build-articles -> evergreen-content-explained
+upgraded 2026-12-29 7-creative-video-marketing-ideas
+upgraded 2026-12-29 ai-friendly-website-chatgpt-gemini-claude-perplexity
+upgraded 2026-12-29 ai-influencer-marketing-at-scale
+upgraded 2026-12-29 ai-search-ranking-factors-what-matters
+upgraded 2026-12-29 bing-webmaster-tools-complete-guide
 todo html content-audit-explained-improve-rankings
 todo html copy-to-clipboard-button-javascript
 todo html dark-mode-toggle-using-javascript
