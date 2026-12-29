@@ -1,42 +1,37 @@
 ---
 title: "About Brandella Journal: Who We Are and What We Cover"
 slug: "about-us"
-description: "Brandella Journal makes marketing simple. Explore stories, insights, and updates on digital marketing, seo, paid media, artificial intelligence."
-updated: "2025-11-04T10:26:35"
-format: "html"
+description: "Brandella Journal, founded in 2010 by Santaji Gadepatil, publishes practical guides and news on SEO, paid media, AI search and web development."
+updated: "2026-12-29T09:30:00+05:30"
+format: "md"
 ---
-<h2 id="about-brandella-journal">About Brandella Journal</h2>
-<p>Every brand has a story. Ours began with a simple idea to make marketing insights, digital trends, and advertising strategies easier to understand and more enjoyable to read. Brandella Journal was created for marketers, business owners, and curious minds who want to stay ahead in a world where digital marketing changes faster than ever.</p>
-<p><br></p>
-<p>At Brandella Journal, we believe knowledge should never feel complicated. That’s why our mission is simple: to decode marketing for everyone. Whether it’s Google Ads updates, Performance Max Reporting, content strategies, or brand-building stories, we bring complex topics to life through easy-to-read articles.</p>
-<p><br></p>
-<p></p>
-<h2 id="our-journey">Our Journey</h2>
-<p>The digital world can be noisy. Between constant algorithm updates, changing ad formats, and emerging tools, marketers often find themselves overwhelmed. Brandella Journal was born out of that chaos to bring clarity where confusion lives.</p>
-<p><br></p>
-<p>Our writers and contributors are marketing professionals, storytellers, and industry observers who share one goal: to help readers connect the dots between creativity and performance. From analyzing the latest Performance Max Reporting features to exploring how AI reshapes ad targeting, we focus on what really matters results, simplicity, and growth.</p>
-<p><br></p>
-<p></p>
-<h2 id="what-we-do">What We Do</h2>
-<p>We publish fresh, insightful content on topics that shape the marketing world:</p>
-<ul>
-<li>Digital Advertising: Tips, news, and analysis on Google Ads, Meta, YouTube, and beyond.</li>
-<li>Performance Insights: Deep dives into campaign reporting, measurement, and optimization.</li>
-<li>Brand Strategy: How to build, position, and grow your brand in a crowded digital space.</li>
-<li>Trends &amp; Tools: Reviews of the latest tools and technologies that simplify marketing.</li>
-<li>Stories That Inspire: Success stories and creative campaigns that spark new ideas.</li></ul>
-<p>Each article is carefully crafted to inform, educate and inspire.</p>
-<p><br></p>
-<p></p>
-<h2 id="our-belief">Our Belief</h2>
-<p>We believe that clarity is power. When marketers understand their tools, their creativity flows freely. When data becomes easy to interpret, better decisions follow. That’s why Brandella Journal is committed to transforming complex updates and evolving analytics into clear, actionable insights.</p>
-<p><br></p>
-<p>Our readers don’t just visit for news; they come for perspective. They come to learn what’s changing, why it matters, and how to act on it.</p>
-<p><br></p>
-<p></p>
-<h2 id="our-promise">Our Promise</h2>
-<p>At Brandella Journal, we promise to stay curious, stay updated, and stay honest. We’ll continue exploring the latest marketing trends while keeping our language simple.</p>
-<p><br></p>
-<p>If you love stories that make marketing easier to understand, you’re in the right place.</p>
-<p><br></p>
-<p>Welcome to Brandella Journal, where ideas meet clarity, and marketing meets meaning.</p>
+Brandella Journal explains marketing changes in plain language. We cover SEO, Google Ads and paid media, AI search, content, social media and web development, and we write for business owners, in house marketers and students who need to know what changed and what to do about it.
+
+## Who runs Brandella Journal
+
+Brandella Journal was started in 2010 by [Santaji Gadepatil](/author/santajigade/), who still runs it today. Santaji has about 25 years of hands on experience in SEO, Google Ads, PPC and digital marketing, and holds a B.E. in Electronics and Telecommunication Engineering. That engineering background is why our technical SEO and web development guides come with working code and checks you can run yourself.
+
+[Ankush Guleria](/author/ankush-guleria/) writes our Digital Marketing section, covering strategy, lead generation, email and conversion optimization.
+
+## What we publish
+
+- **News that affects marketers.** When Google, Meta, LinkedIn, Microsoft or OpenAI change something, we explain what changed, who it affects and what to check, with a link to the official announcement.
+- **Evergreen guides.** Longer guides that answer one question properly, such as [what Google AI Mode is](/what-is-google-ai-mode/) or the [mobile SEO checklist](/mobile-seo-checklist-for-faster-rankings-2026/), updated when the facts change.
+- **Free tools and resources.** Calculators and generators in our [free tools](/tools/) section, and full Excel kits in the [SEO and AEO assets library](/resources/seo-aeo-assets/).
+
+Browse by topic: [SEO](/category/seo/), [Paid Media](/category/paid-media/), [Artificial Intelligence](/category/artificial-intelligence/), [Content](/category/content/), [Social](/category/social/), [Digital Marketing](/category/digital-marketing/) and [Development](/category/development/).
+
+## Editorial standards
+
+These rules apply to every article on the site:
+
+1. **Primary sources first.** Facts, numbers and quotes come from the official source (Google Search Central, Google Ads Help, Meta, LinkedIn, Microsoft and similar), and we link to it in the sentence where it is used. Other news sites are used only to find stories, never as the source of a fact.
+2. **No invented data.** If a number cannot be traced to a published source, it does not go in. Charts on the site are redrawn from the numbers a source publishes and credit that source.
+3. **Practical value.** Every article ends with something you can do: a check, a setting to change, a decision to make.
+4. **Updates and corrections.** When the facts change we update the article and its "updated" date. If you spot a mistake, email [admin@brandella.in](mailto:admin@brandella.in) and we will correct it.
+5. **How we use AI.** We use AI tools to help with research and drafting. Every article is checked against the official sources it links to before it is published.
+6. **Independence.** We do not accept payment for coverage or rankings in our articles. Ads on the site are shown by Google AdSense and are kept separate from what we write.
+
+## Contact
+
+For questions, corrections, guest post ideas or partnerships, email [admin@brandella.in](mailto:admin@brandella.in) or use our [contact page](/contact-page/). You can also follow Brandella Journal on [LinkedIn](https://www.linkedin.com/company/brandellajournal/), [Facebook](https://www.facebook.com/brandellajournal/) and [Instagram](https://www.instagram.com/brandellajournal/).

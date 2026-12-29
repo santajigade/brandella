@@ -18,6 +18,7 @@ export const categories: Category[] = categoriesJson as Category[];
 export const authors = authorsJson as {
   slug: string; name: string; role: string; bio: string; linkedin: string;
   photo?: string; photoSmall?: string; expertise?: string[];
+  education?: string; since?: string; about?: string[]; worksFor?: { name: string; url: string };
 }[];
 
 export const catBySlug = new Map(categories.map((c) => [c.slug, c]));

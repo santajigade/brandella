@@ -18,6 +18,10 @@ export async function getStaticPaths() {
   });
 }
 const { author, items, page, total, count } = Astro.props;
+const allByAuthor = (await getPosts()).filter((p) => p.data.author === author.slug);
+const topGuides = page === 1
+  ? allByAuthor.filter((p) => p.data.format === 'html' || p.data.kind === 'guide').sort((a, b) => b.data.views - a.data.views).slice(0, 6)
+  : [];
 const initials = author.name.split(' ').map((w: string) => w[0]).join('').slice(0, 2);
 const schema = [{
   '@context': 'https://schema.org', '@type': 'ProfilePage',
@@ -36,6 +40,7 @@ const schema = [{
         <p class="author-role">{author.role}</p>
         <p>{author.bio}</p>
         {author.education && <p class="author-role">{author.education}</p>}
+        {author.since && <p class="author-role">Writing on Brandella Journal since {author.since}</p>}
         {author.expertise && <ul class="author-tags">{author.expertise.map((e: string) => <li>{e}</li>)}</ul>}
         <div class="author-actions">
           <span class="author-count"><strong>{count}</strong> articles</span>
@@ -46,6 +51,20 @@ const schema = [{
   </div>
   <section class="container layout">
     <div class="main-col">
+      {page === 1 && author.about && (
+        <section class="author-about" aria-labelledby="about-h">
+          <h2 id="about-h">About {author.name.split(' ')[0]}</h2>
+          {author.about.map((t: string) => <p>{t}</p>)}
+          <p>Read how we research, check and update articles in our <a href="/about-us/#editorial-standards">editorial standards</a>.</p>
+        </section>
+      )}
+      {topGuides.length >= 3 && (
+        <section class="start-here" aria-labelledby="top-guides-h">
+          <h2 id="top-guides-h">Most read guides by {author.name.split(' ')[0]}</h2>
+          <ol>{topGuides.map((p) => <li><a href={`/${p.data.slug}/`}>{p.data.title}</a>{p.data.description && <span>{p.data.description}</span>}</li>)}</ol>
+          <h2 class="latest-h">Latest articles</h2>
+        </section>
+      )}
       <div class="grid grid-3">{items.map((p) => <Card post={p} />)}</div>
       <Pager base={authorUrl(author.slug)} page={page} total={total} />
     </div>

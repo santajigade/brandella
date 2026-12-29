@@ -35,6 +35,9 @@ const org = {
   url: `${SITE.url}/`,
   logo: { '@type': 'ImageObject', url: absolute('/icon-512.png'), width: 512, height: 512 },
   sameAs: [SITE.social.linkedin, ...SITE.profiles.map((p) => p.url)],
+  foundingDate: '2010',
+  founder: { '@type': 'Person', '@id': `${SITE.url}/#author-santajigade`, name: 'Santaji Gadepatil', url: `${SITE.url}/author/santajigade/` },
+  email: 'admin@brandella.in',
 };
 ---
 <!doctype html>

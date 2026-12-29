@@ -13,7 +13,14 @@
       "PPC",
       "Digital Marketing"
     ],
-    "education": "B.E. in Electronics and Telecommunication Engineering"
+    "education": "B.E. in Electronics and Telecommunication Engineering",
+    "since": "2010",
+    "about": [
+      "Santaji Gadepatil started Brandella Journal in 2010 with one aim: explain marketing changes in plain language, so that a business owner or a new marketer can act on them the same day.",
+      "He has about 25 years of hands on experience in SEO, Google Ads, PPC and digital marketing. That background decides what gets covered here: the changes that move rankings, ad costs and leads, and the practical steps to respond to them.",
+      "He holds a B.E. in Electronics and Telecommunication Engineering, which is why the technical SEO and web development guides on this site come with working code, tested examples and checks you can run yourself.",
+      "As founder he sets the editorial standards, chooses the topics and writes about SEO, Google Ads, AI search and web development."
+    ]
   },
   {
     "slug": "ankush-guleria",
@@ -25,6 +32,10 @@
       "Digital Marketing"
     ],
     "photo": "/images/authors/ankush-guleria-200.webp",
-    "photoSmall": "/images/authors/ankush-guleria-96.webp"
+    "photoSmall": "/images/authors/ankush-guleria-96.webp",
+    "about": [
+      "Ankush Guleria writes the Digital Marketing section of Brandella Journal: strategy, lead generation, email and conversion optimization.",
+      "His articles focus on tactics a marketer can try this week, with clear steps and links to the official sources behind every claim."
+    ]
   }
 ]
