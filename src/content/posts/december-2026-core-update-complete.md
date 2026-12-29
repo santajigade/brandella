@@ -41,7 +41,7 @@ Sixteen days sits in the middle of the pack. The chart below counts calendar day
 
 <figure class="src-visual"><img src="/images/charts/chart-december-2026-core-update-complete-1.webp" alt="Bar chart of rollout length in days for Google core updates from March 2024 to December 2026"><figcaption>Chart: Brandella Journal, rollout dates from <a href="https://www.seroundtable.com/google-december-2026-core-update-done-42784.html" rel="nofollow noopener" target="_blank">Search Engine Roundtable</a></figcaption></figure>
 
-This was the fourth core update of 2026, after March 27, May 21 and November 10, PPC Land counts. The [November 2026 core update](/google-november-2026-core-update/) ended on November 24, only eight days before December's began. Google also says the update applies to all locations and languages where Search is available.
+This was the fourth core update of 2026, after March 27, May 21 and November 10, PPC Land counts. Our [roundup of Google algorithm updates in 2026](/google-algorithm-updates-2026/) puts all ten of the year's confirmed updates side by side. The [November 2026 core update](/google-november-2026-core-update/) ended on November 24, only eight days before December's began. Google also says the update applies to all locations and languages where Search is available.
 
 ## December 2026 core update complete: measuring the impact
 
