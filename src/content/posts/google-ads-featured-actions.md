@@ -54,7 +54,7 @@ The call tracking rule is the one most likely to surprise people. If a campaign 
 
 A tap is free, but the bar is not without cost. These are the questions we would ask before accepting the default (our view, not Google's guidance):
 
-- Can your team answer calls and WhatsApp messages during the hours your ads run? A bar that invites a call nobody picks up can cost you the lead.
+- Can your team answer calls and WhatsApp messages during the hours your ads run? A bar that invites a call nobody picks up can cost you the lead. If you still run call-only ads, note that [call-only ads end in February 2027](/call-only-ads-ending-february-2027/).
 - Does the bar cover anything important at the top of your landing page, such as a headline, an offer or a form? The Featured actions section in Account settings lets you preview the banner on mobile, so look there first.
 - How will you count these leads? Google tracks them automatically, so compare them with your own CRM or [conversion tracking](/enhanced-conversions-explained-setup-benefits/) setup before you trust the totals.
 - Do clients or a legal team approve changes to how the landing page looks? With a "Sponsored" label and a Google logo on the page, agencies should tell clients the bar can appear.
