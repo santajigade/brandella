@@ -47,7 +47,7 @@ A call-only ad had fixed fields. The chart below shows the character limits Goog
 
 Call assets work differently. The call assets page says they appear as an extension, a button or inside an action carousel, and adds that "like other ad assets, call assets don't appear with every ad impression." A call click costs "the same as headline clicks". Call assets run in Search, Performance Max and Smart campaigns. Google says they "may not serve" on Display.
 
-Our take, not Google's: expect fewer calls and more website visits from the same budget. A call-only ad made the call the only action. A responsive search ad with a call asset gives people a choice, and some will click through to your site instead. Have your landing page and its click to call button ready for them, and look again at whether you have [conversion tracking you trust](/enhanced-conversions-explained-setup-benefits/) for both kinds of lead.
+Our take, not Google's: expect fewer calls and more website visits from the same budget. A call-only ad made the call the only action. A responsive search ad with a call asset gives people a choice, and some will click through to your site instead. Have your landing page and its click to call button ready for them, and look again at whether you have [conversion tracking you trust](/enhanced-conversions-explained-setup-benefits/) for both kinds of lead. If you want leads without a site visit, Google has also set new [spend rules for Google Ads lead form assets](/google-ads-lead-form-assets-spend-rule/) in Search.
 
 ## How to move call-only ads to call assets
 
