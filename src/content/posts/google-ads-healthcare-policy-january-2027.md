@@ -69,7 +69,7 @@ Two habits from the current policy are worth keeping. Ads in several countries s
 
 Keyword lists need care too. If you run search campaigns for pharmacies, add prescription drug terms only where both your certification and the location allow it, and keep a tidy set of [negative keywords](/google-ads-negative-keywords/) so broad match does not pull in terms you may not use. Healthcare advertisers have already had one change this winter, when Google stopped allowing the [Book appointment goal for healthcare campaigns](/book-appointment-goal-healthcare/), so bidding and goals may need a second look as well.
 
-Healthcare is not the only sensitive area Google has been rewording. It recently spelled out [sexual content policy examples](/google-ads-sexual-content-policy-examples/) and a [ban on AI impersonation in ads](/google-ads-ai-impersonation-policy/), and both are worth a read if you manage regulated accounts.
+Healthcare is not the only sensitive area Google has been rewording. It recently spelled out [sexual content policy examples](/google-ads-sexual-content-policy-examples/) and a [ban on AI impersonation in ads](/google-ads-ai-impersonation-policy/), and both are worth a read if you manage regulated accounts. Google has also started showing a [not a government website label](/google-ads-not-a-government-website-label/) on some Search ads for official documents.
 
 ## FAQ about the Google Ads healthcare policy update
 
