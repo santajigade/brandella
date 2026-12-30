@@ -1,361 +1,203 @@
 ---
-title: "GA4 Custom Event Tracking Using Google Tag Manager"
+title: "GA4 Custom Event Setup in Google Tag Manager, Step by Step"
 slug: "ga4-custom-event-tracking-google-tag-manager"
 date: "2026-08-02T08:46:42"
-updated: "2026-08-09T08:39:48"
+updated: "2026-12-30T12:52:00+05:30"
 author: "santajigade"
 categories: ["seo", "technical-seo"]
 primaryCategory: "seo"
-description: "Set up GA4 custom event tracking through Google Tag Manager in 4 steps real dataLayer.push() code, trigger config, and a live code generator."
+description: "Build a GA4 custom event in Google Tag Manager: dataLayer code, trigger, variables, GA4 Event tag, DebugView tests, custom dimensions, limits and naming."
 focusKeyword: "custom event"
 takeaways:
-  - "A GA4 custom event starts with a dataLayer.push() call on your site, then a GTM trigger catches it and a GA4 event tag sends it."
-  - "The Custom Event trigger name in GTM must match the dataLayer event name exactly, because matching is case sensitive."
-  - "Create a Data Layer Variable in GTM for each parameter you want to send to GA4."
-  - "The dataLayer event name is internal; the GA4 event name is what appears in your reports."
-  - "Use Google's recommended event names when they fit, and custom events only for interactions they do not cover."
+  - "A GA4 custom event needs three parts in Google Tag Manager: a dataLayer.push() on your site, a Custom Event trigger and a GA4 Event tag."
+  - "The trigger's event name must match the dataLayer event value exactly, because GTM matching is case sensitive."
+  - "Parameters only show up in GA4 reports after you register them as custom dimensions or metrics."
+  - "GA4 event names are case sensitive, start with a letter, use only letters, numbers and underscores, and stop at 40 characters."
+  - "Google says an existing automatic or recommended event is always better, so build a custom event only when none fits."
 image: "/wp-content/uploads/2026/08/custom-event.webp"
 imageAlt: "custom event"
-words: 1433
+words: 2042
 views: 90
-format: "html"
+kind: "guide"
+format: "md"
 ---
-<div class="bce-wrap">
-<style>
-.bce-wrap{font-family:'Segoe UI', Arial, sans-serif;font-size:17px;line-height:1.75;color:#2e2e2e;max-width:100%;}
-.bce-wrap h2{font-size:25px;color:#2b2b2b;margin:36px 0 16px;font-weight:800;border-left:5px solid #5DB92E;padding-left:14px;}
-.bce-wrap h3{font-size:19px;color:#2b2b2b;margin:18px 0 10px;font-weight:700;}
-.bce-wrap p{margin:0 0 14px;font-size:17px;}
-.bce-wrap a{color:#3f9421;font-weight:600;text-decoration:none;}
-.bce-wrap a:hover{color:#2f7418;text-decoration:none;}
-.bce-wrap ul,.bce-wrap ol{margin:0 0 16px;padding-left:22px;}
-.bce-wrap li{margin-bottom:8px;font-size:17px;}
 
-.bce-lede{font-size:20px;color:#333;font-style:italic;margin:0 0 18px;line-height:1.6;border-left:3px solid #5DB92E;padding-left:16px;}
+A custom event in GA4 is an event you define yourself to record an interaction that matters to your business and that GA4 does not collect on its own. In Google Tag Manager you build one in three parts: your site pushes the event into the dataLayer, a Custom Event trigger catches it, and a GA4 Event tag sends it to your property with the parameters you choose.
 
-.bce-meta-row{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 24px;}
-.bce-meta-pill{background:#eef8e8;color:#3f9421;border:1px solid #cdeabb;border-radius:20px;padding:6px 16px;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;}
+This guide is the hands on half of the topic. It gives you the code, every GTM setting, how to test in Preview and DebugView, how to make parameters show up in reports, and the limits and naming rules that quietly break custom events. If you are still deciding which events deserve to count as key events, read our [GA4 events vs key events and conversions guide](/ga4-events-vs-conversions-difference/) first.
 
-/* Stat cards */
-.bce-stat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:20px 0 30px;}
-.bce-stat-card{background:#f7faf5;border:1px solid #e3ede0;border-radius:12px;padding:22px 16px;text-align:center;}
-.bce-stat-num{font-size:32px;font-weight:800;color:#5DB92E;margin-bottom:6px;}
-.bce-stat-card p{margin:0;font-size:17px;color:#4a4a4a;}
-@media(max-width:820px){.bce-stat-grid{grid-template-columns:1fr;}}
+## Do you need a custom event at all?
 
-/* NEW: Vertical signal flow diagram */
-.bce-flow{margin:20px 0 30px;background:#fff;border:1px solid #e3ede0;border-radius:14px;padding:26px 22px;}
-.bce-flow-item{display:flex;align-items:center;gap:14px;padding:12px 0;}
-.bce-flow-icon{width:40px;height:40px;border-radius:10px;background:#eef8e8;color:#3f9421;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:15px;flex-shrink:0;}
-.bce-flow-text strong{display:block;font-size:15px;color:#2b2b2b;}
-.bce-flow-text span{font-size:13px;color:#7a7a7a;}
-.bce-flow-arrow{text-align:center;color:#5DB92E;font-size:16px;font-weight:800;padding-left:20px;}
+Check what GA4 already collects before you write any code. Google's own [custom events help page](https://support.google.com/analytics/answer/12229021) is blunt about it: "It's always better to use an existing event", meaning an automatically collected or recommended one, because those come with defined parameters and work in more reports.
 
-/* Code block */
-.bce-code-box{background:#1e1e1e;border-radius:12px;padding:20px 22px;margin:20px 0 10px;overflow-x:auto;}
-.bce-code-box pre{margin:0;font-family:'Consolas','Monaco',monospace;font-size:13.5px;line-height:1.6;color:#d4d4d4;white-space:pre;}
-.bce-code-box .k{color:#c586c0;}
-.bce-code-box .s{color:#ce9178;}
-.bce-code-box .v{color:#9cdcfe;}
-.bce-code-box .p{color:#dcdcaa;}
-.bce-code-caption{font-size:14px;color:#7a7a7a;margin:8px 0 26px;text-align:center;}
+Run through this order:
 
-/* Steps */
-.bce-steps{display:flex;flex-direction:column;gap:14px;margin:20px 0 30px;}
-.bce-step{display:flex;gap:16px;background:#fff;border:1px solid #e3ede0;border-radius:12px;padding:18px 20px;align-items:flex-start;}
-.bce-step-num{width:36px;height:36px;border-radius:50%;background:#5DB92E;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:17px;flex-shrink:0;}
-.bce-step h3{margin:0 0 6px;font-size:17px;}
-.bce-step p{margin:0;font-size:17px;color:#4a4a4a;}
+1. **Automatic and enhanced measurement events.** Page views, scrolls, outbound clicks, file downloads and video engagement are already tracked once enhanced measurement is on. Our [GA4 enhanced measurement guide](/ga4-enhanced-measurement-explained/) lists what each one records.
+2. **Recommended events.** Google publishes names such as `sign_up` and the ecommerce set. If you sell online, use the names in our [GA4 ecommerce events guide](/ga4-ecommerce-events-examples/) rather than inventing your own `checkout_done`.
+3. **Custom events.** Only when nothing above fits. Typical cases are interactions unique to your product, such as expanding a pricing comparison table or finishing a multi step configurator.
 
-/* Tabs */
-.bce-tabs{margin:20px 0 30px;}
-.bce-tab-buttons{display:flex;flex-wrap:wrap;gap:8px;border-bottom:2px solid #e3ede0;}
-.bce-tab-btn{background:#f2f5f0;border:none;border-radius:8px 8px 0 0;padding:12px 20px;font-size:16px;font-weight:700;color:#4a4a4a;cursor:pointer;font-family:'Segoe UI',Arial,sans-serif;}
-.bce-tab-btn.active{background:#5DB92E;color:#fff;}
-.bce-tab-panel{display:none;border:1px solid #e3ede0;border-top:none;border-radius:0 0 10px 10px;padding:20px;background:#fff;}
-.bce-tab-panel.active{display:block;}
-.bce-tab-panel p{margin:0 0 10px;}
-.bce-tab-panel p:last-child{margin-bottom:0;}
+There is one more trap. The same Google page warns that if you create an event both in code and in the GA4 interface for the same action, you can count it twice. Pick one place per action.
 
-/* Table */
-.bce-table-wrap{overflow-x:auto;margin:20px 0 30px;}
-.bce-table{width:100%;border-collapse:collapse;font-size:16px;}
-.bce-table th{background:#2b2b2b;color:#fff;padding:12px 14px;text-align:left;font-weight:700;}
-.bce-table td{padding:12px 14px;border-bottom:1px solid #e3ede0;}
-.bce-table tr:nth-child(even) td{background:#f7faf5;}
-.bce-table code{font-family:'Consolas','Monaco',monospace;font-size:13px;background:#f2f5f0;padding:2px 6px;border-radius:4px;}
+## How a custom event travels from click to report
 
-/* Interactive builder */
-.bce-calc{border-radius:16px;overflow:hidden;border:1px solid #e3ede0;margin:20px 0 32px;}
-.bce-calc-header{background:#2b2b2b;color:#fff;padding:18px 22px;}
-.bce-calc-header h3{margin:0 0 4px;font-size:19px;color:#fff;}
-.bce-calc-header p{margin:0;font-size:14px;color:#c7d9c0;}
-.bce-calc-body{padding:22px;background:#fff;}
-.bce-calc-row{display:flex;gap:14px;align-items:center;padding:10px 0;border-bottom:1px solid #f0f2f0;flex-wrap:wrap;}
-.bce-calc-row:last-of-type{border-bottom:none;}
-.bce-calc-row label{font-size:15px;font-weight:700;color:#2b2b2b;width:170px;flex-shrink:0;}
-.bce-calc-row input{flex:1;min-width:150px;padding:8px 10px;border-radius:8px;border:1px solid #e3ede0;font-size:14px;color:#3a3a3a;font-family:'Segoe UI',Arial,sans-serif;background:#f7faf5;}
-.bce-calc-btn{background:#5DB92E;color:#fff;border:none;padding:10px 20px;border-radius:8px;font-weight:700;font-size:15px;cursor:pointer;font-family:'Segoe UI',Arial,sans-serif;margin-top:8px;}
-.bce-calc-output{margin-top:18px;background:#1e1e1e;border-radius:10px;padding:16px;font-family:'Consolas','Monaco',monospace;font-size:12.5px;color:#d4d4d4;white-space:pre-wrap;word-break:break-word;}
+A visitor does something: clicks a button, submits a form, finishes a video. A small JavaScript snippet pushes that moment into the dataLayer. A Custom Event trigger in GTM is listening for that exact event name, and when it hears it, it fires your GA4 Event tag, which sends the event and its parameters to your property.
 
-/* FAQ */
-.bce-faq-item{margin-bottom:14px;}
-.bce-faq-q{background:#f2f5f0;border-radius:8px 8px 0 0;padding:14px 18px;font-weight:700;color:#2b2b2b;font-size:17px;}
-.bce-faq-a{background:#fff;border:1px solid #eef1ec;border-top:none;border-radius:0 0 8px 8px;padding:16px 18px;font-size:17px;color:#4a4a4a;}
+![Six steps to build a GA4 custom event in Google Tag Manager, from dataLayer push to custom dimensions](/images/infographics/ig-ga4-custom-event-tracking-google-tag-manager-1.webp)
 
-/* Related */
-.bce-related-box{background:#f7faf5;border:1px solid #e3ede0;border-radius:12px;padding:22px;margin:20px 0 30px;}
-.bce-related-box h3{margin:0 0 12px;color:#2b2b2b;}
-.bce-related-box ul{margin:0;padding-left:20px;}
-.bce-related-box li{margin-bottom:10px;}
-.bce-related-box a{font-weight:600 !important;}
+The walkthrough below uses one running example: a SaaS sign up form. When registration succeeds, we want a GA4 event called `sign_up` with two parameters, `plan` and `user_type`.
 
-/* What we learn today - terminal log style */
-.bce-learn{margin:26px 0 20px;background:#1e1e1e;border-radius:14px;padding:20px 22px;}
-.bce-learn h3{font-size:18px;color:#fff;margin:0 0 14px;font-family:'Consolas','Monaco',monospace;}
-.bce-learn-line{display:flex;gap:10px;padding:6px 0;font-family:'Consolas','Monaco',monospace;font-size:14px;}
-.bce-learn-line .ok{color:#5DB92E;}
-.bce-learn-line p{margin:0;color:#d4d4d4;}
-</style>
+## Step 1: push the event to the dataLayer
 
-<div class="bce-meta-row">
-<span class="bce-meta-pill">Analytics</span>
-<span class="bce-meta-pill">GA4</span>
-<span class="bce-meta-pill">Google Tag Manager</span>
-<span class="bce-meta-pill">Custom Event</span>
-</div>
+Every custom event starts with a `dataLayer.push()` call, as Google's [Tag Manager data layer documentation](https://developers.google.com/tag-platform/tag-manager/datalayer) describes. You either write it into your site's code or fire it from a form library's success callback.
 
-<p class="bce-lede">GA4's automatic tracking catches page views and basic clicks. It does not know what a "sign up" means to your business, or which button on your pricing page actually matters. A custom event fills that gap, and building one through Google Tag Manager takes four steps, three of which involve zero coding beyond a single line of JavaScript.</p>
+```js
+window.dataLayer = window.dataLayer || [];
+dataLayer.push({
+  'event': 'registrationComplete',
+  'plan': 'pro_monthly',
+  'user_type': 'new'
+});
+```
 
-<p>A custom event in GA4 is an event you define yourself to track an interaction that GA4's automatic and enhanced measurement do not capture natively.</p>
+Fire it only when the registration really succeeds, not when the button is clicked. A click on a form with an error is not a sign up.
 
-<p>Built through Google Tag Manager, the process pushes data to the dataLayer, triggers a tag based on that push, and sends the result to GA4 as a named event with whatever parameters you choose.</p>
+Send the context with the event, not just the name. [CustomerLabs' guide to sending events to GTM](https://www.customerlabs.com/blog/send-event-to-google-tag-manager-setup/) points out that variables such as a product ID or page URL are what make the reports useful later. An event that only says "something happened" answers very few questions.
 
-<p>We covered the reporting side of this in our <a href="/ga4-events-vs-conversions-difference/" target="_blank" rel="noopener">GA4 events vs conversions guide</a>. This article is the implementation half: the actual code and GTM configuration that makes a custom event exist in the first place.</p>
+Use `dataLayer.push()` even if a developer offers to call gtag directly. [TAGGRS' GTM data layer documentation](https://taggrs.io/docs/server-side-tracking/setup/gtm-data-layer) notes that routing events through the dataLayer keeps the setup portable, whether the container later moves to server side tracking or stays in the browser. Our [server side tagging guide](/what-is-server-side-tagging-guide/) explains that move in plain terms.
 
-<div class="bce-stat-grid">
-<div class="bce-stat-card"><div class="bce-stat-num">3</div><p>components make up every custom event setup: dataLayer push, trigger, and tag</p></div>
-<div class="bce-stat-card"><div class="bce-stat-num">1</div><p>line of JavaScript is often all that's needed to push a custom event to the dataLayer</p></div>
-<div class="bce-stat-card"><div class="bce-stat-num">24hrs</div><p>typical delay before a new custom event appears in GA4's standard reports</p></div>
-</div>
+Here is a second push for the product interaction mentioned earlier, so you can see the pattern with different data:
 
-<h2 id="how-a-custom-event-actually-travels-from-click-to-report">How a Custom Event Actually Travels From Click to Report</h2>
-<div class="bce-flow">
-<div class="bce-flow-item"><div class="bce-flow-icon">1</div><div class="bce-flow-text"><strong>User Takes an Action</strong><span>Clicks a button, submits a form, watches a video</span></div></div>
-<div class="bce-flow-arrow">↓</div>
-<div class="bce-flow-item"><div class="bce-flow-icon">2</div><div class="bce-flow-text"><strong>dataLayer.push() Fires</strong><span>A small JavaScript snippet sends data into the dataLayer</span></div></div>
-<div class="bce-flow-arrow">↓</div>
-<div class="bce-flow-item"><div class="bce-flow-icon">3</div><div class="bce-flow-text"><strong>GTM Trigger Catches It</strong><span>A Custom Event trigger listens for that exact event name</span></div></div>
-<div class="bce-flow-arrow">↓</div>
-<div class="bce-flow-item"><div class="bce-flow-icon">4</div><div class="bce-flow-text"><strong>GA4 Event Tag Fires</strong><span>Sends the event and parameters to your GA4 property</span></div></div>
-</div>
+```js
+dataLayer.push({
+  'event': 'pricingTableExpand',
+  'table_name': 'compare_plans',
+  'section': 'pricing_page'
+});
+```
 
-<h2 id="step-1-push-the-event-to-the-datalayer">Step 1: Push the Event to the DataLayer</h2>
-<p>According to <a href="https://developers.google.com/tag-platform/tag-manager/datalayer" target="_blank" rel="noopener">Google's official Tag Manager data layer documentation</a>, every custom event starts with a dataLayer.push() call, either written directly in your site's code or triggered through a form library's callback.</p>
+## Step 2: create the Custom Event trigger
 
-<div class="bce-code-box">
-<pre><span class="v">dataLayer</span>.<span class="p">push</span>({
-  <span class="s">'event'</span>: <span class="s">'registrationComplete'</span>,
-  <span class="s">'plan'</span>: <span class="s">'pro_monthly'</span>,
-  <span class="s">'user_type'</span>: <span class="s">'new'</span>
-});</pre>
-</div>
-<p class="bce-code-caption">A basic dataLayer push, fired the moment a registration form completes successfully</p>
+In GTM, go to Triggers, click New and pick Custom Event as the type. [Analytics Mania's custom event trigger guide](https://www.analyticsmania.com/post/google-tag-manager-custom-event-trigger/) stresses the one rule that matters here: the event name in the trigger must match the `event` value in your push exactly, because GTM's matching is case sensitive. `registrationcomplete` will never fire on `registrationComplete`.
 
-<h2 id="step-2-create-a-custom-event-trigger-in-gtm">Step 2: Create a Custom Event Trigger in GTM</h2>
-<p>According to <a href="https://www.analyticsmania.com/post/google-tag-manager-custom-event-trigger/" target="_blank" rel="noopener">Analytics Mania's guide to the GTM custom event trigger</a>, the trigger's event name must match the dataLayer's event value exactly, since GTM matching is case-sensitive.</p>
+| GTM setting | Value for the example |
+|---|---|
+| Trigger type | Custom Event |
+| Event name | registrationComplete |
+| This trigger fires on | All Custom Events |
+| Trigger name (your label) | CE - registrationComplete |
 
-<div class="bce-table-wrap">
-<table class="bce-table">
-<thead>
-<tr><th>GTM Setting</th><th>Value</th></tr>
-</thead>
-<tbody>
-<tr><td>Trigger Type</td><td>Custom Event</td></tr>
-<tr><td>Event Name</td><td><code>registrationComplete</code></td></tr>
-<tr><td>This trigger fires on</td><td>All Custom Events</td></tr>
-</tbody>
-</table>
-</div>
-<h2 id="step-3-create-data-layer-variables-for-your-parameters">Step 3: Create Data Layer Variables for Your Parameters</h2>
-<div class="bce-code-box">
-<pre><span class="k">Variable Type:</span> Data Layer Variable
-<span class="k">Data Layer Variable Name:</span> plan
-<span class="k">Variable Name in GTM:</span> DLV - plan</pre>
-</div>
-<p class="bce-code-caption">Repeat this for each parameter pushed to the dataLayer, like plan and user_type</p>
+## Step 3: create a Data Layer Variable for each parameter
 
-<h2 id="step-4-build-the-ga4-event-tag">Step 4: Build the GA4 Event Tag</h2>
-<div class="bce-steps">
-<div class="bce-step">
-<div class="bce-step-num">1</div>
-<div>
-<h3>Create a New Tag</h3>
-<p>In GTM, go to Tags, click New, and select Google Analytics: GA4 Event as the tag type.</p>
-</div>
-</div>
-<div class="bce-step">
-<div class="bce-step-num">2</div>
-<div>
-<h3>Link Your GA4 Configuration Tag</h3>
-<p>Select your existing GA4 Configuration tag so the event ties to the correct property and measurement ID.</p>
-</div>
-</div>
-<div class="bce-step">
-<div class="bce-step-num">3</div>
-<div>
-<h3>Name the Event and Add Parameters</h3>
-<p>Enter <code>sign_up</code> as the event name, then add parameters like <code>plan</code> and <code>user_type</code>, mapping each to the Data Layer Variables created in Step 3.</p>
-</div>
-</div>
-<div class="bce-step">
-<div class="bce-step-num">4</div>
-<div>
-<h3>Attach the Trigger and Publish</h3>
-<p>Select the Custom Event trigger built in Step 2, save the tag, test it in Preview mode, then publish the container.</p>
-</div>
-</div>
-</div>
+GTM cannot read `plan` or `user_type` until you tell it where to look. Create one variable per parameter:
 
-<h2 id="naming-datalayer-event-vs-ga4-event-name">Naming: DataLayer Event vs. GA4 Event Name</h2>
-<p>These do not have to match, and understanding why avoids a common point of confusion.</p>
+| Field | Value |
+|---|---|
+| Variable type | Data Layer Variable |
+| Data Layer Variable Name | plan |
+| Variable name in GTM | DLV - plan |
 
-<div class="bce-tabs">
-<div class="bce-tab-buttons">
-<button class="bce-tab-btn active" onclick="bceTab(event,'bce-dl')">DataLayer Event Name</button>
-<button class="bce-tab-btn" onclick="bceTab(event,'bce-ga4')">GA4 Event Name</button>
-</div>
-<div id="bce-dl" class="bce-tab-panel active">
-<p>According to <a href="https://www.owntag.eu/blog/custom-event-tracking-ga4/" target="_blank" rel="noopener">Owntag's guide to custom event tracking</a>, the dataLayer event name is purely internal, used only to trigger the GTM tag. It never appears in GA4 reports directly.</p>
-</div>
-<div id="bce-ga4" class="bce-tab-panel">
-<p>The GA4 event name is what actually shows up in your reports. You could push <code>registrationComplete</code> to the dataLayer but name the resulting GA4 event <code>sign_up</code> instead, for consistency with Google's recommended event naming.</p>
-</div>
-</div>
+Repeat it for `user_type`, and for every other key you push. The Data Layer Variable Name has to match the key in the push exactly. The name in GTM is only your label, and a fixed prefix such as `DLV -` keeps a long variable list readable.
 
-<h2 id="datalayer-event-code-generator">DataLayer Event Code Generator</h2>
-<p>Enter an event name and two parameters to generate the exact JavaScript to paste into your site.</p>
+## Step 4: build the GA4 Event tag
 
-<div class="bce-calc">
-<div class="bce-calc-header">
-<h3>DataLayer Event Code Generator</h3>
-<p>Generates a copy-paste dataLayer.push() snippet</p>
-</div>
-<div class="bce-calc-body">
+This tag is what actually sends data to Google Analytics.
 
-<div class="bce-calc-row">
-<label>Event Name</label>
-<input type="text" id="bceEvent" value="formSubmitted">
-</div>
-<div class="bce-calc-row">
-<label>Parameter 1 Key</label>
-<input type="text" id="bceKey1" value="form_name">
-</div>
-<div class="bce-calc-row">
-<label>Parameter 1 Value</label>
-<input type="text" id="bceVal1" value="contact_page">
-</div>
-<div class="bce-calc-row">
-<label>Parameter 2 Key</label>
-<input type="text" id="bceKey2" value="user_type">
-</div>
-<div class="bce-calc-row">
-<label>Parameter 2 Value</label>
-<input type="text" id="bceVal2" value="returning">
-</div>
+1. In GTM, go to Tags, click New and choose Google Analytics: GA4 Event as the tag type.
+2. Point it at your property's Measurement ID. Older containers did this by selecting the existing GA4 Configuration tag. Either way, a wrong ID is a common setup error that, as [DataTrue's GA4 event tracking guide](https://datatrue.com/en/ga4-event-tracking-set-up/) notes, silently stops events from ever reaching the property.
+3. Enter `sign_up` as the event name.
+4. Under event parameters, add `plan` with the value `{{DLV - plan}}` and `user_type` with `{{DLV - user_type}}`.
+5. Under Triggering, select CE - registrationComplete.
+6. Save, but do not publish yet.
 
-<button class="bce-calc-btn" onclick="bceBuild()">Generate Code</button>
+### The dataLayer event name and the GA4 event name are different things
 
-<div class="bce-calc-output" id="bceOutput">Your generated dataLayer.push() code will appear here.</div>
+They do not have to match, and mixing them up causes a lot of confusion. [Owntag's custom event tracking guide](https://www.owntag.eu/blog/custom-event-tracking-ga4/) explains that the dataLayer event name is internal: it only fires the GTM trigger and never appears in GA4 reports.
 
-</div>
-</div>
+The GA4 event name, the one you type into the tag, is what shows up in your reports. That is why the example pushes `registrationComplete` but sends `sign_up`, which is Google's recommended name for this action.
 
-<script>
-function bceTab(evt, id){
-  var panels = document.querySelectorAll('.bce-tab-panel');
-  var btns = document.querySelectorAll('.bce-tab-btn');
-  panels.forEach(function(p){p.classList.remove('active');});
-  btns.forEach(function(b){b.classList.remove('active');});
-  document.getElementById(id).classList.add('active');
-  evt.currentTarget.classList.add('active');
-}
-function bceBuild(){
-  var event = document.getElementById('bceEvent').value || 'customEvent';
-  var k1 = document.getElementById('bceKey1').value || 'param1';
-  var v1 = document.getElementById('bceVal1').value || 'value1';
-  var k2 = document.getElementById('bceKey2').value || 'param2';
-  var v2 = document.getElementById('bceVal2').value || 'value2';
-  var output = "dataLayer.push({\n  'event': '" + event + "',\n  '" + k1 + "': '" + v1 + "',\n  '" + k2 + "': '" + v2 + "'\n});";
-  document.getElementById('bceOutput').innerText = output;
-}
-</script>
-<h2 id="when-to-use-a-custom-event-vs-a-recommended-event">When to Use a Custom Event vs. a Recommended Event</h2>
-<p>According to <a href="https://www.analyticsmania.com/post/how-to-track-custom-events-with-google-analytics-4/" target="_blank" rel="noopener">Analytics Mania's guide to custom events in GA4</a>, Google's recommended events come with predefined parameters and are worth using whenever your interaction matches one, since analysts and future team members will recognize the naming convention immediately.</p>
+| | dataLayer event name | GA4 event name |
+|---|---|---|
+| Where it is set | In the `dataLayer.push()` code | In the GA4 Event tag |
+| Who sees it | GTM only, to fire the trigger | Everyone reading GA4 reports |
+| Example | registrationComplete | sign_up |
+| Naming rules | Your own convention; must match the trigger exactly | GA4 rules: letters, numbers, underscores, start with a letter, 40 characters |
 
-<p>A genuinely custom event makes sense when no recommended event fits, such as a specific interaction unique to your product, like expanding a pricing comparison table or completing a multi-step configurator tool.</p>
+## Step 5: test in Preview mode, then DebugView
 
-<h2 id="server-side-considerations-for-custom-events">Server-Side Considerations for Custom Events</h2>
-<p>According to <a href="https://taggrs.io/docs/server-side-tracking/setup/gtm-data-layer" target="_blank" rel="noopener">TAGGRS' documentation on setting up a GTM data layer</a>, always sending events to GTM through a dataLayer.push rather than a direct gtag call keeps the setup portable, whether the container eventually moves to server-side tracking or stays entirely client-side.</p>
+Click Preview in GTM and complete a test sign up on your site. Analytics Mania's guide describes what to look for: `registrationComplete` appears in the event list on the left. Click it to confirm your GA4 Event tag actually fired, and check that the variables hold the values you pushed, such as `pro_monthly` for `DLV - plan`.
 
-<h2 id="common-mistakes-when-setting-up-a-custom-event">Common Mistakes When Setting Up a Custom Event</h2>
-<p>According to <a href="https://www.customerlabs.com/blog/send-event-to-google-tag-manager-setup/" target="_blank" rel="noopener">CustomerLabs' guide to setting up custom events in GTM</a>, including key variables like product ID or page URL in the dataLayer push, not just the event name alone, is what makes the resulting reports actually useful.</p>
+Then open DebugView in GA4. The `sign_up` event should arrive with both parameters and the right values. Only after both checks pass should you publish the container to real visitors.
 
-<p>According to <a href="https://datatrue.com/en/ga4-event-tracking-set-up/" target="_blank" rel="noopener">DataTrue's GA4 event tracking setup guide</a>, forgetting to enter the GA4 Measurement ID correctly in the tag configuration is a common setup error that silently prevents events from ever reaching the property at all.</p>
+After publishing, the Realtime report shows the event within minutes. Standard reports can take up to 24 hours, so an empty Events report the same afternoon is normal and not a sign that something is broken.
 
-<p>A third common mistake involves duplicate tags. Two separate GA4 event tags firing on the same trigger, often left over from earlier testing, send the same event twice, inflating counts across every report that references it.</p>
+## Step 6: register parameters you want to see in reports
 
-<h2 id="testing-before-you-publish">Testing Before You Publish</h2>
-<p>According to Analytics Mania's guide referenced above, GTM's Preview mode shows the dataLayer event firing in real time. Clicking it confirms whether the GA4 event tag actually fired as expected.</p>
+This is the step most tutorials skip, and it is why people say "my parameters are missing". GA4 collects the `plan` value, but per Google's [custom events help page](https://support.google.com/analytics/answer/12229021), you need to create a custom dimension or metric for a parameter before its values appear in reports.
 
-<p>Once the tag fires correctly in Preview mode, switching to GA4's DebugView confirms the event and its parameters arrived at the property with the correct values before publishing the container live to real visitors.</p>
+Create one custom dimension for `plan` and another for `user_type`. Our [custom dimensions in GA4 guide](/custom-dimensions-in-ga4/) walks through the screens.
 
-<p>According to <a href="https://www.owntag.eu/blog/custom-event-tracking-ga4/" target="_blank" rel="noopener">Owntag's guide referenced earlier</a>, keeping a simple internal reference document listing every dataLayer event name, its GTM trigger, and its corresponding GA4 event name prevents naming drift as more people on a team start adding new tracking over time.</p>
-<h2 id="faqs-on-ga4-custom-event-tracking">FAQs on GA4 Custom Event Tracking</h2>
+Watch the cardinality. The same Google page flags a dimension with more than 500 unique values as high cardinality. `plan` with four or five values is fine. A parameter holding an email address, order ID or timestamp is not something to register.
 
-<div class="bce-faq-item">
-<div class="bce-faq-q">Do I need to know JavaScript to set up a custom event?</div>
-<div class="bce-faq-a">Minimal JavaScript knowledge helps, since the dataLayer.push() snippet needs to be added to your site's code. Everything after that step happens inside GTM's interface without further coding.</div>
-</div>
-<div class="bce-faq-item">
-<div class="bce-faq-q">Does the dataLayer event name need to match the GA4 event name?</div>
-<div class="bce-faq-a">No. The dataLayer event name only triggers the GTM tag internally. The GA4 event name is set separately inside the tag and is what actually appears in your reports.</div>
-</div>
-<div class="bce-faq-item">
-<div class="bce-faq-q">Why isn't my custom event showing up in GA4 reports?</div>
-<div class="bce-faq-a">New custom events typically take up to 24 hours to appear in standard GA4 reports. Check GA4's Realtime report or DebugView first to confirm the event is arriving before assuming something is broken.</div>
-</div>
-<div class="bce-faq-item">
-<div class="bce-faq-q">Can I add custom parameters to an event?</div>
-<div class="bce-faq-a">Yes. Include additional key-value pairs in the dataLayer.push() call, create a Data Layer Variable in GTM for each one, then map them as event parameters in the GA4 Event tag.</div>
-</div>
-<div class="bce-faq-item">
-<div class="bce-faq-q">How do I test a custom event before making it live?</div>
-<div class="bce-faq-a">Use GTM's Preview mode to confirm the trigger fires and the tag sends data, then check GA4's DebugView to confirm the event and parameters arrive correctly before publishing the container.</div>
-</div>
-<div class="bce-faq-item">
-<div class="bce-faq-q">Can a custom event become a key event (conversion)?</div>
-<div class="bce-faq-a">Yes. Once a custom event is confirmed working in GA4, mark it as a key event under Admin, in the property's Key Events section, so it counts toward conversion reporting going forward. See <a href="https://support.google.com/analytics/answer/9267735" target="_blank" rel="noopener">Google's official guide to GA4 events</a> for the full list of automatically collected and recommended events.</div>
-</div>
+## GA4 custom event limits
 
-<div class="bce-related-box">
-<h3>Related Articles</h3>
-<ul>
-<li><a href="/ga4-events-vs-conversions-difference/" target="_blank" rel="noopener">GA4 Events vs Conversions: What's the Difference?</a></li>
-<li><a href="/what-is-server-side-tagging-guide/" target="_blank" rel="noopener">What Is Server-Side Tagging? A Non-Developer's Guide</a></li>
-<li><a href="/utm-parameters-explained/" target="_blank" rel="noopener">UTM Parameters Explained: Track Campaigns Like a Pro</a></li>
-<li><a href="/google-ads-quality-score-explained/" target="_blank" rel="noopener">Google Ads Quality Score Explained: How to Improve It</a></li>
-</ul>
-</div>
+Google lists the limits on its [event collection limits page](https://support.google.com/analytics/answer/9267744). Check your tracking plan against them before you build ten events.
 
-<div class="bce-learn">
-<h3>&gt; what_we_learn_today.log</h3>
-<div class="bce-learn-line"><span class="ok">[OK]</span><p>Every custom event needs three parts: dataLayer push, GTM trigger, GA4 tag</p></div>
-<div class="bce-learn-line"><span class="ok">[OK]</span><p>The dataLayer event name and GA4 event name never have to match</p></div>
-<div class="bce-learn-line"><span class="ok">[OK]</span><p>Data Layer Variables map raw pushed values into usable GA4 parameters</p></div>
-<div class="bce-learn-line"><span class="ok">[OK]</span><p>Preview mode and DebugView both confirm setup before publishing live</p></div>
-<div class="bce-learn-line"><span class="ok">[OK]</span><p>New custom events can take up to 24 hours to appear in standard reports</p></div>
-<div class="bce-learn-line"><span class="ok">[OK]</span><p>A working custom event can later be promoted to a key event</p></div>
-</div>
+| What | Limit for web data streams |
+|---|---|
+| Distinct event names | No limit on web (apps: 500) |
+| Event name length | 40 characters |
+| Parameters per event | 25 |
+| Parameter name length | 40 characters |
+| Parameter value length | 100 characters |
+| Exceptions to value length | page_title 300, page_referrer 420, page_location 1,000 |
+| User properties | 25 per property |
+| User property name / value | 24 characters / 36 characters |
 
-</div>
+![GA4 custom event limits: 40 character event names, 25 parameters, 100 character values and 25 user properties](/images/infographics/ig-ga4-custom-event-tracking-google-tag-manager-2.webp)
+
+Watch the 100 character value limit in particular. A parameter carrying a full product name or a long search query can easily go past it, so send short codes rather than long text.
+
+## Naming rules for a GA4 custom event
+
+Google's [event naming rules](https://support.google.com/analytics/answer/13316687) are short:
+
+- Names are case sensitive, so `Sign_Up` and `sign_up` are two separate events.
+- A name must start with a letter.
+- Use only letters, numbers and underscores. No spaces.
+- Do not reuse reserved names such as `page_view`, `scroll`, `click`, `file_download`, `form_start`, `form_submit`, `session_start`, `user_engagement` or `first_visit`.
+- Parameter names cannot start with `_`, `firebase_`, `ga_`, `google_` or `gtag`.
+
+Here is how a few candidate names fare against those rules:
+
+| Proposed name | Valid? | Why |
+|---|---|---|
+| Pricing Table Expand | No | Contains spaces |
+| 2step_config_done | No | Starts with a number |
+| click | No | Reserved name |
+| pricing_table_expand | Yes | Letters and underscores, starts with a letter |
+| configurator_complete | Yes | Clear, under 40 characters |
+| ga_plan (as a parameter) | No | Parameter names cannot start with ga_ |
+
+Lowercase with underscores (snake case) matches Google's own recommended events, which makes life easier for the next analyst. Keep a simple reference sheet with every dataLayer event name, its GTM trigger and its GA4 event name. Owntag recommends exactly this to stop naming drift once several people start adding tracking.
+
+## Why a custom event does not show up
+
+Most problems fall into a handful of causes. Work down this table before rebuilding anything.
+
+| Symptom | Likely cause | Fix |
+|---|---|---|
+| Trigger never fires in Preview | Event name in the trigger does not match the push (case or spelling) | Copy the exact value from the Preview event list into the trigger |
+| Tag fires but nothing in DebugView | Wrong Measurement ID in the tag | Check the ID against the property's web data stream |
+| Parameter empty in DebugView | Data Layer Variable Name does not match the pushed key | Fix the variable name, then test again |
+| Event in DebugView, missing in reports | Standard reports lag up to 24 hours | Check Realtime now and the Events report tomorrow |
+| Parameter collected but not in reports | Not registered as a custom dimension | Create the custom dimension |
+| Counts look doubled | Two GA4 Event tags on one trigger, often left over from testing, or the same event also created in the GA4 interface | Keep one tag and one source per action |
+| Event rejected or renamed | Name breaks a rule: space, leading number, reserved name | Rename to snake case under 40 characters |
+
+If the event is a button click on a normal page, you may not need a developer at all. Our guide to [tracking button clicks in GA4 with GTM](/track-button-clicks-ga4/) uses GTM's built in click triggers instead of a dataLayer push.
+
+## From custom event to key event
+
+Once `sign_up` arrives cleanly for a few days, you can mark it as a key event, the name GA4 now uses for what used to be called conversions. Google's [key events help page](https://support.google.com/analytics/answer/13128484) says you do this in Admin, under Data display, Events, by clicking the star next to the event (you need the Editor role). A standard property allows up to 30 key events.
+
+Marking it only counts sign ups from that moment on, not for past dates. Whether `sign_up` deserves the star, and whether it should go on to become a Google Ads conversion for bidding, is a business decision rather than a GTM setting. Our [GA4 events vs key events and conversions guide](/ga4-events-vs-conversions-difference/) works through that choice with an example store. For the full list of automatically collected and recommended events, see Google's [GA4 events overview](https://support.google.com/analytics/answer/9267735).

@@ -1,383 +1,362 @@
 ---
-title: "Copy to Clipboard Button Using JavaScript: Complete Technical Guide"
+title: "Copy to Clipboard Button in JavaScript: Full Working Code"
 slug: "copy-to-clipboard-button-javascript"
 date: "2026-08-24T05:55:33"
-updated: "2026-08-24T05:58:03"
+updated: "2026-12-30T12:53:00+05:30"
 author: "santajigade"
 categories: ["development", "javascript"]
 primaryCategory: "javascript"
-description: "Copy to clipboard button using JavaScript: the Async Clipboard API, execCommand fallback, accessible feedback, ClipboardItem, and security cleanup."
+tags: ["Clipboard API", "JavaScript", "accessibility", "execCommand"]
+description: "Build a copy to clipboard button in JavaScript: copy paste component, execCommand fallback table, aria-live feedback and fixes for silent failures."
 focusKeyword: "Copy to Clipboard Button"
 takeaways:
-  - "Use navigator.clipboard.writeText(), the modern Async Clipboard API supported in Chrome, Edge, Firefox and Safari."
-  - "The Clipboard API only works on HTTPS or localhost and usually needs a direct user action like a click."
-  - "Keep document.execCommand(\"copy\") as a fallback for older browsers and non secure pages."
-  - "Announce \"Copied!\" through an ARIA live region so screen reader users know the copy worked."
-  - "Always wrap writeText() in try and catch so a failed copy does not break the page silently."
+  - "navigator.clipboard.writeText() returns a Promise and only works in a secure context (HTTPS or localhost) from the window that has focus."
+  - "Keep a hidden textarea plus document.execCommand('copy') fallback for plain HTTP pages, and a select the text fallback when both fail."
+  - "Announce the result in an aria-live region. A copy button is an action, so it does not need aria-pressed."
+  - "writeText() works in about 97% of browsers worldwide: Chrome 66, Edge 79, Firefox 63, Safari 13.1 and iOS Safari 13.4 onwards."
+  - "Do not trust a timer to wipe copied passwords. A Clear clipboard button the user clicks works far more reliably."
 image: "/wp-content/uploads/2026/08/Copy-to-Clipboard-Button.webp"
 imageAlt: "Copy to Clipboard Button"
-words: 1682
+words: 2245
 views: 66
-format: "html"
+kind: "guide"
+format: "md"
 ---
-<div class="bmc-flow">
-<style>
-@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap');
-.bmc-flow{--bx-green:#5DB92E;--bx-green-deep:#4a9e24;--bx-gold:#F4B41A;--bx-ink:#2b2b2b;--bx-steel:#5a6570;--bx-steel-2:#8a96a1;--bx-line:#E3EDE0;--bx-red:#c95d5d;--bx-blue:#6fa8dc;--bx-disp:'Open Sans',Arial,sans-serif;--bx-body:'Open Sans',system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;font-family:var(--bx-body);font-weight:400;font-style:normal;color:var(--bx-ink);line-height:1.75;font-size:17px;max-width:920px;margin:0 auto;padding:0;-webkit-font-smoothing:antialiased;}
-.bmc-flow *{box-sizing:border-box;}
-.bmc-flow p{margin:0 0 14px;font-size:17px;}
-.bmc-flow a{color:var(--bx-green-deep);text-decoration:none;font-weight:600;}
-.bmc-flow a:hover{color:var(--bx-green);}
-.bmc-flow strong{font-weight:700;}
-.bmc-flow h2{font-family:var(--bx-disp);font-weight:700;font-size:26px;line-height:1.2;margin:36px 0 16px;color:var(--bx-ink);}
-.bmc-flow h2 .bx-num{color:var(--bx-green);font-weight:800;margin-right:8px;}
-.bmc-flow .bx-rule{height:4px;width:56px;background:var(--bx-green);border-radius:2px;margin:0 0 16px;}
-.bmc-flow .bx-meta-row{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 24px;}
-.bmc-flow .bx-meta-pill{background:#eef8e8;color:#3f9421;border:1px solid #cdeabb;border-radius:20px;padding:6px 16px;font-size:17px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;}
-.bmc-flow .bx-lede{font-size:17px;color:#333;font-style:italic;margin:0 0 17px;line-height:1.6;border-left:3px solid var(--bx-green);padding-left:16px;}
-.bmc-flow .bx-specs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:20px 0 30px;}
-.bmc-flow .bx-spec{background:#f7faf5;border:1px solid var(--bx-line);border-radius:12px;padding:22px 16px;text-align:center;}
-.bmc-flow .bx-spec .v{font-family:var(--bx-disp);font-weight:800;font-size:32px;color:var(--bx-green-deep);margin-bottom:6px;}
-.bmc-flow .bx-spec .k{font-size:17px;color:#4a4a4a;}
-@media(max-width:700px){.bmc-flow .bx-specs{grid-template-columns:1fr;}}
-.bmc-flow .bx-note{border-left:5px solid var(--bx-red);background:#fdecec;border-radius:0 10px 10px 0;padding:17px 20px;margin:20px 0 30px;}
-.bmc-flow .bx-note .lbl{font-family:var(--bx-disp);text-transform:uppercase;letter-spacing:1px;font-size:17px;color:#a33;font-weight:700;display:block;margin-bottom:4px;}
-.bmc-flow .bx-note p{margin:0;font-size:17px;color:#7a3a3a;}
-.bmc-flow .bx-dyk{border-left:5px solid var(--bx-blue);background:#eef4fb;border-radius:0 10px 10px 0;padding:17px 20px;margin:20px 0 30px;}
-.bmc-flow .bx-dyk .lbl{font-family:var(--bx-disp);text-transform:uppercase;letter-spacing:1px;font-size:17px;color:#3a6ea5;font-weight:700;display:flex;align-items:center;gap:8px;margin-bottom:6px;}
-.bmc-flow .bx-dyk p{margin:0;font-size:17px;color:#2c4a6b;}
-.bmc-flow .bx-tip{position:relative;overflow:hidden;border-radius:14px;margin:20px 0 30px;padding:20px 22px 20px 62px;background:linear-gradient(135deg,#fff8e6 0%,#fff2d1 100%);border:1px solid #f4d98a;}
-.bmc-flow .bx-tip::before{content:"💡";position:absolute;left:16px;top:18px;font-size:24px;line-height:1;}
-.bmc-flow .bx-tip .lbl{font-family:var(--bx-disp);text-transform:uppercase;letter-spacing:1px;font-size:16px;color:#a5750b;font-weight:800;display:block;margin-bottom:6px;}
-.bmc-flow .bx-tip p{margin:0;font-size:17px;color:#6b4f0e;}
-.bmc-flow .bx-checklist{display:flex;flex-direction:column;gap:10px;margin:20px 0 30px;}
-.bmc-flow .bx-check-item{display:flex;gap:13px;background:#fff;border:1px solid var(--bx-line);border-left:4px solid var(--bx-green);border-radius:10px;padding:14px 17px;align-items:flex-start;}
-.bmc-flow .bx-check-icon{width:22px;height:22px;border-radius:6px;background:var(--bx-green);flex-shrink:0;margin-top:2px;position:relative;}
-.bmc-flow .bx-check-icon::after{content:"✓";position:absolute;top:-2px;left:5px;color:#fff;font-weight:800;font-size:13px;}
-.bmc-flow .bx-check-item p{margin:0;font-size:17px;color:#3a3a3a;}
-.bmc-flow .bx-check-item strong{color:var(--bx-ink);}
-.bmc-flow .bx-table-wrap{overflow-x:auto;margin:20px 0 30px;}
-.bmc-flow .bx-table{width:100%;border-collapse:collapse;font-size:17px;}
-.bmc-flow .bx-table th{background:var(--bx-ink);color:#fff;padding:13px 16px;text-align:left;font-family:var(--bx-disp);font-weight:600;font-size:17px;}
-.bmc-flow .bx-table td{padding:13px 16px;border-bottom:1px solid var(--bx-line);font-size:17px;}
-.bmc-flow .bx-table tr:nth-child(even) td{background:#f7faf5;}
-.bmc-flow .bx-code{background:#20272C;border-radius:14px;padding:20px 22px;margin:20px 0 30px;overflow-x:auto;}
-.bmc-flow .bx-code pre{margin:0;font-family:'Courier New',monospace;font-size:14px;line-height:1.7;white-space:pre-wrap;word-break:break-word;color:#e6e6e6;}
-.bmc-flow .bx-code-label{font-family:var(--bx-disp);color:var(--bx-steel-2);text-transform:uppercase;letter-spacing:1.2px;font-size:13px;margin-bottom:10px;font-weight:600;}
-.bmc-flow .tok-com{color:#7a8a7a;font-style:italic;}
-.bmc-flow .tok-sel{color:#8fd97f;}
-.bmc-flow .tok-prop{color:#6fc6e8;}
-.bmc-flow .tok-val{color:#f4b45a;}
-.bmc-flow .tok-str{color:#e8c96a;}
-.bmc-flow .tok-kw{color:#c992e8;}
-.bmc-flow .tok-fn{color:#79b8f2;}
-.bmc-flow .tok-num{color:#f4915a;}
-.bmc-flow .bx-faq{border:1px solid var(--bx-line);border-radius:12px;overflow:hidden;background:#fff;margin:20px 0 30px;}
-.bmc-flow .bx-q{width:100%;text-align:left;background:#fff;border:0;border-top:1px solid var(--bx-line);padding:16px 17px;cursor:pointer;font-family:var(--bx-disp);font-weight:600;font-size:17px;color:var(--bx-ink);display:flex;justify-content:space-between;align-items:center;gap:12px;}
-.bmc-flow .bx-faq .bx-q:first-child{border-top:0;}
-.bmc-flow .bx-q .ic{color:var(--bx-green);font-weight:800;flex:0 0 auto;transition:transform .2s ease;font-size:20px;}
-.bmc-flow .bx-q.on .ic{transform:rotate(45deg);}
-.bmc-flow .bx-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 17px;}
-.bmc-flow .bx-a.on{max-height:360px;}
-.bmc-flow .bx-a p{padding:2px 0 16px;margin:0;font-size:17px;color:var(--bx-steel);}
-.bmc-flow .bx-cta{position:relative;overflow:hidden;border-radius:17px;margin:30px 0 8px;padding:36px 30px;color:#fff;background:radial-gradient(120% 160% at 12% 10%,rgba(244,180,26,.25),transparent 46%),linear-gradient(135deg,#5DB92E 0%,#3f9421 55%,#245214 100%);}
-.bmc-flow .bx-cta h2{color:#fff!important;margin:0 0 8px;}
-.bmc-flow .bx-cta p{color:rgba(255,255,255,.94)!important;max-width:560px;margin:0 0 20px;font-size:17px;}
-.bmc-flow .bx-actions{display:flex;flex-wrap:wrap;gap:12px;}
-.bmc-flow .bx-btn{display:inline-flex;align-items:center;gap:8px;font-family:var(--bx-disp);font-size:17px;font-weight:700;padding:12px 20px;border-radius:40px;text-decoration:none;border:0;}
-.bmc-flow .bx-btn.primary{background:#fff;color:var(--bx-green-deep)!important;}
-.bmc-flow .bx-btn.ghost{background:rgba(255,255,255,.12);color:#fff!important;border:1.5px solid rgba(255,255,255,.55);}
-.bmc-flow .bx-related-box{background:#f7faf5;border:1px solid var(--bx-line);border-radius:12px;padding:22px;margin:20px 0 30px;}
-.bmc-flow .bx-related-box h3{margin:0 0 12px;color:var(--bx-ink);font-size:17px;}
-.bmc-flow .bx-related-box ul{margin:0;padding-left:20px;}
-.bmc-flow .bx-related-box li{margin-bottom:10px;font-size:17px;}
-.bmc-flow .bx-learn{margin:26px 0 20px;}
-.bmc-flow .bx-learn h3{font-size:17px;color:var(--bx-ink);margin:0 0 17px;text-align:center;font-family:var(--bx-disp);}
-.bmc-flow .bx-learn-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
-.bmc-flow .bx-learn-card{background:#fff;border:2px solid #cdeabb;border-radius:10px;padding:14px 16px;text-align:center;}
-.bmc-flow .bx-learn-card p{margin:0;font-size:17px;color:#3a3a3a;font-weight:600;}
-@media(max-width:820px){.bmc-flow .bx-learn-grid{grid-template-columns:1fr;}}
-.bmc-flow .bx-ad-wrap{margin:40px 0;}
-.bmc-flow .bx-ad-divider{display:flex;align-items:center;gap:12px;}
-.bmc-flow .bx-ad-divider span{font-size:12px;color:#777;font-weight:600;letter-spacing:1px;text-transform:uppercase;}
-.bmc-flow .bx-ad-line{flex:1;border-top:2px dotted #bdbdbd;}
-</style>
 
-<div class="bx-meta-row">
-<span class="bx-meta-pill">Technical SEO</span>
-<span class="bx-meta-pill">Clipboard API</span>
-<span class="bx-meta-pill">JavaScript</span>
-<span class="bx-meta-pill">2026</span>
+A copy to clipboard button in JavaScript needs one line at its core: `await navigator.clipboard.writeText(text)`. That call returns a Promise, works only on HTTPS or localhost, and fails when the page does not have focus. A button you can ship also needs a fallback for plain HTTP pages, visible and spoken feedback, and a plan for the moment both methods fail.
+
+The full component comes first, ready to paste. After it we go through what each part does, which copy method runs in which situation, why copy buttons fail without any error, and how to make the result clear to screen reader users. Every browser fact here comes from [web.dev's guide to copying text](https://web.dev/articles/clipboard/copy-text), the [MDN page for writeText()](https://developer.mozilla.org/en-US/docs/Web/API/Clipboard/writeText) and [Can I use](https://caniuse.com/mdn-api_clipboard_writetext).
+
+## The complete copy to clipboard button
+
+The component has three parts: HTML for the button and a status region, a little CSS, and one script that handles every copy button on the page. Put a `data-copy-target` attribute on any button and point it at the element whose text it should copy.
+
+### HTML
+
+```html
+<div class="copy-box">
+  <pre><code id="snippet-install">npm install --save my-package</code></pre>
+  <button type="button" class="copy-btn" data-copy-target="#snippet-install">
+    <span class="copy-label">Copy</span>
+  </button>
 </div>
 
-<p class="bx-lede">A copy to clipboard button using JavaScript looks trivial until it silently fails in production. The modern Async Clipboard API, accessed through navigator.clipboard, is promise-based and secure by design, but that security model comes with real constraints: a secure context, a genuine user gesture, and sometimes an explicit permission check.</p>
+<!-- One status region for the whole page, read out by screen readers -->
+<p id="copy-status" class="sr-only" role="status" aria-live="polite"></p>
+```
 
-<h2 id="copy-to-clipboard-basics"><span class="bx-num">01</span>Copy to Clipboard Button Using JavaScript: The Modern API</h2>
-<div class="bx-rule"></div>
-<p>The Async Clipboard API reached Baseline "Widely available" status across Chrome, Edge, Firefox, and Safari, replacing the older document.execCommand("copy") approach entirely. The core method, navigator.clipboard.writeText(), returns a Promise that resolves on success and rejects with a NotAllowedError when something in the security model blocks the write.</p>
+To copy a fixed value instead of an element's text, use `data-copy-text="the value"` on the button.
 
-<p>That single design choice, promise-based instead of synchronous, is what makes this API genuinely more robust than its predecessor, but it also means every implementation needs proper error handling, not just a happy-path click listener.</p>
+### CSS
 
-<div class="bx-specs">
-<div class="bx-spec"><div class="v">2020</div><div class="k">year navigator.clipboard reached Baseline availability across major browsers</div></div>
-<div class="bx-spec"><div class="v">3</div><div class="k">hard requirements: secure context, user gesture, and (for reads) explicit permission</div></div>
-<div class="bx-spec"><div class="v">0</div><div class="k">DOM selection hacks needed, unlike the deprecated execCommand approach</div></div>
-</div>
-<h2 id="basic-implementation"><span class="bx-num">02</span>The Basic writeText Implementation</h2>
-<div class="bx-rule"></div>
-<p><a href="https://web.dev/articles/async-clipboard" target="_blank" rel="noopener">web.dev's guide</a> shows the minimal working version: call writeText() inside a click handler, await the promise, and handle both outcomes explicitly.</p>
+```css
+.copy-box { position: relative; }
+.copy-btn {
+  position: absolute; top: .5rem; right: .5rem;
+  font: inherit; padding: .35rem .75rem; cursor: pointer;
+  border: 1px solid currentColor; border-radius: 6px;
+  background: #fff; color: #1a1a1a;
+}
+.copy-btn:focus-visible { outline: 3px solid #0b57d0; outline-offset: 2px; }
+.copy-btn[data-state="ok"]   { background: #e6f4ea; }
+.copy-btn[data-state="fail"] { background: #fce8e6; }
 
-<div class="bx-code">
-<div class="bx-code-label">Minimal Copy Button (Modern API Only)</div>
-<pre><span class="tok-kw">async</span> <span class="tok-kw">function</span> <span class="tok-fn">copyToClipboard</span>(text) {
-  <span class="tok-kw">try</span> {
-    <span class="tok-kw">await</span> navigator.clipboard.<span class="tok-fn">writeText</span>(text);
-    <span class="tok-kw">return</span> <span class="tok-val">true</span>;
-  } <span class="tok-kw">catch</span> (err) {
-    console.<span class="tok-fn">error</span>(<span class="tok-str">'Copy failed:'</span>, err);
-    <span class="tok-kw">return</span> <span class="tok-val">false</span>;
+/* Visually hidden but still read by screen readers */
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+```
+
+### JavaScript
+
+```js
+// Copy button component: async Clipboard API, execCommand fallback,
+// manual fallback, and accessible feedback.
+(function () {
+  const status = document.getElementById('copy-status');
+  const timers = new WeakMap();
+
+  async function copyText(text) {
+    // 1. Modern path: needs a secure context and a focused window
+    if (navigator.clipboard && window.isSecureContext) {
+      try {
+        await navigator.clipboard.writeText(text);
+        return 'clipboard';
+      } catch (err) {
+        // NotAllowedError and friends: try the legacy path below
+        console.warn('writeText failed, trying fallback:', err);
+      }
+    }
+    // 2. Legacy path: works on plain HTTP, must still run from a click
+    return legacyCopy(text) ? 'execCommand' : null;
+  }
+
+  function legacyCopy(text) {
+    const active = document.activeElement;
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');          // no on screen keyboard on phones
+    ta.style.position = 'fixed';              // no page jump
+    ta.style.top = '0';
+    ta.style.left = '0';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.focus({ preventScroll: true });
+    ta.select();
+    ta.setSelectionRange(0, text.length);     // iOS needs an explicit range
+    let ok = false;
+    try {
+      ok = document.execCommand('copy');      // returns true or false
+    } catch (err) {
+      ok = false;
+    }
+    document.body.removeChild(ta);
+    if (active && active.focus) active.focus({ preventScroll: true });
+    return ok;
+  }
+
+  function selectForManualCopy(el) {
+    if (!el) return;
+    const range = document.createRange();
+    range.selectNodeContents(el);
+    const sel = window.getSelection();
+    sel.removeAllRanges();
+    sel.addRange(range);
+  }
+
+  function announce(message) {
+    status.textContent = '';                  // clear first so a repeat is read again
+    requestAnimationFrame(() => { status.textContent = message; });
+  }
+
+  function showResult(btn, state, message) {
+    const label = btn.querySelector('.copy-label') || btn;
+    if (!btn.dataset.label) btn.dataset.label = label.textContent;
+    btn.dataset.state = state;
+    label.textContent = state === 'ok' ? 'Copied' : 'Press Ctrl+C';
+    announce(message);
+    clearTimeout(timers.get(btn));
+    timers.set(btn, setTimeout(() => {
+      label.textContent = btn.dataset.label;
+      delete btn.dataset.state;
+    }, 2000));
+  }
+
+  document.addEventListener('click', async (event) => {
+    const btn = event.target.closest('[data-copy-target], [data-copy-text]');
+    if (!btn) return;
+    const source = btn.dataset.copyTarget
+      ? document.querySelector(btn.dataset.copyTarget)
+      : null;
+    const text = btn.dataset.copyText ?? (source ? source.textContent : '');
+    if (!text) return;
+
+    const method = await copyText(text);
+    if (method) {
+      showResult(btn, 'ok', 'Copied to clipboard');
+    } else {
+      selectForManualCopy(source);
+      showResult(btn, 'fail', 'Copy failed. The text is selected, press Ctrl+C or Command+C.');
+    }
+  });
+})();
+```
+
+Load the script at the end of `<body>` or with `defer`. It listens once on the document, so buttons added later (for example by a [sticky table of contents](/sticky-table-of-contents-css-javascript/) or a live search) work without extra code.
+
+## How the copy button works, part by part
+
+### The modern path: navigator.clipboard.writeText()
+
+According to web.dev, `writeText()` "takes a string and returns a Promise that resolves when text is successfully written to the clipboard". MDN adds the two rules that cause most bugs: writing to the clipboard "can only be done in a secure context", and when writing is not allowed the Promise rejects with a `NotAllowedError` DOMException.
+
+web.dev also notes that the call "can only be used from the window object that has focus". If someone clicks the button and quickly switches to another window, or DevTools has focus while you test, the write can fail. That is why the call sits inside `try` and `catch`. If you want to know how the `await` fits into the click handler's timing, our guide to the [JavaScript event loop](/javascript-event-loop/) covers promises and microtasks.
+
+The check `navigator.clipboard && window.isSecureContext` is the feature test. On a plain HTTP address that is not localhost, `navigator.clipboard` is `undefined`, so calling `writeText()` without the check throws a TypeError before your `catch` around the Promise can help.
+
+### The legacy path: a hidden textarea and execCommand
+
+`document.execCommand('copy')` is the older way, and it is still the usual fallback. web.dev lists its limits. It returns a boolean, not a Promise. It must run inside a user gesture such as a click handler. It only copies what is selected in the DOM, which is why we create a temporary textarea. It is synchronous, so a very large copy can block the page.
+
+The original version of this guide used `left: -9999px` to hide the textarea. Fixing it at `top: 0` with `opacity: 0` does the same job without risking a scroll jump in some layouts. `readonly` stops phones from opening the keyboard, and `setSelectionRange()` covers iOS, where `select()` alone may not select anything. After the copy, the code returns focus to the button, so keyboard users do not lose their place.
+
+### The last resort: select the text and tell the user
+
+If both methods fail, the code selects the snippet and the button says "Press Ctrl+C". The reader still gets the text out with one key press. Many copy buttons skip this step and do nothing at all when the copy fails, which is the worst outcome.
+
+![How a copy to clipboard button picks a method: check secure context, try writeText, fall back to execCommand, then select text for manual copy](/images/infographics/ig-copy-to-clipboard-button-javascript-1.webp)
+
+## Fallback decision table: which method runs when
+
+| Situation | What happens | Method that copies | What you can do |
+|---|---|---|---|
+| HTTPS or localhost, modern browser, page focused | `writeText()` resolves | Async Clipboard API | Nothing, this is the normal case |
+| Plain HTTP on a non localhost address | `navigator.clipboard` is undefined | execCommand fallback | Move the site to HTTPS |
+| HTTPS, but the window lost focus during the click | `writeText()` rejects | execCommand fallback, if the browser still allows it | Nothing in code; the manual fallback covers the rest |
+| Copy started by a timer or on page load | Both methods are blocked without a user gesture | None | Only copy inside a click or key handler |
+| Very old browser with no Clipboard API | Feature test fails | execCommand fallback | Keep the fallback until your analytics show no such visitors |
+| Both methods fail | `copyText()` returns null | Manual: text is selected | Keep the "Press Ctrl+C" message |
+| You need formatted HTML, not plain text | `writeText()` only takes a string | `navigator.clipboard.write()` with `ClipboardItem` | Feature test, then fall back to plain text |
+
+## Why a copy button fails without an error
+
+Most copy failures are silent: no crash, nothing in the console, and the user sees nothing happen. The original version of this article described a real case: copy buttons that worked for most users but did nothing for people who self hosted the app over plain HTTP on a non localhost address. The Clipboard API does not exist on such pages, so there was nothing to call and nothing to log.
+
+| What you see | Likely cause | Fix |
+|---|---|---|
+| Works on localhost, fails on a staging server | Staging uses plain HTTP, so there is no secure context | Use HTTPS on staging, keep the execCommand fallback |
+| Works in the browser, fails while you test in DevTools | DevTools had focus, not the page | Click the page first, or test with the console closed |
+| Fails when the copy runs after a fetch() | The user gesture ended before the copy | Fetch the text before the click, or copy only what is already on the page |
+| Copies extra spaces or line numbers | `innerText` or hidden line number elements were copied | Copy `textContent` from the `<code>` element only |
+| Nothing happens and no error is shown | No `try` and `catch`, no feedback | Always show "Copied" or a failure message |
+| Works in a page, fails inside an embedded iframe | The iframe is not allowed to use the clipboard | Allow clipboard access on the iframe, or open the content in its own page |
+
+The third row matters most in single page apps. Both methods depend on the click that started them. The old advice still holds: never call `writeText()` from a `setTimeout` callback or a promise chain that starts on page load. If the text to copy comes from a server, load it before the user clicks.
+
+The iframe row is the one you can control with markup: on the `<iframe>` element, an `allow="clipboard-write"` attribute gives the embedded page permission to write in Chromium based browsers.
+
+## Accessible feedback: aria-live, not aria-pressed
+
+A small "Copied!" tooltip next to the button means nothing to someone using a screen reader. They pressed the button and heard nothing back. The component solves this with one status region:
+
+```html
+<p id="copy-status" class="sr-only" role="status" aria-live="polite"></p>
+```
+
+When the script puts text into this element, screen readers read it out without moving focus. Three details make it work reliably:
+
+- The region exists before the first copy. Live regions added to the page at the same moment as their text are often not announced. Put the empty `<p>` in the HTML from the start.
+- Polite, not assertive. `aria-live="assertive"` cuts into whatever the screen reader is saying. A copy confirmation is not urgent, so polite is right. `role="status"` already means polite; the explicit attribute helps older screen readers.
+- Clear, then set. If someone copies twice, the text "Copied to clipboard" does not change, and some screen readers stay silent. Emptying the region and writing the message on the next frame makes each copy announce again.
+
+What about `aria-pressed`? It marks a toggle button that stays on or off, like a mute button or a [dark mode toggle](/dark-mode-toggle-using-javascript/). A copy button does not stay on. It performs an action once, so `aria-pressed` would make a screen reader announce "Copy, toggle button, pressed", which is wrong. Keep it a plain `<button type="button">`.
+
+The visible label does change to "Copied" for two seconds. That helps sighted users, but do not rely on it alone, because screen readers usually do not announce a change to the name of the focused button. Use a real `<button>` element, not a `<div>` with a click handler, so Enter and Space work and the button is in the tab order.
+
+## Browser support in numbers
+
+`writeText()` is no longer an edge case. MDN marks it Baseline widely available, working across browsers since March 2020. Can I use puts global support at about 97%.
+
+![Clipboard writeText browser support: about 97% global support, Chrome 66, Firefox 63, Safari 13.1 and iOS Safari 13.4, Baseline since March 2020](/images/infographics/ig-copy-to-clipboard-button-javascript-2.webp)
+
+| Browser | First version with writeText() |
+|---|---|
+| Chrome | 66 |
+| Edge | 79 |
+| Firefox | 63 |
+| Safari (desktop) | 13.1 |
+| Safari on iOS | 13.4 |
+
+So why keep the fallback at all? Mostly because of secure context, not old browsers. Every intranet tool, local network device page and self hosted app served over plain HTTP has no `navigator.clipboard`, however new the browser is. A few lines of fallback code cover those cases.
+
+## writeText() vs execCommand('copy')
+
+| Factor | navigator.clipboard.writeText() | document.execCommand('copy') |
+|---|---|---|
+| Returns | A Promise | true or false |
+| Runs | Asynchronously | Synchronously, can block on large copies |
+| Secure context needed | Yes, HTTPS or localhost | No |
+| Needs DOM selection | No | Yes, a selected element such as a textarea |
+| User gesture | Needed in practice, and the window must have focus | Must run inside a user gesture |
+| Rich content | Yes, through `navigator.clipboard.write()` and `ClipboardItem` | Mostly plain text |
+| Status | Current standard, Baseline since March 2020 | Deprecated, kept only as a fallback |
+
+## Copying formatted HTML with ClipboardItem
+
+Sometimes plain text is not enough. When readers copy a formatted snippet into Google Docs or Notion, you may want the bold text and links to survive, while a plain text editor still gets clean text. `navigator.clipboard.write()` takes a `ClipboardItem` that holds several formats of the same content:
+
+```js
+async function copyRich(html, plain) {
+  if (!navigator.clipboard || typeof ClipboardItem === 'undefined') {
+    return copyPlainOnly(plain);   // e.g. the copyText() from the component
+  }
+  try {
+    const item = new ClipboardItem({
+      'text/html': new Blob([html], { type: 'text/html' }),
+      'text/plain': new Blob([plain], { type: 'text/plain' })
+    });
+    await navigator.clipboard.write([item]);
+    return true;
+  } catch (err) {
+    console.warn('Rich copy failed, copying plain text:', err);
+    return copyPlainOnly(plain);
   }
 }
+```
 
-<span class="tok-com">// Must be called from a real user gesture, e.g. inside a click handler</span>
-document.<span class="tok-fn">getElementById</span>(<span class="tok-str">'copy-btn'</span>).<span class="tok-fn">addEventListener</span>(<span class="tok-str">'click'</span>, <span class="tok-kw">async</span> () => {
-  <span class="tok-kw">const</span> success = <span class="tok-kw">await</span> <span class="tok-fn">copyToClipboard</span>(<span class="tok-str">'Hello, clipboard!'</span>);
-  <span class="tok-kw">if</span> (success) {
-    console.<span class="tok-fn">log</span>(<span class="tok-str">'Copied!'</span>);
+Support for `ClipboardItem` and multiple formats varies more than plain `writeText()`, so feature test it and fall back to plain text, as the code does.
+
+## Copying passwords, tokens and API keys
+
+A copied password or API key stays on the clipboard until something else replaces it, and other apps on the device can read it. The first version of this guide suggested a timer that reads the clipboard after 30 seconds and clears it if it still holds the secret. In practice that is not reliable:
+
+- `readText()` needs permission. Depending on the browser it may show a prompt or paste menu at a moment the user did not expect.
+- The timer fires without a user gesture, and often after the user has moved to another window. web.dev notes that the API only works from the window that has focus, so the clear call fails exactly when the user has left to paste the secret elsewhere.
+
+A button the user clicks works reliably, because the click is a fresh user gesture:
+
+```html
+<button type="button" id="clear-clipboard">Clear clipboard</button>
+```
+
+```js
+document.getElementById('clear-clipboard').addEventListener('click', async () => {
+  try {
+    await navigator.clipboard.writeText('');
+    announce('Clipboard cleared');   // reuse the status region from the component
+  } catch (err) {
+    announce('Could not clear the clipboard');
   }
-});</pre>
-</div>
+});
+```
 
-<div class="bx-tip">
-<span class="lbl">Quick Tip</span>
-<p>Never call writeText() from a setTimeout callback, a promise chain triggered on page load, or any handler not directly tied to a click or keypress. Browsers track "user activation" as a short-lived signal, and async work inside the handler can sometimes outlive it, causing the write to fail silently.</p>
-</div>
-<h2 id="why-it-fails"><span class="bx-num">03</span>Why It Silently Fails: The Honest Version</h2>
-<div class="bx-rule"></div>
-<p><a href="https://cekrem.github.io/posts/clipboard-api-how-hard-can-it-be/" target="_blank" rel="noopener">Cekrem's writeup</a> is unusually candid about the real-world experience: running on plain HTTP means no clipboard at all, per spec. On some browsers you need explicit permission. On others it only works during an active user gesture. On yet others it silently fails if the tab isn't focused. Safari has its own special requirements on top of all that.</p>
+You can still add the timer as a best effort extra. Wrap it in `try` and `catch`, run it only when `document.hasFocus()` is true, and never make it the only protection.
 
-<p>None of these failures throw a helpful error message by default, which is exactly why wrapping every call in try/catch, and giving the user visible feedback either way, isn't optional polish, it's the actual correctness of the feature.</p>
+## Checking clipboard permissions
 
-<div class="bx-dyk">
-<span class="lbl">🔎 Did you know?</span>
-<p>A real bug report from an open-source project documented copy buttons that worked perfectly for most users but silently did nothing for anyone self-hosting the app over plain HTTP on a non-localhost address. The Clipboard API is undefined per spec on any non-secure origin, so navigator.clipboard.writeText simply doesn't exist to call, and the click produced no error, no console warning, nothing.</p>
-</div>
+Writing from a click usually needs no permission check. Reading does. If you build a paste feature, the Permissions API lets you ask first:
 
-<h2 id="fallback-pattern"><span class="bx-num">04</span>Building a Robust execCommand Fallback</h2>
-<div class="bx-rule"></div>
-<p>For non-secure contexts or older browsers, the deprecated but still-functional document.execCommand("copy") approach remains the standard fallback. <a href="https://www.sitelint.com/blog/javascript-clipboard-api-with-fallback" target="_blank" rel="noopener">SiteLint's guide</a> and several other sources converge on the same pattern: try the modern API first, fall back to a temporary off-screen textarea only when it's unavailable.</p>
-
-<div class="bx-code">
-<div class="bx-code-label">Full Implementation With Legacy Fallback</div>
-<pre><span class="tok-kw">async</span> <span class="tok-kw">function</span> <span class="tok-fn">copyTextWithFallback</span>(text) {
-  <span class="tok-com">// Preferred path: modern Async Clipboard API</span>
-  <span class="tok-kw">if</span> (navigator.clipboard && window.isSecureContext) {
-    <span class="tok-kw">try</span> {
-      <span class="tok-kw">await</span> navigator.clipboard.<span class="tok-fn">writeText</span>(text);
-      <span class="tok-kw">return</span> <span class="tok-val">true</span>;
-    } <span class="tok-kw">catch</span> (err) {
-      console.<span class="tok-fn">warn</span>(<span class="tok-str">'Clipboard API failed, falling back:'</span>, err);
-      <span class="tok-com">// fall through to legacy path below</span>
-    }
+```js
+async function clipboardPermission(name) {   // 'clipboard-read' or 'clipboard-write'
+  if (!navigator.permissions) return 'unknown';
+  try {
+    const result = await navigator.permissions.query({ name });
+    return result.state;                     // 'granted', 'denied' or 'prompt'
+  } catch (err) {
+    return 'unknown';                        // some browsers reject these names
   }
+}
+```
 
-  <span class="tok-com">// Fallback path: hidden textarea + execCommand</span>
-  <span class="tok-kw">const</span> textarea = document.<span class="tok-fn">createElement</span>(<span class="tok-str">'textarea'</span>);
-  textarea.value = text;
-  textarea.<span class="tok-fn">setAttribute</span>(<span class="tok-str">'readonly'</span>, <span class="tok-str">''</span>);
-  textarea.style.position = <span class="tok-str">'fixed'</span>;
-  textarea.style.opacity = <span class="tok-str">'0'</span>;
-  textarea.style.left = <span class="tok-str">'-9999px'</span>;
-  document.body.<span class="tok-fn">appendChild</span>(textarea);
-  textarea.<span class="tok-fn">focus</span>({ preventScroll: <span class="tok-val">true</span> });
-  textarea.<span class="tok-fn">select</span>();
+The `catch` is not optional. Browsers that do not know the permission name reject the query, so treat "unknown" as "try it and handle the error".
 
-  <span class="tok-kw">let</span> success = <span class="tok-val">false</span>;
-  <span class="tok-kw">try</span> {
-    success = document.<span class="tok-fn">execCommand</span>(<span class="tok-str">'copy'</span>);
-  } <span class="tok-kw">catch</span> (err) {
-    console.<span class="tok-fn">warn</span>(<span class="tok-str">'execCommand copy failed:'</span>, err);
-  }
+## Testing the button before you ship
 
-  document.body.<span class="tok-fn">removeChild</span>(textarea);
-  <span class="tok-kw">return</span> success;
-}</pre>
-</div>
+Test the failure paths, not only the happy path. Load the page over HTTPS and check that "Copied" appears and the status region updates. Then load it over plain HTTP on a local network address, where `navigator.clipboard` is undefined, and confirm the execCommand fallback copies. Remove the fallback temporarily to see the manual path select the text and show "Press Ctrl+C".
 
-<h2 id="accessible-feedback"><span class="bx-num">05</span>Accessible "Copied!" Feedback</h2>
-<div class="bx-rule"></div>
-<p>A visual-only "Copied!" tooltip near the button is invisible to screen reader users, who may have no way of knowing whether the copy actually succeeded. An ARIA live region announces the result programmatically, independent of visual styling.</p>
+Then test with a keyboard only: Tab to the button, press Enter and Space, and check that focus stays on the button after the copy. Finally, turn on a screen reader (VoiceOver, NVDA or TalkBack) and copy the same snippet twice. You should hear "Copied to clipboard" both times.
 
-<div class="bx-code">
-<div class="bx-code-label">Accessible Copy Feedback With aria-live</div>
-<pre>&lt;<span class="tok-sel">button</span> <span class="tok-prop">id</span>=<span class="tok-str">"copy-btn"</span>&gt;Copy code&lt;/<span class="tok-sel">button</span>&gt;
-&lt;<span class="tok-sel">span</span> <span class="tok-prop">id</span>=<span class="tok-str">"copy-status"</span> <span class="tok-prop">aria-live</span>=<span class="tok-str">"polite"</span> <span class="tok-prop">class</span>=<span class="tok-str">"sr-only"</span>&gt;&lt;/<span class="tok-sel">span</span>&gt;
+If the page has many code samples, a copy button pairs well with a script that checks the page's links still work; our guide to [detecting broken links with JavaScript](/how-to-detect-broken-links-javascript/) shows one.
 
-<span class="tok-kw">const</span> statusEl = document.<span class="tok-fn">getElementById</span>(<span class="tok-str">'copy-status'</span>);
-<span class="tok-kw">const</span> button = document.<span class="tok-fn">getElementById</span>(<span class="tok-str">'copy-btn'</span>);
+## FAQ about the copy to clipboard button
 
-button.<span class="tok-fn">addEventListener</span>(<span class="tok-str">'click'</span>, <span class="tok-kw">async</span> () => {
-  <span class="tok-kw">const</span> success = <span class="tok-kw">await</span> <span class="tok-fn">copyTextWithFallback</span>(codeText);
-  statusEl.textContent = success ? <span class="tok-str">'Copied to clipboard'</span> : <span class="tok-str">'Copy failed'</span>;
-  button.textContent = success ? <span class="tok-str">'✓ Copied'</span> : <span class="tok-str">'Copy failed'</span>;
+### Why does navigator.clipboard.writeText() fail on my test site?
 
-  setTimeout(() => {
-    button.textContent = <span class="tok-str">'Copy code'</span>;
-    statusEl.textContent = <span class="tok-str">''</span>;
-  }, <span class="tok-num">2000</span>);
-});</pre>
-</div>
+It needs a secure context. Over plain HTTP on any address other than localhost, `navigator.clipboard` is undefined, so there is nothing to call. It also fails when the window does not have focus, for example while DevTools is focused.
 
-<div class="bx-tip">
-<span class="lbl">Quick Tip</span>
-<p>Use aria-live="polite" rather than "assertive" for copy confirmations. Assertive interrupts whatever the screen reader is currently announcing, which feels jarring for a low-stakes confirmation message that isn't time-critical.</p>
-</div>
-<h2 id="rich-content"><span class="bx-num">06</span>Copying Rich Content With ClipboardItem</h2>
-<div class="bx-rule"></div>
-<p>Beyond plain text, the API supports writing multiple representations of the same data at once through ClipboardItem, letting a single copy action paste as formatted HTML into Notion or Google Docs, while still falling back to plain text in a basic text editor.</p>
+### Can I copy text to the clipboard automatically on page load?
 
-<div class="bx-code">
-<div class="bx-code-label">Copying HTML With a Plain-Text Fallback</div>
-<pre><span class="tok-kw">async</span> <span class="tok-kw">function</span> <span class="tok-fn">copyRichContent</span>(htmlString, plainTextString) {
-  <span class="tok-kw">const</span> htmlBlob = <span class="tok-kw">new</span> <span class="tok-fn">Blob</span>([htmlString], { <span class="tok-prop">type</span>: <span class="tok-str">'text/html'</span> });
-  <span class="tok-kw">const</span> textBlob = <span class="tok-kw">new</span> <span class="tok-fn">Blob</span>([plainTextString], { <span class="tok-prop">type</span>: <span class="tok-str">'text/plain'</span> });
+No. Both `writeText()` and `execCommand('copy')` need a real user action such as a click or key press. Browsers block silent clipboard writes on purpose.
 
-  <span class="tok-kw">const</span> clipboardItem = <span class="tok-kw">new</span> <span class="tok-fn">ClipboardItem</span>({
-    <span class="tok-str">'text/html'</span>: htmlBlob,
-    <span class="tok-str">'text/plain'</span>: textBlob
-  });
+### Is document.execCommand('copy') still safe to use?
 
-  <span class="tok-kw">try</span> {
-    <span class="tok-kw">await</span> navigator.clipboard.<span class="tok-fn">write</span>([clipboardItem]);
-    <span class="tok-kw">return</span> <span class="tok-val">true</span>;
-  } <span class="tok-kw">catch</span> (err) {
-    console.<span class="tok-fn">error</span>(<span class="tok-str">'Rich copy failed:'</span>, err);
-    <span class="tok-kw">return</span> <span class="tok-val">false</span>;
-  }
-}</pre>
-</div>
+It is deprecated and not guaranteed to keep working, but it is still the standard fallback for pages without a secure context. Use it only after the modern API is missing or has failed, as the component above does.
 
-<p>Browser support for ClipboardItem and multiple MIME types varies more than plain writeText(), so always feature-detect before relying on it for a core interaction.</p>
+### How do I copy the text of a code block without line numbers?
 
-<h2 id="security-cleanup"><span class="bx-num">07</span>Security: Auto-Clearing Sensitive Clipboard Data</h2>
-<div class="bx-rule"></div>
-<p>Copying a one-time password, API key, or session token to the clipboard leaves it readable to any other application on the device indefinitely. A common defensive pattern clears the clipboard automatically after a short window, but only if the content hasn't already changed.</p>
+Point the button at the `<code>` element itself and copy its `textContent`. If your syntax highlighter puts line numbers inside that element, render them with CSS counters or in a separate element instead.
 
-<div class="bx-code">
-<div class="bx-code-label">Auto-Clear Sensitive Data After Timeout</div>
-<pre><span class="tok-kw">async</span> <span class="tok-kw">function</span> <span class="tok-fn">copySensitiveData</span>(data, clearAfterMs = <span class="tok-num">30000</span>) {
-  <span class="tok-kw">await</span> navigator.clipboard.<span class="tok-fn">writeText</span>(data);
+### Does a copy button need aria-pressed?
 
-  setTimeout(<span class="tok-kw">async</span> () => {
-    <span class="tok-kw">try</span> {
-      <span class="tok-com">// Only clear if the clipboard still holds what we put there</span>
-      <span class="tok-kw">const</span> current = <span class="tok-kw">await</span> navigator.clipboard.<span class="tok-fn">readText</span>();
-      <span class="tok-kw">if</span> (current === data) {
-        <span class="tok-kw">await</span> navigator.clipboard.<span class="tok-fn">writeText</span>(<span class="tok-str">''</span>);
-      }
-    } <span class="tok-kw">catch</span> (err) {
-      <span class="tok-com">// Silently ignore, e.g. tab lost focus or permission changed</span>
-    }
-  }, clearAfterMs);
-}</pre>
-</div>
-
-<h2 id="permissions-api"><span class="bx-num">08</span>Checking Permissions Before Reading</h2>
-<div class="bx-rule"></div>
-<p>Writing to the clipboard typically doesn't require explicit permission when triggered by a user gesture, but reading from it often does. The Permissions API lets you check status ahead of time rather than discovering it only after a failed call.</p>
-
-<div class="bx-code">
-<div class="bx-code-label">Query Clipboard Permission Status</div>
-<pre><span class="tok-kw">async</span> <span class="tok-kw">function</span> <span class="tok-fn">checkClipboardPermission</span>(name) {
-  <span class="tok-com">// name is 'clipboard-read' or 'clipboard-write'</span>
-  <span class="tok-kw">if</span> (!navigator.permissions) <span class="tok-kw">return</span> <span class="tok-str">'unknown'</span>;
-
-  <span class="tok-kw">try</span> {
-    <span class="tok-kw">const</span> status = <span class="tok-kw">await</span> navigator.permissions.<span class="tok-fn">query</span>({ name });
-    <span class="tok-kw">return</span> status.state; <span class="tok-com">// 'granted' | 'denied' | 'prompt'</span>
-  } <span class="tok-kw">catch</span> (err) {
-    <span class="tok-kw">return</span> <span class="tok-str">'unknown'</span>;
-  }
-}</pre>
-</div>
-
-<h2 id="table"><span class="bx-num">09</span>Modern API vs Legacy Fallback</h2>
-<div class="bx-rule"></div>
-<p>A quick reference comparing the two approaches directly.</p>
-
-<div class="bx-table-wrap">
-<table class="bx-table">
-<thead>
-<tr><th>Factor</th><th>navigator.clipboard.writeText</th><th>document.execCommand("copy")</th></tr>
-</thead>
-<tbody>
-<tr><td>Execution model</td><td>Asynchronous, promise-based</td><td>Synchronous</td></tr>
-<tr><td>Requires secure context</td><td>Yes, HTTPS or localhost only</td><td>No</td></tr>
-<tr><td>Requires DOM selection</td><td>No</td><td>Yes, hidden textarea + select()</td></tr>
-<tr><td>Rich content support</td><td>Yes, via ClipboardItem</td><td>Limited, mostly text-only</td></tr>
-<tr><td>Status</td><td>Current standard, Baseline available</td><td>Deprecated, not guaranteed long-term</td></tr>
-</tbody>
-</table>
-</div>
-
-<h2 id="checklist"><span class="bx-num">10</span>Implementation Checklist</h2>
-<div class="bx-rule"></div>
-<p>A short list to confirm before shipping a copy-to-clipboard feature to production.</p>
-
-<div class="bx-checklist">
-<div class="bx-check-item"><div class="bx-check-icon"></div><p><strong>Always wrap writeText() in try/catch</strong>, failures are common and shouldn't break the page silently.</p></div>
-<div class="bx-check-item"><div class="bx-check-icon"></div><p><strong>Trigger only from a direct user gesture</strong>, not from timers, promise chains, or page load.</p></div>
-<div class="bx-check-item"><div class="bx-check-icon"></div><p><strong>Provide an execCommand fallback</strong>, for non-secure contexts and older browsers still in use.</p></div>
-<div class="bx-check-item"><div class="bx-check-icon"></div><p><strong>Use aria-live for confirmation feedback</strong>, a visual-only tooltip excludes screen reader users.</p></div>
-<div class="bx-check-item"><div class="bx-check-icon"></div><p><strong>Auto-clear sensitive copied data</strong>, tokens and passwords shouldn't sit in the clipboard indefinitely.</p></div>
-</div>
-
-<h2 id="faq"><span class="bx-num">11</span>Common Questions</h2>
-<div class="bx-rule"></div>
-<div class="bx-faq" id="bxFaq">
-<button class="bx-q">Why does navigator.clipboard.writeText fail on my local test site?<span class="ic">+</span></button>
-<div class="bx-a"><p>It requires a secure context. If you're testing over plain HTTP on anything other than localhost, navigator.clipboard is undefined per spec, and the call fails immediately.</p></div>
-<button class="bx-q">Can I copy to the clipboard automatically on page load?<span class="ic">+</span></button>
-<div class="bx-a"><p>No. Both the modern API and the legacy execCommand approach require a genuine user gesture like a click. Silent, automatic clipboard writes are blocked as a security measure.</p></div>
-<button class="bx-q">Is document.execCommand("copy") safe to still use?<span class="ic">+</span></button>
-<div class="bx-a"><p>It's deprecated and not guaranteed to work in all browsers going forward, but it remains a widely used fallback for non-secure contexts where the modern API is entirely unavailable.</p></div>
-<button class="bx-q">Why did my copy button work for most users but not for someone self-hosting the site?<span class="ic">+</span></button>
-<div class="bx-a"><p>Likely a non-secure origin. Self-hosted instances on plain HTTP over a non-localhost address don't get access to navigator.clipboard at all, and the failure produces no visible error.</p></div>
-<button class="bx-q">Should I clear the clipboard after copying a password or token?<span class="ic">+</span></button>
-<div class="bx-a"><p>It's good practice. A common pattern reads the clipboard after a timeout and clears it only if it still matches what was originally copied, avoiding accidental clearing of something the user copied afterward.</p></div>
-</div>
-
-<div class="bx-related-box">
-<h3>Related Articles</h3>
-<ul>
-<li><a href="/dark-mode-toggle-using-javascript/" target="_blank" rel="noopener">Dark Mode Toggle Using JavaScript</a></li>
-<li><a href="/sticky-table-of-contents-css-javascript/" target="_blank" rel="noopener">Sticky Table of Contents Using CSS & JavaScript</a></li>
-<li><a href="/how-to-detect-broken-links-javascript/" target="_blank" rel="noopener">How to Detect Broken Links Using JavaScript</a></li>
-</ul>
-</div>
-
-<div class="bx-learn">
-<h3>What We Learn Today</h3>
-<div class="bx-learn-grid">
-<div class="bx-learn-card"><p>writeText() requires a secure context and a real user gesture</p></div>
-<div class="bx-learn-card"><p>Failures are often silent, always wrap calls in try/catch</p></div>
-<div class="bx-learn-card"><p>A textarea + execCommand fallback still matters for edge cases</p></div>
-<div class="bx-learn-card"><p>aria-live regions make copy confirmation accessible</p></div>
-<div class="bx-learn-card"><p>ClipboardItem enables rich, multi-format copying</p></div>
-<div class="bx-learn-card"><p>Sensitive copied data should auto-clear after a timeout</p></div>
-</div>
-</div>
-
-<section class="bx-cta">
-<h2 id="build-a-complete-front-end-interaction-toolkit">Build a Complete Front-End Interaction Toolkit</h2>
-<p>Copy-to-clipboard buttons pair naturally with other UX enhancements like theming and content navigation. Explore both guides next.</p>
-<div class="bx-actions">
-<a class="bx-btn primary" href="/dark-mode-toggle-using-javascript/" target="_blank" rel="noopener">Dark Mode Toggle Using JavaScript</a>
-<a class="bx-btn ghost" href="/sticky-table-of-contents-css-javascript/" target="_blank" rel="noopener">Sticky Table of Contents Guide</a>
-</div>
-</section>
-
-</div>
-<script>
-(function(){var root=document.currentScript.parentNode.querySelector('.bmc-flow')||document;var qs=root.querySelectorAll('#bxFaq .bx-q');qs.forEach(function(q){q.addEventListener('click',function(){var a=q.nextElementSibling,open=q.classList.contains('on');qs.forEach(function(x){x.classList.remove('on');x.nextElementSibling.classList.remove('on');});if(!open){q.classList.add('on');a.classList.add('on');}});});})();
-</script>
+No. `aria-pressed` is for toggle buttons that stay on or off. A copy button performs a one time action, so use a plain button and announce the result in an `aria-live` status region.
