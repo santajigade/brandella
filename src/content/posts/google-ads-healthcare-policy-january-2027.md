@@ -40,7 +40,7 @@ To see why the clarification matters, it helps to look at the current [Healthcar
 
 ### Prescription drug services
 
-Google restricts ads for services "related to the online prescribing, dispensing, and sale of prescription drugs," and names online pharmacies and telemedicine providers as examples. The [Prescription drug services page](https://support.google.com/adspolicy/answer/15598647?hl=en-IE) says advertisers "must be certified by Google to serve ads for prescription drug services," and that some certifications need third party accreditation first, for example from LegitScript, NABP or G2. Applications are made at the child account level, not in a manager account.
+Google restricts ads for services "related to the online prescribing, dispensing, and sale of prescription drugs," and names online pharmacies and telemedicine providers as examples. The [Prescription drug services page](https://support.google.com/adspolicy/answer/15598647?hl=en-IE) says advertisers "must be certified by Google to serve ads for prescription drug services," and that some certifications need third party accreditation first, for example from LegitScript, NABP or G2. Applications are made at the child account level, not in a manager account. From January 2027, serving these ads without certification can also lead to [Google Ads account pausing for the whole account](/google-ads-account-pausing-certification/).
 
 ### Prescription drug terms
 
