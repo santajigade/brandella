@@ -74,6 +74,6 @@ The same post says prompt injection robustness "remains an area for continued im
 
 ## Outlook for marketing teams
 
-Google keeps adding new models into Search and its apps. Days before Carbon we covered [Gemini Omni 1.2 Flash for AI video](/gemini-omni-1-2-flash-video-for-marketers/), and our roundup of [AI tools for marketers](/ai-tools-for-marketers/) shows how fast the options change.
+Google keeps adding new models into Search and its apps. Days before Carbon we covered [Gemini Omni 1.2 Flash for AI video](/gemini-omni-1-2-flash-video-for-marketers/), and our roundup of [AI tools for marketers](/ai-tools-for-marketers/) shows how fast the options change. In late December Google also disclosed a [Gemini code theft](/gemini-code-theft-google-breach/) that copied code from Carbon and Gemini 4 Hydrogen.
 
 Our view: the model matters less than the workflow. Pick one or two real tasks, measure time saved and quality, and move work to a premium model like Gemini 4 Carbon only when the results clearly pay for the extra cost. A model that saves an hour on a monthly report is worth more than one that tops a benchmark table.
