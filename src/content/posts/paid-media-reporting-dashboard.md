@@ -60,7 +60,7 @@ Six numbers do most of the real work across almost every paid channel. The rest 
 
 Impression share is the one marketers tend to skip. [Google Ads Help defines impression share](https://support.google.com/google-ads/answer/2497703?hl=en) as the impressions you received divided by the total impressions you were eligible to get, estimated from your targeting, approval status and quality. It tells you how often you even show up before CTR or conversion rate get a chance to matter.
 
-A few limits matter for reporting. Google shows impression share for campaigns, ad groups, product groups and keywords, the data can take 24 to 48 hours to update, and search partners are not included. For Performance Max it covers Search and Shopping impressions only. Our [Performance Max reporting guide](/google-ads-performance-max-reporting/) covers what else you can see for those campaigns.
+A few limits matter for reporting. Google shows impression share for campaigns, ad groups, product groups and keywords, the data can take 24 to 48 hours to update, and search partners are not included. For Performance Max it covers Search and Shopping impressions only. Our [Performance Max guide, including the channel performance report](/how-to-optimize-performance-max-campaign-step-by-step/) covers what else you can see for those campaigns.
 
 ### Pair efficiency with pacing
 

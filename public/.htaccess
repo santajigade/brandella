@@ -127,6 +127,7 @@ ErrorDocument 404 /404.html
   RewriteRule ^25\-seo\-best\-practices\-in\-2026\-to\-boost\-rankings/?$ /10-seo-best-practices-2026/ [R=301,L]
   RewriteRule ^6\-tips\-how\-to\-build\-articles/?$ /evergreen-content-explained/ [R=301,L]
   RewriteRule ^3\-ai\-search\-strategies\-2026/?$ /how-to-increase-ai-search-citations/ [R=301,L]
+  RewriteRule ^google\-ads\-performance\-max\-reporting/?$ /how-to-optimize-performance-max-campaign-step-by-step/ [R=301,L]
   # END manual redirects
 
   # Push alerts: the only PHP file allowed to run

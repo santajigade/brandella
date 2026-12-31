@@ -1,347 +1,191 @@
 ---
-title: "How to Write SEO Friendly Blog Posts That Rank on Google"
+title: "How to Write SEO Friendly Blog Posts: Idea to Publish"
 slug: "how-to-write-seo-friendly-blog"
 date: "2026-07-30T14:49:09"
-updated: "2026-08-02T12:12:29"
+updated: "2026-12-31T14:30:00+05:30"
 author: "santajigade"
 categories: ["content"]
 primaryCategory: "content"
-description: "Learn how to write SEO friendly blog posts that actually rank on Google: keyword placement, structure, density, and the 2026 writing framework."
+description: "Write an SEO friendly blog post step by step: intent, outline, title and meta description per Google's docs, links, images and a self check before publishing."
 focusKeyword: "SEO Friendly Blog"
 takeaways:
-  - "Check which format already ranks for your target keyword before writing, because mismatched search intent is one of the most common reasons posts fail."
-  - "Place the primary keyword in the title, URL slug, meta description and first 100 words, and keep keyword density natural at around 2%."
-  - "Use one H1 with logically nested H2s and H3s, at least 3 to 4 internal links, a few credible external links and descriptive alt text on images."
-  - "Writing for humans first in natural language, then optimizing structure, now outperforms mechanical keyword stuffing that once worked."
-  - "Track organic clicks, average position and time on page, and refresh older posts with updated statistics and new links to lift rankings faster."
+  - "Google says there is no magical word count, meta keywords are not used and keyword stuffing breaks its spam policies, so drop those old rules."
+  - "Check which format already ranks for your query before writing, because a mismatch with search intent is one of the most common reasons posts fail."
+  - "Write a title that is descriptive and concise, without vague words, keyword stuffing, boilerplate or obsolete years."
+  - "Make each meta description unique and a real summary of the page; Google sets no length limit but truncates it to the device width."
+  - "Before publishing, run Google's self assessment questions: original information, a complete answer, and a page you would bookmark or recommend."
 image: "/wp-content/uploads/2026/07/SEO-Friendly-Blog.webp"
 imageAlt: "SEO Friendly Blog"
-words: 1762
+words: 2037
 views: 106
-format: "html"
+kind: "guide"
+format: "md"
 ---
-<div class="bsb-wrap">
-<style>
-.bsb-wrap{font-family:'Segoe UI', Arial, sans-serif;font-size:17px;line-height:1.75;color:#2e2e2e;max-width:100%;}
-.bsb-wrap h2{font-size:25px;color:#2b2b2b;margin:36px 0 16px;font-weight:800;border-left:5px solid #5DB92E;padding-left:14px;}
-.bsb-wrap h3{font-size:19px;color:#2b2b2b;margin:18px 0 10px;font-weight:700;}
-.bsb-wrap p{margin:0 0 14px;font-size:17px;}
-.bsb-wrap a{color:#3f9421;font-weight:600;text-decoration:none;}
-.bsb-wrap a:hover{color:#2f7418;text-decoration:none;}
-.bsb-wrap ul,.bsb-wrap ol{margin:0 0 16px;padding-left:22px;}
-.bsb-wrap li{margin-bottom:8px;font-size:17px;}
 
-.bsb-lede{font-size:20px;color:#333;font-style:italic;margin:0 0 18px;line-height:1.6;border-left:3px solid #5DB92E;padding-left:16px;}
+An SEO friendly blog post is one that answers a real search better than the pages already ranking, in words people actually type, with a clear title, a fair summary and a structure readers can scan. Google's own [SEO starter guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) puts it bluntly: "There are no secrets here that'll automatically rank your site first in Google."
 
-.bsb-meta-row{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 24px;}
-.bsb-meta-pill{background:#eef8e8;color:#3f9421;border:1px solid #cdeabb;border-radius:20px;padding:6px 16px;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;}
+So a lot of old advice can go. There is no magic word count, no keyword density target and no meta keywords tag to fill in. What is left is a workflow of eight steps from idea to publish, with one worked example along the way.
 
-/* Stat cards */
-.bsb-stat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:20px 0 30px;}
-.bsb-stat-card{background:#f7faf5;border:1px solid #e3ede0;border-radius:12px;padding:22px 16px;text-align:center;}
-.bsb-stat-num{font-size:32px;font-weight:800;color:#5DB92E;margin-bottom:6px;}
-.bsb-stat-card p{margin:0;font-size:17px;color:#4a4a4a;}
-@media(max-width:820px){.bsb-stat-grid{grid-template-columns:1fr;}}
+## The workflow at a glance
 
-/* Anatomy of a post illustration */
-.bsb-illo{margin:20px 0 30px;background:#fff;border:1px solid #e3ede0;border-radius:14px;padding:22px;}
-.bsb-illo-row{display:flex;align-items:center;gap:14px;padding:10px 0;border-bottom:1px dashed #e3ede0;}
-.bsb-illo-row:last-child{border-bottom:none;}
-.bsb-illo-tag{flex-shrink:0;width:110px;background:#5DB92E;color:#fff;font-size:12px;font-weight:800;text-align:center;padding:6px 8px;border-radius:6px;}
-.bsb-illo-bar{flex:1;height:14px;border-radius:4px;background:#e8ece7;}
-.bsb-illo-bar.short{width:60%;}
+| Stage | What you do | What it protects you from |
+|---|---|---|
+| 1. Intent | Check which format already ranks for the query | Writing a sales page for an informational search |
+| 2. Words | List the words readers would actually search | Missing the terms your audience uses |
+| 3. Outline | Plan headings around the reader's questions | A wall of text, or headings that only exist for keywords |
+| 4. Draft | Write for people first, with original detail | Thin summaries of other people's pages |
+| 5. Title and description | Write them last, from the finished draft | Promises the page does not keep |
+| 6. Links and images | Add descriptive anchors and good alt text | Orphan pages and images nobody can read |
+| 7. Self check | Run Google's helpful content questions | Publishing something "search engine first" |
+| 8. Measure and refresh | Track clicks and position, then update | Posts that slowly go stale |
 
-/* Numbered factors */
-.bsb-factors{display:flex;flex-direction:column;gap:14px;margin:20px 0 30px;}
-.bsb-factor{display:flex;gap:16px;background:#fff;border:1px solid #e3ede0;border-radius:12px;padding:18px 20px;align-items:flex-start;}
-.bsb-factor-num{width:36px;height:36px;border-radius:50%;background:#5DB92E;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:17px;flex-shrink:0;}
-.bsb-factor h3{margin:0 0 6px;font-size:17px;}
-.bsb-factor p{margin:0;font-size:17px;color:#4a4a4a;}
+![Eight steps to an SEO friendly blog post, from search intent to measuring and refreshing](/images/infographics/ig-how-to-write-seo-friendly-blog-1.webp)
 
-/* Tabs */
-.bsb-tabs{margin:20px 0 30px;}
-.bsb-tab-buttons{display:flex;flex-wrap:wrap;gap:8px;border-bottom:2px solid #e3ede0;}
-.bsb-tab-btn{background:#f2f5f0;border:none;border-radius:8px 8px 0 0;padding:12px 20px;font-size:17px;font-weight:700;color:#4a4a4a;cursor:pointer;font-family:'Segoe UI',Arial,sans-serif;}
-.bsb-tab-btn.active{background:#5DB92E;color:#fff;}
-.bsb-tab-panel{display:none;border:1px solid #e3ede0;border-top:none;border-radius:0 0 10px 10px;padding:20px;background:#fff;}
-.bsb-tab-panel.active{display:block;}
-.bsb-tab-panel p{margin:0 0 10px;}
-.bsb-tab-panel p:last-child{margin-bottom:0;}
+## Step 1: Match the search intent before writing a word
 
-/* Table */
-.bsb-table-wrap{overflow-x:auto;margin:20px 0 30px;}
-.bsb-table{width:100%;border-collapse:collapse;font-size:17px;}
-.bsb-table th{background:#2b2b2b;color:#fff;padding:13px 16px;text-align:left;font-weight:700;}
-.bsb-table td{padding:13px 16px;border-bottom:1px solid #e3ede0;}
-.bsb-table tr:nth-child(even) td{background:#f7faf5;}
+Most posts that fail to rank fail before the writing starts. Panstag's 2026 SEO writing framework points to a mismatch between search intent and format, such as a sales pitch written for an informational keyword, as one of the most common causes.
 
-/* Interactive checklist widget */
-.bsb-check{border-radius:14px;overflow:hidden;border:1px solid #e3ede0;margin:20px 0 32px;}
-.bsb-check-header{background:#2b2b2b;color:#fff;padding:16px 22px;font-weight:700;font-size:17px;}
-.bsb-check-body{padding:22px;background:#fff;}
-.bsb-check-item{display:flex;align-items:flex-start;gap:12px;padding:10px 0;border-bottom:1px solid #f0f2f0;cursor:pointer;}
-.bsb-check-item:last-of-type{border-bottom:none;}
-.bsb-check-item input{margin-top:4px;width:18px;height:18px;accent-color:#5DB92E;flex-shrink:0;}
-.bsb-check-item span{font-size:17px;color:#3a3a3a;}
-.bsb-check-result{margin-top:16px;background:#f7faf5;border:1px solid #e3ede0;border-radius:10px;padding:16px 18px;font-size:17px;font-weight:700;color:#2b2b2b;text-align:center;}
+The fix is cheap. Search your main query and look at what already ranks: a list, a step by step guide, a comparison or a definition. Rank Growth Lab's process makes this the first step, because it saves you from producing a post in the wrong shape entirely. Our guide to [search intent](/what-is-search-intent-practical-guide/) goes deeper on reading what a query really asks for.
 
-/* FAQ */
-.bsb-faq-item{margin-bottom:14px;}
-.bsb-faq-q{background:#f2f5f0;border-radius:8px 8px 0 0;padding:14px 18px;font-weight:700;color:#2b2b2b;font-size:17px;}
-.bsb-faq-a{background:#fff;border:1px solid #eef1ec;border-top:none;border-radius:0 0 8px 8px;padding:16px 18px;font-size:17px;color:#4a4a4a;}
+For newer sites, Hike Web Solutions suggests long tail keywords with real search volume and lower competition, which give a realistic path to ranking instead of fighting established pages on broad terms.
 
-/* Related */
-.bsb-related-box{background:#f7faf5;border:1px solid #e3ede0;border-radius:12px;padding:22px;margin:20px 0 30px;}
-.bsb-related-box h3{margin:0 0 12px;color:#2b2b2b;}
-.bsb-related-box ul{margin:0;padding-left:20px;}
-.bsb-related-box li{margin-bottom:10px;}
-.bsb-related-box a{font-weight:600 !important;}
+## Step 2: Use the words your readers search
 
-/* What we learn today - 29th distinct style: simple left-check single column with heavy left border accent */
-.bsb-learn{margin:26px 0 20px;background:#fff;border:1px solid #e3ede0;border-radius:14px;padding:8px 0;}
-.bsb-learn h3{font-size:20px;color:#2b2b2b;margin:0;padding:16px 22px;border-bottom:2px solid #f0f2f0;}
-.bsb-learn-row{display:flex;gap:14px;align-items:flex-start;padding:14px 22px;border-left:5px solid #5DB92E;margin:10px 16px;background:#f7faf5;border-radius:0 8px 8px 0;}
-.bsb-learn-row p{margin:0;font-size:16px;color:#3a3a3a;}
-.bsb-learn-num{flex-shrink:0;font-weight:800;color:#5DB92E;}
-</style>
+Google's starter guide asks you to think about the words a reader would use to find your page. Its own example is food: one person searches "charcuterie", another searches "cheese board". Both want the same thing, and a good page naturally uses both.
 
-<div class="bsb-meta-row">
-<span class="bsb-meta-pill">SEO</span>
-<span class="bsb-meta-pill">Content Marketing</span>
-<span class="bsb-meta-pill">Blog Writing</span>
-<span class="bsb-meta-pill">On-Page SEO</span>
-</div>
+This is where keyword research tools help. Our comparison of [keyword research tools](/best-keyword-research-tools-compared/) can help you pick one. Use the words where they fit the sentence. Keyword stuffing is against Google's spam policies, and the starter guide says Google does not use the meta keywords tag at all.
 
-<p class="bsb-lede">Some SEO friendly blog posts hit page one within three weeks. Others sit at position 47 for eight months and never move, even with solid writing and the right topic. The difference is rarely talent or luck. It comes down to whether the post was actually built to be SEO-friendly, or just written and hoped for the best.</p>
+## Step 3: Build the outline around questions
 
-<p>Writing SEO friendly blog posts is not about stuffing a keyword into every paragraph. It is a specific, repeatable process: matching <a href="/what-is-search-intent-practical-guide/">search intent</a>, structuring content so Google can understand it fully, and giving readers a complete answer instead of a thin summary padded with filler.</p>
+An outline is where an SEO friendly blog post gets its shape. The starter guide recommends breaking long content into paragraphs and sections with headings, so readers can find their place. It also says heading order does not affect Google Search, so headings are for readers first. Pick them because they help someone scan, not because a template says you need an H2 every 300 words.
 
-<p>This guide walks through exactly how to write SEO-friendly blog posts that consistently rank, using the same framework professional content teams rely on in 2026.</p>
+### Worked example: one post from outline to meta description
 
-<p>This connects directly to the entity and structure work we covered in our <a href="/what-is-entity-seo-who-vs-what-2026/" target="_blank" rel="noopener">Entity SEO guide</a>. A well-written post and a well-established entity reinforce each other, since Google increasingly evaluates both together.</p>
+Say you run a small food blog and want to rank for people planning a party spread. Using Google's own example terms, an outline might look like this:
 
-<div class="bsb-stat-grid">
-<div class="bsb-stat-card"><div class="bsb-stat-num">67%</div><p>more organic clicks reported on well-optimized blog posts versus poorly optimized ones</p></div>
-<div class="bsb-stat-card"><div class="bsb-stat-num">100</div><p>words is roughly where your primary keyword should appear for the first time</p></div>
-<div class="bsb-stat-card"><div class="bsb-stat-num">65%+</div><p>of searches now happen on mobile, making structure and readability non-negotiable</p></div>
-</div>
+```text
+Working topic: how to build a cheese board for a party
+Main words: cheese board, charcuterie board
+Intent: step by step guide (the results show how-to pages)
 
-<h2 id="the-anatomy-of-an-seo-friendly-blog-post">The Anatomy of an SEO-Friendly Blog Post</h2>
-<p>Before the writing framework, it helps to see where each SEO signal actually lives inside SEO-friendly blog posts.</p>
+H2  What goes on a cheese board (and what makes it charcuterie)
+H2  How much cheese and meat to plan per guest
+H2  Building the board, step by step
+    H3  Pick the board and the cheeses
+    H3  Add meats, fruit and crackers
+    H3  Arrange it so guests can serve themselves
+H2  Making it ahead without it drying out
+H2  Common cheese board mistakes
+```
 
-<div class="bsb-illo">
-<div class="bsb-illo-row"><div class="bsb-illo-tag">Title / H1</div><div class="bsb-illo-bar short"></div></div>
-<div class="bsb-illo-row"><div class="bsb-illo-tag">Intro (100 words)</div><div class="bsb-illo-bar"></div></div>
-<div class="bsb-illo-row"><div class="bsb-illo-tag">H2 Sections</div><div class="bsb-illo-bar"></div></div>
-<div class="bsb-illo-row"><div class="bsb-illo-tag">Internal Links</div><div class="bsb-illo-bar short"></div></div>
-<div class="bsb-illo-row"><div class="bsb-illo-tag">Conclusion</div><div class="bsb-illo-bar short"></div></div>
-</div>
+Every heading answers something a host would ask. None exists only to repeat a keyword. The URL follows the same idea: the starter guide suggests words in URLs that are useful to users, like its example /pets/cats.html, so this post might live at /cheese-board-for-a-party/.
 
-<h2 id="why-most-seo-friendly-blog-posts-fail-to-rank">Why Most SEO-Friendly Blog Posts Fail to Rank</h2>
-<p>Most SEO-friendly blog posts fail for the same handful of reasons, regardless of niche or industry.</p>
-<p>According to <a href="https://www.panstag.com/2026/06/how-to-write-seo-blog-posts.html" target="_blank" rel="noopener">Panstag's 2026 SEO writing framework</a>, most posts fail not because the topic is wrong, but because the writing ignores how Google actually evaluates content today.</p>
+This example is an illustration of the method, not a real post with real numbers. When you write the body, the planning figures (how much per guest) must come from your own testing or a source you can cite.
 
-<p>A mismatch between search intent and content format, writing a sales pitch for an informational keyword, is one of the most common causes.</p>
+## Step 4: Write the draft for people first
 
-<h2 id="eight-rules-for-writing-seo-friendly-blog-posts-that-rank">Eight Rules for Writing SEO-Friendly Blog Posts That Rank</h2>
-<p>These eight rules cover the core fundamentals behind every set of high-performing SEO-friendly blog posts.</p>
-<div class="bsb-factors">
-<div class="bsb-factor">
-<div class="bsb-factor-num">1</div>
-<div>
-<h3>Put Your Keyword in the Title and Slug</h3>
-<p>Your primary keyword should appear in the title, ideally near the beginning, and in the URL slug itself, so both readers and search engines immediately understand what SEO-friendly blog posts are actually about.</p>
-</div>
-</div>
-<div class="bsb-factor">
-<div class="bsb-factor-num">2</div>
-<div>
-<h3>Use the Keyword Early in the Body Copy</h3>
-<p>Working your primary keyword naturally into the first 100 words signals relevance early, before a reader or a crawler has to guess what the piece is actually about.</p>
-</div>
-</div>
-<div class="bsb-factor">
-<div class="bsb-factor-num">3</div>
-<div>
-<h3>Structure Headings With Real Hierarchy</h3>
-<p>A clear H1, followed by H2s for major sections and H3s for sub-points, helps Google understand the content hierarchy of the page, not just the words on it.</p>
-</div>
-</div>
-<div class="bsb-factor">
-<div class="bsb-factor-num">4</div>
-<div>
-<h3>Write Comprehensive, Not Padded, Content</h3>
-<p>According to <a href="https://elementor.com/blog/actionable-tips-to-write-seo-friendly-content/" target="_blank" rel="noopener">Elementor's 2026 content guide</a>, you cannot outrank a competitor's detailed, well-illustrated guide with a shallow post half its length. Depth matters, but only depth that actually adds value.</p>
-</div>
-</div>
-<div class="bsb-factor">
-<div class="bsb-factor-num">5</div>
-<div>
-<h3>Keep Keyword Density Natural</h3>
-<p>Repeating your keyword a handful of times across a full-length post reads naturally. Repeating it every few sentences reads as stuffing and can actively hurt SEO-friendly blog posts rather than help them.</p>
-</div>
-</div>
-<div class="bsb-factor">
-<div class="bsb-factor-num">6</div>
-<div>
-<h3>Add Internal Links to Related Content</h3>
-<p>Linking to your other relevant posts helps Google map your site's structure and keeps readers engaged with more of what you offer, both of which support rankings over time.</p>
-</div>
-</div>
-<div class="bsb-factor">
-<div class="bsb-factor-num">7</div>
-<div>
-<h3>Link Out to Credible External Sources</h3>
-<p>Referencing high-authority external sources builds trust signals around your content, showing you have done real research rather than writing in isolation.</p>
-</div>
-</div>
-<div class="bsb-factor">
-<div class="bsb-factor-num">8</div>
-<div>
-<h3>Optimize Images and Write a Strong Meta Description</h3>
-<p>Descriptive alt text helps images contribute to SEO rather than sitting invisible to crawlers, and a clear, keyword-inclusive meta description directly influences whether someone clicks your result on the search page.</p>
-</div>
-</div>
-</div>
-<h2 id="mechanical-seo-writing-vs-what-actually-ranks-seo-friendly-blog-posts-">Mechanical SEO Writing vs. What Actually Ranks SEO-Friendly Blog Posts in 2026</h2>
-<p>There is an old version of this process and a current one, and the gap between them has widened.</p>
+Jacquie Budd's guide to SEO blog writing calls writing for humans first, in the language your readers use, the real goal, with structure optimized around that writing rather than the other way round. Her editing test is simple: read the post out loud. If it sounds unnatural or full of jargon, readers will notice.
 
-<div class="bsb-tabs">
-<div class="bsb-tab-buttons">
-<button class="bsb-tab-btn active" onclick="bsbTab(event,'bsb-old')">The Old, Mechanical Way</button>
-<button class="bsb-tab-btn" onclick="bsbTab(event,'bsb-new')">What Works in 2026</button>
-</div>
-<div id="bsb-old" class="bsb-tab-panel active">
-<p>According to Panstag's guide referenced above, stuffing the keyword into the title, repeating it every 200 words, adding a few headers, and publishing used to be enough. Google has become sophisticated enough that this formula alone now earns nothing.</p>
-</div>
-<div id="bsb-new" class="bsb-tab-panel">
-<p>According to <a href="https://www.jacquiebudd.com/blog/how-to-write-seo-friendly-blog-posts" target="_blank" rel="noopener">Jacquie Budd's 2026 guide to SEO blog writing</a>, the actual holy grail is writing for humans first, in the same natural language your readers actually use, then optimizing the structure around that writing rather than the other way around.</p>
-</div>
-</div>
+Depth matters, but only useful depth. [Elementor's content guide](https://elementor.com/blog/actionable-tips-to-write-seo-friendly-content/) makes the point that a shallow post half the length of a competitor's detailed, well illustrated guide will not outrank it. Google, for its part, says it has no preferred word count. Write until the question is fully answered, then stop.
 
-<h2 id="on-page-seo-checklist-before-you-publish-seo-friendly-blog-posts">On-Page SEO Checklist Before You Publish SEO-Friendly Blog Posts</h2>
-<p>Running through this checklist before hitting publish catches most of the common gaps in SEO-friendly blog posts.</p>
-<div class="bsb-table-wrap">
-<table class="bsb-table">
-<thead>
-<tr><th>Element</th><th>What to Check</th></tr>
-</thead>
-<tbody>
-<tr><td>Title tag</td><td>Contains the primary keyword, ideally near the start</td></tr>
-<tr><td>URL slug</td><td>Short, includes the primary keyword, no unnecessary words</td></tr>
-<tr><td>Meta description</td><td>Includes the keyword, written to earn a click, under 160 characters</td></tr>
-<tr><td>Headings</td><td>One H1, logically nested H2s and H3s throughout</td></tr>
-<tr><td>Internal links</td><td>At least 3-4 links to genuinely related existing content</td></tr>
-<tr><td>External links</td><td>A few links to credible, authoritative outside sources</td></tr>
-<tr><td>Images</td><td>Compressed, with descriptive alt text on every image</td></tr>
-</tbody>
-</table>
-</div>
+Keep paragraphs short, link sources inside the sentence, and add something the other results do not have: a worked example, your own numbers, a screenshot or a checklist. The [EEAT explainer](/eeat-experience-expertise-authority-trust/) covers why showing first hand experience matters.
 
-<div class="bsb-check">
-<div class="bsb-check-header">Quick Check: Is Your Blog Post SEO-Ready?</div>
-<div class="bsb-check-body">
-<label class="bsb-check-item"><input type="checkbox" onchange="bsbCheck()"><span>My primary keyword appears in the title, slug, and first 100 words.</span></label>
-<label class="bsb-check-item"><input type="checkbox" onchange="bsbCheck()"><span>My post uses a clear H1, H2, and H3 heading structure throughout.</span></label>
-<label class="bsb-check-item"><input type="checkbox" onchange="bsbCheck()"><span>I have added internal links to at least three other relevant posts.</span></label>
-<label class="bsb-check-item"><input type="checkbox" onchange="bsbCheck()"><span>Every image has descriptive alt text and a compressed file size.</span></label>
-<div id="bsb-check-result" class="bsb-check-result">Check the boxes that apply to see how ready your post is to publish.</div>
-</div>
-</div>
+## Step 5: Write the title and meta description last
 
-<script>
-function bsbTab(evt, id){
-  var panels = document.querySelectorAll('.bsb-tab-panel');
-  var btns = document.querySelectorAll('.bsb-tab-btn');
-  panels.forEach(function(p){p.classList.remove('active');});
-  btns.forEach(function(b){b.classList.remove('active');});
-  document.getElementById(id).classList.add('active');
-  evt.currentTarget.classList.add('active');
-}
-function bsbCheck(){
-  var boxes = document.querySelectorAll('.bsb-check-item input');
-  var count = 0;
-  boxes.forEach(function(b){ if(b.checked) count++; });
-  var msg = "Check the boxes that apply to see how ready your post is to publish.";
-  if(count >= 3){ msg = "Solid. Your post covers the core on-page fundamentals well."; }
-  else if(count == 2){ msg = "Close. Tighten up the missing pieces before hitting publish."; }
-  else if(count == 1){ msg = "Worth a revision pass before publishing this one."; }
-  document.getElementById('bsb-check-result').innerText = msg;
-}
-</script>
+Writing these after the draft means they describe what the page really delivers. Google's two documents on [title links](https://developers.google.com/search/docs/appearance/title-link) and [snippets](https://developers.google.com/search/docs/appearance/snippet) set the rules.
 
-<h2 id="matching-search-intent-before-you-write-seo-friendly-blog-posts">Matching Search Intent Before You Write SEO-Friendly Blog Posts</h2>
-<p>According to <a href="https://rankgrowthlab.com/how-to-write-seo-blog-post-that-ranks/" target="_blank" rel="noopener">Rank Growth Lab's step-by-step SEO writing process</a>, checking what format currently ranks for your target keyword, a list, a guide, a comparison, before writing a single word saves you from producing SEO-friendly blog posts in the wrong shape entirely.</p>
+### Titles that follow Google's title link guidance
 
-<p>According to <a href="https://hikewebsolutions.com/details/seo-friendly-content-writing-guide-2026" target="_blank" rel="noopener">Hike Web Solutions' 2026 SEO content writing guide</a>, long-tail keywords with real search volume but lower competition give newer sites a realistic path to ranking, rather than competing directly against established, high-authority pages on broad terms.</p>
+Every page needs a title element. Google asks for titles that are descriptive and concise, and warns against vague titles such as "Home", keyword stuffing, repeated boilerplate across pages and obsolete years. Brand the title concisely with a separator, and make the main visible heading on the page clear, because Google may also draw the title link from the h1 or other headings, og:title, anchor text pointing at the page or WebSite structured data.
 
-<p>According to <a href="https://content-whale.com/blog/how-to-write-seo-friendly-blog-posts-2026/" target="_blank" rel="noopener">Content Whale's guide to SEO-friendly blog posts</a>, aligning content with what users are actually searching for increases the odds of ranking higher and driving genuine organic traffic, rather than traffic that bounces immediately.</p>
+| Title | Problem | Better |
+|---|---|---|
+| Home | Vague, says nothing about the page | How to Build a Cheese Board for a Party \| Our Blog |
+| Cheese Board, Cheese Boards, Best Cheese Board, Cheese Board Ideas | Keyword stuffing | Cheese Board Ideas: What to Buy and How to Arrange It |
+| Our Blog \| Our Blog \| Party Food | Boilerplate repeated across pages | Charcuterie Board vs Cheese Board: What to Serve |
+| Best Cheese Board Guide 2019 | Obsolete year | Cheese Board for 10 Guests: A Simple Shopping List |
+| You Won't Believe This Cheese Board! | Exaggerated and shocking, which Google's self assessment warns against | Cheese Board Mistakes That Make Guests Skip It |
 
-<h2 id="why-readability-matters-as-much-as-keywords-in-seo-friendly-blog-posts">Why Readability Matters as Much as Keywords in SEO-Friendly Blog Posts</h2>
-<p>According to Jacquie Budd's guide referenced above, reading a post out loud is a genuinely useful editing test. If it sounds unnatural or full of jargon, readers notice, and search engines increasingly reward the same clarity readers respond to.</p>
+For more on writing them, our [title tag optimization guide](/title-tag-optimization/) has 7 rules and the HTML.
 
-<p>This ties back to our broader <a href="/complete-content-marketing-strategy-guide-2026/" target="_blank" rel="noopener">content marketing guide for SEO</a>, since well-structured, genuinely useful writing is what supports both traditional rankings and the AI citation mechanics we have covered elsewhere on this site.</p>
-<h2 id="measuring-whether-your-seo-friendly-blog-posts-are-actually-working">Measuring Whether Your SEO-Friendly Blog Posts Are Actually Working</h2>
-<p>Publishing SEO-friendly blog posts is only half the process. Tracking whether they are actually performing tells you whether your approach needs adjusting.</p>
+### Meta descriptions that summarize the page
 
-<p>According to <a href="https://influenceflow.io/resources/how-to-write-seo-optimized-blog-posts-the-complete-2026-guide/" target="_blank" rel="noopener">InfluenceFlow's complete 2026 guide to SEO-optimized blog posts</a>, tracking organic clicks, average position, and time on page in Search Console and analytics tools reveals whether your SEO-friendly blog posts are genuinely satisfying search intent.</p>
+Google builds snippets mostly from the page content, and uses the meta description when it describes the page better. There is no length limit, but the snippet gets truncated to fit the device width. Each page should have a unique description that summarizes the page, not a list of keywords.
 
-<p>This data also shows whether a post is simply ranking without holding a reader's attention, a distinction that matters just as much as the ranking itself.</p>
+```html
+<!-- Avoid: a list of keywords -->
+<meta name="description" content="cheese board, charcuterie, party food, cheese board ideas">
 
-<p>A post that ranks well but shows a high bounce rate is usually a sign the content does not fully deliver on what the title and meta description promised.</p>
+<!-- Better: a summary of the page -->
+<meta name="description" content="How to build a cheese board for a party: what to buy, how much to plan per guest, and how to arrange it so guests can serve themselves.">
+```
 
-<p>Revisiting and expanding SEO-friendly blog posts that show this pattern, rather than abandoning them for new topics, is often the faster path to sustained rankings.</p>
+![Old SEO blog rules compared with what Google's documentation says now](/images/infographics/ig-how-to-write-seo-friendly-blog-2.webp)
 
-<h2 id="updating-older-posts-to-keep-them-seo-friendly">Updating Older Posts to Keep Them SEO-Friendly</h2>
-<p>SEO-friendly blog posts are not a publish-once-and-forget asset. Search intent shifts, competitors publish newer and more detailed content, and outdated statistics quietly erode trust signals over time.</p>
+## Step 6: Add links and images that explain themselves
 
-<p>According to <a href="https://gyaanvibes.wordpress.com/2026/04/27/how-to-rank-blog-on-google-fast-in-2026/" target="_blank" rel="noopener">Gyaanvibes' 2026 beginner's SEO guide</a>, refreshing older posts with updated statistics, expanded sections, and new internal links can lift rankings faster than publishing an entirely new post from scratch, since the page often already carries some existing authority.</p>
+Google's [link guidance](https://developers.google.com/search/docs/crawling-indexing/links-crawlable) asks for anchor text that is descriptive, concise and relevant, and says to avoid "click here". It also says every page you care about should be linked from at least one other page. So link the new post from an older related post, and link out from it to related posts with anchors that name the topic. Our guide on [internal linking best practices](/internal-linking-best-practices-seo-rankings/) goes further.
 
-<h2 id="faqs-on-writing-seo-friendly-blog-posts">FAQs on Writing SEO-Friendly Blog Posts</h2>
+For images, the starter guide asks for good alt text: a short description of what the image shows. "Cheese board with three cheeses, grapes and crackers on a wooden board" helps a reader who cannot see it. "cheese board cheese board" does not.
 
-<div class="bsb-faq-item">
-<div class="bsb-faq-q">How many times should I use my keyword in a blog post?</div>
-<div class="bsb-faq-a">A natural keyword density of around 2% is a reasonable target for most SEO-friendly blog posts. Repeating it more frequently than that usually reads as stuffing and can hurt rather than help your rankings.</div>
-</div>
-<div class="bsb-faq-item">
-<div class="bsb-faq-q">Where exactly should my primary keyword appear?</div>
-<div class="bsb-faq-a">Include it in the title, the URL slug, the meta description, and naturally within the first 100 words of the post. From there, use it a few more times throughout SEO-friendly blog posts where it fits naturally, plus in at least one subheading.</div>
-</div>
-<div class="bsb-faq-item">
-<div class="bsb-faq-q">Does blog post length affect SEO rankings?</div>
-<div class="bsb-faq-a">Length itself is not a ranking factor, but comprehensive coverage of a topic often requires more length than a shallow summary. Match your depth to what genuinely answers the reader's question, not an arbitrary word count.</div>
-</div>
-<div class="bsb-faq-item">
-<div class="bsb-faq-q">How many internal and external links should SEO-friendly blog posts include?</div>
-<div class="bsb-faq-a">A reasonable baseline is three to four internal links to genuinely related content, plus a few external links to credible, authoritative sources that support claims made in the post.</div>
-</div>
-<div class="bsb-faq-item">
-<div class="bsb-faq-q">Is keyword stuffing still a problem in 2026?</div>
-<div class="bsb-faq-a">Yes. Google's systems are sophisticated enough to recognize unnatural repetition, and mechanical keyword stuffing without real substance behind it earns little to no ranking benefit for SEO-friendly blog posts today.</div>
-</div>
-<div class="bsb-faq-item">
-<div class="bsb-faq-q">What is the biggest mistake writers make when trying to rank a blog post?</div>
-<div class="bsb-faq-a">Mismatching search intent is one of the most common. Writing a sales-focused post for an informational keyword, or a shallow list for a keyword that demands a detailed guide, causes otherwise well-written content to underperform.</div>
-</div>
+## Old SEO blog rules vs what Google says
 
-<div class="bsb-related-box">
-<h3>Related Articles</h3>
-<ul>
-<li><a href="/what-is-entity-seo-who-vs-what-2026/" target="_blank" rel="noopener">What Is Entity SEO? Why Google Cares More About 'Who' Than 'What' in 2026</a></li>
-<li><a href="/complete-content-marketing-strategy-guide-2026/" target="_blank" rel="noopener">A Content Marketing Guide Built for SEO and AI Search</a></li>
-<li><a href="/what-is-schema-markup/" target="_blank" rel="noopener">What Is Schema Markup? A Complete Guide for SEO and AI Search in 2026</a></li>
-<li><a href="/aeo-vs-seo-vs-geo-difference-2026/" target="_blank" rel="noopener">AEO vs SEO vs GEO: What's the Actual Difference in 2026?</a></li>
-</ul>
-</div>
+| Old rule | What Google's documentation says |
+|---|---|
+| Write at least 1,500 or 2,000 words | No magical word count; "No, we don't" have a preferred word count |
+| Keep keyword density near 2% | Keyword stuffing is against Google's spam policies |
+| Fill in the meta keywords tag | Google does not use meta keywords |
+| Use H1, H2, H3 in strict order for rankings | Heading order doesn't affect Google Search; use headings for readers |
+| Keep meta descriptions under a set length | No length limit; truncated to the device width |
+| Add the current year to every title | Avoid obsolete years in titles |
+| Change the date to look fresh | Changing dates or adding and removing content to look fresh is a warning sign |
 
-<div class="bsb-learn">
-<h3>What We Learn Today</h3>
-<div class="bsb-learn-row"><span class="bsb-learn-num">01</span><p>SEO-friendly blog posts match search intent before a single word gets written.</p></div>
-<div class="bsb-learn-row"><span class="bsb-learn-num">02</span><p>Keywords belong in the title, slug, meta description, and first 100 words.</p></div>
-<div class="bsb-learn-row"><span class="bsb-learn-num">03</span><p>Aim for roughly 2% keyword density. More than that reads as stuffing.</p></div>
-<div class="bsb-learn-row"><span class="bsb-learn-num">04</span><p>Clear heading structure helps Google understand your content hierarchy.</p></div>
-<div class="bsb-learn-row"><span class="bsb-learn-num">05</span><p>Internal and external links both build trust and site structure signals.</p></div>
-<div class="bsb-learn-row"><span class="bsb-learn-num">06</span><p>Writing for humans first, then optimizing structure, outperforms mechanical SEO.</p></div>
-</div>
+## Step 7: Edit with Google's self assessment questions
 
-</div>
+Google's page on [creating helpful content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content) has a list of questions for checking your own work. Use them as the editing checklist before you publish:
+
+- [ ] Does the post give original information, reporting, research or analysis?
+- [ ] Does it give a substantial, complete description of the topic?
+- [ ] Does it offer insight beyond the obvious?
+- [ ] If it draws on other sources, does it add real value instead of copying or rewriting them?
+- [ ] Does the title give a descriptive, helpful summary, without exaggerating or being shocking?
+- [ ] Is it the kind of page you would bookmark, share or recommend?
+- [ ] Would you expect to see it in a printed magazine, encyclopedia or book?
+- [ ] Does it add substantial value compared with other pages in the results?
+- [ ] Is it free of spelling and style problems, and not sloppy or mass produced?
+- [ ] Is it clear who wrote it, with a byline where readers would expect one?
+- [ ] If automation or AI helped, would readers expect you to say so, and do you?
+
+Then check the warning signs Google lists for "search engine first" content. Was the post made mainly to attract search visits? Does it summarize others without adding value? Will readers need to search again to get a full answer? Did you write to a word count, or change the date to look fresh? A "yes" to any of these means the post needs more work. Google also notes that generating lots of text with AI and no manual review or curation counts as little or no effort.
+
+## Step 8: Measure and refresh
+
+Publishing is half the job. InfluenceFlow's guide suggests tracking organic clicks, average position and time on page in Search Console and your analytics, which shows whether a post actually satisfies the search. A post that ranks but loses readers fast usually does not deliver what its title and description promised.
+
+When a post slips, update it rather than starting over. Gyaanvibes' beginner guide notes that refreshing older posts with updated statistics, expanded sections and new internal links can lift rankings faster than a new post, because the page often already has some authority. Only change the date when the content really changed, since Google lists date changes made to look fresh as a warning sign. Our guide on [refreshing old content](/how-to-refresh-old-content-without-losing-rankings/) shows how to do it without losing rankings.
+
+## FAQ about SEO friendly blog posts
+
+### How long should an SEO friendly blog post be?
+
+As long as it takes to answer the question fully. Google says there is no magical word count and that it has no preferred word count. Writing to a target length is one of the warning signs on its helpful content page.
+
+### How many times should I use my keyword?
+
+There is no target. Use the words readers search where they fit naturally, including related terms. Keyword stuffing is against Google's spam policies.
+
+### Do I still need a meta keywords tag?
+
+No. Google's SEO starter guide says Google does not use the meta keywords tag.
+
+### Does the meta description affect rankings?
+
+Google's snippet documentation describes the meta description as a possible source for the snippet shown in results, used when it describes the page better than the page text. Write a unique summary for each page so the snippet is accurate.
+
+### Do headings have to follow a strict H1, H2, H3 order?
+
+Not for Google. The starter guide says heading order does not affect Google Search. Use headings to break up long content so readers can scan it.
+
+### What is the most common mistake when writing a blog post for SEO?
+
+Mismatching search intent, such as a sales focused post for an informational query or a short list where searchers want a detailed guide. Check what ranks before you write.

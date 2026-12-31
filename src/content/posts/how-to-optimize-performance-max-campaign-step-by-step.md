@@ -2,7 +2,7 @@
 title: "How to Optimize Performance Max Campaign Step by Step"
 slug: "how-to-optimize-performance-max-campaign-step-by-step"
 date: "2026-08-21T05:14:45"
-updated: "2026-08-21T05:15:39"
+updated: "2026-12-31T13:30:00+05:30"
 author: "santajigade"
 categories: ["google-ads"]
 primaryCategory: "google-ads"
@@ -206,6 +206,11 @@ format: "html"
 <div class="bx-rule"></div>
 <p>Once the learning period ends, check three things. Asset performance ratings. Placement and channel-level reporting. Search term insights.</p>
 
+<h3>Where the channel performance report lives</h3>
+<p>Google <a href="https://blog.google/products/ads-commerce/channel-performance-reporting-coming-to-performance-max/" target="_blank" rel="noopener">announced channel reporting for Performance Max</a> on April 30, 2025, together with full search terms reporting and more asset metrics. Today it sits under Campaigns, then <a href="https://support.google.com/google-ads/answer/16260130?hl=en" target="_blank" rel="noopener">Channel performance</a>. It splits results across Google Search, Search partners, YouTube, Display, Discover, Gmail and Maps, and you can filter for ads using product data or ads using video. Data goes back to June 6, 2025, offline conversions such as store sales are included, and the table can be segmented and downloaded.</p>
+<p>The Status column is the part most people skip. For Performance Max it shows whether each channel is Eligible, Eligible (Limited), Not eligible or Missing required assets, and "View channel diagnostics" explains why: missing video assets, product feed problems, asset policy issues, Final URL expansion settings or a budget that is holding the campaign back. Fix those before you touch creative.</p>
+<p>One caution on asset numbers. Google's <a href="https://support.google.com/google-ads/answer/16259414" target="_blank" rel="noopener">asset-level metrics</a> page says they do not add up to the campaign total, because one impression that shows three assets counts once for each asset. CTR, CPC, CPA and ROAS per asset are directional only, so judge results at the asset group or campaign level. The asset group report also has a "Network (with search partners)" segment if you want to see how a creative does on YouTube versus Search.</p>
+
 <p>Optmyzr's 2026 roundup quotes PPC expert Jyll Saskin Gales on where the real levers are: conversion settings, bid strategy, and assets, in that order.</p>
 
 <p>Define Digital Academy's guide adds a caution worth keeping in mind. Don't sculpt PMax like it's a Search campaign. Aggressive negative keywords too early just turns it into a worse version of Search.</p>
@@ -316,7 +321,7 @@ function bxCalc(){var selects=document.querySelectorAll('.bx-calc-select');var t
 <div class="bx-related-box">
 <h3>Related Articles</h3>
 <ul>
-<li><a href="/google-ads-performance-max-reporting/" target="_blank" rel="noopener">Google Ads Performance Max Reporting Guide</a></li>
+<li><a href="/search-campaign-vs-performance-max/" target="_blank" rel="noopener">Search Campaign vs Performance Max</a></li>
 <li><a href="/search-campaign-vs-performance-max/" target="_blank" rel="noopener">Search Campaign vs Performance Max</a></li>
 <li><a href="/google-ads-audience-signals-explained/" target="_blank" rel="noopener">Google Ads Audience Signals Explained</a></li>
 </ul>
@@ -338,7 +343,7 @@ function bxCalc(){var selects=document.querySelectorAll('.bx-calc-select');var t
 <h2 id="build-a-complete-performance-max-foundation">Build a Complete Performance Max Foundation</h2>
 <p>Optimization works best alongside solid reporting and audience strategy. Explore both guides next.</p>
 <div class="bx-actions">
-<a class="bx-btn primary" href="/google-ads-performance-max-reporting/" target="_blank" rel="noopener">Performance Max Reporting Guide</a>
+<a class="bx-btn primary" href="/search-campaign-vs-performance-max/" target="_blank" rel="noopener">Search vs Performance Max</a>
 <a class="bx-btn ghost" href="/google-ads-audience-signals-explained/" target="_blank" rel="noopener">Audience Signals Explained</a>
 </div>
 </section>

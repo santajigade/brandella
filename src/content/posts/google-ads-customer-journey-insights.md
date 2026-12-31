@@ -60,7 +60,7 @@ Note what is missing from the list. Demand Gen and standalone Video campaigns ar
 
 Journey stage counts are modelled by Google, and Google has not published how each stage is defined. Treat the card as a directional signal, not as proof of incremental impact.
 
-A rise in branded searches after a campaign launch is encouraging, but seasonality, offline activity and other channels can drive the same pattern. If you need hard proof, a conversion lift or geo test is still the stronger method. Our post on [Google Ads Performance Max reporting](/google-ads-performance-max-reporting/) covers the other reports worth pairing with this one.
+A rise in branded searches after a campaign launch is encouraging, but seasonality, offline activity and other channels can drive the same pattern. If you need hard proof, a conversion lift or geo test is still the stronger method. Our post on [Performance Max optimization guide](/how-to-optimize-performance-max-campaign-step-by-step/) covers the other reports worth pairing with this one.
 
 ## What advertisers should do now
 
