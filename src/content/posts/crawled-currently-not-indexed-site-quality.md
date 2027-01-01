@@ -57,7 +57,7 @@ Google's own [crawl budget guide](https://developers.google.com/crawling/docs/cr
 
 Not on its own. Many site owners react to a long not indexed list by noindexing or deleting those URLs, and Mueller's reply suggests that removes the symptom without changing how Google judges the site.
 
-Search Engine Roundtable's Barry Schwartz added his own reading: if Google crawled a page and still did not index it, Google does not consider that page worth including. Removing weak pages can still be sensible housekeeping, but the pages that remain have to convince on their own.
+Search Engine Roundtable's Barry Schwartz added his own reading: if Google crawled a page and still did not index it, Google does not consider that page worth including. Removing weak pages can still be sensible housekeeping (here is [how to remove AI content from Google with noindex or a 404](/remove-ai-content-google-noindex-404/)), but the pages that remain have to convince on their own.
 
 The yardstick is Google's guide to [creating helpful, reliable, people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content). It asks questions such as "Does the content provide original information, reporting, research, or analysis?" and "Is the content produced well, or does it appear sloppy or hastily produced?" Put your unindexed pages through those questions honestly before deciding what to keep.
 
