@@ -66,7 +66,7 @@ Google's AdMob notice says "On or after January 1, 2027, Oklahoma, Louisiana, Al
 | Alabama | HB 351 | May 1, 2027 | None |
 | Vermont | S.71 | January 1, 2028 | Must honour signals |
 
-Google's universal opt out notice names only Louisiana and Vermont, and that matches the table. Louisiana signed its Data Privacy Act on May 29, 2026, and its cure period runs until July 31, 2027. Vermont signed its Data Privacy and Online Surveillance Act on June 16, 2026, and its cure period runs until June 30, 2029, according to PPC Land's earlier report.
+Google's universal opt out notice names only Louisiana and Vermont, and that matches the table. Louisiana signed its Data Privacy Act on May 29, 2026, and its cure period runs until July 31, 2027. Vermont signed its Data Privacy and Online Surveillance Act on June 16, 2026, and its cure period runs until June 30, 2029, according to PPC Land's earlier report. For how the [state privacy laws 2027 brought into force in Oklahoma and Louisiana](/state-privacy-laws-2027-oklahoma-louisiana/) compare, see our follow up.
 
 Note the mismatch in dates. Google says "on or after January 1, 2027" for all four states, while the law firm summaries put Alabama in May 2027 and Vermont in 2028. Either way, Google switched GPC handling on early, from November 17, 2026.
 
