@@ -128,6 +128,7 @@ ErrorDocument 404 /404.html
   RewriteRule ^6\-tips\-how\-to\-build\-articles/?$ /evergreen-content-explained/ [R=301,L]
   RewriteRule ^3\-ai\-search\-strategies\-2026/?$ /how-to-increase-ai-search-citations/ [R=301,L]
   RewriteRule ^google\-ads\-performance\-max\-reporting/?$ /how-to-optimize-performance-max-campaign-step-by-step/ [R=301,L]
+  RewriteRule ^marketing\-attribution\-first\-last\-data\-driven/?$ /attribution-models-explained-digital-marketers/ [R=301,L]
   # END manual redirects
 
   # Push alerts: the only PHP file allowed to run

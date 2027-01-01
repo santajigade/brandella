@@ -63,16 +63,16 @@ upgraded 2026-12-31 how-to-identify-remove-toxic-backlinks-safely
 upgraded 2026-12-31 how-to-increase-domain-authority-naturally
 upgraded 2026-12-31 how-to-write-seo-friendly-blog
 upgraded 2026-12-31 html-semantic-elements-explained
-todo html indexnow-api-in-php
-todo html interaction-to-next-paint-inp-explained
-todo html javascript-event-loop
-todo html javascript-lightbox-gallery-7-steps-to-build-one-without-libraries
-todo html javascript-live-search-filter-7-steps-to-build-one-from-scratch
-todo html marketing-attribution-first-last-data-driven
-todo html migrate-from-http-to-https
-todo html mobile-ux-best-practices-for-seo
-todo html pillar-pages-vs-topic-clusters-seo-strategy
-todo html python-and-pandas-seo-reporting
+upgraded 2027-01-01 indexnow-api-in-php
+upgraded 2027-01-01 interaction-to-next-paint-inp-explained
+upgraded 2027-01-01 javascript-event-loop
+upgraded 2027-01-01 javascript-lightbox-gallery-7-steps-to-build-one-without-libraries
+upgraded 2027-01-01 javascript-live-search-filter-7-steps-to-build-one-from-scratch
+merged 2027-01-01 marketing-attribution-first-last-data-driven -> attribution-models-explained-digital-marketers
+upgraded 2027-01-01 migrate-from-http-to-https
+upgraded 2027-01-01 mobile-ux-best-practices-for-seo
+upgraded 2027-01-01 pillar-pages-vs-topic-clusters-seo-strategy
+upgraded 2027-01-01 python-and-pandas-seo-reporting
 todo html python-script-to-check-broken-links
 todo html redirect-manager-in-php
 todo html robots-txt-complete-guide

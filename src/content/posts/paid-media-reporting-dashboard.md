@@ -176,7 +176,7 @@ A sale eight days after a Meta click is not credited to Meta under its default w
 
 - Label platform reported conversions as "platform reported" and treat them as directional.
 - Use one source of truth for the headline number: shop orders, CRM deals, or GA4 with imported cost data.
-- If you need a cross channel model, read our [attribution models guide](/attribution-models-explained-digital-marketers/) and our comparison of [first click, last click and data driven attribution](/marketing-attribution-first-last-data-driven/) before picking one.
+- If you need a cross channel model, read our [attribution models guide](/attribution-models-explained-digital-marketers/), which compares first click, last click and data driven attribution, before picking one.
 
 ## Spend pacing: the metric most dashboards miss
 

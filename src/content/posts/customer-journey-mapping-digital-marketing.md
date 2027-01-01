@@ -134,7 +134,7 @@ format: "html"
 
 <p><a href="https://www.text.com/blog/customer-journey/" target="_blank" rel="noopener">Text.com's guide</a> is honest about how messy this looks in practice today: customers rarely move through these stages in a single clean path anymore. They discover a product through search, compare alternatives a week later, abandon the process, then return after an AI-generated answer reframes the problem entirely.</p>
 
-<p>This shift connects directly to what our <a href="/marketing-attribution-first-last-data-driven/" target="_blank" rel="noopener">marketing attribution guide</a> covers, when journeys stop being linear, first-click and last-click models both miss most of what actually happened along the way.</p>
+<p>This shift connects directly to what our <a href="/attribution-models-explained-digital-marketers/" target="_blank" rel="noopener">marketing attribution guide</a> covers, when journeys stop being linear, first-click and last-click models both miss most of what actually happened along the way.</p>
 
 <div class="bx-dyk">
 <span class="lbl">🔎 Did you know?</span>
@@ -244,7 +244,6 @@ function bxCalc(){var selects=document.querySelectorAll('.bx-calc-select');var t
 <div class="bx-related-box">
 <h3>Related Articles</h3>
 <ul>
-<li><a href="/marketing-attribution-first-last-data-driven/" target="_blank" rel="noopener">Marketing Attribution Explained: First Click vs Last Click vs Data-Driven</a></li>
 <li><a href="/attribution-models-explained-digital-marketers/" target="_blank" rel="noopener">Attribution Models Explained for Digital Marketers</a></li>
 <li><a href="/demand-gen-campaigns-explained/" target="_blank" rel="noopener">Demand Gen Campaigns Explained</a></li>
 </ul>
@@ -266,7 +265,7 @@ function bxCalc(){var selects=document.querySelectorAll('.bx-calc-select');var t
 <h2 id="build-a-complete-customer-understanding-framework">Build a Complete Customer Understanding Framework</h2>
 <p>Journey mapping works best alongside accurate attribution and conversion tracking. Explore both guides next.</p>
 <div class="bx-actions">
-<a class="bx-btn primary" href="/marketing-attribution-first-last-data-driven/" target="_blank" rel="noopener">Marketing Attribution Explained</a>
+<a class="bx-btn primary" href="/attribution-models-explained-digital-marketers/" target="_blank" rel="noopener">Marketing Attribution Explained</a>
 <a class="bx-btn ghost" href="/attribution-models-explained-digital-marketers/" target="_blank" rel="noopener">Attribution Models in GA4</a>
 </div>
 </section>

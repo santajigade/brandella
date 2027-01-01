@@ -126,7 +126,7 @@ A few rules make this framework hold up:
 
 - One viral post tells you little, so compare creator groups, regions or formats against each other.
 - Hold back part of the budget for planned tests: a new format, a new city, a new creator tier. Move money only after a test has run long enough to compare.
-- Pick one attribution view per decision. Tracked links and codes undercount, because many people see a post and buy later. Our guide to [first click, last click and data driven attribution](/marketing-attribution-first-last-data-driven/) explains why each model tells a different story.
+- Pick one attribution view per decision. Tracked links and codes undercount, because many people see a post and buy later. Our guide to [first click, last click and data driven attribution](/attribution-models-explained-digital-marketers/) explains why each model tells a different story.
 - When AI groups comments or ranks posts, spot check a sample by hand each month.
 
 ## Worked example: from 20 to 200 creators

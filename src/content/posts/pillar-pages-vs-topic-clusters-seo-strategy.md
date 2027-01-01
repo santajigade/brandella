@@ -1,298 +1,199 @@
 ---
-title: "Pillar Pages vs Topic Clusters: Which SEO Strategy Works Better?"
+title: "Pillar Page: What It Is and How to Build One, With Example"
 slug: "pillar-pages-vs-topic-clusters-seo-strategy"
 date: "2026-08-02T09:35:14"
-updated: "2026-08-02T11:38:43"
+updated: "2027-01-01T18:30:00+05:30"
 author: "santajigade"
 categories: ["content"]
 primaryCategory: "content"
-description: "Pillar pages and topic clusters aren't competing strategies one is a page, the other is the structure it sits in. Here's the real difference and a decision tool"
+description: "What a pillar page is and how to build one, taken apart section by section with a worked example, a link map and a pillar vs cluster vs hub table."
 focusKeyword: "pillar page"
 takeaways:
-  - "A pillar page is one comprehensive hub page on a broad topic, while a topic cluster is the full structure of supporting subtopic pages linking back to it."
-  - "Pillar pages and topic clusters are partners, not rivals, since the pillar gives a broad entry point and the clusters supply the depth that builds authority."
-  - "A pillar page typically runs 2,500-5,000 words and is supported by 8-15 cluster articles targeting specific long-tail keywords."
-  - "When starting from scratch, build the pillar first to define scope, but existing scattered articles can often be recycled as clusters for a new pillar."
-  - "AI Overviews pull from sites with demonstrated topical authority, so a dozen interconnected articles are far more likely to be cited than one standalone article."
+  - "A pillar page covers one broad topic at a high level and links to cluster pages that each go deep on one subtopic."
+  - "The pillar and its clusters work as a pair: the pillar is the broad entry point, the clusters supply the depth."
+  - "Every link in the structure should be a real a href link with descriptive anchor text, because Google generally crawls only those."
+  - "There is no magic word count or number of links. Coverage of the topic's full scope matters more than length."
+  - "Build one pillar at a time, and only when you can name several subtopics that each deserve their own page."
 image: "/wp-content/uploads/2026/08/pillar-page.webp"
 imageAlt: "pillar page"
-words: 1204
+words: 2485
 views: 91
-format: "html"
+kind: "guide"
+format: "md"
 ---
-<div class="bpc-wrap">
-<style>
-.bpc-wrap{font-family:'Segoe UI', Arial, sans-serif;font-size:17px;line-height:1.75;color:#2e2e2e;max-width:100%;}
-.bpc-wrap h2{font-size:25px;color:#2b2b2b;margin:36px 0 16px;font-weight:800;border-left:5px solid #5DB92E;padding-left:14px;}
-.bpc-wrap h3{font-size:19px;color:#2b2b2b;margin:18px 0 10px;font-weight:700;}
-.bpc-wrap p{margin:0 0 14px;font-size:17px;}
-.bpc-wrap a{color:#3f9421;font-weight:600;text-decoration:none;}
-.bpc-wrap a:hover{color:#2f7418;text-decoration:none;}
-.bpc-wrap ul,.bpc-wrap ol{margin:0 0 16px;padding-left:22px;}
-.bpc-wrap li{margin-bottom:8px;font-size:17px;}
 
-.bpc-lede{font-size:20px;color:#333;font-style:italic;margin:0 0 18px;line-height:1.6;border-left:3px solid #5DB92E;padding-left:16px;}
+A pillar page is one page that covers a broad topic at a high level and links out to a set of narrower pages, each of which goes deep on one part of that topic. Those narrower pages link back to the pillar. Together, the pillar and its supporting pages are called a topic cluster.
 
-.bpc-meta-row{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 24px;}
-.bpc-meta-pill{background:#eef8e8;color:#3f9421;border:1px solid #cdeabb;border-radius:20px;padding:6px 16px;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;}
+So "pillar page vs topic cluster" is not a choice between two strategies. One is a single page and the other is the structure that page sits in. The pillar cannot do its job without clusters feeding it depth, and the clusters have nothing tying them together without a pillar.
 
-/* Stat cards */
-.bpc-stat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:20px 0 30px;}
-.bpc-stat-card{background:#f7faf5;border:1px solid #e3ede0;border-radius:12px;padding:22px 16px;text-align:center;}
-.bpc-stat-num{font-size:32px;font-weight:800;color:#5DB92E;margin-bottom:6px;}
-.bpc-stat-card p{margin:0;font-size:17px;color:#4a4a4a;}
-@media(max-width:820px){.bpc-stat-grid{grid-template-columns:1fr;}}
+This guide takes one pillar page apart, section by section, using a made-up example site. If you want the wider process of planning and writing a whole cluster, read our guide on [how to build topic clusters that rank](/how-to-build-topic-clusters-that-rank/). Here the focus is the pillar itself: what goes on it, how it links, and when it is worth building at all.
 
-/* Side by side comparison cards */
-.bpc-compare{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:20px 0 30px;}
-.bpc-compare-card{border-radius:14px;padding:22px;border:1px solid #e3ede0;background:#fff;}
-.bpc-compare-card h3{margin:0 0 14px;font-size:18px;color:#2b2b2b;border-bottom:2px solid #5DB92E;padding-bottom:10px;}
-.bpc-compare-row{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid #f0f2f0;font-size:14px;}
-.bpc-compare-row:last-child{border-bottom:none;}
-.bpc-compare-row span:first-child{color:#7a7a7a;}
-.bpc-compare-row span:last-child{color:#2b2b2b;font-weight:700;text-align:right;}
-@media(max-width:700px){.bpc-compare{grid-template-columns:1fr;}}
+## Why the terms get mixed up
 
-/* Verdict callout */
-.bpc-verdict-box{margin:20px 0 30px;background:#eef8e8;border-left:5px solid #5DB92E;border-radius:0 10px 10px 0;padding:18px 20px;}
-.bpc-verdict-box strong{color:#2b6b1f;display:block;margin-bottom:4px;}
-.bpc-verdict-box p{margin:0;color:#3a5a2e;}
+Many teams use "pillar page" loosely to mean a whole content strategy. Strictly, it means only the hub page inside the structure. Once you separate the two, most of the "which works better" debate goes away.
 
-/* Tabs */
-.bpc-tabs{margin:20px 0 30px;}
-.bpc-tab-buttons{display:flex;flex-wrap:wrap;gap:8px;border-bottom:2px solid #e3ede0;}
-.bpc-tab-btn{background:#f2f5f0;border:none;border-radius:8px 8px 0 0;padding:12px 20px;font-size:16px;font-weight:700;color:#4a4a4a;cursor:pointer;font-family:'Segoe UI',Arial,sans-serif;}
-.bpc-tab-btn.active{background:#5DB92E;color:#fff;}
-.bpc-tab-panel{display:none;border:1px solid #e3ede0;border-top:none;border-radius:0 0 10px 10px;padding:20px;background:#fff;}
-.bpc-tab-panel.active{display:block;}
-.bpc-tab-panel p{margin:0 0 10px;}
-.bpc-tab-panel p:last-child{margin-bottom:0;}
+What people are really comparing is two sizes of investment. One is a single long guide that tries to cover everything. The other is a pillar plus a set of supporting pages, each answering one narrower question. The second costs more to build, but it lets each page match one search intent cleanly.
 
-/* Table */
-.bpc-table-wrap{overflow-x:auto;margin:20px 0 30px;}
-.bpc-table{width:100%;border-collapse:collapse;font-size:17px;}
-.bpc-table th{background:#2b2b2b;color:#fff;padding:13px 16px;text-align:left;font-weight:700;}
-.bpc-table td{padding:13px 16px;border-bottom:1px solid #e3ede0;}
-.bpc-table tr:nth-child(even) td{background:#f7faf5;}
+The pillar is meant to catch broad, general searches on the topic. The cluster pages catch the long tail: specific questions one page could never answer properly while still giving an overview. That division of labour is the whole idea.
 
-/* Interactive tool */
-.bpc-calc{border-radius:16px;overflow:hidden;border:1px solid #e3ede0;margin:20px 0 32px;}
-.bpc-calc-header{background:#2b2b2b;color:#fff;padding:18px 22px;}
-.bpc-calc-header h3{margin:0 0 4px;font-size:19px;color:#fff;}
-.bpc-calc-header p{margin:0;font-size:14px;color:#c7d9c0;}
-.bpc-calc-body{padding:22px;background:#fff;}
-.bpc-calc-row{margin-bottom:14px;}
-.bpc-calc-row label{font-size:15px;font-weight:700;color:#2b2b2b;display:block;margin-bottom:6px;}
-.bpc-calc-row select{width:100%;padding:10px;border-radius:8px;border:1px solid #e3ede0;font-size:14px;color:#3a3a3a;font-family:'Segoe UI',Arial,sans-serif;background:#f7faf5;box-sizing:border-box;}
-.bpc-calc-output{margin-top:8px;background:#f7faf5;border:1px solid #e3ede0;border-radius:10px;padding:16px 18px;font-size:15px;color:#2b2b2b;font-weight:700;text-align:center;}
+## The worked example: a pillar page for a coffee site
 
-/* FAQ */
-.bpc-faq-item{margin-bottom:14px;}
-.bpc-faq-q{background:#f2f5f0;border-radius:8px 8px 0 0;padding:14px 18px;font-weight:700;color:#2b2b2b;font-size:17px;}
-.bpc-faq-a{background:#fff;border:1px solid #eef1ec;border-top:none;border-radius:0 0 8px 8px;padding:16px 18px;font-size:17px;color:#4a4a4a;}
+To make this concrete, picture a fictional site. **Example only: "Northfield Brew" is not a real website.** It is a home coffee blog with about 40 articles, and the owner wants to own the topic "espresso at home."
 
-/* Related */
-.bpc-related-box{background:#f7faf5;border:1px solid #e3ede0;border-radius:12px;padding:22px;margin:20px 0 30px;}
-.bpc-related-box h3{margin:0 0 12px;color:#2b2b2b;}
-.bpc-related-box ul{margin:0;padding-left:20px;}
-.bpc-related-box li{margin-bottom:10px;}
-.bpc-related-box a{font-weight:600 !important;}
+Right now the site has six loose articles on espresso: one on grind size, one on tamping, one on cleaning a machine, one on steaming milk, one on choosing beans and one called "why is my espresso sour." None of them link to each other in any planned way, and none gives a beginner the big picture.
 
-/* What we learn today - badge grid */
-.bpc-learn{margin:26px 0 20px;}
-.bpc-learn h3{font-size:20px;color:#2b2b2b;margin:0 0 18px;text-align:center;}
-.bpc-learn-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
-.bpc-learn-card{background:#fff;border:2px solid #cdeabb;border-radius:10px;padding:14px 16px;text-align:center;}
-.bpc-learn-card p{margin:0;font-size:14px;color:#3a3a3a;font-weight:600;}
-@media(max-width:820px){.bpc-learn-grid{grid-template-columns:1fr;}}
-</style>
+That is the classic starting point for a pillar page. The owner does not need to start from zero: the existing articles can be recycled as clusters, and the new page's job is to connect them.
 
-<div class="bpc-meta-row">
-<span class="bpc-meta-pill">SEO</span>
-<span class="bpc-meta-pill">Pillar Pages</span>
-<span class="bpc-meta-pill">Topic Clusters</span>
-<span class="bpc-meta-pill">Content Strategy</span>
-</div>
+### The URL plan
 
-<p class="bpc-lede">The question in the title is a trick question, and it's worth saying that upfront. Pillar pages and topic clusters aren't rival strategies competing for the same job. One is a single page; the other is an entire structure that page sits inside of. Asking which "works better" is like asking whether a roof works better than a house.</p>
+Google's [URL structure guidelines](https://developers.google.com/search/docs/crawling-indexing/url-structure) recommend descriptive words in URLs, hyphens instead of underscores, and few parameters. They also point out that URLs are case sensitive and that fragments should not be used to change content.
 
-<p>A pillar page is one comprehensive page covering a broad topic at a high level, while a topic cluster is the full structure of supporting subtopic pages that link back to that pillar.</p>
+For the example site, that gives a simple plan:
 
-<p>The pillar cannot function without clusters feeding it depth, and clusters cannot build authority without a pillar tying them together.</p>
+| Page | Role | URL |
+|---|---|---|
+| Espresso at home: the complete guide | Pillar page | `/espresso/` |
+| Espresso grind size | Cluster | `/espresso/grind-size/` |
+| How to tamp espresso | Cluster | `/espresso/tamping/` |
+| How to steam milk for espresso drinks | Cluster | `/espresso/steaming-milk/` |
+| Choosing beans for espresso | Cluster | `/espresso/beans/` |
+| Why your espresso tastes sour | Cluster | `/espresso/sour-espresso/` |
+| How to clean an espresso machine | Cluster | `/espresso/cleaning/` |
 
-<p>We covered how this structure builds broader credibility in our <a href="/what-is-topical-authority-how-to-build-it/" target="_blank" rel="noopener">topical authority guide</a>. This article goes deeper into the two components themselves: what each one actually is, and how to decide where to start.</p>
+Grouping pages in a directory is optional. Google's [SEO starter guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) says directories that group similar topics can help Google learn how often the URLs in each directory change, but that this mainly matters for sites with more than a few thousand URLs. It also says plainly: "Don't drop everything and start reorganizing your site right now though."
 
-<div class="bpc-stat-grid">
-<div class="bpc-stat-card"><div class="bpc-stat-num">40%</div><p>average organic traffic increase reported from adopting this combined structure</p></div>
-<div class="bpc-stat-card"><div class="bpc-stat-num">8-15</div><p>cluster articles typically needed to properly support one pillar page</p></div>
-<div class="bpc-stat-card"><div class="bpc-stat-num">2,500-5,000</div><p>words is the typical comprehensive length range for a single pillar page</p></div>
-</div>
-<h2 id="pillar-page-vs-topic-cluster-side-by-side">Pillar Page vs. Topic Cluster, Side by Side</h2>
-<div class="bpc-compare">
-<div class="bpc-compare-card">
-<h3>Pillar Page</h3>
-<div class="bpc-compare-row"><span>What it is</span><span>One comprehensive hub page</span></div>
-<div class="bpc-compare-row"><span>Typical length</span><span>2,500-5,000 words</span></div>
-<div class="bpc-compare-row"><span>Targets</span><span>Broad, high-volume keyword</span></div>
-<div class="bpc-compare-row"><span>Role</span><span>Entry point, overview, hub</span></div>
-</div>
-<div class="bpc-compare-card">
-<h3>Topic Cluster</h3>
-<div class="bpc-compare-row"><span>What it is</span><span>Full network of subtopic pages</span></div>
-<div class="bpc-compare-row"><span>Typical count</span><span>8-15 pages per pillar</span></div>
-<div class="bpc-compare-row"><span>Targets</span><span>Specific, long-tail keywords</span></div>
-<div class="bpc-compare-row"><span>Role</span><span>Depth, breadth, authority signal</span></div>
-</div>
-</div>
+For a 40 article blog, that means the old URLs can stay where they are. Moving them would need redirects and buys little. The directory plan above is for a new build; an existing site gets the same benefit from the links alone. Our guide to [URL structure for AI SEO](/url-structure-for-ai-seo/) covers the trade-offs in more detail.
 
-<div class="bpc-verdict-box">
-<strong>The Real Answer</strong>
-<p>They're not competitors, they're a partnership. According to Adslectic's guide referenced below, the pillar gives search engines a broad entry point, while the clusters supply the depth that actually builds topical authority. Neither works particularly well alone.</p>
-</div>
+## Anatomy of the pillar page, section by section
 
-<h2 id="when-to-build-the-pillar-first-vs-the-clusters-first">When to Build the Pillar First vs. the Clusters First</h2>
-<p>According to <a href="https://adslectic.com/blogs/pillar-pages-vs-topic-clusters/" target="_blank" rel="noopener">Adslectic's guide to pillar pages vs topic clusters</a>, the framing as a debate is misleading; the real question is sequencing, not choosing one permanently over the other.</p>
+Here is the pillar page for `/espresso/`, broken into its parts. Each part has one job, and the job decides how long it is.
 
-<div class="bpc-tabs">
-<div class="bpc-tab-buttons">
-<button class="bpc-tab-btn active" onclick="bpcTab(event,'bpc-fromscratch')">Starting From Scratch</button>
-<button class="bpc-tab-btn" onclick="bpcTab(event,'bpc-existing')">You Already Have Content</button>
-</div>
-<div id="bpc-fromscratch" class="bpc-tab-panel active">
-<p>Build the pillar page first to define the topic's scope and structure, then create cluster pages to fill in the gaps the pillar identifies. This keeps the whole structure organized from day one.</p>
-</div>
-<div id="bpc-existing" class="bpc-tab-panel">
-<p>According to <a href="https://posicionament-web.cat/en/blog/topical-authority-seo-clusters-2026" target="_blank" rel="noopener">Posicionament Web's guide to topical authority clusters</a>, existing articles can often be recycled as clusters for a new pillar, rather than starting completely from zero.</p>
-</div>
-</div>
+### 1. The opening answer
 
-<h2 id="common-mistakes-with-both">Common Mistakes With Both</h2>
-<div class="bpc-table-wrap">
-<table class="bpc-table">
-<thead>
-<tr><th>Mistake</th><th>Why It Fails</th></tr>
-</thead>
-<tbody>
-<tr><td>Pillar page too generic</td><td>"What is SEO" is dominated by giants; can't build authority for a small site</td></tr>
-<tr><td>Shallow cluster pages</td><td>800 generic words don't demonstrate real expertise</td></tr>
-<tr><td>Missing internal links</td><td>Without the linking mesh, Google can't see the cluster's actual structure</td></tr>
-<tr><td>Starting 3 pillars at once</td><td>Spreads effort thin instead of validating one topic first</td></tr>
-<tr><td>Clusters competing for the same keyword</td><td>Cannibalizes rankings instead of each page owning a distinct angle</td></tr>
-</tbody>
-</table>
-</div>
+The first two or three sentences answer the broad query directly: what making espresso at home involves, in plain words. A reader who only wants the definition should be able to stop here.
 
-<h2 id="pillar-vs-cluster-decision-helper">Pillar vs. Cluster Decision Helper</h2>
-<p>Describe your current content library to see where to start.</p>
+For Northfield Brew, that means one short paragraph saying that espresso at home comes down to four things that interact: the beans, the grind, the way you prepare the shot and the machine. It should not open with history or a story.
 
-<div class="bpc-calc">
-<div class="bpc-calc-header">
-<h3>Pillar vs. Cluster Decision Helper</h3>
-<p>Answer honestly about your existing content on this topic</p>
-</div>
-<div class="bpc-calc-body">
-<div class="bpc-calc-row">
-<label>What best describes your current situation?</label>
-<select id="bpcType" onchange="bpcDecide()">
-<option value="none">No content on this topic yet</option>
-<option value="scattered">Several scattered, unconnected articles already exist</option>
-<option value="pillar_only">A comprehensive pillar page exists, but no supporting content</option>
-<option value="both">Both a pillar and some clusters exist, but linking is weak</option>
-</select>
-</div>
-<div class="bpc-calc-output" id="bpcResult">Start by outlining a comprehensive pillar page to define the topic's scope first.</div>
-</div>
-</div>
+### 2. The scope map
 
-<script>
-function bpcTab(evt, id){
-  var panels = document.querySelectorAll('.bpc-tab-panel');
-  var btns = document.querySelectorAll('.bpc-tab-btn');
-  panels.forEach(function(p){p.classList.remove('active');});
-  btns.forEach(function(b){b.classList.remove('active');});
-  document.getElementById(id).classList.add('active');
-  evt.currentTarget.classList.add('active');
-}
-function bpcDecide(){
-  var type = document.getElementById('bpcType').value;
-  var out = document.getElementById('bpcResult');
-  if(type === 'none'){
-    out.innerText = 'Start by outlining a comprehensive pillar page to define the topic\'s scope first.';
-  } else if(type === 'scattered'){
-    out.innerText = 'Audit existing articles and recycle the strongest ones as clusters, then build a pillar to tie them together.';
-  } else if(type === 'pillar_only'){
-    out.innerText = 'Prioritize writing 8-15 cluster articles; a standalone pillar with no support has limited authority on its own.';
-  } else if(type === 'both'){
-    out.innerText = 'Focus entirely on internal linking: connect every cluster to the pillar and to each other where relevant.';
-  }
-}
-</script>
-<h2 id="why-the-versus-framing-took-hold-in-the-first-place">Why the "Versus" Framing Took Hold in the First Place</h2>
-<p>According to <a href="https://www.conductor.com/academy/topic-clusters/" target="_blank" rel="noopener">Conductor's guide to topic clusters</a>, the terminology itself causes confusion, since many teams use "pillar page" loosely to describe an entire content strategy, when it technically refers to just the single hub page within that structure.</p>
+Right after the opening comes a short overview of the whole topic, with one line or short paragraph per subtopic. Each one ends in a link to its cluster page. This is the part that makes a page a pillar rather than just a long article.
 
-<p>This ambiguity is where the false "versus" framing tends to originate. Marketers comparing a standalone comprehensive guide against a fuller cluster-based approach are really comparing two different scopes of investment, not two competing techniques solving the same problem.</p>
+The scope map for the example has six entries: beans, grind size, tamping, sour shots, milk and cleaning. Each gets enough text to be useful on its own, then hands off: "For the full grind size chart and how to adjust it, see our guide to espresso grind size."
 
-<h2 id="how-search-engines-actually-interpret-the-structure">How Search Engines Actually Interpret the Structure</h2>
-<p>According to <a href="https://www.factorycommunication.it/en/differences-between-topic-cluster-and-pillar-page-seo-a-guide-for-companies/" target="_blank" rel="noopener">Factory Communication's guide to the differences between the two approaches</a>, a hub page intercepts broad, generic searches, while individual subtopic pages capture long-tail, highly specific queries that a single page could never realistically target on its own.</p>
+### 3. The overview sections
 
-<p>According to <a href="https://www.digitalapplied.com/blog/seo-content-clusters-2026-topic-authority-guide" target="_blank" rel="noopener">DigitalApplied's 2026 content clusters guide</a>, a site with twenty genuinely interconnected articles on a subject consistently outranks a site relying on a single exhaustive guide, even when that standalone piece is technically well-written and thorough.</p>
+Next come the real sections of the pillar, one per subtopic, in the order a beginner meets them. Each section explains the subtopic well enough that the reader understands how it fits, then links to the cluster page for the detail.
 
-<h2 id="does-this-structure-still-matter-with-ai-overviews">Does This Structure Still Matter With AI Overviews?</h2>
-<p>According to <a href="https://writorybuzz.com/content-clusters-pillar-pages-seo/" target="_blank" rel="noopener">WritoryBuzz's guide to content clusters and pillar pages</a>, AI Overviews pull from sites with demonstrated topical authority.</p>
+The rule of thumb: the pillar says what and why, the cluster page says exactly how. The pillar section on grind size explains that grind affects how fast water runs through the coffee. The cluster page holds the chart, the adjustment steps and the troubleshooting.
 
-<p>A site with a dozen interconnected articles is far more likely to be cited than one standalone article, regardless of how well that single piece is written.</p>
+### 4. The comparison or decision section
 
-<h2 id="measuring-whether-the-structure-is-actually-working">Measuring Whether the Structure Is Actually Working</h2>
-<p>According to <a href="https://www.clariantcreative.com/guide-to-pillar-pages-and-topic-clusters" target="_blank" rel="noopener">Clariant Creative's guide to pillar pages and topic clusters</a>, when one page in the cluster starts performing well, it tends to lift rankings for the related pages linking to it too, a compounding effect rarely seen with disconnected content.</p>
+Most broad topics involve a choice. For espresso it might be which kind of machine suits a beginner. A short table here gives the pillar its own value, something a reader cannot get by reading the cluster pages one by one.
 
-<p>According to <a href="https://webspidersolutions.com/boost-seo-2026-pillar-pages-topic-clusters/" target="_blank" rel="noopener">Web Spider Solutions' 2026 guide to this structure</a>, sites with clear cluster architecture have reported meaningfully higher organic traffic growth compared to those still relying on disconnected, traditional blog structures.</p>
-<h2 id="faqs-on-pillar-pages-and-topic-clusters">FAQs on Pillar Pages and Topic Clusters</h2>
+### 5. The routing section at the end
 
-<div class="bpc-faq-item">
-<div class="bpc-faq-q">Is a pillar page the same thing as a topic cluster?</div>
-<div class="bpc-faq-a">No. A pillar page is one comprehensive hub page. A topic cluster is the entire structure, the pillar plus all its supporting subtopic pages connected through internal linking.</div>
-</div>
-<div class="bpc-faq-item">
-<div class="bpc-faq-q">Which should I build first, the pillar or the clusters?</div>
-<div class="bpc-faq-a">If starting from scratch, build the pillar first to define scope, then fill in clusters. If you already have scattered content, audit and recycle it as clusters, then build a pillar to connect them.</div>
-</div>
-<div class="bpc-faq-item">
-<div class="bpc-faq-q">How long should a pillar page be?</div>
-<div class="bpc-faq-a">Typically 2,500 to 5,000 words for competitive topics, though comprehensive coverage of the topic's full scope matters more than hitting a specific word count target.</div>
-</div>
-<div class="bpc-faq-item">
-<div class="bpc-faq-q">How many cluster pages does one pillar need?</div>
-<div class="bpc-faq-a">Most effective structures use 8 to 15 cluster pages per pillar, though the right number depends on how broad and competitive the overall topic actually is.</div>
-</div>
-<div class="bpc-faq-item">
-<div class="bpc-faq-q">Can a single pillar page work without any cluster support?</div>
-<div class="bpc-faq-a">It can rank for its exact target keyword, but it won't build the broader topical authority that a full cluster structure provides, especially against competitors with deeper coverage.</div>
-</div>
-<div class="bpc-faq-item">
-<div class="bpc-faq-q">Do topic clusters still matter with AI Overviews and AI search?</div>
-<div class="bpc-faq-a">Yes, arguably more than before. AI systems draw from sites demonstrating comprehensive topical coverage, and a well-linked cluster structure signals exactly that kind of depth.</div>
-</div>
+The pillar ends by sending readers on. It is not a summary. It is a short guide to where to go next depending on the reader's problem: sour shots, milk that will not foam, a machine that needs cleaning. Each route is a link to the cluster page that solves it.
 
-<div class="bpc-related-box">
-<h3>Related Articles</h3>
-<ul>
-<li><a href="/what-is-topical-authority-how-to-build-it/" target="_blank" rel="noopener">What Is Topical Authority? How to Build It for Higher Rankings</a></li>
-<li><a href="/semantic-seo-explained-google-understands/" target="_blank" rel="noopener">Semantic SEO Explained: How Google Understands Content</a></li>
-<li><a href="/what-is-entity-seo-who-vs-what-2026/" target="_blank" rel="noopener">What Is Entity SEO? Why Google Cares More About 'Who' Than 'What' in 2026</a></li>
-<li><a href="/how-to-write-seo-friendly-blog/" target="_blank" rel="noopener">How to Write SEO-Friendly Blog Posts That Rank on Google</a></li>
-</ul>
-</div>
+![Infographic showing the five parts of a pillar page: opening answer, scope map, overview sections, comparison or decision section, routing section](/images/infographics/ig-pillar-pages-vs-topic-clusters-seo-strategy-1.webp)
 
-<div class="bpc-learn">
-<h3>What We Learn Today</h3>
-<div class="bpc-learn-grid">
-<div class="bpc-learn-card"><p>A pillar page is one hub; a topic cluster is the full connected structure</p></div>
-<div class="bpc-learn-card"><p>Neither works particularly well without the other</p></div>
-<div class="bpc-learn-card"><p>Pillars run 2,500-5,000 words; clusters need 8-15 pages typically</p></div>
-<div class="bpc-learn-card"><p>Existing scattered content can often be recycled as clusters</p></div>
-<div class="bpc-learn-card"><p>Internal linking is the connective tissue that makes it all function</p></div>
-<div class="bpc-learn-card"><p>AI Overviews favor sites with demonstrated, interconnected topical depth</p></div>
-</div>
-</div>
+### How long should it be?
 
-</div>
+There is no magic length. What matters is that the pillar covers the topic's full scope at overview depth. If the page runs long because it tries to hold every detail, that detail probably belongs on a cluster page.
+
+## The link map
+
+The links are what turn seven separate pages into one structure. Without a planned set of links, Google cannot see how the cluster hangs together, and readers cannot move through it.
+
+Google is direct about what a link needs to be. Its [guidance on crawlable links](https://developers.google.com/search/docs/crawling-indexing/links-crawlable) says Google can generally crawl a link only if it is an `<a>` element with an `href` attribute. A `<span>` with an `href`, or an `<a>` that uses `onclick` with no `href`, is not crawlable.
+
+```html
+<!-- Crawlable: Google can follow this -->
+<a href="/espresso/grind-size/">espresso grind size chart</a>
+
+<!-- Not crawlable -->
+<span href="/espresso/grind-size/">grind size</span>
+<a onclick="goTo('/espresso/grind-size/')">grind size</a>
+```
+
+The same page asks for anchor text that is descriptive and reasonably concise, and warns against generic text like "Click here" or "Read more." It also notes that the words around a link give context, and that stuffing keywords into anchors is a bad idea.
+
+Here is the link map for the example cluster:
+
+| From | To | Example anchor text | Where in the page |
+|---|---|---|---|
+| Pillar `/espresso/` | Each of the 6 cluster pages | "espresso grind size chart", "how to steam milk for a flat white" | Scope map and the matching overview section |
+| Each cluster page | Pillar `/espresso/` | "our complete guide to espresso at home" | First or second paragraph |
+| `/espresso/sour-espresso/` | `/espresso/grind-size/` | "grinding finer" | Inside the step that tells you to grind finer |
+| `/espresso/grind-size/` | `/espresso/tamping/` | "tamp evenly" | Where the grind affects the puck |
+| `/espresso/steaming-milk/` | `/espresso/cleaning/` | "purging and wiping the steam wand" | Where milk residue is mentioned |
+| Home page and category page | Pillar `/espresso/` | "Espresso at home" | Navigation or a featured list |
+
+Cluster to cluster links should exist only where one page genuinely needs the other. Google says there is no magic number of links on a page, so do not link every cluster page to every other one just to complete a mesh.
+
+The last row matters more than it looks. Google's crawlable links page says that "every page you care about should have a link from at least one other page on your site," and the starter guide notes that the vast majority of new pages Google finds are found through links. A pillar that only its own cluster pages link to is hard to discover.
+
+For more on writing anchors, see our guide to [anchor text optimization](/anchor-text-optimization-best-practices/), and for the rest of the site, our [internal linking best practices](/internal-linking-best-practices-seo-rankings/).
+
+## Pillar page vs cluster page vs hub page
+
+Three page types get confused in this conversation. In this guide, a hub page means a navigation page that mainly lists and links to other pages, with little explanation of its own, such as a category page or a resource index.
+
+| | Pillar page | Cluster page | Hub page |
+|---|---|---|---|
+| Job | Explain a broad topic at overview depth and route readers to detail | Answer one specific subtopic or question in full | Help readers find pages in a section |
+| Search it targets | Broad, general query ("espresso at home") | Specific, long tail query ("why is my espresso sour") | Usually navigational, or none |
+| Own content | Substantial: a real guide in its own right | Substantial and detailed on one point | Light: short descriptions and lists of links |
+| Links out | To every cluster page in its topic | Back to the pillar, plus a few related clusters | To many pages, often a whole category |
+| Links in | From every cluster page, home page, navigation | From the pillar and related clusters | From navigation |
+| In the example | `/espresso/` | `/espresso/grind-size/` | The site's "Brewing" category page |
+
+On Brandella, category pages work as hubs: each shows a "Start here" list of the most read guides in that category. A pillar page is different because it teaches. Someone who reads only the pillar should understand the topic, not just know where the articles are.
+
+![Infographic comparing a pillar page, a cluster page and a hub page by job, target search and links](/images/infographics/ig-pillar-pages-vs-topic-clusters-seo-strategy-2.webp)
+
+## Mistakes that break a pillar page
+
+Most failed pillars fail for one of a few reasons, and none of them is about word count.
+
+| Mistake | Why it fails |
+|---|---|
+| Pillar topic too generic | A page on "what is SEO" competes with the biggest sites on the web; a small site cannot build authority there |
+| Shallow cluster pages | A few hundred generic words on each subtopic do not show real expertise, so the pillar has nothing deep to point to |
+| Missing or vague internal links | Without the planned links, Google cannot see the cluster's structure, and "read more" anchors tell it nothing |
+| Links that are not `<a href>` | Menus or cards that navigate with JavaScript leave the cluster pages without crawlable links |
+| Starting three pillars at once | Spreads the effort thin instead of proving one topic first |
+| Cluster pages chasing the same keyword | Two pages on one query compete with each other instead of each owning a distinct angle |
+
+The last mistake is worth checking before you write anything. In the example, "espresso grind size" and "why is my espresso sour" both touch grind, but they answer different questions: one is a reference, the other is troubleshooting. If two planned cluster pages would answer the same question, merge them.
+
+Also keep the people-first test from Google's starter guide in mind: content should be helpful, reliable and written for people. A pillar built to hold keywords rather than to explain a topic will read that way. For the bigger picture of how a set of linked pages builds credibility on a subject, see our guide on [what topical authority is and how to build it](/what-is-topical-authority-how-to-build-it/).
+
+## How to build a pillar page, in order
+
+If you are starting from scratch, write the pillar first. It defines the topic's scope, and the gaps it reveals become your cluster pages. If you already have scattered articles, as Northfield Brew did, list them, group them under one topic, and write the pillar to connect them.
+
+In both cases the order of work is the same:
+
+1. Pick one broad topic you can cover better than a general site, not a huge one like "SEO."
+2. List the subtopics. Each one that deserves its own page becomes a cluster page; each one that fits in a paragraph stays on the pillar.
+3. Check that no two planned pages answer the same question.
+4. Write the pillar: opening answer, scope map, overview sections, a comparison or decision section, and routes to the cluster pages.
+5. Add the links from the link map, all as `<a href>` with descriptive anchors.
+6. Link the pillar from your home page, navigation or category page so it is not only reachable through its own clusters.
+7. Fill the gaps: write any cluster page the pillar links to that does not exist yet, and never link to a page that is not live.
+
+## When a pillar page is worth building
+
+A pillar page is a real investment: one long guide plus a set of pages that each need to be good. It pays off in some situations and wastes effort in others.
+
+| Your situation | Build a pillar page? | Why |
+|---|---|---|
+| No content on the topic yet, but you can name several subtopics that each need their own page | Yes, pillar first | The pillar defines the scope and shows which cluster pages to write |
+| Several scattered articles on one topic, not linked to each other | Yes, this is the best case | The articles become clusters; the pillar connects them with little new writing |
+| A long guide already exists but nothing supports it | Maybe | Turn it into a pillar by moving detailed sections out into cluster pages, if those sections answer their own searches |
+| A pillar and some clusters exist, but links are weak | Not a new one | Fix the link map first: anchors, links back to the pillar, crawlable `<a href>` links |
+| The topic has only one or two real questions | No | One good article covers it; a pillar would just repeat the clusters |
+| You want three or four pillars at once | Not yet | Build one, see how it performs, then start the next |
+| The topic has nothing to do with what your site offers | No | A pillar on an unrelated topic does not build authority where you need it |
+
+For Northfield Brew, the answer is clearly yes: six related articles already exist, the topic is narrow enough to own, and the pillar mostly needs writing plus a link map. The same test works for any site. Count the real subtopics, check what you already have, and build the pillar only when it has clusters to stand on.
