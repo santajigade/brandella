@@ -76,7 +76,7 @@ If infinite scroll is disabled or broken up by screen time breaks, users in the 
 
 ### Look hard at anything aimed at young audiences
 
-The decision is explicitly about minors. Night time restrictions for minors and design changes for young users will hit brands whose TikTok audience skews young first. If your influencer briefs or posting times are built around late evening teen viewing, that window may shrink. Australia offers an early example of what happens when access for young users is restricted: our look at [eSafety's six month data on social media age restrictions](/esafety-social-media-age-restrictions/) shows viewing moved rather than vanished.
+The decision is explicitly about minors. Night time restrictions for minors and design changes for young users will hit brands whose TikTok audience skews young first. If your influencer briefs or posting times are built around late evening teen viewing, that window may shrink. Australia offers an early example of what happens when access for young users is restricted: our look at [eSafety's six month data on social media age restrictions](/esafety-social-media-age-restrictions/) shows viewing moved rather than vanished. California has gone further for under-16 users: [California AB 1709](/california-ab-1709-teen-feeds/) bars personalized feeds and autoplay for them from January 1, 2027.
 
 ### Do not put all your attention in one feed
 
