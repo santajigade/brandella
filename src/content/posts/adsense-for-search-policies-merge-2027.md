@@ -81,7 +81,7 @@ Next, count paid units against organic results, especially on short result sets 
 
 ![Checklist for AdSense for Search publishers before January 17, 2027](/images/infographics/ig-adsense-for-search-policies-merge-2027-2.webp)
 
-For the advertiser side of traffic quality, see our post on the [Google Ads invalid traffic overview card](/google-ads-invalid-traffic-overview-card/). If you also run AdSense on content pages, review the change on [Global Privacy Control in AdSense](/global-privacy-control-adsense-louisiana-vermont/) while you are in the account, and read why [publishers expect search traffic to fall](/search-traffic-to-fall-40-as-ai/) as AI answers grow.
+For the advertiser side of traffic quality, see our post on the [Google Ads invalid traffic overview card](/google-ads-invalid-traffic-overview-card/). If you also run AdSense on content pages, review the change on [Global Privacy Control in AdSense](/global-privacy-control-adsense-louisiana-vermont/) while you are in the account, and read why [publishers expect search traffic to fall](/zero-click-searches-similarweb-2026/) as AI answers grow.
 
 ## FAQ about the AdSense for Search policies
 

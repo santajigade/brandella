@@ -57,7 +57,7 @@ The display question matters just as much. Apple doesn't describe how the links 
 
 Licensing deals are becoming a normal part of AI search. We have covered the [Internet Licensing Collective deal with Yahoo Scout](/internet-licensing-collective-yahoo-scout/) and [Microsoft Web IQ's publisher controls](/microsoft-web-iq-broadly-available/). Apple's move points the same way: big assistants want trusted sources they can name, and they will pay or partner for them.
 
-That shifts the contest for visibility. In a list of blue links, ten results share the page. In a cited answer, a handful of sources share it, and partners have a contract that the rest do not. Publishers already expect [search traffic to fall](/search-traffic-to-fall-40-as-ai/) as answer engines grow, and deals like this one help decide who still gets the click.
+That shifts the contest for visibility. In a list of blue links, ten results share the page. In a cited answer, a handful of sources share it, and partners have a contract that the rest do not. Publishers already expect [search traffic to fall](/zero-click-searches-similarweb-2026/) as answer engines grow, and deals like this one help decide who still gets the click.
 
 Brands that are not publishers are affected too. Siri AI answers draw on publisher reporting, so coverage in trusted outlets now feeds AI answers as well as human readers. Digital PR becomes part of how a brand shows up in them.
 

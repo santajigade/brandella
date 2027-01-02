@@ -16,6 +16,7 @@ takeaways:
   - "SparkToro's June study put US zero-click searches at 68.01%, but the methods differ, so treat both as ranges, not one trend line."
 image: "/images/covers/zero-click-searches-similarweb-2026.webp"
 imageAlt: "Chart style cover about zero-click searches in the US in 2026"
+updated: "2027-01-02T12:57:00+05:30"
 format: "md"
 ---
 
@@ -66,6 +67,14 @@ If 65% sounds lower than numbers you have seen this year, it is. In June 2026, [
 SparkToro warned that its 2024 and 2026 figures are "apples and oranges" because the data providers differ. It also said zero-click behaviour in the Google app, which it left out, is likely higher. With different periods, scopes and definitions, the two reports cannot be stitched into one trend line. Read them as two estimates in the same range: roughly two in three US searches now end without a click to a website.
 
 SparkToro also found that only 0.34% of searches moved into AI Mode from January to April 2026. SparkToro named AI Overviews as the more likely driver, and Similarweb noted that AI Overviews appeared in more results. Hiring tells a calmer story: US [SEO job postings](/seo-job-postings-revelio-2026/) are about level with 2023, though more titles now mention AEO or GEO.
+
+## What news publishers expect next
+
+Publishers reached a similar view from a different angle. In January 2026 the Reuters Institute published [Journalism, Media and Technology Trends and Predictions 2026](https://reutersinstitute.politics.ox.ac.uk/journalism-media-and-technology-trends-and-predictions-2026) by Nic Newman, based on a survey of 280 digital news leaders from 51 countries and territories. On average they expect traffic from search engines to fall by more than 40% (43%) over the next three years, and about a fifth expect to lose more than 75%. The [University of Oxford's announcement](https://www.politics.ox.ac.uk/news/news-publishers-expect-search-traffic-fall-more-40-next-three-years-new-risj-report-finds) led with that search finding.
+
+The report also cites Chartbeat data: Google organic search traffic to more than 2,500 sites fell 33% globally and 38% in the US between November 2024 and November 2025, and Google Discover traffic fell 21%. The authors add that it is "not clear how much of this is down to AI overviews". In their reading, AI Overviews appear at the top of about 10% of US search results, hard news queries are largely exempt, and lifestyle and utility publishers are hit harder.
+
+Publishers are changing their plans to match. More of them plan to cut evergreen content than grow it (a net score of minus 32), and old style Google SEO scores minus 25 as a place to invest.
 
 ## What to change in SEO reporting
 

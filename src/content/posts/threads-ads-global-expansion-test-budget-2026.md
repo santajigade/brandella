@@ -1,421 +1,185 @@
 ---
-title: "Threads Ads Are Open Globally: Should You Test Budget There Before It Gets Crowded?"
+title: "Threads Ads: How to Set Up and Test Your First Campaign"
 slug: "threads-ads-global-expansion-test-budget-2026"
 date: "2026-07-17T14:02:18"
-updated: "2026-08-09T08:30:34"
+updated: "2027-01-02T12:55:00+05:30"
 author: "santajigade"
 categories: ["meta-ads", "paid-media"]
 primaryCategory: "paid-media"
-description: "Threads ads went fully global on January 26, 2026, with CPMs still well below Instagram's. Here's whether and how to test budget there now."
+description: "Threads ads guide: account setup, placement rules, creative specs from Meta's docs, a worked 14 day test budget plan and how to read the results."
 focusKeyword: "Threads ads"
 takeaways:
-  - "Threads ads went fully global on January 26, 2026, opening more than 400 million monthly active users to advertisers."
-  - "Threads CPMs typically run $3 to $8, compared with $6 to $18 on Instagram, because fewer advertisers currently compete for inventory."
-  - "Threads ads run through the same Meta Ads Manager and Advantage+ system used for Facebook and Instagram, and Advantage+ includes Threads by default."
-  - "Creative that reads like an organic, conversational thread outperforms polished ads, and reusing hooks from strong organic posts works well."
-  - "Threads ads are mobile only, targeting is shallower than mature placements, and tests should run at least one to two weeks before judging results."
+  - "Threads ads can't run alone: Meta's documentation says the Instagram feed must be selected as well, so a test compares two placement mixes."
+  - "You need a Threads profile linked to your Instagram account, and Page details don't show on the Threads ad itself."
+  - "Captions allow up to 1,000 characters, Meta recommends 80 to 160, and hashtags and URLs aren't supported in the caption."
+  - "Images and videos can run from 1.91:1 to 9:16, but anything taller than 4:5 is cropped to 4:5 and carousel cards to 1:1."
+  - "Judge a test with the publisher platform and placement breakdowns, because the Threads rows are hidden inside the campaign total."
 image: "/wp-content/uploads/2026/07/Threads-ads.webp"
 imageAlt: "Threads ads"
-words: 1886
+words: 2218
 views: 124
-format: "html"
+kind: "guide"
+format: "md"
 ---
-<div class="bta-wrap">
-<style>
-.bta-wrap{font-family:'Segoe UI', Arial, sans-serif;font-size:17px;line-height:1.75;color:#2e2e2e;max-width:100%;}
-.bta-wrap h2{font-size:25px;color:#2b2b2b;margin:36px 0 16px;font-weight:800;border-left:5px solid #5DB92E;padding-left:14px;}
-.bta-wrap h3{font-size:19px;color:#2b2b2b;margin:18px 0 10px;font-weight:700;}
-.bta-wrap p{margin:0 0 14px;font-size:17px;}
-.bta-wrap a{color:#3f9421;font-weight:600;text-decoration:none;}
-.bta-wrap a:hover{color:#2f7418;text-decoration:none;}
-.bta-wrap ul,.bta-wrap ol{margin:0 0 16px;padding-left:22px;}
-.bta-wrap li{margin-bottom:8px;font-size:17px;}
 
-.bta-lede{font-size:20px;color:#333;font-style:italic;margin:0 0 18px;line-height:1.6;border-left:3px solid #5DB92E;padding-left:16px;}
+Threads ads are paid posts that Meta shows in the Threads feed, bought through the same Ads Manager and Marketing API you already use for Facebook and Instagram. You can't buy Threads on its own, though. Meta's [Threads ads documentation](https://developers.facebook.com/documentation/ads-commerce/marketing-api/ad-creative/threads-ads/creation) says the Instagram feed must be selected too, so every Threads campaign is really an Instagram campaign with one more placement.
 
-.bta-meta-row{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 24px;}
-.bta-meta-pill{background:#eef8e8;color:#3f9421;border:1px solid #cdeabb;border-radius:20px;padding:6px 16px;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;}
+That rule shapes how you test. This guide covers what has to be in place before your first campaign, the placement and creative rules from Meta's developer docs, a worked 14 day test plan with example numbers, and how to read the results without letting Instagram's performance hide what Threads is doing.
 
-/* Stat cards */
-.bta-stat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:20px 0 30px;}
-.bta-stat-card{background:#f7faf5;border:1px solid #e3ede0;border-radius:12px;padding:22px 16px;text-align:center;}
-.bta-stat-num{font-size:32px;font-weight:800;color:#5DB92E;margin-bottom:6px;}
-.bta-stat-card p{margin:0;font-size:17px;color:#4a4a4a;}
-@media(max-width:820px){.bta-stat-grid{grid-template-columns:1fr;}}
+## How Threads ads reached every user
 
-/* Timeline steps */
-.bta-timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:20px 0 30px;}
-.bta-tl-step{background:#f7faf5;border-radius:12px;padding:20px 16px;text-align:center;position:relative;border:1px solid #e3ede0;}
-.bta-tl-date{font-weight:800;color:#5DB92E;font-size:14px;letter-spacing:.5px;margin-bottom:8px;}
-.bta-tl-num{width:34px;height:34px;border-radius:50%;background:#2b2b2b;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;margin:0 auto 10px;font-size:16px;}
-.bta-tl-step h3{font-size:16px;margin:6px 0 8px;color:#2b2b2b;}
-.bta-tl-step p{font-size:17px;color:#5a5a5a;margin:0;}
-.bta-tl-arrow{position:absolute;right:-20px;top:52px;font-size:18px;color:#5DB92E;font-weight:800;}
-@media(max-width:820px){.bta-timeline{grid-template-columns:1fr;}.bta-tl-arrow{display:none;}}
+Meta rolled ads out in stages. In May 2025 it announced [Marketing API support for ads in Threads](https://developers.facebook.com/blog/post/2025/05/19/introducing-ads-in-threads/), starting with single image ads and three objectives: Reach, Traffic and Website Conversions. At the time Threads had "over 350 million monthly active users", and Meta said it was keeping the volume of ads "intentionally low".
 
-/* Comparison cards */
-.bta-era-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:20px 0 30px;}
-.bta-era-card{border-radius:12px;padding:22px;border:1px solid #e3ede0;background:#fff;}
-.bta-era-card.old{border-top:4px solid #8a8a8a;}
-.bta-era-card.new{border-top:4px solid #5DB92E;}
-.bta-era-card h3{margin:0 0 12px;font-size:18px;}
-.bta-era-card.old h3{color:#5a5a5a;}
-.bta-era-card.new h3{color:#3f9421;}
-.bta-era-item{display:flex;gap:10px;margin-bottom:10px;font-size:17px;color:#4a4a4a;}
-.bta-era-item:last-child{margin-bottom:0;}
-@media(max-width:820px){.bta-era-grid{grid-template-columns:1fr;}}
+Video ads and static carousels followed in October 2025, when Meta [added new formats and optimization for Threads ads](https://developers.facebook.com/blog/post/2025/10/28/new-formats-and-optimization-for-ads-in-threads) and gave the user count as "over 400 million monthly active users".
 
-/* Numbered factors */
-.bta-factors{display:flex;flex-direction:column;gap:14px;margin:20px 0 30px;}
-.bta-factor{display:flex;gap:16px;background:#fff;border:1px solid #e3ede0;border-radius:12px;padding:18px 20px;align-items:flex-start;}
-.bta-factor-num{width:36px;height:36px;border-radius:50%;background:#5DB92E;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:17px;flex-shrink:0;}
-.bta-factor h3{margin:0 0 6px;font-size:17px;}
-.bta-factor p{margin:0;font-size:17px;color:#4a4a4a;}
+Then came the global step. According to [Search Engine Land's report on the expansion](https://searchengineland.com/meta-expands-threads-ads-to-all-users-globally-467786), Meta announced on January 21, 2026 that Threads ads would expand to all users worldwide, with the rollout beginning the following week. Search Engine Land also noted that Mark Zuckerberg has called Threads a potential "next big hit", with ambitions to reach a billion users.
 
-/* Tabs */
-.bta-tabs{margin:20px 0 30px;}
-.bta-tab-buttons{display:flex;flex-wrap:wrap;gap:8px;border-bottom:2px solid #e3ede0;}
-.bta-tab-btn{background:#f2f5f0;border:none;border-radius:8px 8px 0 0;padding:12px 20px;font-size:17px;font-weight:700;color:#4a4a4a;cursor:pointer;font-family:'Segoe UI',Arial,sans-serif;}
-.bta-tab-btn.active{background:#5DB92E;color:#fff;}
-.bta-tab-panel{display:none;border:1px solid #e3ede0;border-top:none;border-radius:0 0 10px 10px;padding:20px;background:#fff;}
-.bta-tab-panel.active{display:block;}
-.bta-tab-panel p{margin:0 0 10px;}
-.bta-tab-panel p:last-child{margin-bottom:0;}
+| Date | What changed | Source |
+|---|---|---|
+| May 19, 2025 | Marketing API support for Threads ads; single image; Reach, Traffic and Website Conversions objectives | Meta for Developers blog |
+| October 28, 2025 | Video ads and 1:1 static carousels; campaigns that include the placement deliver to the Threads feed automatically | Meta for Developers blog |
+| January 21, 2026 | Global expansion to all Threads users announced, rollout from the following week | Search Engine Land |
+| January 29, 2026 | Cut off date in Meta's docs: Threads accounts created after it must be added to a Business Portfolio by hand | Meta Threads ads documentation |
 
-/* Table */
-.bta-table-wrap{overflow-x:auto;margin:20px 0 30px;}
-.bta-table{width:100%;border-collapse:collapse;font-size:17px;}
-.bta-table th{background:#2b2b2b;color:#fff;padding:13px 16px;text-align:left;font-weight:700;}
-.bta-table td{padding:13px 16px;border-bottom:1px solid #e3ede0;}
-.bta-table tr:nth-child(even) td{background:#f7faf5;}
+## What you need before your first Threads ads campaign
 
-/* Advantages / considerations */
-.bta-adv-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:20px 0 30px;}
-.bta-adv-col{border-radius:12px;padding:22px;}
-.bta-adv-col.good{background:#f2f9ee;border:1px solid #cdeabb;}
-.bta-adv-col.bad{background:#faf4ec;border:1px solid #f0d9b8;}
-.bta-adv-col h3{margin:0 0 14px;font-size:18px;}
-.bta-adv-col.good h3{color:#3f9421;}
-.bta-adv-col.bad h3{color:#b5771e;}
-.bta-adv-item{display:flex;gap:10px;margin-bottom:12px;font-size:17px;}
-.bta-adv-item:last-child{margin-bottom:0;}
-.bta-adv-mark{flex-shrink:0;font-weight:800;}
-.good .bta-adv-mark{color:#3f9421;}
-.bad .bta-adv-mark{color:#b5771e;}
-@media(max-width:820px){.bta-adv-grid{grid-template-columns:1fr;}}
+Most of the setup is already done if you run Instagram ads. There are a few Threads specific gaps to close first.
 
-/* Interactive checklist widget */
-.bta-check{border-radius:14px;overflow:hidden;border:1px solid #e3ede0;margin:20px 0 32px;}
-.bta-check-header{background:#2b2b2b;color:#fff;padding:16px 22px;font-weight:700;font-size:17px;}
-.bta-check-body{padding:22px;background:#fff;}
-.bta-check-item{display:flex;align-items:flex-start;gap:12px;padding:10px 0;border-bottom:1px solid #f0f2f0;cursor:pointer;}
-.bta-check-item:last-of-type{border-bottom:none;}
-.bta-check-item input{margin-top:4px;width:18px;height:18px;accent-color:#5DB92E;flex-shrink:0;}
-.bta-check-item span{font-size:17px;color:#3a3a3a;}
-.bta-check-result{margin-top:16px;background:#f7faf5;border:1px solid #e3ede0;border-radius:10px;padding:16px 18px;font-size:17px;font-weight:700;color:#2b2b2b;text-align:center;}
+**A Threads profile.** Meta's May 2025 announcement says advertisers must have a Threads profile. Set it up properly, with a real bio and a few posts, before any paid post appears.
 
-/* FAQ */
-.bta-faq-item{margin-bottom:14px;}
-.bta-faq-q{background:#f2f5f0;border-radius:8px 8px 0 0;padding:14px 18px;font-weight:700;color:#2b2b2b;font-size:17px;}
-.bta-faq-a{background:#fff;border:1px solid #eef1ec;border-top:none;border-radius:0 0 8px 8px;padding:16px 18px;font-size:17px;color:#4a4a4a;}
+**Three linked IDs.** To create a Threads ad through the Marketing API you need your Instagram account ID, your Threads account ID and your Facebook Page ID. One detail catches people out: your Page information doesn't appear on the Threads ad, so don't count on Page branding to identify you there.
 
-/* Related */
-.bta-related-box{background:#f7faf5;border:1px solid #e3ede0;border-radius:12px;padding:22px;margin:20px 0 30px;}
-.bta-related-box h3{margin:0 0 12px;color:#2b2b2b;}
-.bta-related-box ul{margin:0;padding-left:20px;}
-.bta-related-box li{margin-bottom:10px;}
-.bta-related-box a{font-weight:600 !important;}
+**The account in your Business Portfolio.** Meta's docs say Threads accounts created before January 29, 2026 and linked to Instagram were added to the Business Portfolio automatically. Accounts created after that date have to be added manually. If your Threads account is new and doesn't show up when you build the ad, check this first.
 
-/* What we learn today - solid green box with white number squares (new, distinct from prior 7 styles) */
-.bta-learn{margin:26px 0 20px;background:#5DB92E;border-radius:14px;padding:26px 24px;}
-.bta-learn h3{font-size:20px;color:#fff;margin:0 0 18px;}
-.bta-learn-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
-.bta-learn-item{display:flex;gap:12px;align-items:flex-start;background:rgba(255,255,255,0.14);border-radius:10px;padding:14px 16px;}
-.bta-learn-sq{flex-shrink:0;width:26px;height:26px;border-radius:6px;background:#fff;color:#3f9421;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:14px;}
-.bta-learn-item p{margin:0;font-size:16px;color:#fff;font-weight:600;}
-@media(max-width:820px){.bta-learn-grid{grid-template-columns:1fr;}}
-</style>
+**Tracking that works across placements.** Threads uses the same pixel and conversion setup as the rest of Meta, so any gap in your tracking spreads to Threads too. Our guide to [Meta's one click Conversions API setup](/meta-one-click-conversions-api-pixel-setup/) covers the server side half. It also helps to tag the landing URLs of your test ads with consistent [UTM parameters](/utm-parameters-explained/), so your analytics tool can tell the two test cells apart.
 
-<div class="bta-meta-row">
-<span class="bta-meta-pill">Paid Media</span>
-<span class="bta-meta-pill">Threads Ads</span>
-<span class="bta-meta-pill">Meta Ads</span>
-<span class="bta-meta-pill">Social Advertising</span>
-</div>
+## Placement rules: Threads always comes with Instagram
 
-<p class="bta-lede">Threads ads went fully global on January 26, 2026, opening more than 400 million monthly active users to advertisers for the first time. CPMs on Threads ads are still low, competition is still thin, and the window to build organic-feeling creative before the platform gets crowded is open right now.</p>
+This is the rule that matters most when you plan a test. The documentation puts it plainly: "Standalone Threads feed campaigns are not supported at this time. At minimum, Instagram feed must also be selected."
 
-<p>Threads launched in July 2023 and spent close to two years as a text-first, ad-free space.</p>
+In the Marketing API, the placement is called `threads_stream` and sits under Feeds. A valid targeting spec for a manual placement looks like this:
 
-<p>That changed in stages: limited testing in the US and Japan through 2025, expanded advertiser access in April 2025, and finally a complete global rollout to every user in January 2026.</p>
-
-<p>We recently covered <a href="/meta-one-click-conversions-api-pixel-setup/" target="_blank" rel="noopener">Meta's one-click Conversions API update</a>, part of the same broader push to make Meta's ad ecosystem easier to run campaigns across. Threads ads plug directly into that same infrastructure, which is exactly why testing budget there is now a low-friction decision.</p>
-
-<div class="bta-stat-grid">
-<div class="bta-stat-card"><div class="bta-stat-num">400M+</div><p>monthly active users on Threads as of the January 2026 global ad rollout</p></div>
-<div class="bta-stat-card"><div class="bta-stat-num">$3-8</div><p>typical Threads CPM range, compared to $6-18 on Instagram</p></div>
-<div class="bta-stat-card"><div class="bta-stat-num">73.6%</div><p>higher median engagement rate on Threads compared to X, per Buffer's analysis</p></div>
-</div>
-<h2 id="what-just-happened-with-threads-ads">What Just Happened With Threads Ads</h2>
-<p>Meta announced the global expansion of Threads ads on January 21, 2026, with the rollout to all users beginning the following week.</p>
-
-<p>According to <a href="https://searchengineland.com/meta-expands-threads-ads-to-all-users-globally-467786" target="_blank" rel="noopener">Search Engine Land's coverage of the announcement</a>, this gives advertisers access to a platform Meta CEO Mark Zuckerberg has called a potential "next big hit," with ambitions to reach a billion users.</p>
-
-<p>Advertisers can now add Threads as a placement through Advantage+ campaigns or set it up manually in Ads Manager, managed alongside Facebook, Instagram, and WhatsApp inside the same Business Settings panel, as <a href="https://techcrunch.com/2026/01/21/threads-rolls-out-ads-to-all-users-worldwide" target="_blank" rel="noopener">TechCrunch reported</a> when the news broke.</p>
-
-<div class="bta-timeline">
-<div class="bta-tl-step">
-<div class="bta-tl-arrow">→</div>
-<div class="bta-tl-num">1</div>
-<div class="bta-tl-date">2025</div>
-<h3>Limited Testing</h3>
-<p>Threads ads test with select advertisers in the US and Japan, starting with image formats.</p>
-</div>
-<div class="bta-tl-step">
-<div class="bta-tl-arrow">→</div>
-<div class="bta-tl-num">2</div>
-<div class="bta-tl-date">APR 2025</div>
-<h3>Advertiser Access Opens</h3>
-<p>Ad access expands to advertisers worldwide, with video and carousel formats added through the year.</p>
-</div>
-<div class="bta-tl-step">
-<div class="bta-tl-arrow">→</div>
-<div class="bta-tl-num">3</div>
-<div class="bta-tl-date">JAN 2026</div>
-<h3>Global User Rollout</h3>
-<p>Ads begin appearing for all Threads users worldwide, completing the platform's full monetization.</p>
-</div>
-<div class="bta-tl-step">
-<div class="bta-tl-num">4</div>
-<div class="bta-tl-date">NOW</div>
-<h3>Early-Mover Window</h3>
-<p>Ad delivery remains lighter than mature platforms as Meta scales the rollout gradually.</p>
-</div>
-</div>
-
-<h2 id="threads-ads-vs-instagram-ads-the-real-differences">Threads Ads vs. Instagram Ads: The Real Differences</h2>
-<p>Threads is not simply Instagram with a different feed. The format, the tone, and the competitive landscape around Threads ads are all meaningfully different right now, which is exactly why a copy-paste approach from Instagram tends to underperform.</p>
-
-<div class="bta-era-grid">
-<div class="bta-era-card old">
-<h3>Instagram Ads</h3>
-<div class="bta-era-item">• Visual-first feed spanning Stories, Reels, and Explore</div>
-<div class="bta-era-item">• Higher CPMs, typically $6 to $18, due to mature advertiser demand</div>
-<div class="bta-era-item">• Polished, produced creative generally performs well</div>
-</div>
-<div class="bta-era-card new">
-<h3>Threads Ads</h3>
-<div class="bta-era-item">• Text-first, conversational feed with supporting visuals</div>
-<div class="bta-era-item">• Lower CPMs, typically $3 to $8, due to lighter advertiser competition</div>
-<div class="bta-era-item">• Creative that mimics an organic thread tends to outperform polished ads</div>
-</div>
-</div>
-
-<h2 id="why-testing-threads-ads-now-makes-sense">Why Testing Threads Ads Now Makes Sense</h2>
-<p>Early access to a growing ad platform rarely lasts long. A handful of specific factors make this particular window worth paying attention to.</p>
-
-<div class="bta-factors">
-<div class="bta-factor">
-<div class="bta-factor-num">1</div>
-<div>
-<h3>Lower Competition Means Lower CPMs</h3>
-<p>With fewer advertisers actively bidding on Threads inventory, current CPMs sit well below Instagram's, according to <a href="https://www.1clickreport.com/blog/meta-threads-carousel-ads-2026-guide" target="_blank" rel="noopener">1ClickReport's 2026 carousel ads guide</a>.</p>
-</div>
-</div>
-<div class="bta-factor">
-<div class="bta-factor-num">2</div>
-<div>
-<h3>Organic Engagement Is Already Strong</h3>
-<p>Threads drives meaningfully higher engagement than X on organic posts, and that advantage appears to carry over into paid placements as well.</p>
-</div>
-</div>
-<div class="bta-factor">
-<div class="bta-factor-num">3</div>
-<div>
-<h3>Setup Requires No New Learning Curve</h3>
-<p>Threads ads run through the same Ads Manager, the same Advantage+ system, and the same targeting tools advertisers already use for Facebook and Instagram.</p>
-</div>
-</div>
-<div class="bta-factor">
-<div class="bta-factor-num">4</div>
-<div>
-<h3>Your Best Organic Content Is Reusable</h3>
-<p>According to <a href="https://postory.io/blog/meta-threads-ads" target="_blank" rel="noopener">Postory's founder-focused guide to Threads ads</a>, the winning creative strategy is mining existing organic posts and reusing those hooks as paid creative, rather than producing new assets from scratch.</p>
-</div>
-</div>
-<div class="bta-factor">
-<div class="bta-factor-num">5</div>
-<div>
-<h3>The Reading Experience Stays Protected</h3>
-<p>Meta designed the rollout without unskippable pre-rolls or interruptions in the Following feed, according to <a href="https://lemonadedigitalmedia.com/en/threads-ads-launch-2026/" target="_blank" rel="noopener">Lemonade Digital Media's coverage of the launch</a>, which keeps the platform's tone intact for advertisers who match it.</p>
-</div>
-</div>
-</div>
-<h2 id="is-threads-ads-a-good-fit-for-your-brand-right-now">Is Threads Ads a Good Fit for Your Brand Right Now?</h2>
-<p>Not every account should rush in immediately. Tap through both perspectives below.</p>
-
-<div class="bta-tabs">
-<div class="bta-tab-buttons">
-<button class="bta-tab-btn active" onclick="btaTab(event,'bta-good')">Good Fit Right Now</button>
-<button class="bta-tab-btn" onclick="btaTab(event,'bta-wait')">Might Want to Wait</button>
-</div>
-<div id="bta-good" class="bta-tab-panel active">
-<p>Brands with an active organic Threads presence, a conversational brand voice, and existing Meta Ads Manager campaigns are well positioned to test now. Low CPMs make it a relatively cheap way to learn what resonates before competition increases.</p>
-</div>
-<div id="bta-wait" class="bta-tab-panel">
-<p>Brands relying entirely on highly polished, produced visuals, or those with no bandwidth to create platform-native creative, may see weaker early results.</p>
-
-<p>According to <a href="https://almcorp.com/blog/meta-threads-ads-global-expansion-complete-guide-advertisers-2026/" target="_blank" rel="noopener">ALM Corp's complete guide to Threads ads</a>, the overall creative approach should prioritize text content, with visuals playing a supporting role rather than carrying the ad.</p>
-</div>
-</div>
-
-<h2 id="threads-ad-formats-at-a-glance">Threads Ad Formats at a Glance</h2>
-<div class="bta-table-wrap">
-<table class="bta-table">
-<thead>
-<tr><th>Format</th><th>Specs</th><th>Notes</th></tr>
-</thead>
-<tbody>
-<tr><td>Single image</td><td>1:1 or 4:5, up to 30MB, JPG/PNG</td><td>4:5 vertical recommended for feed display</td></tr>
-<tr><td>Video</td><td>1:1 to 9:16, 1,440x1,440px recommended</td><td>4:5 vertical performs best for most brands</td></tr>
-<tr><td>Carousel</td><td>1:1 at 1,080x1,080px per card</td><td>No hashtags, URLs, or dynamic media supported yet</td></tr>
-<tr><td>Advantage+ catalog</td><td>Image and image carousel</td><td>Expanded to Threads in late 2025, global by early 2026</td></tr>
-</tbody>
-</table>
-</div>
-
-<h2 id="weighing-the-trade-offs">Weighing the Trade-Offs</h2>
-<div class="bta-adv-grid">
-<div class="bta-adv-col good">
-<h3>What Works in Your Favor</h3>
-<div class="bta-adv-item"><span class="bta-adv-mark">+</span><span>Lower CPMs than Instagram thanks to lighter current advertiser competition.</span></div>
-<div class="bta-adv-item"><span class="bta-adv-mark">+</span><span>No new platform or targeting system to learn, since it runs through Ads Manager.</span></div>
-<div class="bta-adv-item"><span class="bta-adv-mark">+</span><span>Existing organic content can often be repurposed directly into paid creative.</span></div>
-</div>
-<div class="bta-adv-col bad">
-<h3>What to Keep in Mind</h3>
-<div class="bta-adv-item"><span class="bta-adv-mark">!</span><span>Targeting options are currently shallower than on more mature Meta placements.</span></div>
-<div class="bta-adv-item"><span class="bta-adv-mark">!</span><span>Desktop placement is not currently supported, so campaigns are mobile-only.</span></div>
-<div class="bta-adv-item"><span class="bta-adv-mark">!</span><span>Carousel ads do not yet support hashtags, URLs, or dynamic media.</span></div>
-</div>
-</div>
-
-<div class="bta-check">
-<div class="bta-check-header">Quick Check: Should You Test Threads Ads Now?</div>
-<div class="bta-check-body">
-<label class="bta-check-item"><input type="checkbox" onchange="btaCheck()"><span>My brand already has an active, conversational presence on Threads.</span></label>
-<label class="bta-check-item"><input type="checkbox" onchange="btaCheck()"><span>I run campaigns through Meta Ads Manager or Advantage+ already.</span></label>
-<label class="bta-check-item"><input type="checkbox" onchange="btaCheck()"><span>I have organic posts that performed well and could double as ad creative.</span></label>
-<label class="bta-check-item"><input type="checkbox" onchange="btaCheck()"><span>I have budget available to test a new placement without a proven track record.</span></label>
-<div id="bta-check-result" class="bta-check-result">Check the boxes that apply to see if now is the right time to test.</div>
-</div>
-</div>
-
-<script>
-function btaTab(evt, id){
-  var panels = document.querySelectorAll('.bta-tab-panel');
-  var btns = document.querySelectorAll('.bta-tab-btn');
-  panels.forEach(function(p){p.classList.remove('active');});
-  btns.forEach(function(b){b.classList.remove('active');});
-  document.getElementById(id).classList.add('active');
-  evt.currentTarget.classList.add('active');
+```json
+{
+  "publisher_platforms": ["instagram", "threads"],
+  "instagram_positions": ["stream"],
+  "threads_positions": ["threads_stream"]
 }
-function btaCheck(){
-  var boxes = document.querySelectorAll('.bta-check-item input');
-  var count = 0;
-  boxes.forEach(function(b){ if(b.checked) count++; });
-  var msg = "Check the boxes that apply to see if now is the right time to test.";
-  if(count >= 3){ msg = "Good timing. Start with a small test budget on Threads before competition increases."; }
-  else if(count == 2){ msg = "Worth a small trial run once you have a Threads-native creative ready."; }
-  else if(count == 1){ msg = "Build up an organic Threads presence first, then revisit paid testing."; }
-  document.getElementById('bta-check-result').innerText = msg;
-}
-</script>
-<h2 id="how-to-set-up-your-first-threads-ads-test">How to Set Up Your First Threads Ads Test</h2>
-<p>Start inside Meta Ads Manager by creating a new campaign or duplicating an existing Instagram campaign that has performed reasonably well.</p>
+```
 
-<p>In the placements section, add Threads manually rather than relying solely on Advantage+ placements, at least for your first test. This lets you isolate Threads performance data separately from your other Meta placements.</p>
+In Ads Manager, the same thing means ticking the Threads feed in manual placements alongside the Instagram feed. You can add other placements too, but for a clean test keep the mix small.
 
-<p>Keep the creative simple. A single image or short video that reads like a genuine thread post, paired with concise primary text between 80 and 160 characters, tends to outperform anything that looks like a traditional ad unit, based on <a href="https://almcorp.com/blog/meta-threads-ads-global-expansion-complete-guide-advertisers-2026/" target="_blank" rel="noopener">ALM Corp's format specifications</a>.</p>
+There's a second rule that affects accounts already spending money. Meta's October 2025 post says existing and new campaigns automatically deliver to the Threads feed if that placement is included. If you use Advantage+ placements, some of your budget may already be going to Threads. Before you build anything new, open a recent campaign, break it down by placement and look for Threads rows.
 
-<p>Run the test for at least one to two weeks before drawing conclusions, since Meta noted that ad delivery would stay intentionally low while the platform scales its rollout globally, as <a href="https://www.campaignlive.com/article/meta-rolls-ads-threads-globally-introduces-new-ad-formats/1946019" target="_blank" rel="noopener">Campaign US reported</a> following the announcement.</p>
+Campaign objectives have also widened since launch. The current documentation lists `OUTCOME_AWARENESS`, `OUTCOME_TRAFFIC`, `OUTCOME_ENGAGEMENT` and `OUTCOME_SALES`. Standard targeting works, and so do custom audiences and lookalikes. If you're not sure how Advantage+ campaigns choose placements, our [Meta Advantage Plus campaigns guide](/meta-advantage-plus-campaigns/) explains the setup.
 
-<h2 id="what-this-means-for-your-broader-meta-strategy">What This Means for Your Broader Meta Strategy</h2>
-<p>Threads ads are not a replacement for Instagram or Facebook campaigns. They are an additional placement worth testing while the cost-to-reach ratio still favors early movers.</p>
+## Creative specs for Threads ads
 
-<p>According to <a href="https://www.jumpfly.com/blog/threads-ads-go-global-what-meta-advertisers-need-to-know/" target="_blank" rel="noopener">JumpFly's analysis of the global rollout</a>, Threads is included within Advantage+ placements by default.</p>
+Threads supports three creative types: image, video and image carousel. The specs below come from Meta's Threads ads documentation and its two developer blog posts.
 
-<p>Many advertisers may already be running Threads impressions without realizing it. Checking your placement breakdown in Ads Manager is a useful first step, even before launching a dedicated test.</p>
+| Element | Meta's rule | What to do with it |
+|---|---|---|
+| Image and video ratio | 1.91:1 to 9:16 accepted | Design at 4:5 or shorter so nothing gets cut |
+| Tall creative | Anything taller than 4:5 is cropped to 4:5 | Keep text and logos away from the top and bottom of 9:16 assets |
+| Carousel cards | Cropped to 1:1 | Make every card square from the start |
+| Image width | At least 500 px | Export at full resolution, not a resized thumbnail |
+| Caption length | Up to 1,000 characters, 80 to 160 recommended | Write one or two short sentences |
+| Hashtags and URLs | Not supported in the caption | Put the link in the ad's destination, not in the text |
+| Ad preview | Supported | Preview every ad in the Threads placement before it goes live |
 
-<p>Pair any Threads test with solid server-side tracking, since accurate conversion data becomes more important as you spread budget across more placements.</p>
+The crop rules have moved over time. In May 2025 Meta said single images could run from 16:9 to 9:16, with taller images masked to 1:1. The October 2025 update raised the maximum height to 4:5. If you saved specs from an early 2025 article, check them against the current documentation.
 
-<p>Our recent piece on <a href="/meta-one-click-conversions-api-pixel-setup/" target="_blank" rel="noopener">Meta's one-click Conversions API setup</a> is a good next step if your tracking is not already dialed in. For a broader view of how paid platforms are evolving in 2026, see our <a href="/category/paid-media/" target="_blank" rel="noopener">paid media strategy guide</a>.</p>
+![Threads ads by the numbers: over 400 million monthly active users in October 2025, a 1,000 character caption limit, 80 to 160 recommended caption characters and a 500 px minimum image width](/images/infographics/ig-threads-ads-global-expansion-test-budget-2026-2.webp)
 
-<h2 id="how-to-measure-threads-ads-performance-correctly">How to Measure Threads Ads Performance Correctly</h2>
-<p>Because Threads is a newer placement, it deserves its own performance review rather than being lumped into overall Meta account numbers.</p>
+### Writing for a text first feed
 
-<p>In Ads Manager, break out reporting by placement and isolate Threads specifically. Compare cost per result, click-through rate, and engagement rate against your Instagram benchmarks from the same campaign objective, not against your account-wide average.</p>
+Threads is a conversation feed, and the old version of this guide made a point that still holds: creative that reads like an organic thread usually fits better than a polished ad unit. The caption limit backs this up. With 80 to 160 characters recommended and no hashtags allowed, there's no room for a slogan plus three hashtags plus a link.
 
-<p>Early Threads ads data often looks noisy for the first week or two, simply because delivery volume is lower than on more established placements. Waiting for a meaningful sample size before making budget decisions avoids overreacting to a handful of early results.</p>
+A practical way in is to look at your best organic Threads posts and reuse their opening lines as ad captions. Pair them with a simple image or a short video, and keep the words on the image itself to a minimum, since the caption is already doing the talking. If you also run organic Instagram, our [Instagram marketing guide for businesses](/instagram-marketing-guide-businesses/) covers how to plan content across both apps.
 
-<p>If your Threads ads numbers look promising after two to three weeks, consider shifting a modest percentage of your Instagram test budget toward Threads rather than adding entirely new spend.</p>
+### Brand safety and comments
 
-<p>This keeps your overall Meta ads budget stable while still capturing the lower-CPM advantage Threads currently offers.</p>
+Two controls differ from Instagram. Meta's May 2025 post says brand safety controls, including an inventory filter, are available for the Threads feed. The same post says third party comment moderation tools are not supported on Threads ads. If your team moderates Instagram comments through an outside tool, plan to check replies on Threads ads by hand.
 
-<h2 id="common-mistakes-to-avoid-with-threads-ads">Common Mistakes to Avoid With Threads Ads</h2>
-<p>The most common mistake advertisers make with Threads ads is treating the placement exactly like Instagram. Reused Instagram creative, without adjustment, tends to feel out of place in a feed built around short, conversational text.</p>
+## A worked test budget plan
 
-<p>A second common mistake is expecting desktop-level reach. Since Threads ads currently run mobile-only, campaigns planned with a desktop-first mindset will underdeliver relative to expectations.</p>
+Because Threads can't run alone, the cleanest test compares two ad sets with the same audience, creative and budget. One runs on the Instagram feed only. The other runs on the Instagram feed plus the Threads feed. The difference between them tells you what adding Threads does.
 
-<p>A third mistake is judging Threads ads performance too early. Meta has been explicit that ad delivery stays intentionally low during the platform's gradual scaling, so a slow first week is expected behavior, not a signal to pause the test.</p>
+The numbers below are an example we made up to show the method. They aren't benchmarks, and your budget should match what your account normally spends.
 
-<h2 id="faqs-on-threads-ads">FAQs on Threads Ads</h2>
+| Setting | Ad set A: control | Ad set B: test |
+|---|---|---|
+| Placements | Instagram feed | Instagram feed + Threads feed |
+| Objective | Traffic | Traffic |
+| Audience | Same saved audience | Same saved audience |
+| Creative | Same 4:5 image, same 120 character caption | Same 4:5 image, same 120 character caption |
+| Daily budget | $50 | $50 |
+| Length | 14 days | 14 days |
+| Total spend | $700 | $700 |
 
-<div class="bta-faq-item">
-<div class="bta-faq-q">When did Threads ads become available globally?</div>
-<div class="bta-faq-a">Meta announced the global expansion on January 21, 2026, with ads beginning to appear for all users worldwide starting the week of January 26, 2026.</div>
-</div>
-<div class="bta-faq-item">
-<div class="bta-faq-q">Are Threads ads more affordable than Instagram ads?</div>
-<div class="bta-faq-a">Generally, yes. Threads CPMs currently range from about $3 to $8, compared to $6 to $18 on Instagram, largely due to lower advertiser competition on the newer placement.</div>
-</div>
-<div class="bta-faq-item">
-<div class="bta-faq-q">Do I need a separate ad account to run Threads ads?</div>
-<div class="bta-faq-a">No. Threads ads run through the same Meta Ads Manager used for Facebook and Instagram, and can be managed alongside those campaigns in Business Settings.</div>
-</div>
-<div class="bta-faq-item">
-<div class="bta-faq-q">What ad formats does Threads currently support?</div>
-<div class="bta-faq-a">Threads supports single image ads, video ads, carousel ads, and Advantage+ catalog ads. It does not currently support Stories, Reels, or Shopping placements.</div>
-</div>
-<div class="bta-faq-item">
-<div class="bta-faq-q">What kind of creative performs best on Threads ads?</div>
-<div class="bta-faq-a">Creative that mimics an organic, conversational thread post tends to outperform polished, traditional ad creative, since it blends naturally into the platform's text-first feed.</div>
-</div>
-<div class="bta-faq-item">
-<div class="bta-faq-q">Is Threads ads available on desktop?</div>
-<div class="bta-faq-a">No. Threads ad placements currently run on mobile only, so campaigns should be built and evaluated with a mobile-first mindset.</div>
-</div>
+Why these choices:
 
-<div class="bta-related-box">
-<h3>Related Articles</h3>
-<ul>
-<li><a href="/meta-one-click-conversions-api-pixel-setup/" target="_blank" rel="noopener">Meta's One-Click Conversions API: What It Actually Fixes for Advertisers</a></li>
-<li><a href="/category/paid-media/" target="_blank" rel="noopener">A Paid Media Strategy Guide Built for an Automated Ad Platform</a></li>
-<li><a href="/category/paid-media/google-ads/" target="_blank" rel="noopener">A Practical Guide to Google Ads Automation in 2026</a></li>
-<li><a href="/digital-marketing-tips-2026/" target="_blank" rel="noopener">Top Digital Marketing Trends to Watch in 2026</a></li>
-</ul>
-</div>
+- Equal budgets: if ad set B gets more money, it will look better for reasons that have nothing to do with Threads.
+- One creative: both ad sets show the same ad, so the placement is the only thing that changes. Meta lets you preview the ad in the Threads placement, so check that the crop looks right before launch.
+- Fourteen days: the old version of this guide recommended at least one to two weeks, and Meta's own note that it keeps ad volume on Threads intentionally low is a good reason. Lower volume means results build more slowly, so a slow first week is expected.
+- A caption inside the recommended range: 120 characters sits in the middle of Meta's 80 to 160 guidance and leaves the test about placement, not copy length.
 
-<div class="bta-learn">
-<h3>What We Learn Today</h3>
-<div class="bta-learn-grid">
-<div class="bta-learn-item"><div class="bta-learn-sq">01</div><p>Threads ads went fully global on January 26, 2026, reaching over 400 million users.</p></div>
-<div class="bta-learn-item"><div class="bta-learn-sq">02</div><p>Threads CPMs currently run $3-8, well below Instagram's $6-18 range.</p></div>
-<div class="bta-learn-item"><div class="bta-learn-sq">03</div><p>Threads drives 73.6% higher median engagement than X on organic content.</p></div>
-<div class="bta-learn-item"><div class="bta-learn-sq">04</div><p>Ads run through the same Meta Ads Manager already used for Facebook and Instagram.</p></div>
-<div class="bta-learn-item"><div class="bta-learn-sq">05</div><p>Organic-style creative outperforms polished ads, and reused organic hooks work well.</p></div>
-<div class="bta-learn-item"><div class="bta-learn-sq">06</div><p>Threads ads are mobile-only for now, with no desktop placement support yet.</p></div>
-</div>
-</div>
+Don't pause or edit either ad set during the 14 days. Every mid test change muddies the comparison.
 
-</div>
+![A Threads ads test in 6 steps: link a Threads profile, pick an objective, duplicate an Instagram feed ad set and add the Threads feed, write a short caption, run equal budgets for 14 days, then break results down by platform and placement](/images/infographics/ig-threads-ads-global-expansion-test-budget-2026-1.webp)
+
+## Reading the results with breakdowns
+
+The campaign total won't tell you much, because ad set B mixes Instagram and Threads delivery. You need the breakdowns. In the Marketing API, Meta's May 2025 post lists `publisher_platform` and `platform_position` as the insights breakdowns for Threads. In Ads Manager, add the platform and placement breakdowns to your report.
+
+Work through the numbers in this order:
+
+1. **Check delivery.** How much of ad set B's spend went to `threads_stream`? If it's a tiny share, you don't have enough Threads data yet to judge anything.
+2. **Compare the ad sets.** Set cost per result for ad set B against ad set A. This is the real question: did adding Threads make the ad set cheaper or dearer per result?
+3. **Compare the rows inside ad set B.** Look at cost per result, click through rate and cost per thousand impressions for the Threads rows against the Instagram rows. Compare against the same objective only, not your account average.
+4. **Check downstream quality.** Clicks from Threads are worth little if those visitors leave at once. Use your UTM tagged landing pages to compare engagement and conversions in analytics.
+
+Our guide to [social media KPIs](/social-media-kpis-every-marketer-should-track/) explains which metrics suit which objective if you need a refresher.
+
+Here's a simple way to turn the readout into a decision. The thresholds are our own suggestion for the example test, not Meta guidance:
+
+| What you see after 14 days | What it suggests | Next step |
+|---|---|---|
+| Ad set B's cost per result is equal to or lower than ad set A's | Threads adds reach without raising cost | Keep the Threads feed on and move a modest share of Instagram test budget into it |
+| Ad set B costs a little more, but Threads visitors convert well in analytics | Threads may bring different, useful traffic | Run a second 14 day test with creative written for Threads |
+| Ad set B costs clearly more and Threads visitors leave quickly | The placement doesn't suit this offer yet | Turn the Threads feed off for this campaign and test again with a different objective |
+| Threads got very little delivery | Not enough data | Extend the test before deciding |
+
+The old version of this guide gave a piece of advice that still makes sense: if Threads looks promising, shift part of your existing Instagram test budget rather than adding entirely new spend. Your overall Meta budget stays stable while you learn more.
+
+## Common mistakes with Threads ads
+
+**Treating Threads as a copy of Instagram.** A polished Instagram ad with a long caption and hashtags breaks the caption rules and usually looks out of place in a text feed.
+
+**Building 9:16 assets without checking the crop.** Anything taller than 4:5 is cut to 4:5 on Threads. Text at the top or bottom of a Stories style asset can disappear.
+
+**Trying to isolate Threads with a standalone campaign.** It isn't supported. Use the paired ad set design above.
+
+**Forgetting ads may already be running.** If Threads is included in your placements, some spend may already be there. Check the placement breakdown before calling Threads untested.
+
+**Judging too early.** With delivery kept intentionally low, the first few days are noisy. Decide on the full test window.
+
+**Assuming Page branding shows.** Meta's docs say Page information doesn't appear on Threads ads. Make sure your Threads profile is clearly your brand before you launch.
+
+## FAQ about Threads ads
+
+### Can I run a Threads only ad campaign?
+
+No. Meta's documentation says standalone Threads feed campaigns aren't supported, and the Instagram feed must also be selected.
+
+### Do I need a Threads account to run Threads ads?
+
+Yes. Meta says advertisers must have a Threads profile, and building an ad through the API needs your Threads account ID along with your Instagram account ID and Page ID.
+
+### Can I use hashtags or links in a Threads ad caption?
+
+No. The documentation says hashtags and URLs aren't supported in the caption. The link goes in the ad's destination instead.
+
+### Are my Meta ads already showing on Threads?
+
+They might be. Meta said in October 2025 that existing and new campaigns deliver to the Threads feed automatically when the placement is included, so check the platform and placement breakdown in Ads Manager.

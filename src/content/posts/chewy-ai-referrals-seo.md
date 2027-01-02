@@ -30,7 +30,7 @@ The figures come from the question and answer part of the call, according to a [
 
 He did not give the size of the AI channel or split it by assistant. "Agentic traffic remains a small but growing part of our business," he said. On customers referred by AI agents, he called it "very, very early days, very immaterial."
 
-A channel that grows nearly nine times over in a year can still be a rounding error next to organic search. Chewy did not say otherwise, and nothing in the call suggests SEO is losing ground. If anything, it is the opposite of the fear behind forecasts that [search traffic could fall 40%](/search-traffic-to-fall-40-as-ai/) as AI answer engines grow.
+A channel that grows nearly nine times over in a year can still be a rounding error next to organic search. Chewy did not say otherwise, and nothing in the call suggests SEO is losing ground. If anything, it is the opposite of the fear behind forecasts that [search traffic could fall 40%](/zero-click-searches-similarweb-2026/) as AI answer engines grow.
 
 ## Why would AI shoppers convert better?
 

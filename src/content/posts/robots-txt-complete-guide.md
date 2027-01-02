@@ -1,341 +1,296 @@
 ---
-title: "Robots.txt Explained: Complete Guide with Examples"
+title: "Robots.txt Explained: Syntax, Rule Tester and Examples"
 slug: "robots-txt-complete-guide"
 date: "2026-08-04T03:29:42"
-updated: "2026-08-09T08:39:40"
+updated: "2027-01-02T12:50:00+05:30"
 author: "santajigade"
 categories: ["seo", "technical-seo"]
 primaryCategory: "seo"
-description: "One misplaced line in robots.txt can hide your entire site. Learn the 4 core directives, AI crawler rules, wildcards, and a rule tester tool for 2026."
+description: "Robots.txt explained with Google's rules: where the file lives, how * and $ match, which rule wins a conflict, 15 tested URL cases and AI crawler examples."
 focusKeyword: "robots.txt"
 takeaways:
-  - "Robots.txt is a plain text file at the exact domain root that tells crawlers and AI bots which URLs they may access, following the RFC 9309 standard."
-  - "Four core directives cover nearly everything: User-agent, Disallow, Allow and Sitemap, and Google ignores content beyond its 500KB size limit."
-  - "Disallow only stops crawling, not indexing, so a blocked URL can still appear in results if other sites link to it; use noindex to keep it out."
-  - "Separate User-agent blocks let sites block AI training crawlers like GPTBot or ClaudeBot while still allowing Googlebot and on demand fetch bots."
-  - "Common mistakes include leaving Disallow: / from staging, blocking CSS or JS files and relying on Crawl-delay, which Google ignores, so test changes before deploying."
+  - "Robots.txt must sit at the root of each host, protocol and port it controls. A copy in a subfolder is not valid."
+  - "Google reads only user-agent, allow, disallow and sitemap. Crawl-delay and other fields are ignored, and anything past 500 KiB is dropped."
+  - "When rules clash, the longest matching path wins. If an allow and a disallow are equally long, Google picks the allow."
+  - "Disallow stops crawling, not indexing. A blocked URL can still show up without a description, so use noindex or a password instead."
+  - "A 4xx robots.txt means no limits at all, while a 5xx or 429 can stop Google crawling your site for hours."
 image: "/wp-content/uploads/2026/08/robots.txt.webp"
 imageAlt: "robots.txt"
-words: 1248
+words: 2168
 views: 109
-format: "html"
+format: "md"
+kind: "guide"
 ---
-<div class="brt-wrap">
-<style>
-.brt-wrap{font-family:'Segoe UI', Arial, sans-serif;font-size:17px;line-height:1.75;color:#2e2e2e;max-width:100%;}
-.brt-wrap h2{font-size:25px;color:#2b2b2b;margin:36px 0 16px;font-weight:800;border-left:5px solid #5DB92E;padding-left:14px;}
-.brt-wrap h3{font-size:19px;color:#2b2b2b;margin:18px 0 10px;font-weight:700;}
-.brt-wrap p{margin:0 0 14px;font-size:17px;}
-.brt-wrap a{color:#3f9421;font-weight:600;text-decoration:none;}
-.brt-wrap a:hover{color:#2f7418;text-decoration:none;}
-.brt-wrap ul,.brt-wrap ol{margin:0 0 16px;padding-left:22px;}
-.brt-wrap li{margin-bottom:8px;font-size:17px;}
 
-.brt-lede{font-size:20px;color:#333;font-style:italic;margin:0 0 18px;line-height:1.6;border-left:3px solid #5DB92E;padding-left:16px;}
+Robots.txt is a plain text file at the root of a website that tells crawlers which URLs they may request. It follows the Robots Exclusion Protocol, published as RFC 9309 in 2022, and Google, Bing and most AI crawlers respect it. One misplaced line can stop crawlers from reaching your whole site, so this page works as a reference: the syntax first, then a rule tester table with 15 worked cases, then what Google does when the file breaks.
 
-.brt-meta-row{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 24px;}
-.brt-meta-pill{background:#eef8e8;color:#3f9421;border:1px solid #cdeabb;border-radius:20px;padding:6px 16px;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;}
+Robots.txt controls crawling before a page is fetched. The [meta robots tag](/meta-robots-tags-explained-2/) controls indexing after it is fetched. Keep that difference in mind, because most robots.txt mistakes come from mixing the two up.
 
-/* Stat cards */
-.brt-stat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:20px 0 30px;}
-.brt-stat-card{background:#f7faf5;border:1px solid #e3ede0;border-radius:12px;padding:22px 16px;text-align:center;}
-.brt-stat-num{font-size:32px;font-weight:800;color:#5DB92E;margin-bottom:6px;}
-.brt-stat-card p{margin:0;font-size:17px;color:#4a4a4a;}
-@media(max-width:820px){.brt-stat-grid{grid-template-columns:1fr;}}
+## Robots.txt quick reference
 
-/* Warning callout */
-.brt-warning{margin:20px 0 30px;background:#fdecec;border-left:5px solid #c95d5d;border-radius:0 10px 10px 0;padding:18px 20px;}
-.brt-warning strong{color:#a33;display:block;margin-bottom:4px;}
-.brt-warning p{margin:0;color:#7a3a3a;}
+Here is a typical file:
 
-/* Code block */
-.brt-code-box{background:#1e1e1e;border-radius:12px;padding:20px 22px;margin:20px 0 10px;overflow-x:auto;}
-.brt-code-box pre{margin:0;font-family:'Consolas','Monaco',monospace;font-size:13px;line-height:1.65;color:#d4d4d4;white-space:pre;}
-.brt-code-box .k{color:#9cdcfe;}
-.brt-code-box .v{color:#ce9178;}
-.brt-code-box .c{color:#6a9955;}
-.brt-code-caption{font-size:14px;color:#7a7a7a;margin:8px 0 26px;text-align:center;}
+```txt
+User-agent: *
+Disallow: /admin/
+Disallow: /cart/
+Allow: /admin/public/
 
-/* Tabs */
-.brt-tabs{margin:20px 0 30px;}
-.brt-tab-buttons{display:flex;flex-wrap:wrap;gap:8px;border-bottom:2px solid #e3ede0;}
-.brt-tab-btn{background:#f2f5f0;border:none;border-radius:8px 8px 0 0;padding:12px 20px;font-size:16px;font-weight:700;color:#4a4a4a;cursor:pointer;font-family:'Segoe UI',Arial,sans-serif;}
-.brt-tab-btn.active{background:#5DB92E;color:#fff;}
-.brt-tab-panel{display:none;border:1px solid #e3ede0;border-top:none;border-radius:0 0 10px 10px;padding:20px;background:#fff;}
-.brt-tab-panel.active{display:block;}
-.brt-tab-panel p{margin:0 0 10px;}
-.brt-tab-panel p:last-child{margin-bottom:0;}
+Sitemap: https://www.example.com/sitemap.xml
+```
 
-/* Table */
-.brt-table-wrap{overflow-x:auto;margin:20px 0 30px;}
-.brt-table{width:100%;border-collapse:collapse;font-size:16px;}
-.brt-table th{background:#2b2b2b;color:#fff;padding:12px 14px;text-align:left;font-weight:700;}
-.brt-table td{padding:12px 14px;border-bottom:1px solid #e3ede0;}
-.brt-table tr:nth-child(even) td{background:#f7faf5;}
-.brt-table code{font-family:'Consolas','Monaco',monospace;font-size:13px;background:#f2f5f0;padding:2px 6px;border-radius:4px;}
+Google's [robots.txt specification](https://developers.google.com/crawling/docs/robots-txt/robots-txt-spec) supports exactly four fields. Everything else in the file is ignored by Google.
 
-/* Interactive tool */
-.brt-calc{border-radius:16px;overflow:hidden;border:1px solid #e3ede0;margin:20px 0 32px;}
-.brt-calc-header{background:#2b2b2b;color:#fff;padding:18px 22px;}
-.brt-calc-header h3{margin:0 0 4px;font-size:19px;color:#fff;}
-.brt-calc-header p{margin:0;font-size:14px;color:#c7d9c0;}
-.brt-calc-body{padding:22px;background:#fff;}
-.brt-calc-row{margin-bottom:14px;}
-.brt-calc-row label{font-size:15px;font-weight:700;color:#2b2b2b;display:block;margin-bottom:6px;}
-.brt-calc-row input{width:100%;padding:10px;border-radius:8px;border:1px solid #e3ede0;font-size:15px;color:#3a3a3a;font-family:'Consolas','Monaco',monospace;background:#f7faf5;box-sizing:border-box;}
-.brt-calc-btn{background:#5DB92E;color:#fff;border:none;padding:10px 20px;border-radius:8px;font-weight:700;font-size:15px;cursor:pointer;font-family:'Segoe UI',Arial,sans-serif;margin-top:4px;}
-.brt-calc-output{margin-top:16px;border-radius:10px;padding:16px 18px;font-size:15px;font-weight:700;text-align:center;}
-.brt-calc-output.match{background:#fdecec;color:#a33;}
-.brt-calc-output.nomatch{background:#eef8e8;color:#2b6b1f;}
-.brt-calc-output.neutral{background:#f7faf5;color:#2b2b2b;}
+| Field | What it does | Google support |
+|---|---|---|
+| `user-agent` | Names the crawler the following rules apply to. `*` means any crawler without a more specific group | Supported |
+| `disallow` | Blocks crawling of a path. An empty value blocks nothing | Supported |
+| `allow` | Makes an exception inside a broader disallow | Supported |
+| `sitemap` | Points to a sitemap. It can go anywhere in the file and applies to all crawlers | Supported |
+| `crawl-delay` | Asks for a pause between requests | Not supported by Google |
+| Any other field | Host, noindex and similar lines | Not supported by Google |
 
-/* FAQ */
-.brt-faq-item{margin-bottom:14px;}
-.brt-faq-q{background:#f2f5f0;border-radius:8px 8px 0 0;padding:14px 18px;font-weight:700;color:#2b2b2b;font-size:17px;}
-.brt-faq-a{background:#fff;border:1px solid #eef1ec;border-top:none;border-radius:0 0 8px 8px;padding:16px 18px;font-size:17px;color:#4a4a4a;}
+Field names such as `User-agent` and `Disallow` are not case sensitive. Path values are, so `Disallow: /Admin/` does not block `/admin/`. The file can be up to 500 KiB. Google ignores anything past that point.
 
-/* Related */
-.brt-related-box{background:#f7faf5;border:1px solid #e3ede0;border-radius:12px;padding:22px;margin:20px 0 30px;}
-.brt-related-box h3{margin:0 0 12px;color:#2b2b2b;}
-.brt-related-box ul{margin:0;padding-left:20px;}
-.brt-related-box li{margin-bottom:10px;}
-.brt-related-box a{font-weight:600 !important;}
+If you build the file from code, our guide to a [dynamic robots.txt in PHP](/dynamic-robots-txt-php/) shows how to serve different rules on staging and live.
 
-/* What we learn today - terminal log style */
-.brt-learn{margin:26px 0 20px;background:#1e1e1e;border-radius:14px;padding:20px 22px;}
-.brt-learn h3{font-size:18px;color:#fff;margin:0 0 14px;font-family:'Consolas','Monaco',monospace;}
-.brt-learn-line{display:flex;gap:10px;padding:6px 0;font-family:'Consolas','Monaco',monospace;font-size:14px;}
-.brt-learn-line .ok{color:#5DB92E;}
-.brt-learn-line p{margin:0;color:#d4d4d4;}
-</style>
+### Where the file must live
 
-<div class="brt-meta-row">
-<span class="brt-meta-pill">Technical SEO</span>
-<span class="brt-meta-pill">Robots.txt</span>
-<span class="brt-meta-pill">Crawling</span>
-<span class="brt-meta-pill">AI Crawlers</span>
-</div>
+The file has to be in the top-level directory of the host, and its rules apply only to that exact host, protocol and port. A file at `/blog/robots.txt` is not valid and crawlers never read it.
 
-<p class="brt-lede">A single misplaced line in robots.txt can hide your entire site from Google. It is one of the smallest, oldest files on the web, plain text, four main directives, and it still controls billions of dollars of traffic every single day. This guide covers the full syntax, real AI crawler rules for 2026, and the one mistake that quietly de-indexes sites.</p>
+| File location | Does it control this URL? |
+|---|---|
+| `https://example.com/robots.txt` | `https://example.com/shop/` yes |
+| `https://example.com/robots.txt` | `http://example.com/shop/` no, different protocol |
+| `https://example.com/robots.txt` | `https://m.example.com/shop/` no, different host |
+| `https://example.com/robots.txt` | `https://example.com:8080/shop/` no, different port |
+| `https://example.com/blog/robots.txt` | Nothing. A file in a subfolder is not valid |
 
-<p>Robots.txt is a plain-text file placed at the root of a website that tells search engine crawlers and AI bots which URLs they are allowed or not allowed to access.</p>
+So if both the HTTP and HTTPS versions of a site answer, or you run subdomains, each one needs its own file.
 
-<p>It follows the Robots Exclusion Protocol, formalized as RFC 9309, a standard respected by Google, Bing, and most major AI crawlers.</p>
-<p>We covered the page-level counterpart to this file in our <a href="/meta-robots-tags-explained-2/" target="_blank" rel="noopener">meta robots tags guide</a>. Robots.txt blocks crawling before a page is ever fetched; meta robots tags control indexing after it already has been.</p>
+## Wildcards: how * and $ match
 
-<div class="brt-stat-grid">
-<div class="brt-stat-card"><div class="brt-stat-num">500KB</div><p>is Google's documented size limit for a robots.txt file; content beyond it is ignored</p></div>
-<div class="brt-stat-card"><div class="brt-stat-num">4</div><p>core directives cover nearly everything: User-agent, Disallow, Allow, Sitemap</p></div>
-<div class="brt-stat-card"><div class="brt-stat-num">2022</div><p>the year the Robots Exclusion Protocol became an official standard, RFC 9309</p></div>
-</div>
+Two characters give you pattern matching. `*` stands for zero or more of any character, and `$` marks the end of the URL. Without `$`, a rule matches any URL that starts with the pattern.
 
-<h2 id="basic-robots-txt-syntax">Basic Robots.txt Syntax</h2>
-<div class="brt-code-box">
-<pre><span class="k">User-agent:</span> <span class="v">*</span>
-<span class="k">Disallow:</span> <span class="v">/admin/</span>
-<span class="k">Disallow:</span> <span class="v">/cart/</span>
-<span class="k">Allow:</span> <span class="v">/admin/public/</span>
+```txt
+User-agent: *
+Disallow: /*.pdf$
+Disallow: /*?sort=
+Disallow: /search
+```
 
-<span class="k">Sitemap:</span> <span class="v">https://www.example.com/sitemap.xml</span></pre>
-</div>
-<p class="brt-code-caption">Must live at exactly yoursite.com/robots.txt; a file at /blog/robots.txt is simply ignored</p>
+The first line blocks every URL ending in `.pdf`. The second blocks any URL that contains `?sort=`. The third blocks `/search` and every path that starts with those seven characters.
 
-<div class="brt-warning">
-<strong>Critical Distinction</strong>
-<p>Disallow is not noindex. Blocking a URL in robots.txt only stops crawling. If other sites link to that URL, it can still appear in search results, just without a title or description, since Google never fetched the page to read a noindex tag.</p>
-</div>
+The spec adds three details that catch people out:
 
-<h2 id="the-four-core-directives">The Four Core Directives</h2>
-<div class="brt-table-wrap">
-<table class="brt-table">
-<thead>
-<tr><th>Directive</th><th>What It Does</th></tr>
-</thead>
-<tbody>
-<tr><td><code>User-agent</code></td><td>Specifies which crawler the following rules apply to</td></tr>
-<tr><td><code>Disallow</code></td><td>Blocks crawling of a specific path; empty value means allow everything</td></tr>
-<tr><td><code>Allow</code></td><td>Creates an exception inside a broader Disallow rule</td></tr>
-<tr><td><code>Sitemap</code></td><td>Points crawlers to your sitemap location; can appear anywhere, applies globally</td></tr>
-</tbody>
-</table>
-</div>
+- `/*` is the same as `/`, so `Disallow: /*` blocks the whole site.
+- A trailing `*` does nothing. `/private*` behaves like `/private`.
+- `$` means the URL ends there, query string included. `/*.php$` matches `/index.php` but not `/index.php?id=1`.
 
-<h2 id="wildcard-patterns-for-precise-matching">Wildcard Patterns for Precise Matching</h2>
-<p>According to <a href="https://ixieverse.com/blog/robots-txt-setup-analysis/" target="_blank" rel="noopener">Ixieverse's complete robots.txt setup guide</a>, combining the asterisk and dollar sign builds precise patterns matching specific URL structures rather than entire directories.</p>
+That last point matters for the PDF rule above. A link to `/files/guide.pdf?v=2` slips past `/*.pdf$`.
 
-<div class="brt-code-box">
-<pre><span class="c"># Block every PDF file across the entire site</span>
-<span class="k">Disallow:</span> <span class="v">/*.pdf$</span>
+## Robots.txt rule tester: 15 worked cases
 
-<span class="c"># Block any URL containing a query string starting with ?sort=</span>
-<span class="k">Disallow:</span> <span class="v">/*?sort=</span>
+The old version of this page had a small in-page tester. This table does the same job in a form you can scan, and the Python function below it lets you run your own cases. Every result here came from running that function, which follows Google's matching and conflict rules.
 
-<span class="c"># Block an entire path and everything beneath it</span>
-<span class="k">Disallow:</span> <span class="v">/search</span></pre>
-</div>
-<p class="brt-code-caption">The dollar sign anchors the match to the end of the URL; without it, the pattern matches anywhere</p>
+| Rules in the group | URL path tested | Result | Why |
+|---|---|---|---|
+| `Disallow: /admin/` | `/admin/settings` | Blocked | Path starts with `/admin/` |
+| `Disallow: /admin/` + `Allow: /admin/public/` | `/admin/public/logo.png` | Allowed | The allow rule is longer |
+| `Disallow: /*.pdf$` | `/files/guide.pdf` | Blocked | Ends in `.pdf` |
+| `Disallow: /*.pdf$` | `/files/guide.pdf?v=2` | Allowed | The query string means it no longer ends in `.pdf` |
+| `Disallow: /*?sort=` | `/shoes?sort=price` | Blocked | Contains `?sort=` |
+| `Disallow: /search` | `/search-tips/` | Blocked | Prefix match, no slash to stop it |
+| `Disallow: /search/` | `/search-tips/` | Allowed | The trailing slash narrows the rule |
+| `Disallow: /Admin/` | `/admin/` | Allowed | Paths are case sensitive |
+| `Allow: /folder` + `Disallow: /folder` | `/folder/page` | Allowed | Equal length, so the less restrictive rule wins |
+| `Disallow: /` | `/any/page/` | Blocked | Matches every path |
+| `Disallow:` (empty) | `/any/page/` | Allowed | An empty disallow blocks nothing |
+| `Disallow: /*` | `/` | Blocked | `/*` equals `/` |
+| `Disallow: /private*` | `/private-notes` | Blocked | A trailing `*` is ignored, prefix still matches |
+| `Disallow: /*.php$` | `/index.php` | Blocked | Ends in `.php` |
+| `Disallow: /*.php$` | `/index.php?id=1` | Allowed | Does not end in `.php` |
 
-<h2 id="blocking-or-allowing-ai-crawlers-in-2026">Blocking or Allowing AI Crawlers in 2026</h2>
-<p>According to <a href="https://toolsdock.io/blog/robots-txt-complete-guide" target="_blank" rel="noopener">ToolsDock's complete 2026 robots.txt guide</a>, every major AI company now runs its own crawler, some for training data, some for real-time browsing, and some for both.</p>
+Rows 6 and 7 are the ones to remember. A rule meant for your search results page, `Disallow: /search`, also blocks a blog post at `/search-tips/`.
 
-<div class="brt-code-box">
-<pre><span class="c"># Allow Google and Bing as normal</span>
-<span class="k">User-agent:</span> <span class="v">Googlebot</span>
-<span class="k">Allow:</span> <span class="v">/</span>
+Here is the tester. It needs only Python's standard library:
 
-<span class="c"># Block OpenAI's training crawler specifically</span>
-<span class="k">User-agent:</span> <span class="v">GPTBot</span>
-<span class="k">Disallow:</span> <span class="v">/</span>
+```python
+import re
 
-<span class="c"># Allow Anthropic's on-demand fetch bot, block its training crawler</span>
-<span class="k">User-agent:</span> <span class="v">Claude-User</span>
-<span class="k">Allow:</span> <span class="v">/</span>
-<span class="k">User-agent:</span> <span class="v">ClaudeBot</span>
-<span class="k">Disallow:</span> <span class="v">/</span></pre>
-</div>
-<p class="brt-code-caption">Different bots from the same company often serve different purposes; block selectively, not all at once</p><h2 id="should-you-block-ai-crawlers-entirely">Should You Block AI Crawlers Entirely?</h2>
-<p>This depends entirely on your goals. Tap through both perspectives.</p>
+def pattern_to_regex(path):
+    """Turn a robots.txt path rule into a regex: * is any run of characters, $ ends the URL."""
+    anchored = path.endswith("$")
+    if anchored:
+        path = path[:-1]
+    regex = "".join(".*" if ch == "*" else re.escape(ch) for ch in path)
+    return re.compile(regex + ("$" if anchored else ""))
 
-<div class="brt-tabs">
-<div class="brt-tab-buttons">
-<button class="brt-tab-btn active" onclick="brtTab(event,'brt-block')">Reasons to Block</button>
-<button class="brt-tab-btn" onclick="brtTab(event,'brt-allow')">Reasons to Allow</button>
-</div>
-<div id="brt-block" class="brt-tab-panel active">
-<p>Concerns about content being used for AI training without compensation, or protecting a paywalled business model, are valid reasons some publishers block AI training crawlers specifically.</p>
-</div>
-<div id="brt-allow" class="brt-tab-panel">
-<p>Blocking search-oriented AI crawlers reduces visibility in ChatGPT, Perplexity, and AI Overviews, channels increasingly driving real referral traffic for many sites.</p>
-</div>
-</div>
+def is_allowed(rules, url_path):
+    """rules: list of ("allow" | "disallow", path). Longest match wins; on a tie, allow wins."""
+    best = None  # (length, is_allow)
+    for kind, path in rules:
+        if path == "":
+            continue  # an empty Disallow blocks nothing
+        if pattern_to_regex(path).match(url_path):
+            candidate = (len(path), kind == "allow")
+            if best is None or candidate > best:
+                best = candidate
+    return True if best is None else best[1]
 
-<h2 id="robots-txt-rule-tester">Robots.txt Rule Tester</h2>
-<p>Enter a Disallow pattern and a URL path to see if the rule would block it.</p>
+rules = [("disallow", "/admin/"), ("allow", "/admin/public/")]
+print(is_allowed(rules, "/admin/public/logo.png"))  # True
+print(is_allowed(rules, "/admin/settings"))         # False
+```
 
-<div class="brt-calc">
-<div class="brt-calc-header">
-<h3>Robots.txt Rule Tester</h3>
-<p>Supports basic wildcard (*) and end-anchor ($) matching</p>
-</div>
-<div class="brt-calc-body">
-<div class="brt-calc-row">
-<label>Disallow Pattern</label>
-<input type="text" id="brtPattern" value="/*.pdf$">
-</div>
-<div class="brt-calc-row">
-<label>Test URL Path</label>
-<input type="text" id="brtUrl" value="/downloads/guide.pdf">
-</div>
-<button class="brt-calc-btn" onclick="brtTest()">Test Rule</button>
-<div class="brt-calc-output neutral" id="brtResult">Enter a pattern and URL, then click Test Rule.</div>
-</div>
-</div>
+It tests the rules of one group only. Picking the right group is a separate step, covered next. Python's built-in `urllib.robotparser` is not a good stand-in here: it stops at the first matching rule instead of the longest one, so it can disagree with Google on files that mix allow and disallow.
 
-<script>
-function brtTab(evt, id){
-  var panels = document.querySelectorAll('.brt-tab-panel');
-  var btns = document.querySelectorAll('.brt-tab-btn');
-  panels.forEach(function(p){p.classList.remove('active');});
-  btns.forEach(function(b){b.classList.remove('active');});
-  document.getElementById(id).classList.add('active');
-  evt.currentTarget.classList.add('active');
-}
-function brtTest(){
-  var pattern = document.getElementById('brtPattern').value;
-  var url = document.getElementById('brtUrl').value;
-  var anchored = pattern.endsWith('$');
-  var base = anchored ? pattern.slice(0, -1) : pattern;
-  var escaped = base.replace(/[.+^${}()|[\]\\]/g, '\\$&').replace(/\*/g, '.*');
-  var regex = new RegExp('^' + escaped + (anchored ? '$' : ''));
-  var output = document.getElementById('brtResult');
-  if(regex.test(url)){
-    output.className = 'brt-calc-output match';
-    output.innerText = 'BLOCKED: This pattern matches the URL and would prevent crawling.';
-  } else {
-    output.className = 'brt-calc-output nomatch';
-    output.innerText = 'ALLOWED: This pattern does not match; the URL would still be crawled.';
-  }
-}
-</script>
+## Which rule wins when rules conflict
 
-<h2 id="robots-txt-and-crawl-budget">Robots.txt and Crawl Budget</h2>
-<p>According to <a href="https://www.conductor.com/academy/robotstxt/" target="_blank" rel="noopener">Conductor's guide to robots.txt essential rules</a>, one incorrect rule can block major sections of a site from search engines and AI bots simultaneously, making careful review essential before any change goes live.</p>
+Google resolves clashes with two rules from its spec:
 
-<p>Directives only apply to the exact domain and protocol where the file is hosted, meaning http and https versions of the same site need matching files if both are technically reachable.</p>
+1. The most specific rule wins, meaning the one with the longest matching path.
+2. If two rules are equally specific, Google uses the least restrictive one.
 
-<h2 id="how-robots-txt-groups-and-multiple-user-agents-work">How Robots.txt Groups and Multiple User-Agents Work</h2>
-<p>According to <a href="https://instarankseo.com/blog/robots-txt-seo-guide" target="_blank" rel="noopener">InstarankSEO's complete 2026 robots.txt guide</a>, a crawler looks for its specific User-agent block first, and falls back to the wildcard block only if no matching specific entry exists.</p>
+With `Allow: /folder` and `Disallow: /folder`, the URL `/folder/page` is allowed. Both rules match and both are the same length, so allow wins. Other crawlers may break ties differently, so avoid writing equal-length pairs when you can.
 
-<p>Multiple user-agents can also share the exact same set of rules, listed as consecutive User-agent lines followed by one shared block of directives, avoiding the need to repeat identical rules for each bot separately.</p>
+![Infographic showing the six steps Google uses to decide whether a robots.txt rule blocks a URL, from picking the user-agent group to the longest match rule](/images/infographics/ig-robots-txt-complete-guide-1.webp)
 
-<h2 id="common-mistakes-that-break-robots-txt">Common Mistakes That Break Robots.txt</h2>
-<div class="brt-table-wrap">
-<table class="brt-table">
-<thead>
-<tr><th>Mistake</th><th>What Happens</th></tr>
-</thead>
-<tbody>
-<tr><td><code>Disallow: /</code> left in from staging</td><td>Blocks the entire live site from every crawler</td></tr>
-<tr><td>Blocking CSS or JS directories</td><td>Google can't render the page properly to evaluate it</td></tr>
-<tr><td>Using robots.txt to hide indexed pages</td><td>Doesn't remove them; use noindex on the page instead</td></tr>
-<tr><td>File placed anywhere but the root</td><td>Ignored entirely; must be at yoursite.com/robots.txt exactly</td></tr>
-<tr><td>Relying on Crawl-delay for Googlebot</td><td>Google ignores this directive completely</td></tr>
-</tbody>
-</table>
-</div>
+## How user-agent groups work
 
-<h2 id="testing-your-robots-txt-before-deploying">Testing Your Robots.txt Before Deploying</h2>
-<p>According to <a href="https://seranking.com/blog/guide-robots-txt/" target="_blank" rel="noopener">SE Ranking's robots.txt syntax and setup guide</a>, a bot can technically choose not to obey the file at all, though major search engines and reputable AI crawlers do respect it in practice.</p>
+A group is one or more `User-agent` lines followed by rules. A crawler obeys only one group: the one with the most specific user-agent that matches its name. It falls back to the `*` group only when no group names it.
 
-<p>According to <a href="https://dominatetools.com/blog/robots-txt-syntax-guide/" target="_blank" rel="noopener">DominateTools' complete 2026 reference guide</a>, testing changes in Google Search Console's report before deploying catches accidental blocks before they affect live crawling.</p>
+Three details from the spec change how you write the file:
 
-<p>According to <a href="https://fieldari.com/en/blog/robots-txt-complete-guide-with-examples" target="_blank" rel="noopener">Fieldari's guide to examples, rules, and mistakes</a>, the gap between what this file does and what it doesn't do is exactly where even experienced developers trip up, making a test pass before publishing a genuinely worthwhile habit.</p>
+- Groups for the same crawler merge. If `User-agent: Googlebot` appears twice, Google combines both sets of rules.
+- The `*` group is not merged with specific groups. Once Googlebot has its own group, it ignores everything under `*`. Repeat any shared rules inside the specific group.
+- Several crawlers can share a group: list the `User-agent` lines one after another, then write the rules once.
 
-<p>According to <a href="https://validatehtml.com/robots-txt-syntax" target="_blank" rel="noopener">ValidateHTML's complete syntax reference</a>, running the final file through a dedicated syntax checker catches typos and malformed directives a quick manual read-through can easily miss.</p><h2 id="faqs-on-robots-txt">FAQs on Robots.txt</h2>
+```txt
+User-agent: *
+Disallow: /cart/
 
-<div class="brt-faq-item">
-<div class="brt-faq-q">Does robots.txt prevent a page from being indexed?</div>
-<div class="brt-faq-a">No. It only prevents crawling. A blocked page can still appear in search results without a description if other sites link to it. Use a noindex meta tag to actually prevent indexing.</div>
-</div>
-<div class="brt-faq-item">
-<div class="brt-faq-q">Where must the robots.txt file be located?</div>
-<div class="brt-faq-a">At the exact root of the domain, such as https://www.example.com/robots.txt. A file placed in any subfolder is ignored entirely by crawlers.</div>
-</div>
-<div class="brt-faq-item">
-<div class="brt-faq-q">Is robots.txt case-sensitive?</div>
-<div class="brt-faq-a">Path values are case-sensitive, so Disallow: /Admin/ differs from Disallow: /admin/. Directive names themselves, like User-agent and Disallow, are case-insensitive.</div>
-</div>
-<div class="brt-faq-item">
-<div class="brt-faq-q">Can I block specific AI crawlers while allowing Google?</div>
-<div class="brt-faq-a">Yes. Create a separate User-agent block for each bot you want to treat differently, such as disallowing GPTBot while allowing Googlebot full access.</div>
-</div>
-<div class="brt-faq-item">
-<div class="brt-faq-q">Does Google support the Crawl-delay directive?</div>
-<div class="brt-faq-a">No. Googlebot ignores Crawl-delay entirely, though some other crawlers, including Bingbot, do honor it.</div>
-</div>
-<div class="brt-faq-item">
-<div class="brt-faq-q">What's the maximum size for a robots.txt file?</div>
-<div class="brt-faq-a">Google's documented limit is 500 kilobytes. Content beyond that limit is ignored, though most legitimate sites stay well under 1 kilobyte in practice.</div>
-</div>
+User-agent: Googlebot
+Disallow: /cart/
+Disallow: /internal-search/
+```
 
-<div class="brt-related-box">
-<h3>Related Articles</h3>
-<ul>
-<li><a href="/meta-robots-tags-explained-2/" target="_blank" rel="noopener">Meta Robots Tags Explained with HTML Code Examples</a></li>
-<li><a href="/crawl-budget-explained/" target="_blank" rel="noopener">Crawl Budget Explained: Why Google Might Be Ignoring Half Your Site</a></li>
-<li><a href="/build-xml-sitemap-generator-php/" target="_blank" rel="noopener">Build Your Own XML Sitemap Generator in PHP</a></li>
-<li><a href="/what-is-xml-sitemap-ai-search-era/" target="_blank" rel="noopener">What Is an XML Sitemap, and Does It Still Matter in the AI Search Era?</a></li>
-</ul>
-</div>
+Without the repeated `Disallow: /cart/` line, Googlebot could crawl the cart, because its own group replaces the `*` group.
 
-<div class="brt-learn">
-<h3>&gt; what_we_learn_today.log</h3>
-<div class="brt-learn-line"><span class="ok">[OK]</span><p>Robots.txt controls crawling; it never guarantees a page stays out of the index</p></div>
-<div class="brt-learn-line"><span class="ok">[OK]</span><p>Four directives cover almost everything: User-agent, Disallow, Allow, Sitemap</p></div>
-<div class="brt-learn-line"><span class="ok">[OK]</span><p>The file must live at the exact domain root, nowhere else</p></div>
-<div class="brt-learn-line"><span class="ok">[OK]</span><p>Wildcard and end-anchor patterns allow precise, targeted rules</p></div>
-<div class="brt-learn-line"><span class="ok">[OK]</span><p>Different AI crawlers can be allowed or blocked selectively per bot</p></div>
-<div class="brt-learn-line"><span class="ok">[OK]</span><p>Always test changes before deploying; one bad line can block an entire site</p></div>
-</div>
+### Blocking or allowing AI crawlers
 
-</div>
+Most AI companies now run their own crawlers. Some collect training data, some fetch pages live when a user asks a question, and some do both. Bots from the same company often have different jobs, so treat each one separately. This file lets Googlebot crawl as normal, blocks OpenAI's training crawler GPTBot, and allows Anthropic's on-demand fetcher Claude-User while blocking its training crawler ClaudeBot:
+
+```txt
+User-agent: Googlebot
+Allow: /
+
+User-agent: GPTBot
+Disallow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: ClaudeBot
+Disallow: /
+```
+
+Whether to block them depends on your goals. Publishers who worry about their content training AI models without payment, or who protect a paywalled business, have good reason to block training crawlers. On the other side, blocking the bots that fetch pages for AI answers can cost you visibility and referral traffic from those tools. We cover bots, firewalls and user-agent names in more depth in our [AI friendly website setup guide](/ai-friendly-website-chatgpt-gemini-claude-perplexity/).
+
+Remember that robots.txt is a request. A bot can choose to ignore it, although major search engines and reputable AI crawlers follow it in practice.
+
+## What robots.txt cannot do
+
+Google's [introduction to robots.txt](https://developers.google.com/search/docs/crawling-indexing/robots/intro) says the file exists mainly to stop crawlers overloading your site with requests, and that "it is not a mechanism for keeping a web page out of Google".
+
+A disallowed URL can still be indexed if other pages link to it. It then appears in results without a description, because Google never fetched the page. Worse, if the page carries a `noindex` tag, Google cannot see the tag, because it is not allowed to fetch the page.
+
+| You want to | Use | Not |
+|---|---|---|
+| Keep a page out of Google results | `noindex` meta tag or [X-Robots-Tag header](/what-is-x-robots-tag-when-to-use-it/), with crawling allowed | Disallow |
+| Keep private content private | Password protection | Disallow |
+| Reduce crawl load on low value URLs such as filters | Disallow | Noindex |
+| Remove a page for good | A 404 or 410 status | Disallow |
+
+Google's [guide to HTTP status codes](https://developers.google.com/crawling/docs/troubleshooting/http-status-codes) puts 410 in the same group as 404: both tell Google the content does not exist, and indexed URLs with those codes are removed.
+
+If you are cleaning up pages that are already indexed, our comparison of [noindex, 404 and robots.txt for removing content](/remove-ai-content-google-noindex-404/) walks through the choice.
+
+## How Google reacts when robots.txt fails
+
+The file itself can return errors, and Google treats each case differently. Depending on the error, a broken robots.txt can either lift all limits or stop crawling entirely.
+
+| Status when Google fetches robots.txt | What Google does |
+|---|---|
+| 2xx success | Reads and applies the file |
+| 3xx redirect | Follows at least five redirects, then treats it as a 404. Meta refresh and JavaScript redirects are not followed |
+| 4xx except 429 | Acts as if no valid robots.txt exists, so there are no crawl restrictions |
+| 429 or 5xx | For the first 12 hours, stops crawling the site while it keeps trying to fetch the file. Then uses the last cached copy for up to 30 days. With no cached copy, it stops crawling |
+| 429 or 5xx for about 30 days | If the rest of the site is generally reachable, acts as if there is no robots.txt |
+| DNS error, timeout, network error | Usually stops crawling the site until the problem is resolved |
+
+Two practical points follow from this. Do not return 401 or 403 for robots.txt to slow Google down: those count as 4xx, so Google reads them as "no rules". And a server that throws 500 errors on robots.txt can pause crawling of your whole site, even if every other page works.
+
+Google also caches the file, generally for up to 24 hours, and longer if a refresh fails with a 5xx or 429. It can follow a `Cache-Control: max-age` header. A fix you deploy now may take up to a day to be seen. Google corrected this part of its documentation on 2 December 2026, moving 429 in with the 5xx errors. We covered the change in our [robots.txt error handling update](/robots-txt-error-handling-update/).
+
+![Infographic comparing robots.txt fetch results, such as 3xx, 4xx, 5xx, 429 and DNS errors, with what Google does in each case](/images/infographics/ig-robots-txt-complete-guide-2.webp)
+
+## A starter robots.txt for a typical site
+
+Most small sites need very little. This file keeps crawlers out of the admin area, the cart and internal search results, leaves one public admin folder open and lists the sitemap:
+
+```txt
+User-agent: *
+Disallow: /admin/
+Allow: /admin/public/
+Disallow: /cart/
+Disallow: /search/
+
+Sitemap: https://www.example.com/sitemap.xml
+```
+
+`Disallow: /search/` has a trailing slash, so a post at `/search-tips/` stays crawlable. The allow rule works because `/admin/public/` is longer than `/admin/`. The sitemap line can sit anywhere, and it helps every crawler find your URLs.
+
+What the file leaves out matters too. There is no `crawl-delay`, because Google ignores it, and no attempt to hide pages that should not be indexed, because disallow cannot do that. If you have nothing to block, an empty file, or no file at all, is fine: a 404 for robots.txt simply means no restrictions.
+
+## Common robots.txt mistakes
+
+| Mistake | What happens |
+|---|---|
+| `Disallow: /` left over from staging | Blocks the whole live site for every crawler |
+| Blocking CSS or JavaScript folders | Google cannot render the page properly to evaluate it |
+| Using disallow to hide indexed pages | They stay indexed, now without a description. Use noindex instead |
+| File placed anywhere but the root | Ignored. It must be at the top level of each host |
+| Relying on `crawl-delay` for Googlebot | Google does not support the field |
+| Rules only in the `*` group after adding a Googlebot group | Googlebot ignores the `*` rules |
+| `Disallow: /search` to block site search | Also blocks `/search-tips/` and any other path starting with `/search` |
+| `/*.pdf$` to block PDFs | Misses PDF links with a query string |
+| Returning 403 for robots.txt | Treated as no robots.txt at all |
+
+Before you deploy a change, run your important URLs through the tester function above, or any syntax checker, against the new file. A quick check catches typos a read-through misses.
+
+## FAQ about robots.txt
+
+### Does robots.txt stop a page being indexed?
+
+No. It only stops crawling. A blocked page can still appear in results without a description if other sites link to it. Use a noindex tag, with crawling allowed, to keep it out.
+
+### Where must the robots.txt file be located?
+
+At the top-level directory of the host, such as `https://www.example.com/robots.txt`. It applies only to that host, protocol and port. A file in a subfolder is not valid.
+
+### Is robots.txt case sensitive?
+
+Path values are, so `Disallow: /Admin/` is different from `Disallow: /admin/`. Field names like `User-agent` and `Disallow` are not.
+
+### Does Google support crawl-delay?
+
+No. Google supports only user-agent, allow, disallow and sitemap, and ignores other fields including crawl-delay.
+
+### What is the maximum size of a robots.txt file?
+
+Google reads up to 500 KiB. Anything after that is ignored.
+
+### How long does Google take to see a robots.txt change?
+
+Google generally caches the file for up to 24 hours. It can be longer if fetching the file fails with a server error or a 429.

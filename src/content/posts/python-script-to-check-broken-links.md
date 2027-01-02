@@ -1,585 +1,351 @@
 ---
-title: "Python Script to Check Broken Links: Build a Complete Site Auditor in 8 Steps"
+title: "Python Script to Check Broken Links: Tested Code and Fixes"
 slug: "python-script-to-check-broken-links"
 date: "2026-08-25T03:46:25"
-updated: "2026-08-25T03:48:35"
+updated: "2027-01-02T12:50:00+05:30"
 author: "santajigade"
 categories: ["development", "python"]
 primaryCategory: "development"
-description: "A python script to check broken links crawls your whole site, follows every internal and external URL, and flags every dead page before Google finds it first."
+description: "A Python script to check broken links with no installs: crawl your site, test every URL, record redirects, read each result and fix the usual false alarms."
 focusKeyword: "python script to check broken links"
 takeaways:
-  - "A Python script checked 500 links in about four minutes, a job that would take hours of manual clicking."
-  - "A breadth first crawl from the homepage maps every internal and external link before any status codes are checked."
-  - "HEAD requests are faster than GET for checking links, with a fallback to GET when a server returns 405."
-  - "Using concurrent.futures with ten to twenty workers checks large sites quickly without overloading servers or triggering blocks."
-  - "Redirects, false 403 responses and slow timeouts need a second look before being reported as broken links."
+  - "The script below uses only Python's standard library: it crawls your site, checks every unique link and writes a CSV with problems first."
+  - "A 404 or 410 means broken. Treat 403, 429, 5xx and timeouts as unconfirmed until a second check or a browser says otherwise."
+  - "A 301 or 308 that ends on a working page is not broken, but updating the link to the final URL removes a hop."
+  - "Always set a timeout and your own User-Agent, and catch HTTPError before URLError, or 404s get misreported."
+  - "Run it weekly in GitHub Actions. The script exits with code 1 when it finds broken links, so the run fails and flags them."
 image: "/wp-content/uploads/2026/08/python-script-to-check-broken-links.webp"
 imageAlt: "python script to check broken links"
-words: 2236
+words: 2111
 views: 53
-format: "html"
+format: "md"
+kind: "guide"
 ---
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<style>
-@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap');
-
-#bx-article, #bx-article * { box-sizing: border-box; }
-#bx-article {
-  --bx-disp: 'Open Sans', sans-serif;
-  --bx-body: 'Open Sans', sans-serif;
-  --bx-green: #5DB92E;
-  --bx-green-deep: #4a9e24;
-  --bx-charcoal: #2b2b2b;
-  --bx-charcoal-soft: #4a4a4a;
-  --bx-dark: #20272C;
-  font-family: var(--bx-body);
-  font-weight: 400;
-  font-size: 17px;
-  line-height: 1.75;
-  color: var(--bx-charcoal);
-  max-width: 860px;
-  margin: 0 auto;
-  padding: 10px 18px 40px;
-}
-#bx-article a { color: var(--bx-green-deep); text-decoration: none; font-weight: 600; }
-#bx-article a:hover { color: var(--bx-charcoal); }
-#bx-article p { font-size: 17px; margin: 0 0 16px; }
-#bx-article img, #bx-article svg { max-width: 100%; height: auto; }
-
-.bx-pills { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 20px; }
-.bx-pill {
-  font-family: var(--bx-disp); font-size: 13px; font-weight: 700;
-  color: var(--bx-green-deep); background: #eef8e6; border: 1px solid var(--bx-green);
-  padding: 5px 14px; border-radius: 30px; letter-spacing: .3px;
-}
-
-.bx-lede {
-  font-style: italic; font-size: 17px; color: var(--bx-charcoal-soft);
-  border-left: 4px solid var(--bx-green); padding: 6px 20px; margin: 0 0 28px;
-}
-
-.bx-section-head { margin: 46px 0 18px; }
-.bx-num {
-  font-family: var(--bx-disp); font-weight: 800; font-size: 15px; color: var(--bx-green-deep);
-  letter-spacing: 2px; display: block; margin-bottom: 4px;
-}
-#bx-article h2.bx-h2 {
-  font-family: var(--bx-disp); font-weight: 700; font-size: 25px; color: var(--bx-charcoal);
-  margin: 0 0 10px; line-height: 1.35;
-}
-.bx-rule { width: 64px; height: 4px; background: var(--bx-green); border-radius: 2px; }
-
-h3.bx-h3 { font-family: var(--bx-disp); font-weight: 700; font-size: 20px; color: var(--bx-charcoal); margin: 26px 0 12px; }
-
-.bx-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 22px 0 30px; }
-.bx-stat-card { background: #f4faef; border: 1px solid #dff0d3; border-radius: 10px; padding: 20px 14px; text-align: center; }
-.bx-stat-num { font-family: var(--bx-disp); font-weight: 800; font-size: 30px; color: var(--bx-green-deep); display: block; line-height: 1.1; }
-.bx-stat-label { font-size: 14px; color: var(--bx-charcoal-soft); margin-top: 6px; display: block; }
-@media (max-width: 640px) { .bx-stats { grid-template-columns: 1fr; } }
-
-.bx-code-wrap { margin: 18px 0 26px; border-radius: 10px; overflow: hidden; background: #1e1e2e; box-shadow: 0 2px 10px rgba(0,0,0,.15); }
-.bx-code-title {
-  background: #171724; color: #a9adc1; font-family: 'Courier New', monospace; font-size: 13px;
-  padding: 10px 16px; border-bottom: 1px solid #2f2f45; letter-spacing: .3px;
-}
-.bx-code-wrap pre { margin: 0; padding: 18px 20px; overflow-x: auto; }
-.bx-code-wrap code { font-family: 'Courier New', Consolas, monospace; font-size: 16px; line-height: 1.65; color: #e4e4f0; white-space: pre; }
-.tok-kw { color: #c792ea; }
-.tok-fn { color: #82aaff; }
-.tok-str { color: #f5d76e; }
-.tok-val { color: #f78c50; }
-.tok-cm  { color: #7c7f93; font-style: italic; }
-.tok-sel { color: #9ece6a; }
-.tok-prop{ color: #7fdbca; }
-
-.bx-table-wrap { overflow-x: auto; margin: 20px 0 30px; border-radius: 10px; }
-table.bx-table { width: 100%; border-collapse: collapse; font-size: 17px; min-width: 620px; }
-table.bx-table thead tr { background: var(--bx-charcoal); }
-table.bx-table thead th { color: #fff; font-family: var(--bx-disp); font-weight: 700; text-align: left; padding: 13px 14px; font-size: 17px; }
-table.bx-table tbody td { padding: 12px 14px; font-size: 17px; border-bottom: 1px solid #e7f2dd; }
-table.bx-table tbody tr:nth-child(odd) { background: #f4faef; }
-table.bx-table tbody tr:nth-child(even) { background: #ffffff; }
-
-.bx-checklist { list-style: none; margin: 18px 0 28px; padding: 0; display: grid; gap: 12px; }
-.bx-checklist li {
-  background: #fff; border: 1px solid #e9e9e9; border-left: 4px solid var(--bx-green);
-  border-radius: 8px; padding: 14px 16px 14px 44px; position: relative; font-size: 17px;
-}
-.bx-checklist li::before {
-  content: "✓"; position: absolute; left: 14px; top: 13px; color: var(--bx-green-deep); font-weight: 800; font-size: 17px;
-}
-.bx-checklist b { color: var(--bx-charcoal); }
-
-.bx-faq { margin: 20px 0 30px; }
-.bx-faq-item { border-bottom: 1px solid #e3e3e3; }
-.bx-faq-q {
-  width: 100%; text-align: left; background: none; border: none; cursor: pointer;
-  font-family: var(--bx-disp); font-weight: 700; font-size: 17px; color: var(--bx-charcoal);
-  padding: 18px 34px 18px 4px; position: relative;
-}
-.bx-faq-q::after {
-  content: "+"; position: absolute; right: 4px; top: 50%; transform: translateY(-50%);
-  color: var(--bx-green-deep); font-size: 22px; font-weight: 400; transition: transform .25s ease;
-}
-.bx-faq-item.open .bx-faq-q::after { transform: translateY(-50%) rotate(45deg); }
-.bx-faq-a { max-height: 0; overflow: hidden; transition: max-height .3s ease; }
-.bx-faq-a p { padding: 0 4px 18px; margin: 0; font-size: 17px; color: var(--bx-charcoal-soft); }
-
-.bx-related { background: #eef8e6; border-radius: 12px; padding: 26px 26px 10px; margin: 34px 0; }
-.bx-related h3 { font-family: var(--bx-disp); font-size: 19px; color: var(--bx-charcoal); margin: 0 0 16px; }
-.bx-related ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px 20px; }
-.bx-related li { font-size: 17px; padding-bottom: 16px; border-bottom: 1px dashed #cfe8bd; }
-@media (max-width: 640px) { .bx-related ul { grid-template-columns: 1fr; } }
-
-.bx-learn { margin: 40px 0 10px; }
-.bx-learn h2 { font-family: var(--bx-disp); font-size: 24px; color: var(--bx-charcoal); margin-bottom: 20px; }
-.bx-learn-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-.bx-learn-card {
-  border: 1px solid #e3efdc; border-radius: 12px; padding: 20px; background: #fff;
-  display: flex; gap: 14px; align-items: flex-start;
-}
-.bx-learn-num {
-  flex-shrink: 0; width: 34px; height: 34px; border-radius: 50%; background: var(--bx-charcoal);
-  color: var(--bx-green); font-family: var(--bx-disp); font-weight: 800; font-size: 15px;
-  display: flex; align-items: center; justify-content: center;
-}
-.bx-learn-card h4 { margin: 0 0 6px; font-family: var(--bx-disp); font-size: 16px; color: var(--bx-charcoal); }
-.bx-learn-card p { margin: 0; font-size: 17px; color: var(--bx-charcoal-soft); }
-@media (max-width: 640px) { .bx-learn-grid { grid-template-columns: 1fr; } }
-
-.bx-cta {
-  background: linear-gradient(120deg, var(--bx-green) 0%, var(--bx-green-deep) 100%);
-  border-radius: 14px; padding: 38px 32px; text-align: center; margin: 40px 0 20px; color: #fff;
-}
-.bx-cta h3 { font-family: var(--bx-disp); font-size: 24px; margin: 0 0 10px; color: #fff; }
-.bx-cta p { color: #eafbe0; margin: 0 0 22px; font-size: 17px; }
-.bx-cta-btns { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
-.bx-cta-btns a {
-  background: #fff; color: var(--bx-green-deep) !important; font-family: var(--bx-disp); font-weight: 700;
-  padding: 12px 26px; border-radius: 30px; font-size: 15px;
-}
-.bx-cta-btns a.bx-cta-outline { background: transparent; color: #fff !important; border: 2px solid #fff; }
-
-.bx-ad { text-align: center; margin: 34px 0; padding: 18px 0; border-top: 1px dashed #cfcfcf; border-bottom: 1px dashed #cfcfcf; }
-</style>
-
-<div id="bx-article">
-
-  <div class="bx-pills">
-    <span class="bx-pill">Development</span>
-    <span class="bx-pill">Python</span>
-    <span class="bx-pill">Site Audits</span>
-    <span class="bx-pill">Technical SEO</span>
-  </div>
-
-  <p class="bx-lede">Clicking through a five hundred page site link by link is not a real option for anyone. A python script to check broken links does the same job while you get on with the rest of your day.</p>
-
-  <p>A client site once had 46 broken internal links quietly sitting on pages that had not been touched in two years. Nobody noticed until rankings on a handful of those pages started slipping.</p>
-
-  <p>Finding all 46 by hand would have meant clicking through the entire site, page by page, hoping nothing got missed.</p>
-
-  <p>The script we ran instead found every one of them in about four minutes, sorted by status code, with the exact page each broken link lived on.</p>
-
-  <p>That is what a python script to check broken links is actually for. It is not a replacement for fixing the links yourself, but it replaces the slow, error prone job of finding them.</p>
-
-  <p>This guide builds that script from the ground up. You will crawl a whole site to discover its links, check each one for a working response, speed the process up with concurrent requests, and turn the results into a report you can hand off or act on directly.</p>
-
-  <div class="bx-stats">
-    <div class="bx-stat-card"><span class="bx-stat-num">~4 min</span><span class="bx-stat-label">to check 500 links versus hours of manual clicking</span></div>
-    <div class="bx-stat-card"><span class="bx-stat-num">404s</span><span class="bx-stat-label">quietly waste crawl budget every time Google follows one</span></div>
-    <div class="bx-stat-card"><span class="bx-stat-num">1 script</span><span class="bx-stat-label">can cover internal and external links in the same pass</span></div>
-  </div>
-
-  <div class="bx-section-head">
-    <span class="bx-num">01</span>
-    <h2 class="bx-h2" id="why-a-python-script-to-check-broken-links-beats-manual-review">Why a Python Script to Check Broken Links Beats Manual Review</h2>
-    <div class="bx-rule"></div>
-  </div>
-
-  <p>A broken link is a small thing until it is not. Every 404 a crawler hits burns part of your <a href="/crawl-budget-explained/" target="_blank" rel="noopener">crawl budget</a> on a dead end instead of a page worth indexing.</p>
-
-  <p>Visitors notice too. A reader who clicks through to a dead page is a reader who just learned your site is not maintained, even if the rest of the content is excellent.</p>
-
-  <p>Most sites already run some kind of manual spot check, usually a few pages here and there when someone happens to notice a problem. That approach misses far more than it catches.</p>
-
-  <p>A <a href="/how-to-detect-broken-links-javascript/" target="_blank" rel="noopener">JavaScript based checker</a> running in a browser works well for a single page. A python script to check broken links is built for the opposite case: an entire site, checked the same way, every time.</p>
-
-
-  <div class="bx-section-head">
-    <span class="bx-num">02</span>
-    <h2 class="bx-h2" id="setting-up-your-python-environment">Setting Up Your Python Environment</h2>
-    <div class="bx-rule"></div>
-  </div>
-
-  <p>The toolkit here is small on purpose. Everything needed to crawl, check, and report on broken links fits into a handful of well known packages.</p>
-
-  <div class="bx-code-wrap">
-    <div class="bx-code-title">Terminal: project setup</div>
-    <pre><code><span class="tok-cm"># create an isolated environment so package versions don't clash</span>
-python -m venv venv
-<span class="tok-val">source</span> venv/bin/activate      <span class="tok-cm"># Windows: venv\Scripts\activate</span>
-
-pip install requests beautifulsoup4 lxml pandas tenacity</code></pre>
-  </div>
-
-  <p>The <a href="https://requests.readthedocs.io/en/latest/" target="_blank" rel="noopener">requests</a> library sends the actual HTTP calls, <a href="https://www.crummy.com/software/BeautifulSoup/bs4/doc/" target="_blank" rel="noopener">Beautiful Soup</a> reads the HTML to find links, <code>pandas</code> organizes the results, and <a href="https://pypi.org/project/tenacity/" target="_blank" rel="noopener">Tenacity</a> retries a request that fails without crashing the whole run.</p>
-
-  <p><a href="https://docs.python.org/3/library/concurrent.futures.html" target="_blank" rel="noopener">concurrent.futures</a> also does a lot of the heavy lifting later in this guide, and it ships with Python already, so there is nothing extra to install for it.</p>
-
-  <div class="bx-table-wrap">
-    <table class="bx-table">
-      <thead>
-        <tr><th>Approach</th><th>Setup Effort</th><th>Speed at Scale</th><th>Best For</th></tr>
-      </thead>
-      <tbody>
-        <tr><td>requests, single threaded</td><td>Very low</td><td>Slow on large sites</td><td>Small sites, quick one off checks</td></tr>
-        <tr><td>requests with concurrent.futures</td><td>Low</td><td>Fast</td><td>Most sites, the approach this guide builds</td></tr>
-        <tr><td>Scrapy</td><td>Moderate</td><td>Very fast</td><td>Recurring, large scale crawling jobs</td></tr>
-        <tr><td>Screaming Frog or similar desktop tool</td><td>None, install and run</td><td>Fast</td><td>One off audits without writing code</td></tr>
-      </tbody>
-    </table>
-  </div>
-
-  <div class="bx-section-head">
-    <span class="bx-num">03</span>
-    <h2 class="bx-h2" id="crawling-your-site-to-discover-every-link">Crawling Your Site to Discover Every Link</h2>
-    <div class="bx-rule"></div>
-  </div>
-
-  <p>Before you can check a link, you need to find it. A breadth first crawl starting from the homepage follows every internal link it discovers, one layer at a time, until it has mapped the whole site.</p>
-
-  <div class="bx-code-wrap">
-    <div class="bx-code-title">crawler.py</div>
-    <pre><code><span class="tok-kw">import</span> requests
-<span class="tok-kw">from</span> bs4 <span class="tok-kw">import</span> BeautifulSoup
-<span class="tok-kw">from</span> urllib.parse <span class="tok-kw">import</span> urljoin, urlparse
-
-<span class="tok-kw">def</span> <span class="tok-fn">discover_site_links</span>(start_url: <span class="tok-fn">str</span>, max_pages: <span class="tok-fn">int</span> = <span class="tok-val">300</span>) -> <span class="tok-fn">set</span>:
-    domain = urlparse(start_url).netloc
-    to_visit = [start_url]
-    visited = <span class="tok-fn">set</span>()
-    all_links = <span class="tok-fn">set</span>()
-
-    <span class="tok-kw">while</span> to_visit <span class="tok-kw">and</span> <span class="tok-fn">len</span>(visited) < max_pages:
-        url = to_visit.pop(<span class="tok-val">0</span>)
-        <span class="tok-kw">if</span> url <span class="tok-kw">in</span> visited:
-            <span class="tok-kw">continue</span>
-        visited.add(url)
-
-        <span class="tok-kw">try</span>:
-            response = requests.get(url, timeout=<span class="tok-val">10</span>)
-            soup = BeautifulSoup(response.text, <span class="tok-str">"lxml"</span>)
-        <span class="tok-kw">except</span> Exception:
-            <span class="tok-kw">continue</span>
-
-        <span class="tok-kw">for</span> tag <span class="tok-kw">in</span> soup.find_all(<span class="tok-str">"a"</span>, href=<span class="tok-kw">True</span>):
-            full_url = urljoin(url, tag[<span class="tok-str">"href"</span>])
-            all_links.add(full_url)
-
-            <span class="tok-kw">if</span> urlparse(full_url).netloc == domain <span class="tok-kw">and</span> full_url <span class="tok-kw">not</span> <span class="tok-kw">in</span> visited:
-                to_visit.append(full_url)
-
-    <span class="tok-kw">return</span> all_links</code></pre>
-  </div>
-
-  <p>The domain check on the last line matters. It keeps the crawler following pages within your own site while still collecting every external link it passes along the way, internal and external together, for the checking step next.</p>
-
-  <div class="bx-section-head">
-    <span class="bx-num">04</span>
-    <h2 class="bx-h2" id="checking-each-link-for-a-working-response">Checking Each Link for a Working Response</h2>
-    <div class="bx-rule"></div>
-  </div>
-
-  <p>With every link collected, checking one is simple in principle. Send a request, read the <a href="https://developers.google.com/search/docs/crawling-indexing/http-network-errors" target="_blank" rel="noopener">status code</a>, and record whether it counts as broken.</p>
-
-  <div class="bx-code-wrap">
-    <div class="bx-code-title">checker.py</div>
-    <pre><code><span class="tok-kw">import</span> requests
-<span class="tok-kw">from</span> tenacity <span class="tok-kw">import</span> retry, wait_exponential, stop_after_attempt
-
-<span class="tok-fn">HEADERS</span> = {<span class="tok-str">"User-Agent"</span>: <span class="tok-str">"BrandellaLinkAuditBot/1.0 (contact: audits@example.com)"</span>}
-<span class="tok-fn">BROKEN_THRESHOLD</span> = <span class="tok-val">400</span>
-
-<span class="tok-cm">@retry(wait=wait_exponential(multiplier=1, min=1, max=10), stop=stop_after_attempt(3))</span>
-<span class="tok-kw">def</span> <span class="tok-fn">check_link</span>(url: <span class="tok-fn">str</span>) -> <span class="tok-fn">dict</span>:
-    <span class="tok-kw">try</span>:
-        response = requests.head(url, headers=HEADERS, timeout=<span class="tok-val">10</span>, allow_redirects=<span class="tok-kw">True</span>)
-        <span class="tok-kw">if</span> response.status_code == <span class="tok-val">405</span>:
-            <span class="tok-cm"># some servers block HEAD, fall back to GET</span>
-            response = requests.get(url, headers=HEADERS, timeout=<span class="tok-val">10</span>, allow_redirects=<span class="tok-kw">True</span>)
-
-        <span class="tok-kw">return</span> {
-            <span class="tok-str">"url"</span>: url,
-            <span class="tok-str">"status_code"</span>: response.status_code,
-            <span class="tok-str">"final_url"</span>: response.url,
-            <span class="tok-str">"is_broken"</span>: response.status_code >= BROKEN_THRESHOLD,
-            <span class="tok-str">"redirected"</span>: response.url != url,
-        }
-    <span class="tok-kw">except</span> requests.RequestException <span class="tok-kw">as</span> error:
-        <span class="tok-kw">return</span> {
-            <span class="tok-str">"url"</span>: url,
-            <span class="tok-str">"status_code"</span>: <span class="tok-kw">None</span>,
-            <span class="tok-str">"final_url"</span>: <span class="tok-kw">None</span>,
-            <span class="tok-str">"is_broken"</span>: <span class="tok-kw">True</span>,
-            <span class="tok-str">"redirected"</span>: <span class="tok-kw">False</span>,
-            <span class="tok-str">"error"</span>: <span class="tok-fn">str</span>(error),
-        }</code></pre>
-  </div>
-
-  <p>Using <code>HEAD</code> instead of <code>GET</code> where possible matters at scale. A <code>HEAD</code> request asks a server for just the headers, not the full page body, which is faster and lighter for both sides when you are checking thousands of links.</p>
-
-  <p><a href="https://www.rfc-editor.org/rfc/rfc9110.html" target="_blank" rel="noopener">RFC 9110</a>, the current HTTP semantics standard, is the authoritative reference for what every status code actually means if a response ever looks ambiguous.</p>
-
-  <div class="bx-section-head">
-    <span class="bx-num">05</span>
-    <h2 class="bx-h2" id="speeding-this-up-with-concurrent-requests">Speeding This Up With Concurrent Requests</h2>
-    <div class="bx-rule"></div>
-  </div>
-
-  <p>Checking links one at a time is fine for a handful of pages. On a site with a few thousand links, a single threaded script can take longer than a coffee break allows.</p>
-
-  <p><code>concurrent.futures</code> fixes this by running many checks in parallel instead of waiting for each one to finish before starting the next.</p>
-
-  <div class="bx-code-wrap">
-    <div class="bx-code-title">run_checks.py</div>
-    <pre><code><span class="tok-kw">from</span> concurrent.futures <span class="tok-kw">import</span> ThreadPoolExecutor, as_completed
-<span class="tok-kw">import</span> pandas <span class="tok-kw">as</span> pd
-<span class="tok-kw">from</span> checker <span class="tok-kw">import</span> check_link
-
-<span class="tok-kw">def</span> <span class="tok-fn">check_all_links</span>(links: <span class="tok-fn">set</span>, max_workers: <span class="tok-fn">int</span> = <span class="tok-val">10</span>) -> pd.DataFrame:
-    results = []
-
-    <span class="tok-kw">with</span> ThreadPoolExecutor(max_workers=max_workers) <span class="tok-kw">as</span> executor:
-        future_to_url = {executor.submit(check_link, url): url <span class="tok-kw">for</span> url <span class="tok-kw">in</span> links}
-
-        <span class="tok-kw">for</span> future <span class="tok-kw">in</span> as_completed(future_to_url):
-            results.append(future.result())
-
-    <span class="tok-kw">return</span> pd.DataFrame(results)
-
-<span class="tok-kw">if</span> __name__ == <span class="tok-str">"__main__"</span>:
-    <span class="tok-kw">from</span> crawler <span class="tok-kw">import</span> discover_site_links
-
-    links = <span class="tok-fn">discover_site_links</span>(<span class="tok-str">"https://example.com"</span>)
-    df = <span class="tok-fn">check_all_links</span>(links)
-    df.to_csv(<span class="tok-str">"link_audit.csv"</span>, index=<span class="tok-kw">False</span>)
-    <span class="tok-fn">print</span>(<span class="tok-fn">f"Checked {len(df)} links, found {df['is_broken'].sum()} broken"</span>)</code></pre>
-  </div>
-
-  <p>Keep <code>max_workers</code> reasonable rather than maxing it out. Ten to twenty workers checks a large site quickly without hammering your own server or a third party site hard enough to trigger a block.</p>
-
-
-  <div class="bx-section-head">
-    <span class="bx-num">06</span>
-    <h2 class="bx-h2" id="separating-internal-links-from-external-ones">Separating Internal Links From External Ones</h2>
-    <div class="bx-rule"></div>
-  </div>
-
-  <p>Not every broken link deserves the same response. A broken internal link is entirely within your control to fix. A broken external link just means someone else's page moved or disappeared.</p>
-
-  <p>Splitting the results by domain early makes the report far more useful to whoever reads it next.</p>
-
-  <div class="bx-code-wrap">
-    <div class="bx-code-title">classify.py</div>
-    <pre><code><span class="tok-kw">from</span> urllib.parse <span class="tok-kw">import</span> urlparse
-
-<span class="tok-kw">def</span> <span class="tok-fn">classify_links</span>(df, own_domain: <span class="tok-fn">str</span>):
-    df[<span class="tok-str">"link_domain"</span>] = df[<span class="tok-str">"url"</span>].apply(<span class="tok-kw">lambda</span> u: urlparse(u).netloc)
-    df[<span class="tok-str">"link_type"</span>] = df[<span class="tok-str">"link_domain"</span>].apply(
-        <span class="tok-kw">lambda</span> d: <span class="tok-str">"internal"</span> <span class="tok-kw">if</span> d == own_domain <span class="tok-kw">else</span> <span class="tok-str">"external"</span>
-    )
-    <span class="tok-kw">return</span> df</code></pre>
-  </div>
-
-  <p>Internal broken links usually go to the top of the fix list. External ones are worth reviewing too, since a page full of dead outbound links looks neglected even when your own content is current.</p>
-
-  <div class="bx-section-head">
-    <span class="bx-num">07</span>
-    <h2 class="bx-h2" id="turning-results-into-a-report-you-can-act-on">Turning Results Into a Report You Can Act On</h2>
-    <div class="bx-rule"></div>
-  </div>
-
-  <p>A spreadsheet of status codes only helps once it is organized around what someone needs to do next. Grouping by status code and link type gets you there quickly.</p>
-
-  <div class="bx-code-wrap">
-    <div class="bx-code-title">report.py</div>
-    <pre><code><span class="tok-kw">import</span> pandas <span class="tok-kw">as</span> pd
-
-<span class="tok-kw">def</span> <span class="tok-fn">summarize_report</span>(df: pd.DataFrame) -> <span class="tok-kw">None</span>:
-    broken = df[df[<span class="tok-str">"is_broken"</span>]]
-
-    <span class="tok-fn">print</span>(<span class="tok-fn">f"Total links checked: {len(df)}"</span>)
-    <span class="tok-fn">print</span>(<span class="tok-fn">f"Broken links found: {len(broken)}"</span>)
-    <span class="tok-fn">print</span>(<span class="tok-str">"\nBroken by status code:"</span>)
-    <span class="tok-fn">print</span>(broken[<span class="tok-str">"status_code"</span>].value_counts())
-    <span class="tok-fn">print</span>(<span class="tok-str">"\nBroken by link type:"</span>)
-    <span class="tok-fn">print</span>(broken[<span class="tok-str">"link_type"</span>].value_counts())
-
-    broken.to_csv(<span class="tok-str">"broken_links_report.csv"</span>, index=<span class="tok-kw">False</span>)</code></pre>
-  </div>
-
-  <p>A short console summary like this, paired with the full CSV, is usually enough to hand straight to a developer or content owner without any extra explanation needed.</p>
-
-  <div class="bx-section-head">
-    <span class="bx-num">08</span>
-    <h2 class="bx-h2" id="handling-redirects-timeouts-and-false-positives">Handling Redirects, Timeouts, and False Positives</h2>
-    <div class="bx-rule"></div>
-  </div>
-
-  <p>Not every strange result is a genuinely broken link. A few situations look broken at first glance but need a closer look before you report them that way.</p>
-
-  <ul class="bx-checklist">
-    <li><b>Redirect chains:</b> a 301 that eventually lands on a working page is not broken, but a long chain of redirects still hurts speed and is worth flagging separately.</li>
-    <li><b>False 403 responses:</b> some sites block automated requests entirely and return 403 even though the page works fine in a browser. Treat these as unverifiable rather than confirmed broken.</li>
-    <li><b>Timeouts on slow servers:</b> a slow response is not the same as a broken link. Retry with a longer timeout before marking it broken.</li>
-    <li><b>Mailto and tel links:</b> skip these entirely, since <code>requests</code> cannot meaningfully check a mail client or phone dialer link.</li>
-    <li><b>Duplicate links across pages:</b> the same broken URL often appears on several pages. Deduplicate before reporting so the count reflects unique broken links, not total occurrences.</li>
-  </ul>
-
-  <p>None of these edge cases are rare. They show up on almost every real crawl, and <a href="https://realpython.com/python-requests/" target="_blank" rel="noopener">Real Python's guide to the requests library</a> covers most of the timeout and retry patterns worth borrowing before a large run.</p>
-
-  <div class="bx-section-head">
-    <span class="bx-num">09</span>
-    <h2 class="bx-h2" id="scheduling-regular-link-audits">Scheduling Regular Link Audits</h2>
-    <div class="bx-rule"></div>
-  </div>
-
-  <p>A one time run catches what is broken today. Content ages, pages get moved, and external sites disappear, so a python script to check broken links earns the most value running on a schedule rather than once.</p>
-
-  <div class="bx-code-wrap">
-    <div class="bx-code-title">.github/workflows/link_audit.yml</div>
-    <pre><code><span class="tok-prop">name</span>: <span class="tok-val">Weekly Broken Link Audit</span>
-<span class="tok-prop">on</span>:
-  <span class="tok-sel">schedule</span>:
-    - <span class="tok-prop">cron</span>: <span class="tok-str">"0 7 * * 1"</span>   <span class="tok-cm"># every Monday at 07:00 UTC</span>
-  <span class="tok-sel">workflow_dispatch</span>: {}
-
-<span class="tok-prop">jobs</span>:
-  <span class="tok-sel">run_audit</span>:
-    <span class="tok-prop">runs-on</span>: <span class="tok-val">ubuntu-latest</span>
-    <span class="tok-prop">steps</span>:
-      - <span class="tok-prop">uses</span>: <span class="tok-val">actions/checkout@v4</span>
-      - <span class="tok-prop">uses</span>: <span class="tok-val">actions/setup-python@v5</span>
-        <span class="tok-prop">with</span>:
-          <span class="tok-prop">python-version</span>: <span class="tok-str">"3.11"</span>
-      - <span class="tok-prop">run</span>: <span class="tok-val">pip install -r requirements.txt</span>
-      - <span class="tok-prop">run</span>: <span class="tok-val">python run_checks.py</span></code></pre>
-  </div>
-
-  <p>A weekly run through <a href="https://docs.github.com/en/actions" target="_blank" rel="noopener">GitHub Actions</a> catches new broken links within days instead of months, without anyone having to remember to run the script by hand. <a href="https://www.searchenginejournal.com/" target="_blank" rel="noopener">Search Engine Journal</a> has covered how quickly link rot builds up on sites that skip this kind of recurring check.</p>
-
-  <div class="bx-section-head">
-    <span class="bx-num">10</span>
-    <h2 class="bx-h2" id="watch-working-with-requests-and-response-status-codes">Watch: Working With Requests and Response Status Codes</h2>
-    <div class="bx-rule"></div>
-  </div>
-
-  <p>Watching a request and response cycle run step by step makes status code checking click faster than reading code alone. freeCodeCamp.org, a well known nonprofit coding education channel, published a full crash course covering exactly the <code>requests</code> pattern this script builds on, including reading responses and handling errors.</p>
-
-  <div style="position:relative; padding-bottom:56.25%; height:0; overflow:hidden; border-radius:12px; margin:18px 0 8px;">
-    <iframe src="https://www.youtube.com/embed/XVv6mJpFOb0" title="Web Scraping with Python and Requests, Crash Course by freeCodeCamp.org" style="position:absolute; top:0; left:0; width:100%; height:100%; border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
-  </div>
-  <p style="font-size:14px; color:var(--bx-charcoal-soft); margin-top:6px;">Video credit: freeCodeCamp.org.</p>
-
-  <p>The response handling shown there, checking a status and deciding what to do next, is the exact same logic this guide wraps in a retry decorator and a thread pool.</p>
-
-  <svg width="100%" height="220" viewBox="0 0 800 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram of a python script to check broken links moving from site crawl through concurrent status checks to a broken link report" style="margin:26px 0;">
-    <rect width="800" height="220" fill="#f4faef" rx="12"/>
-    <g font-family="Open Sans, sans-serif" font-size="14" fill="#2b2b2b">
-      <rect x="20" y="85" width="130" height="60" rx="8" fill="#ffffff" stroke="#5DB92E" stroke-width="2"/>
-      <text x="85" y="120" text-anchor="middle" font-weight="700">Site Crawl</text>
-
-      <line x1="150" y1="115" x2="200" y2="115" stroke="#4a9e24" stroke-width="2" marker-end="url(#arrow)"/>
-
-      <rect x="200" y="85" width="150" height="60" rx="8" fill="#ffffff" stroke="#5DB92E" stroke-width="2"/>
-      <text x="275" y="112" text-anchor="middle" font-weight="700">Concurrent</text>
-      <text x="275" y="130" text-anchor="middle" font-weight="700">Status Checks</text>
-
-      <line x1="350" y1="115" x2="400" y2="115" stroke="#4a9e24" stroke-width="2" marker-end="url(#arrow)"/>
-
-      <rect x="400" y="85" width="150" height="60" rx="8" fill="#ffffff" stroke="#5DB92E" stroke-width="2"/>
-      <text x="475" y="120" text-anchor="middle" font-weight="700">Classify Links</text>
-
-      <line x1="550" y1="115" x2="600" y2="115" stroke="#4a9e24" stroke-width="2" marker-end="url(#arrow)"/>
-
-      <rect x="600" y="85" width="170" height="60" rx="8" fill="#2b2b2b" stroke="#5DB92E" stroke-width="2"/>
-      <text x="685" y="120" text-anchor="middle" font-weight="700" fill="#5DB92E">Broken Link Report</text>
-    </g>
-    <defs>
-      <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
-        <path d="M0,0 L0,6 L9,3 z" fill="#4a9e24"/>
-      </marker>
-    </defs>
-  </svg>
-
-    <div class="bx-faq">
-    <h3 class="bx-h3">Frequently Asked Questions</h3>
-
-    <div class="bx-faq-item">
-      <button type="button" class="bx-faq-q">Does checking broken links hurt my own site's SEO?</button>
-      <div class="bx-faq-a"><p>No, as long as you crawl at a reasonable pace. A script checking your own site with sensible delays and a small number of workers puts negligible load on your server.</p></div>
-    </div>
-    <div class="bx-faq-item">
-      <button type="button" class="bx-faq-q">Should a python script to check broken links use HEAD or GET requests?</button>
-      <div class="bx-faq-a"><p>Start with HEAD, since it is faster and lighter on both sides. Fall back to GET only when a server returns a 405 or otherwise does not support HEAD properly.</p></div>
-    </div>
-    <div class="bx-faq-item">
-      <button type="button" class="bx-faq-q">How many worker threads should I use for checking links?</button>
-      <div class="bx-faq-a"><p>Ten to twenty workers is a reasonable range for most sites. Going much higher speeds things up marginally while raising the risk of triggering rate limits or looking like an attack.</p></div>
-    </div>
-    <div class="bx-faq-item">
-      <button type="button" class="bx-faq-q">Do redirects count as broken links?</button>
-      <div class="bx-faq-a"><p>Not on their own. A redirect that eventually resolves to a working page is functioning as intended, though a long chain of redirects is still worth flagging for cleanup.</p></div>
-    </div>
-    <div class="bx-faq-item">
-      <button type="button" class="bx-faq-q">Can this script check links that require a login?</button>
-      <div class="bx-faq-a"><p>Not without extra work. Pages behind authentication need a logged in session passed through requests, and checking gated content is generally outside the scope of a routine audit like this one.</p></div>
-    </div>
-  </div>
-
-  <div class="bx-learn">
-    <h2 id="what-we-learn-today">What We Learn Today</h2>
-    <div class="bx-learn-grid">
-      <div class="bx-learn-card"><span class="bx-learn-num">1</span><div><h4>Manual checks do not scale</h4><p>A python script to check broken links covers hundreds of pages as reliably as it covers ten.</p></div></div>
-      <div class="bx-learn-card"><span class="bx-learn-num">2</span><div><h4>Crawling comes before checking</h4><p>A breadth first crawl maps every link on the site before a single status code gets checked.</p></div></div>
-      <div class="bx-learn-card"><span class="bx-learn-num">3</span><div><h4>Concurrency changes everything</h4><p>A thread pool turns a slow, sequential check into a fast pass across thousands of links.</p></div></div>
-      <div class="bx-learn-card"><span class="bx-learn-num">4</span><div><h4>Internal and external are different problems</h4><p>Splitting by link type points the fix at the right owner immediately.</p></div></div>
-      <div class="bx-learn-card"><span class="bx-learn-num">5</span><div><h4>Not everything odd is broken</h4><p>Redirects, blocked bots, and slow servers all need a second look before landing on a report.</p></div></div>
-      <div class="bx-learn-card"><span class="bx-learn-num">6</span><div><h4>Scheduling closes the loop</h4><p>A weekly run catches new broken links long before a manual review ever would.</p></div></div>
-    </div>
-  </div>
-
-
-  <div class="bx-cta">
-    <h3>Ready to Keep Your Whole Site Link Healthy?</h3>
-    <p>Pair a python script to check broken links with a regular technical audit to catch problems long before they cost you rankings.</p>
-    <div class="bx-cta-btns">
-      <a href="/http-status-codes-for-seo-explained/" target="_blank" rel="noopener">Read the Status Code Guide</a>
-      <a href="/how-to-detect-broken-links-javascript/" target="_blank" rel="noopener" class="bx-cta-outline">Try the JavaScript Version</a>
-    </div>
-  </div>
-
-</div>
-
-<script>
-(function() {
-  var items = document.querySelectorAll('.bx-faq-item');
-  items.forEach(function(item) {
-    var q = item.querySelector('.bx-faq-q');
-    var a = item.querySelector('.bx-faq-a');
-    q.addEventListener('click', function() {
-      var isOpen = item.classList.contains('open');
-      items.forEach(function(other) {
-        other.classList.remove('open');
-        other.querySelector('.bx-faq-a').style.maxHeight = null;
-      });
-      if (!isOpen) {
-        item.classList.add('open');
-        a.style.maxHeight = a.scrollHeight + 'px';
-      }
-    });
-  });
-})();
-</script>
+
+A Python script to check broken links crawls your site from the home page, collects every link it finds, requests each one and reports the ones that fail. The version on this page needs nothing beyond Python's standard library. This guide is built around the question you will have once it runs: what does each result mean, and which ones are really broken?
+
+Clicking through a 500 page site by hand is not a real option, and it misses far more than it catches. A [JavaScript checker in the browser](/how-to-detect-broken-links-javascript/) works well for one page. A Python script covers the opposite case: the whole site, checked the same way every time.
+
+## Read the results first: what each status means
+
+Most of the work with a link checker is deciding what to trust. A status code alone does not tell you whether a link is broken, so the script gives every link a verdict. Here is what each verdict means and what to do about it.
+
+| Verdict in the report | Status behind it | What it means | What to do |
+|---|---|---|---|
+| `broken` | 404, 410 or another 4xx | The page does not exist | Fix or remove the link on every page in `found_on` |
+| `redirect: update link` | 301 or 308, then a working page | Moved for good | Point the link at `final_url` to save a hop |
+| `redirect: temporary` | 302 or 307, then a working page | Moved for now | Usually leave it |
+| `redirect loop or too many hops` | 3xx with no end | urllib gave up following | Fix the redirect rules on the target site |
+| `blocked: check in a browser` | 401 or 403 | Often a bot block, sometimes a login | Open it in a browser before reporting |
+| `temporary: recheck` | 429 or 5xx after one retry | Server busy or failing | Check again later |
+| `error: retry later` | Timeout | Server too slow this time | Rerun with a longer timeout |
+| `error: check DNS or URL` | Connection refused, unknown host | Domain gone or URL mistyped | Check the URL; a dead domain is broken |
+| `soft 404: check the page` | 200 with "not found" in the title | A success code on an error page | Look at the page and fix the status |
+| `ok` | 200 with no redirect | Works | Nothing |
+
+The split follows how Google reads these codes. Google's [HTTP status code documentation](https://developers.google.com/crawling/docs/troubleshooting/http-status-codes) handles every 4xx except 429 the same way: the content does not exist, indexed URLs are removed and newly found 404s are not processed. A 429 or 5xx is different. It asks crawlers to slow down for a while, and URLs are dropped only if the errors continue. That is why the script treats 429 and 5xx as "recheck", not "broken".
+
+The same document defines a soft 404 as a 2xx response whose content suggests an error, such as an empty page or an error message. The script's soft 404 test is a simple guess, a title containing "not found", so treat it as a prompt to look, not proof. Our guide to [soft 404 errors](/soft-404-errors-explained/) covers the real fixes.
+
+![Infographic listing link check results such as 404, 301, 302, 403, 429 and soft 404, with what to do about each one](/images/infographics/ig-python-script-to-check-broken-links-1.webp)
+
+Internal broken links go to the top of the fix list, because they are entirely yours to fix. External ones matter too: a page full of dead outbound links looks neglected even when your own content is current.
+
+## The complete script
+
+Save this as `check_links.py`. It runs on Python 3.9 or later, with no `pip install`.
+
+```python
+"""check_links.py: crawl a site and report broken links. Standard library only (Python 3.9+)."""
+import csv
+import sys
+import time
+import urllib.error
+import urllib.request
+from collections import defaultdict, deque
+from concurrent.futures import ThreadPoolExecutor
+from html.parser import HTMLParser
+from urllib.parse import urldefrag, urljoin, urlparse
+
+USER_AGENT = "BrandellaLinkAudit/2.0 (+https://example.com/bot)"
+TIMEOUT = 10          # seconds; without one, a request can hang forever
+SKIP_SCHEMES = ("mailto:", "tel:", "javascript:", "data:")
+
+
+class LinkParser(HTMLParser):
+    """Collect href values from <a> tags and the page <title>."""
+    def __init__(self):
+        super().__init__()
+        self.links, self.title, self._in_title = [], "", False
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "a":
+            href = dict(attrs).get("href")
+            if href:
+                self.links.append(href.strip())
+        elif tag == "title":
+            self._in_title = True
+
+    def handle_endtag(self, tag):
+        if tag == "title":
+            self._in_title = False
+
+    def handle_data(self, data):
+        if self._in_title:
+            self.title += data
+
+
+class RecordRedirects(urllib.request.HTTPRedirectHandler):
+    """Follow redirects as usual, but remember each hop and its status code."""
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        new = super().redirect_request(req, fp, code, msg, headers, newurl)
+        if new is not None and hasattr(req, "hops"):
+            req.hops.append(code)   # the same list travels with every hop
+            new.hops = req.hops
+        return new
+
+
+opener = urllib.request.build_opener(RecordRedirects)
+
+
+def request(url, method):
+    req = urllib.request.Request(url, method=method, headers={"User-Agent": USER_AGENT})
+    req.hops = []
+    return req
+
+
+def fetch(url):
+    """GET a page for crawling: status, final URL, content type, body."""
+    with opener.open(request(url, "GET"), timeout=TIMEOUT) as resp:
+        return resp.status, resp.url, resp.headers.get_content_type(), resp.read()
+
+
+def check_once(url):
+    """One attempt: HEAD first, GET if the server refuses HEAD."""
+    result = {"url": url, "status": None, "final_url": url, "hops": [], "error": ""}
+    for method in ("HEAD", "GET"):
+        req = request(url, method)
+        try:
+            with opener.open(req, timeout=TIMEOUT) as resp:
+                result.update(status=resp.status, final_url=resp.url)
+        except urllib.error.HTTPError as e:      # must come before URLError
+            if method == "HEAD" and e.code in (405, 501):
+                continue                         # HEAD not allowed: try GET
+            result.update(status=e.code, final_url=e.url)
+        except urllib.error.URLError as e:
+            result["error"] = str(e.reason)
+        except OSError as e:                     # includes a timeout while reading
+            result["error"] = repr(e)
+        result["hops"] = req.hops
+        return result
+
+
+def check(url):
+    """Check a URL, with one polite retry for timeouts, 429 and 5xx."""
+    result = check_once(url)
+    status = result["status"]
+    if status is None or status == 429 or status >= 500:
+        time.sleep(5)
+        result = check_once(url)
+    return result
+
+
+def verdict(r):
+    s = r["status"]
+    if s is None:
+        return "error: retry later" if "timed out" in r["error"] else "error: check DNS or URL"
+    if s == 429 or s >= 500:
+        return "temporary: recheck"
+    if s in (401, 403):
+        return "blocked: check in a browser"
+    if s >= 400:
+        return "broken"
+    if s >= 300:
+        return "redirect loop or too many hops"   # urllib gave up following
+    if r.get("soft_404"):
+        return "soft 404: check the page"
+    if r["hops"]:
+        return "redirect: update link" if r["hops"][0] in (301, 308) else "redirect: temporary"
+    return "ok"
+
+
+def crawl(start, max_pages=500, delay=0.2):
+    """Breadth first crawl of one host. Returns {link: set(pages it was found on)}, soft 404 suspects."""
+    host = urlparse(start).netloc
+    queue, seen_pages = deque([start]), {start}
+    found_on, soft_404 = defaultdict(set), []
+    while queue and len(seen_pages) <= max_pages:
+        page = queue.popleft()
+        try:
+            status, final, ctype, body = fetch(page)
+        except (urllib.error.URLError, OSError):
+            continue                    # the check step reports it
+        if ctype != "text/html" or urlparse(final).netloc != host:
+            continue
+        parser = LinkParser()
+        parser.feed(body.decode("utf-8", "replace"))
+        if status == 200 and "not found" in parser.title.lower():
+            soft_404.append(page)
+        for href in parser.links:
+            if href.lower().startswith(SKIP_SCHEMES) or href.startswith("#"):
+                continue
+            link = urldefrag(urljoin(final, href)).url
+            if urlparse(link).scheme not in ("http", "https"):
+                continue
+            found_on[link].add(page)
+            if urlparse(link).netloc == host and link not in seen_pages:
+                seen_pages.add(link)
+                queue.append(link)
+        time.sleep(delay)
+    return found_on, soft_404
+
+
+def main(start, out="link_report.csv", workers=10):
+    found_on, soft_404 = crawl(start)
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        results = list(pool.map(check, sorted(found_on)))
+    for r in results:
+        if r["url"] in soft_404:
+            r["soft_404"] = True
+    host = urlparse(start).netloc
+    with open(out, "w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        w.writerow(["url", "type", "status", "verdict", "final_url", "hops", "found_on", "error"])
+        for r in sorted(results, key=lambda r: (verdict(r) == "ok", r["url"])):
+            kind = "internal" if urlparse(r["url"]).netloc == host else "external"
+            pages = sorted(found_on[r["url"]])
+            w.writerow([r["url"], kind, r["status"], verdict(r), r["final_url"],
+                        " > ".join(map(str, r["hops"])), " | ".join(pages[:5]), r["error"]])
+    bad = [r for r in results if verdict(r) == "broken"]
+    print(f"Checked {len(results)} unique links, {len(bad)} broken. Report: {out}")
+    return len(bad)
+
+
+if __name__ == "__main__":
+    sys.exit(1 if main(sys.argv[1]) else 0)   # a failed run flags broken links in CI
+```
+
+Run it with your home page as the only argument:
+
+```bash
+python3 check_links.py https://example.com/
+```
+
+It prints one line, such as `Checked 15 unique links, 4 broken. Report: link_report.csv`, and writes the CSV. Rows with a problem come first. The `found_on` column lists up to five pages where the link appears, so whoever fixes it knows where to look. The same broken URL on ten pages is one row, so the count means unique broken links, not total occurrences.
+
+![Infographic showing the six steps of the Python broken link checker, from crawling HTML pages to writing the CSV report and exit code](/images/infographics/ig-python-script-to-check-broken-links-2.webp)
+
+## What we got when we tested it
+
+We ran the script against a small local test site built with Python's `http.server`. It had one page for every case in the table above, plus a second server on another port standing in for an external site. These are the verdicts the script gave:
+
+| Test link | What the server did | Verdict |
+|---|---|---|
+| `/missing/`, linked from two pages | 404 | `broken`, one row, both pages in `found_on` |
+| `/gone/` | 410 | `broken` |
+| `/old/` | 301 to `/ok/` | `redirect: update link`, hops `301` |
+| `/temp/` | 302 to `/ok/` | `redirect: temporary`, hops `302` |
+| `/chain1/` | 301, 301, then 404 | `broken`, hops `301 > 301`, final URL `/missing/` |
+| A pair of URLs redirecting to each other | 301 forever | `redirect loop or too many hops` |
+| `/nohead/` | 405 for HEAD, 200 for GET | `ok` after the GET fallback |
+| `/error/` | 500 | `temporary: recheck` after one retry |
+| `/slow/` | Answers after 4 seconds | `ok` with a 10 second timeout, `error: retry later` with 2 seconds |
+| `/bots-blocked/` | 403 only for the default Python-urllib User-Agent | `ok`, because the script sends its own |
+| `/soft/` | 200 with the title "Page not found" | `soft 404: check the page` |
+| External `/dead` | 404 | `broken`, type `external` |
+| `mailto:`, `tel:` and `#section` links | Not requested | Skipped |
+
+The chain row is worth a second look. A link that redirects twice and then lands on a 404 is broken, even though the first response was a 301. A checker that stops at the first status code would call it fine.
+
+## Troubleshooting false alarms and missed links
+
+Most wrong results come from a handful of causes. Each one below shows up in real crawls, and each is handled by a specific line in the script.
+
+### The script hangs on one URL
+
+Python's [urllib HOWTO](https://docs.python.org/3.13/howto/urllib2.html) warns that "by default the socket module has no timeout and can hang". One slow server can stall a whole run. The script passes `timeout=TIMEOUT` to every request, and the `OSError` branch catches a timeout that happens while reading. If a slow but working site keeps showing `error: retry later`, raise `TIMEOUT` rather than marking it broken. A slow response is not a dead link.
+
+### Working pages come back as 403
+
+By default urllib identifies itself as `Python-urllib/x.y`, and some servers block that. In our test, the same URL returned 403 to the default User-Agent and 200 to the script. The HOWTO shows how to send your own header with `urllib.request.Request(url, data, headers)`, which is what `request()` does. Use a name that says who you are. If a site still returns 403 or 401, it may block all automated requests or need a login, so open it in a browser before you report it.
+
+### 404s are reported as connection errors
+
+This is an ordering bug. `HTTPError` is a subclass of `URLError`, raised for HTTP error codes, and the HOWTO is blunt: "except HTTPError must come first", otherwise `except URLError` catches it too. We checked what happens with the wrong order:
+
+```python
+from urllib.request import urlopen
+from urllib.error import HTTPError, URLError
+
+try:
+    urlopen("http://127.0.0.1:8901/missing/", timeout=10)
+except URLError as e:
+    print("URLError caught it:", repr(e.reason), "| is HTTPError?", isinstance(e, HTTPError))
+```
+
+It printed `URLError caught it: 'Not Found' | is HTTPError? True`. The 404 was swallowed by the wrong branch and its `.code` never read. In `check_once()`, the `HTTPError` branch comes first, so a 404 is recorded as a 404 and only real network problems, which carry a `.reason`, land in `URLError`.
+
+### HEAD requests fail but the page works
+
+A HEAD request asks for the headers only, not the page body, which is faster and lighter for both sides when you check thousands of links. Some servers refuse it. The script retries with GET when HEAD returns 405 (method not allowed) or 501 (not implemented). In the test, `/nohead/` returned 405 to HEAD and 200 to GET, and the report showed `ok`.
+
+### Redirects look broken, or broken links look like redirects
+
+urllib follows redirects on its own. The `RecordRedirects` handler adds each hop's code to a list, so the report shows `301 > 301` instead of hiding the chain. A redirect that ends on a working page is not broken. Only update it if it is permanent: Google's [redirects guide](https://developers.google.com/search/docs/crawling-indexing/301-redirects) lists 301 and 308 as permanent and 302, 303 and 307 as temporary.
+
+Loops are the exception. urllib gives up after too many hops and raises an `HTTPError` carrying the last 3xx code, which is why the script has a separate verdict for a 3xx final status. Googlebot follows up to 10 redirect hops by default, so a loop is a dead end for Google as well. If you manage redirects on your own site, our [redirect manager in PHP](/redirect-manager-in-php/) rejects loops and flattens chains when a rule is saved.
+
+### The crawl misses pages or finds too many
+
+The crawler only follows links inside `<a href>` tags on your own host, and only reads pages served as `text/html`. Links added by JavaScript after the page loads are invisible to it, because it reads the raw HTML. Fragments are stripped, so `/page2/#top` and `/page2/` count as one URL, and `mailto:`, `tel:`, `javascript:` and bare `#` links are skipped because there is nothing to request.
+
+On a large site, raise `max_pages` in `crawl()`. To keep the run polite, the crawler pauses `delay` seconds between pages, and the checker uses 10 workers. Ten to twenty workers checks a large site quickly without hammering your server or someone else's hard enough to trigger a block. The script does not read your robots.txt, so run it on sites you own. Pages behind a login need a logged in session, which is outside the scope of a routine audit like this one.
+
+## Fixing what the Python script to check broken links finds
+
+Work through the report in this order, because the first rows cost you the most and are the easiest to fix:
+
+1. Internal links with the verdict `broken`. Open each page in `found_on` and either point the link at the right page or remove it. If the target page was deleted by mistake, restore it. If it moved, add a permanent redirect from the old URL to the closest replacement as well, so old backlinks and bookmarks keep working.
+2. Internal links with `redirect: update link`. Each one still works, but sends every visitor and crawler through an extra hop. Replace the link with the `final_url` value. On a site that changed its URL structure, this is often the longest list.
+3. `soft 404` pages. These are your own pages answering 200 with an error message. Make them return a real 404 or 410, or give them real content.
+4. External links with `broken`. Find the new location of the page if it has one, link to another source if not, or drop the link.
+5. Everything marked `blocked`, `temporary` or `error`. Rerun the script a day later. Whatever still fails after a second run and a browser check moves up to step 1 or 4.
+
+Rerun the script after each batch of fixes. The broken count should fall, and any new `redirect` rows tell you a fix pointed at a URL that itself redirects. For what each status code means for indexing, see our guide to [HTTP status codes for SEO](/http-status-codes-for-seo-explained/).
+
+## Which link checking approach fits
+
+A standard library script is not the only option. Pick by how often you check and how much you want to maintain.
+
+| Approach | Setup effort | Speed at scale | Best for |
+|---|---|---|---|
+| This urllib script | None, standard library only | Fast with the thread pool | Most sites, scheduled checks, CI |
+| requests, single threaded | Low, one `pip install` | Slow on large sites | Small sites, quick one off checks |
+| requests with `concurrent.futures` | Low | Fast | Teams that already use requests |
+| Scrapy | Moderate | Very fast | Recurring, large scale crawling jobs |
+| Screaming Frog or a similar desktop tool | None, install and run | Fast | One off audits without writing code |
+
+The thread pool is what makes the script practical. [concurrent.futures](https://docs.python.org/3/library/concurrent.futures.html) ships with Python, and `pool.map(check, ...)` runs many checks at once instead of waiting for each one to finish before starting the next. For a broader crawl with rendering and reports, our [Screaming Frog guide](/screaming-frog-seo-spider-beginners-guide/) covers the desktop route.
+
+## Run it every week with GitHub Actions
+
+A one time run catches what is broken today. Content ages, pages move and external sites disappear, so the script is most useful on a schedule.
+
+```yaml
+name: Weekly Broken Link Audit
+on:
+  schedule:
+    - cron: "0 7 * * 1"   # every Monday at 07:00 UTC
+  workflow_dispatch: {}
+jobs:
+  run_audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python check_links.py https://example.com/
+```
+
+There is no install step, because the script has no dependencies. When it finds a broken link, it exits with code 1, so the [GitHub Actions](https://docs.github.com/en/actions) run shows as failed in the Actions tab. New broken links get caught within days instead of months, without anyone remembering to run the script. When a run fails, open the log for the summary line, and work through the verdict table at the top of this page for each row.

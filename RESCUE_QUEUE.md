@@ -73,16 +73,16 @@ upgraded 2027-01-01 migrate-from-http-to-https
 upgraded 2027-01-01 mobile-ux-best-practices-for-seo
 upgraded 2027-01-01 pillar-pages-vs-topic-clusters-seo-strategy
 upgraded 2027-01-01 python-and-pandas-seo-reporting
-todo html python-script-to-check-broken-links
-todo html redirect-manager-in-php
-todo html robots-txt-complete-guide
-todo html search-traffic-to-fall-40-as-ai
-todo html sticky-add-to-cart-bar
-todo html threads-ads-global-expansion-test-budget-2026
-todo html track-pdf-downloads-ga4
-todo html track-scroll-depth-gtm
-todo html utm-parameters-explained
-todo html vanilla-javascript-form-validation
+upgraded 2027-01-02 python-script-to-check-broken-links
+upgraded 2027-01-02 redirect-manager-in-php
+upgraded 2027-01-02 robots-txt-complete-guide
+merged 2027-01-02 search-traffic-to-fall-40-as-ai -> zero-click-searches-similarweb-2026
+skip 2027-01-02 sticky-add-to-cart-bar no official source reachable this run, retry later
+upgraded 2027-01-02 threads-ads-global-expansion-test-budget-2026
+upgraded 2027-01-02 track-pdf-downloads-ga4
+upgraded 2027-01-02 track-scroll-depth-gtm
+upgraded 2027-01-02 utm-parameters-explained
+upgraded 2027-01-02 vanilla-javascript-form-validation
 todo html what-is-canonical-tag
 todo html what-is-schema-markup
 todo guide ai-search-vs-traditional-search
