@@ -67,7 +67,7 @@ Many Indian sites already show cookie banners for Google's Consent Mode. That is
 
 Email lists are often the weakest area. If you run campaigns from an old list with unclear opt in history, review it against the practices in our [email marketing strategy guide](/email-marketing-strategy/) before 2027 rather than after a complaint.
 
-New tracking features raise the same question. When ad platforms add cookies or identifiers to your site, as Amazon recently did with its [Amazon Ad Tag first-party cookie](/amazon-ad-tag-aatsession-cookie/), your consent records and policy pages have to keep up.
+New tracking features raise the same question. When ad platforms add cookies or identifiers to your site, as Amazon recently did with its [Amazon Ad Tag first-party cookie](/amazon-ad-tag-aatsession-cookie/), your consent records and policy pages have to keep up. Online sellers have a second set of consent rules to watch too: the [India e-commerce rules 2027](/india-e-commerce-rules-2027/) bar marketplaces from using consumer data to promote related sellers without express consent.
 
 ## A readiness list before May 2027
 
